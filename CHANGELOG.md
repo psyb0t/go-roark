@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.26.0, 2026-12-01
+
+- Add run plan flow sequences: `RunPlanFlowSequence`, `RunPlanFlowSequenceStep`, `RunPlanFlowSequenceCustomer` and `RunPlanFlowSequenceResponse`, with `OnStepFailure` enums (`CONTINUE`, `STOP`). Add a `FlowSequences` field to `CreateRunPlanFromConfig`, `InlineRunPlanConfig`, `UpdateRunPlanInput`, `RunPlanResponse` and `SimulationPlanConfig`, plus `SimulationPlanFlowSequenceConfig` and its step and customer config types.
+- Add flow sequence results: `SimulationFlowSequenceRun` (with status and step outcome enums), `SimulationFlowSequenceRunSummary` and `SimulationJobFlowSequence`. Add `FlowSequenceRuns` and `FlowSequenceSummary` to `SimulationRunResults` and `GetSimulationPlanJobResponse`, and `FlowSequence` to `SimulationJobResponse`.
+- Add `Evaluation` (`EACH_CALL`, `WINDOW`), `Scope` (`ALL`, `LIVE`, `SIMULATED`) and `Filters` to `AlertThresholdTrigger`, with new enum types and `Valid` methods. Add `Alert` (`ThresholdAlertInput`) to `CreateThresholdInput`.
+- `AlertThresholdTrigger.Aggregation`, `Operator`, `ThresholdValue` and `WindowMinutes` are now pointers.
+- `SimulationPlanConfig.Flows` is now `*[]SimulationPlanFlowConfig`.
+- The threshold create endpoint now returns `CreateThresholdResponse` instead of `ThresholdMetricResponse` in `PostV1MetricDefinitionsByIdOrSlugThresholdsResponse.JSON201`. Code that names the old anonymous struct type must change.
+- Add `Agents` (`IssueAgent`) and `CallCount` to `Issue` and `IssueDetail`. Add `DurationMs` and `Title` to `IssueConversation`.
+
 ## v0.25.0, 2026-11-28
 
 - Add `HoldMode` (`CUSTOM`, `DEFAULT`, `NEVER`), `HoldInstructions` and `HoldMaxSeconds` to `FlowHappyPathInput`, `FlowEdgeCaseInput`, `UpdateFlowVariantInput`, `ImprovFlowVariant`, `ScriptedFlowVariant` and `VoicemailFlowVariant`, each with its own `...HoldMode` enum type and `Valid` method.

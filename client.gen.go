@@ -2089,6 +2089,84 @@ func (e AlertThresholdTriggerAggregation) Valid() bool {
 	}
 }
 
+// Defines values for AlertThresholdTriggerEvaluation.
+const (
+	AlertThresholdTriggerEvaluationEACHCALL AlertThresholdTriggerEvaluation = "EACH_CALL"
+	AlertThresholdTriggerEvaluationWINDOW   AlertThresholdTriggerEvaluation = "WINDOW"
+)
+
+// Valid indicates whether the value is a known member of the AlertThresholdTriggerEvaluation enum.
+func (e AlertThresholdTriggerEvaluation) Valid() bool {
+	switch e {
+	case AlertThresholdTriggerEvaluationEACHCALL:
+		return true
+	case AlertThresholdTriggerEvaluationWINDOW:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AlertThresholdTriggerFiltersConditionsOperator.
+const (
+	AlertThresholdTriggerFiltersConditionsOperatorCONTAINS            AlertThresholdTriggerFiltersConditionsOperator = "CONTAINS"
+	AlertThresholdTriggerFiltersConditionsOperatorEQUALS              AlertThresholdTriggerFiltersConditionsOperator = "EQUALS"
+	AlertThresholdTriggerFiltersConditionsOperatorGREATERTHAN         AlertThresholdTriggerFiltersConditionsOperator = "GREATER_THAN"
+	AlertThresholdTriggerFiltersConditionsOperatorGREATERTHANOREQUALS AlertThresholdTriggerFiltersConditionsOperator = "GREATER_THAN_OR_EQUALS"
+	AlertThresholdTriggerFiltersConditionsOperatorLESSTHAN            AlertThresholdTriggerFiltersConditionsOperator = "LESS_THAN"
+	AlertThresholdTriggerFiltersConditionsOperatorLESSTHANOREQUALS    AlertThresholdTriggerFiltersConditionsOperator = "LESS_THAN_OR_EQUALS"
+	AlertThresholdTriggerFiltersConditionsOperatorNOTEQUALS           AlertThresholdTriggerFiltersConditionsOperator = "NOT_EQUALS"
+	AlertThresholdTriggerFiltersConditionsOperatorSTARTSWITH          AlertThresholdTriggerFiltersConditionsOperator = "STARTS_WITH"
+)
+
+// Valid indicates whether the value is a known member of the AlertThresholdTriggerFiltersConditionsOperator enum.
+func (e AlertThresholdTriggerFiltersConditionsOperator) Valid() bool {
+	switch e {
+	case AlertThresholdTriggerFiltersConditionsOperatorCONTAINS:
+		return true
+	case AlertThresholdTriggerFiltersConditionsOperatorEQUALS:
+		return true
+	case AlertThresholdTriggerFiltersConditionsOperatorGREATERTHAN:
+		return true
+	case AlertThresholdTriggerFiltersConditionsOperatorGREATERTHANOREQUALS:
+		return true
+	case AlertThresholdTriggerFiltersConditionsOperatorLESSTHAN:
+		return true
+	case AlertThresholdTriggerFiltersConditionsOperatorLESSTHANOREQUALS:
+		return true
+	case AlertThresholdTriggerFiltersConditionsOperatorNOTEQUALS:
+		return true
+	case AlertThresholdTriggerFiltersConditionsOperatorSTARTSWITH:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AlertThresholdTriggerFiltersConditionsType.
+const (
+	AlertThresholdTriggerFiltersConditionsTypeAGENT        AlertThresholdTriggerFiltersConditionsType = "AGENT"
+	AlertThresholdTriggerFiltersConditionsTypeCALLPROPERTY AlertThresholdTriggerFiltersConditionsType = "CALL_PROPERTY"
+	AlertThresholdTriggerFiltersConditionsTypeCALLSOURCE   AlertThresholdTriggerFiltersConditionsType = "CALL_SOURCE"
+	AlertThresholdTriggerFiltersConditionsTypeINTEGRATION  AlertThresholdTriggerFiltersConditionsType = "INTEGRATION"
+)
+
+// Valid indicates whether the value is a known member of the AlertThresholdTriggerFiltersConditionsType enum.
+func (e AlertThresholdTriggerFiltersConditionsType) Valid() bool {
+	switch e {
+	case AlertThresholdTriggerFiltersConditionsTypeAGENT:
+		return true
+	case AlertThresholdTriggerFiltersConditionsTypeCALLPROPERTY:
+		return true
+	case AlertThresholdTriggerFiltersConditionsTypeCALLSOURCE:
+		return true
+	case AlertThresholdTriggerFiltersConditionsTypeINTEGRATION:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AlertThresholdTriggerGrouping.
 const (
 	AlertThresholdTriggerGroupingBYAGENT AlertThresholdTriggerGrouping = "BY_AGENT"
@@ -2125,6 +2203,27 @@ func (e AlertThresholdTriggerOperator) Valid() bool {
 	case AlertThresholdTriggerOperatorLT:
 		return true
 	case AlertThresholdTriggerOperatorLTE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AlertThresholdTriggerScope.
+const (
+	AlertThresholdTriggerScopeALL       AlertThresholdTriggerScope = "ALL"
+	AlertThresholdTriggerScopeLIVE      AlertThresholdTriggerScope = "LIVE"
+	AlertThresholdTriggerScopeSIMULATED AlertThresholdTriggerScope = "SIMULATED"
+)
+
+// Valid indicates whether the value is a known member of the AlertThresholdTriggerScope enum.
+func (e AlertThresholdTriggerScope) Valid() bool {
+	switch e {
+	case AlertThresholdTriggerScopeALL:
+		return true
+	case AlertThresholdTriggerScopeLIVE:
+		return true
+	case AlertThresholdTriggerScopeSIMULATED:
 		return true
 	default:
 		return false
@@ -5431,6 +5530,111 @@ func (e CreateThresholdInputSourceParticipantRole) Valid() bool {
 	case CreateThresholdInputSourceParticipantRoleCUSTOMER:
 		return true
 	case CreateThresholdInputSourceParticipantRoleSIMULATEDCUSTOMER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateThresholdResponseCalculationType.
+const (
+	CreateThresholdResponseCalculationTypeTHRESHOLD CreateThresholdResponseCalculationType = "THRESHOLD"
+)
+
+// Valid indicates whether the value is a known member of the CreateThresholdResponseCalculationType enum.
+func (e CreateThresholdResponseCalculationType) Valid() bool {
+	switch e {
+	case CreateThresholdResponseCalculationTypeTHRESHOLD:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateThresholdResponseScope.
+const (
+	CreateThresholdResponseScopeGLOBAL         CreateThresholdResponseScope = "GLOBAL"
+	CreateThresholdResponseScopePERPARTICIPANT CreateThresholdResponseScope = "PER_PARTICIPANT"
+)
+
+// Valid indicates whether the value is a known member of the CreateThresholdResponseScope enum.
+func (e CreateThresholdResponseScope) Valid() bool {
+	switch e {
+	case CreateThresholdResponseScopeGLOBAL:
+		return true
+	case CreateThresholdResponseScopePERPARTICIPANT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateThresholdResponseSupportedContexts.
+const (
+	CreateThresholdResponseSupportedContextsCALL    CreateThresholdResponseSupportedContexts = "CALL"
+	CreateThresholdResponseSupportedContextsSEGMENT CreateThresholdResponseSupportedContexts = "SEGMENT"
+	CreateThresholdResponseSupportedContextsTURN    CreateThresholdResponseSupportedContexts = "TURN"
+)
+
+// Valid indicates whether the value is a known member of the CreateThresholdResponseSupportedContexts enum.
+func (e CreateThresholdResponseSupportedContexts) Valid() bool {
+	switch e {
+	case CreateThresholdResponseSupportedContextsCALL:
+		return true
+	case CreateThresholdResponseSupportedContextsSEGMENT:
+		return true
+	case CreateThresholdResponseSupportedContextsTURN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateThresholdResponseSupportedConversationSources.
+const (
+	CreateThresholdResponseSupportedConversationSourcesLIVE      CreateThresholdResponseSupportedConversationSources = "LIVE"
+	CreateThresholdResponseSupportedConversationSourcesSIMULATED CreateThresholdResponseSupportedConversationSources = "SIMULATED"
+)
+
+// Valid indicates whether the value is a known member of the CreateThresholdResponseSupportedConversationSources enum.
+func (e CreateThresholdResponseSupportedConversationSources) Valid() bool {
+	switch e {
+	case CreateThresholdResponseSupportedConversationSourcesLIVE:
+		return true
+	case CreateThresholdResponseSupportedConversationSourcesSIMULATED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateThresholdResponseType.
+const (
+	CreateThresholdResponseTypeBOOLEAN        CreateThresholdResponseType = "BOOLEAN"
+	CreateThresholdResponseTypeCLASSIFICATION CreateThresholdResponseType = "CLASSIFICATION"
+	CreateThresholdResponseTypeCOUNT          CreateThresholdResponseType = "COUNT"
+	CreateThresholdResponseTypeNUMERIC        CreateThresholdResponseType = "NUMERIC"
+	CreateThresholdResponseTypeOFFSET         CreateThresholdResponseType = "OFFSET"
+	CreateThresholdResponseTypeSCALE          CreateThresholdResponseType = "SCALE"
+	CreateThresholdResponseTypeTEXT           CreateThresholdResponseType = "TEXT"
+)
+
+// Valid indicates whether the value is a known member of the CreateThresholdResponseType enum.
+func (e CreateThresholdResponseType) Valid() bool {
+	switch e {
+	case CreateThresholdResponseTypeBOOLEAN:
+		return true
+	case CreateThresholdResponseTypeCLASSIFICATION:
+		return true
+	case CreateThresholdResponseTypeCOUNT:
+		return true
+	case CreateThresholdResponseTypeNUMERIC:
+		return true
+	case CreateThresholdResponseTypeOFFSET:
+		return true
+	case CreateThresholdResponseTypeSCALE:
+		return true
+	case CreateThresholdResponseTypeTEXT:
 		return true
 	default:
 		return false
@@ -16834,6 +17038,42 @@ func (e RunPlanFlowSelectionEdgeCases0) Valid() bool {
 	}
 }
 
+// Defines values for RunPlanFlowSequenceOnStepFailure.
+const (
+	RunPlanFlowSequenceOnStepFailureCONTINUE RunPlanFlowSequenceOnStepFailure = "CONTINUE"
+	RunPlanFlowSequenceOnStepFailureSTOP     RunPlanFlowSequenceOnStepFailure = "STOP"
+)
+
+// Valid indicates whether the value is a known member of the RunPlanFlowSequenceOnStepFailure enum.
+func (e RunPlanFlowSequenceOnStepFailure) Valid() bool {
+	switch e {
+	case RunPlanFlowSequenceOnStepFailureCONTINUE:
+		return true
+	case RunPlanFlowSequenceOnStepFailureSTOP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for RunPlanFlowSequenceResponseOnStepFailure.
+const (
+	RunPlanFlowSequenceResponseOnStepFailureCONTINUE RunPlanFlowSequenceResponseOnStepFailure = "CONTINUE"
+	RunPlanFlowSequenceResponseOnStepFailureSTOP     RunPlanFlowSequenceResponseOnStepFailure = "STOP"
+)
+
+// Valid indicates whether the value is a known member of the RunPlanFlowSequenceResponseOnStepFailure enum.
+func (e RunPlanFlowSequenceResponseOnStepFailure) Valid() bool {
+	switch e {
+	case RunPlanFlowSequenceResponseOnStepFailureCONTINUE:
+		return true
+	case RunPlanFlowSequenceResponseOnStepFailureSTOP:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for RunPlanMetricRefConversationSource.
 const (
 	RunPlanMetricRefConversationSourceLIVE      RunPlanMetricRefConversationSource = "LIVE"
@@ -18040,6 +18280,60 @@ func (e SimulationAudioClipClip) Valid() bool {
 	}
 }
 
+// Defines values for SimulationFlowSequenceRunStatus.
+const (
+	SimulationFlowSequenceRunStatusCANCELLED SimulationFlowSequenceRunStatus = "CANCELLED"
+	SimulationFlowSequenceRunStatusCOMPLETED SimulationFlowSequenceRunStatus = "COMPLETED"
+	SimulationFlowSequenceRunStatusPENDING   SimulationFlowSequenceRunStatus = "PENDING"
+	SimulationFlowSequenceRunStatusRUNNING   SimulationFlowSequenceRunStatus = "RUNNING"
+	SimulationFlowSequenceRunStatusSTOPPED   SimulationFlowSequenceRunStatus = "STOPPED"
+)
+
+// Valid indicates whether the value is a known member of the SimulationFlowSequenceRunStatus enum.
+func (e SimulationFlowSequenceRunStatus) Valid() bool {
+	switch e {
+	case SimulationFlowSequenceRunStatusCANCELLED:
+		return true
+	case SimulationFlowSequenceRunStatusCOMPLETED:
+		return true
+	case SimulationFlowSequenceRunStatusPENDING:
+		return true
+	case SimulationFlowSequenceRunStatusRUNNING:
+		return true
+	case SimulationFlowSequenceRunStatusSTOPPED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationFlowSequenceRunStepsOutcome.
+const (
+	SimulationFlowSequenceRunStepsOutcomeCOMPLETED      SimulationFlowSequenceRunStepsOutcome = "COMPLETED"
+	SimulationFlowSequenceRunStepsOutcomeDIDNOTCOMPLETE SimulationFlowSequenceRunStepsOutcome = "DID_NOT_COMPLETE"
+	SimulationFlowSequenceRunStepsOutcomeINPROGRESS     SimulationFlowSequenceRunStepsOutcome = "IN_PROGRESS"
+	SimulationFlowSequenceRunStepsOutcomeSKIPPED        SimulationFlowSequenceRunStepsOutcome = "SKIPPED"
+	SimulationFlowSequenceRunStepsOutcomeWAITING        SimulationFlowSequenceRunStepsOutcome = "WAITING"
+)
+
+// Valid indicates whether the value is a known member of the SimulationFlowSequenceRunStepsOutcome enum.
+func (e SimulationFlowSequenceRunStepsOutcome) Valid() bool {
+	switch e {
+	case SimulationFlowSequenceRunStepsOutcomeCOMPLETED:
+		return true
+	case SimulationFlowSequenceRunStepsOutcomeDIDNOTCOMPLETE:
+		return true
+	case SimulationFlowSequenceRunStepsOutcomeINPROGRESS:
+		return true
+	case SimulationFlowSequenceRunStepsOutcomeSKIPPED:
+		return true
+	case SimulationFlowSequenceRunStepsOutcomeWAITING:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for SimulationGroupConfigKind.
 const (
 	SimulationGroupConfigKindSimulationGroup SimulationGroupConfigKind = "simulationGroup"
@@ -18925,6 +19219,24 @@ const (
 func (e SimulationPlanConfigTemplate) Valid() bool {
 	switch e {
 	case SimulationPlanConfigTemplateManual:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationPlanFlowSequenceConfigOnStepFailure.
+const (
+	SimulationPlanFlowSequenceConfigOnStepFailureContinue SimulationPlanFlowSequenceConfigOnStepFailure = "continue"
+	SimulationPlanFlowSequenceConfigOnStepFailureStop     SimulationPlanFlowSequenceConfigOnStepFailure = "stop"
+)
+
+// Valid indicates whether the value is a known member of the SimulationPlanFlowSequenceConfigOnStepFailure enum.
+func (e SimulationPlanFlowSequenceConfigOnStepFailure) Valid() bool {
+	switch e {
+	case SimulationPlanFlowSequenceConfigOnStepFailureContinue:
+		return true
+	case SimulationPlanFlowSequenceConfigOnStepFailureStop:
 		return true
 	default:
 		return false
@@ -20794,6 +21106,27 @@ func (e SimulationToolMockResponseSource) Valid() bool {
 	case SimulationToolMockResponseSourceFIXTURE:
 		return true
 	case SimulationToolMockResponseSourceGENERATED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ThresholdAlertInputScope.
+const (
+	ThresholdAlertInputScopeALL       ThresholdAlertInputScope = "ALL"
+	ThresholdAlertInputScopeLIVE      ThresholdAlertInputScope = "LIVE"
+	ThresholdAlertInputScopeSIMULATED ThresholdAlertInputScope = "SIMULATED"
+)
+
+// Valid indicates whether the value is a known member of the ThresholdAlertInputScope enum.
+func (e ThresholdAlertInputScope) Valid() bool {
+	switch e {
+	case ThresholdAlertInputScopeALL:
+		return true
+	case ThresholdAlertInputScopeLIVE:
+		return true
+	case ThresholdAlertInputScopeSIMULATED:
 		return true
 	default:
 		return false
@@ -33544,27 +33877,49 @@ type AlertSlackChannel struct {
 
 // AlertThresholdTrigger defines model for AlertThresholdTrigger.
 type AlertThresholdTrigger struct {
-	Aggregation        AlertThresholdTriggerAggregation `json:"aggregation"`
-	ConsecutiveOpen    *int                             `json:"consecutiveOpen,omitempty"`
-	ConsecutiveResolve *int                             `json:"consecutiveResolve,omitempty"`
-	Grouping           *AlertThresholdTriggerGrouping   `json:"grouping,omitempty"`
-	Metric             string                           `json:"metric"`
-	MetricVariant      *string                          `json:"metricVariant,omitempty"`
-	MinSampleSize      *int                             `json:"minSampleSize,omitempty"`
-	Operator           AlertThresholdTriggerOperator    `json:"operator"`
-	ThresholdValue     float64                          `json:"thresholdValue"`
-	Type               AlertThresholdTriggerType        `json:"type"`
-	WindowMinutes      int                              `json:"windowMinutes"`
+	Aggregation        *AlertThresholdTriggerAggregation `json:"aggregation,omitempty"`
+	ConsecutiveOpen    *int                              `json:"consecutiveOpen,omitempty"`
+	ConsecutiveResolve *int                              `json:"consecutiveResolve,omitempty"`
+	Evaluation         *AlertThresholdTriggerEvaluation  `json:"evaluation,omitempty"`
+	Filters            *[]struct {
+		Conditions []struct {
+			Key      string                                          `json:"key"`
+			Operator *AlertThresholdTriggerFiltersConditionsOperator `json:"operator,omitempty"`
+			Type     AlertThresholdTriggerFiltersConditionsType      `json:"type"`
+			Value    *string                                         `json:"value,omitempty"`
+		} `json:"conditions"`
+	} `json:"filters,omitempty"`
+	Grouping       *AlertThresholdTriggerGrouping `json:"grouping,omitempty"`
+	Metric         string                         `json:"metric"`
+	MetricVariant  *string                        `json:"metricVariant,omitempty"`
+	MinSampleSize  *int                           `json:"minSampleSize,omitempty"`
+	Operator       *AlertThresholdTriggerOperator `json:"operator,omitempty"`
+	Scope          *AlertThresholdTriggerScope    `json:"scope,omitempty"`
+	ThresholdValue *float64                       `json:"thresholdValue,omitempty"`
+	Type           AlertThresholdTriggerType      `json:"type"`
+	WindowMinutes  *int                           `json:"windowMinutes,omitempty"`
 }
 
 // AlertThresholdTriggerAggregation defines model for AlertThresholdTrigger.Aggregation.
 type AlertThresholdTriggerAggregation string
+
+// AlertThresholdTriggerEvaluation defines model for AlertThresholdTrigger.Evaluation.
+type AlertThresholdTriggerEvaluation string
+
+// AlertThresholdTriggerFiltersConditionsOperator defines model for AlertThresholdTrigger.Filters.Conditions.Operator.
+type AlertThresholdTriggerFiltersConditionsOperator string
+
+// AlertThresholdTriggerFiltersConditionsType defines model for AlertThresholdTrigger.Filters.Conditions.Type.
+type AlertThresholdTriggerFiltersConditionsType string
 
 // AlertThresholdTriggerGrouping defines model for AlertThresholdTrigger.Grouping.
 type AlertThresholdTriggerGrouping string
 
 // AlertThresholdTriggerOperator defines model for AlertThresholdTrigger.Operator.
 type AlertThresholdTriggerOperator string
+
+// AlertThresholdTriggerScope defines model for AlertThresholdTrigger.Scope.
+type AlertThresholdTriggerScope string
 
 // AlertThresholdTriggerType defines model for AlertThresholdTrigger.Type.
 type AlertThresholdTriggerType string
@@ -36038,6 +36393,9 @@ type CreateRunPlanFromConfig struct {
 	// Example: PARALLEL
 	ExecutionMode *CreateRunPlanFromConfigExecutionMode `json:"executionMode,omitempty"`
 
+	// FlowSequences Flow sequences to run (at most 20): flows one simulated customer goes through in order. A plan can mix them with `flows`.
+	FlowSequences *[]RunPlanFlowSequence `json:"flowSequences,omitempty"`
+
 	// Flows Customer flows to include in this run plan. The same flow can appear more than once with a different persona override, different variables, or different `overrides`: attaching it once per value of one property is how you compare that property without a template.
 	Flows *[]RunPlanFlowSelection `json:"flows,omitempty"`
 
@@ -36452,6 +36810,7 @@ type CreateSimulationRunGroupInput struct {
 type CreateThresholdInput struct {
 	// AggregationMode How to aggregate the source metric before applying the comparison (default: EACH)
 	AggregationMode *CreateThresholdInputAggregationMode `json:"aggregationMode,omitempty"`
+	Alert           *ThresholdAlertInput                 `json:"alert,omitempty"`
 
 	// CountThreshold Required when aggregationMode is COUNT. The threshold fires when the count is met.
 	CountThreshold *int `json:"countThreshold,omitempty"`
@@ -36493,6 +36852,94 @@ type CreateThresholdInputOperator string
 
 // CreateThresholdInputSourceParticipantRole When the source metric is per-participant, restrict evaluation to this role. Only valid for sources with TURN/SEGMENT contexts.
 type CreateThresholdInputSourceParticipantRole string
+
+// CreateThresholdResponse defines model for CreateThresholdResponse.
+type CreateThresholdResponse struct {
+	// AlertId The alert created with the threshold when `alert` was sent, otherwise null.
+	AlertId *openapi_types.UUID `json:"alertId"`
+
+	// ApplicabilityCondition When this metric applies, in plain words (for example "the caller asks to stop being contacted"). BOOLEAN LLM metrics only. On a conversation that does not meet it, the metric records `captureStatus: NOT_APPLICABLE` instead of a verdict, and checks on it count only the conversations it applies to. Null or empty: it applies to every conversation.
+	ApplicabilityCondition *string `json:"applicabilityCondition"`
+
+	// CalculationType Boolean metric derived by comparing a source metric against a threshold.
+	CalculationType CreateThresholdResponseCalculationType `json:"calculationType"`
+
+	// Description Description of what the metric measures
+	Description string `json:"description"`
+
+	// EvidenceSource For a Roark count or rate summed from the per-turn verdicts of a sibling metric (for example `incorrect_barge_in_yield_count` over `barge_in_yield_appropriateness`): where the reasoning and transcript positions live. The count value itself carries neither. `null` for a metric that is its own evidence.
+	EvidenceSource *struct {
+		// CountsWhen The per-turn value this metric tallies. `false` for an "incorrect" count over an appropriateness metric, `true` for a count of a boolean event.
+		CountsWhen bool `json:"countsWhen"`
+
+		// MetricId Slug of the metric whose per-turn values are the evidence behind this count or rate
+		MetricId string `json:"metricId"`
+	} `json:"evidenceSource"`
+
+	// GradesShortCalls Whether a simulation scores this metric on a call with fewer than 4 transcript lines or where your agent never spoke. Such calls skip every metric without it.
+	GradesShortCalls bool `json:"gradesShortCalls"`
+
+	// Id Unique identifier for the metric definition
+	Id openapi_types.UUID `json:"id"`
+
+	// MetricId Alias of `slug` retained for backwards compatibility. Same value as `slug`.
+	MetricId string `json:"metricId"`
+
+	// Name Name of the metric
+	Name string `json:"name"`
+
+	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards.
+	RequiresLiveConversation bool `json:"requiresLiveConversation"`
+
+	// Scope Whether metric is global or per-participant
+	Scope CreateThresholdResponseScope `json:"scope"`
+
+	// Slug Stable metric slug (e.g. "call_reason", "customer_satisfaction")
+	Slug string `json:"slug"`
+
+	// SupportedContexts Which levels this metric can produce values at
+	SupportedContexts []CreateThresholdResponseSupportedContexts `json:"supportedContexts"`
+
+	// SupportedConversationSources Which kinds of conversation this metric can be scored on. `null` means both. `["LIVE"]` marks a metric that can only be scored from your own recording of a real call, and `["SIMULATED"]` one that only applies to simulations.
+	SupportedConversationSources *[]CreateThresholdResponseSupportedConversationSources `json:"supportedConversationSources"`
+
+	// SupportsVariants Whether you can create a variant of this metric with `POST /v1/metric/definitions/{idOrSlug}/variants`. False for threshold metrics (their configuration comes from the metric they derive from), for HTTP request metrics (their configuration is the request, edited on the metric), for provider-computed metrics whose calculation lives in the collector rather than an editable prompt, and for metrics in a package that manages its own variants. Most of Roark’s own metrics are false, so read this rather than discovering it from a 403.
+	SupportsVariants bool                    `json:"supportsVariants"`
+	Threshold        *ThresholdMetricDetails `json:"threshold,omitempty"`
+
+	// Type Type of value this metric produces
+	Type CreateThresholdResponseType `json:"type"`
+
+	// Unit Unit information if applicable
+	Unit *struct {
+		// Name Name of the unit
+		Name string `json:"name"`
+
+		// Symbol Symbol for the unit
+		Symbol *string `json:"symbol"`
+	} `json:"unit,omitempty"`
+
+	// VariantId The resolved variant this response reflects (org-scoped Default if the org has customized it, otherwise the system Default). Pass this as sourceVariantId when building a derived metric off this one to pin the exact config.
+	VariantId openapi_types.UUID `json:"variantId"`
+
+	// VersionId The variant's current version. Immutable snapshot of the config — editing the metric produces a new versionId. Use it to detect config changes.
+	VersionId openapi_types.UUID `json:"versionId"`
+}
+
+// CreateThresholdResponseCalculationType Boolean metric derived by comparing a source metric against a threshold.
+type CreateThresholdResponseCalculationType string
+
+// CreateThresholdResponseScope Whether metric is global or per-participant
+type CreateThresholdResponseScope string
+
+// CreateThresholdResponseSupportedContexts defines model for CreateThresholdResponse.SupportedContexts.
+type CreateThresholdResponseSupportedContexts string
+
+// CreateThresholdResponseSupportedConversationSources defines model for CreateThresholdResponse.SupportedConversationSources.
+type CreateThresholdResponseSupportedConversationSources string
+
+// CreateThresholdResponseType Type of value this metric produces
+type CreateThresholdResponseType string
 
 // CreateWebhookInput Input for creating a webhook
 type CreateWebhookInput struct {
@@ -38845,7 +39292,7 @@ type GetSimulationAudioClipsResponse struct {
 
 // GetSimulationPlanJobResponse Simulation run plan job with all associated simulation jobs
 //
-// Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
+// Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
 type GetSimulationPlanJobResponse struct {
 	// AttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the plan retries simulations your agent never spoke on.
 	AttemptSummary SimulationRunPlanJobAttemptSummary `json:"attemptSummary"`
@@ -38858,6 +39305,10 @@ type GetSimulationPlanJobResponse struct {
 
 	// EndedAt When the job ended
 	EndedAt *string `json:"endedAt,omitempty"`
+
+	// FlowSequenceRuns One entry per customer going through a flow sequence in this run. Empty for a run without sequences.
+	FlowSequenceRuns    []SimulationFlowSequenceRun      `json:"flowSequenceRuns"`
+	FlowSequenceSummary SimulationFlowSequenceRunSummary `json:"flowSequenceSummary"`
 
 	// PendingRetries Retries waiting out their backoff, soonest first. While this is not empty the run is waiting, not stuck: it settles only once every test case has a final attempt. Empty when nothing is scheduled.
 	PendingRetries []SimulationRunPlanJobPendingRetry `json:"pendingRetries"`
@@ -38881,6 +39332,9 @@ type GetSimulationPlanJobResponse struct {
 
 		// CreatedAt When the simulation job was created
 		CreatedAt string `json:"createdAt"`
+
+		// FlowSequence Where this job sits in a flow sequence. Null for a job outside one.
+		FlowSequence *SimulationJobFlowSequence `json:"flowSequence"`
 
 		// Invalidation Present when the result does not count (a strict flow went off script and its policy invalidated the run); null otherwise.
 		Invalidation *SimulationJobInvalidation `json:"invalidation"`
@@ -40153,6 +40607,9 @@ type InlineRunPlanConfig struct {
 	// Example: PARALLEL
 	ExecutionMode *InlineRunPlanConfigExecutionMode `json:"executionMode,omitempty"`
 
+	// FlowSequences Flow sequences to run (at most 20): flows one simulated customer goes through in order. A plan can mix them with `flows`.
+	FlowSequences *[]RunPlanFlowSequence `json:"flowSequences,omitempty"`
+
 	// Flows Customer flows to include in this run plan. The same flow can appear more than once with a different persona override, different variables, or different `overrides`: attaching it once per value of one property is how you compare that property without a template.
 	Flows *[]RunPlanFlowSelection `json:"flows,omitempty"`
 
@@ -40307,9 +40764,15 @@ type Issue struct {
 	// AgentName That agent's name, or null when there is no agent or it has been deleted.
 	AgentName *string `json:"agentName"`
 
+	// Agents The agents that handled the calls and chats counted in `callCount`, most calls first. A call two agents handled counts for both.
+	Agents []IssueAgent `json:"agents"`
+
 	// AlertId Only set when source is an alert
 	AlertId        *openapi_types.UUID `json:"alertId"`
 	AssigneeUserId *openapi_types.UUID `json:"assigneeUserId"`
+
+	// CallCount How many calls and chats count against the issue, among the 500 it saw most recently: for an alert judged over a window, those whose own value pushed it toward firing; for any other issue, all of them.
+	CallCount int `json:"callCount"`
 
 	// Check For an issue opened by a failing check: the check that failed. Otherwise null.
 	Check     *IssueCheck `json:"check"`
@@ -40354,6 +40817,14 @@ type IssueSource string
 // IssueStatus Lifecycle state
 type IssueStatus string
 
+// IssueAgent An agent that handled calls counted against an issue
+type IssueAgent struct {
+	// CallCount How many of the issue's counted calls and chats the agent handled
+	CallCount int                `json:"callCount"`
+	Id        openapi_types.UUID `json:"id"`
+	Name      string             `json:"name"`
+}
+
 // IssueCheck The pass/fail check an issue is about
 type IssueCheck struct {
 	// CheckName The check's current name, or null when the check no longer exists
@@ -40382,6 +40853,9 @@ type IssueConversation struct {
 
 	// Contributed Whether the conversation's own value pushed the alert toward firing. True when that cannot be judged, such as for issues that do not come from a trend alert.
 	Contributed bool `json:"contributed"`
+
+	// DurationMs How long the call or chat lasted, in milliseconds. Null while a call is in progress.
+	DurationMs *int `json:"durationMs"`
 
 	// EventCount How many of the issue's occurrences include this conversation
 	EventCount      int    `json:"eventCount"`
@@ -40419,6 +40893,9 @@ type IssueConversation struct {
 
 	// StartedAt When the call or chat started (ISO-8601). Null if it was deleted.
 	StartedAt *string `json:"startedAt"`
+
+	// Title The call or chat's title, or null when it has none
+	Title *string `json:"title"`
 }
 
 // IssueConversationMetricValuesParticipantRole Side of the conversation the value was measured on: `agent`, or `customer` (including a simulated customer). Null when the metric is not per participant or the value is for a background speaker.
@@ -40457,9 +40934,15 @@ type IssueDetail struct {
 	// AgentName That agent's name, or null when there is no agent or it has been deleted.
 	AgentName *string `json:"agentName"`
 
+	// Agents The agents that handled the calls and chats counted in `callCount`, most calls first. A call two agents handled counts for both.
+	Agents []IssueAgent `json:"agents"`
+
 	// AlertId Only set when source is an alert
 	AlertId        *openapi_types.UUID `json:"alertId"`
 	AssigneeUserId *openapi_types.UUID `json:"assigneeUserId"`
+
+	// CallCount How many calls and chats count against the issue, among the 500 it saw most recently: for an alert judged over a window, those whose own value pushed it toward firing; for any other issue, all of them.
+	CallCount int `json:"callCount"`
 
 	// Check For an issue opened by a failing check: the check that failed. Otherwise null.
 	Check *IssueCheck `json:"check"`
@@ -43541,6 +44024,113 @@ type RunPlanFlowSelection_EdgeCases struct {
 	union json.RawMessage
 }
 
+// RunPlanFlowSequence Flows one simulated customer goes through in order, one conversation after another.
+type RunPlanFlowSequence struct {
+	// Customers Who goes through the sequence. Each customer runs every step of one iteration as their persona, from one caller number (a later iteration may use another number), with their values, and runs of the same customer never overlap. Different customers run in parallel up to the plan's `maxConcurrentJobs`. Omitted runs as the first step's persona, one run after another.
+	Customers *[]RunPlanFlowSequenceCustomer `json:"customers,omitempty"`
+
+	// Id The sequence's id, as a read returns it. Send it on update to keep the sequence's identity.
+	Id *openapi_types.UUID `json:"id,omitempty"`
+
+	// IterationCount Runs per customer, instead of the plan's `iterationCount`.
+	IterationCount *int `json:"iterationCount,omitempty"`
+
+	// Name Shown on the run and in its results.
+	//
+	// Example: Book, modify, cancel
+	Name string `json:"name"`
+
+	// OnStepFailure What happens when a step does not complete (no answer, busy, a call that hit its maximum duration, an `invalidation`, a cancel): `STOP` (default) skips the remaining steps, `CONTINUE` runs them anyway. A failed check is not a step that did not complete.
+	OnStepFailure *RunPlanFlowSequenceOnStepFailure `json:"onStepFailure,omitempty"`
+
+	// Steps The flows, in the order they dial (2 to 10). A step dials only after the previous step's conversation has ended.
+	Steps []RunPlanFlowSequenceStep `json:"steps"`
+
+	// WaitBetweenStepsSeconds Seconds between one step's call ending and the next step dialling (0 to 900, default 0). The sequence keeps its concurrency slot meanwhile.
+	//
+	// Example: 30
+	WaitBetweenStepsSeconds *int `json:"waitBetweenStepsSeconds,omitempty"`
+}
+
+// RunPlanFlowSequenceOnStepFailure What happens when a step does not complete (no answer, busy, a call that hit its maximum duration, an `invalidation`, a cancel): `STOP` (default) skips the remaining steps, `CONTINUE` runs them anyway. A failed check is not a step that did not complete.
+type RunPlanFlowSequenceOnStepFailure string
+
+// RunPlanFlowSequenceCustomer One simulated customer of a flow sequence. Every step of their run uses this persona and these values.
+type RunPlanFlowSequenceCustomer struct {
+	// Label A name for this customer in results. Omitted shows the persona's name.
+	//
+	// Example: Emma Johnson
+	Label *string `json:"label,omitempty"`
+
+	// PersonaId The persona every step of this customer runs as.
+	PersonaId openapi_types.UUID `json:"personaId"`
+
+	// Variables `{{variable}}` values, by name. A customer's value wins over the step's, both win over the plan's, and values given when the run starts win over all of them.
+	//
+	// Example: {"accountNumber":"10042"}
+	Variables *map[string]string `json:"variables,omitempty"`
+}
+
+// RunPlanFlowSequenceResponse defines model for RunPlanFlowSequenceResponse.
+type RunPlanFlowSequenceResponse struct {
+	// Customers Empty when the sequence runs as its first step's persona.
+	Customers []struct {
+		// Label Null shows the persona's name.
+		Label     *string            `json:"label"`
+		PersonaId openapi_types.UUID `json:"personaId"`
+		Variables *map[string]string `json:"variables,omitempty"`
+	} `json:"customers"`
+	Id openapi_types.UUID `json:"id"`
+
+	// IterationCount Null follows the plan's `iterationCount`.
+	IterationCount *int   `json:"iterationCount"`
+	Name           string `json:"name"`
+
+	// OnStepFailure `STOP` skips the remaining steps when a step does not complete, `CONTINUE` runs them anyway.
+	OnStepFailure RunPlanFlowSequenceResponseOnStepFailure `json:"onStepFailure"`
+	Steps         []struct {
+		// EdgeCase The edge case this step runs. Null runs the happy path.
+		EdgeCase *struct {
+			Id openapi_types.UUID `json:"id"`
+		} `json:"edgeCase"`
+
+		// Id The customer flow this step runs.
+		Id openapi_types.UUID `json:"id"`
+
+		// Variables This step's `{{variable}}` values.
+		Variables *map[string]string `json:"variables,omitempty"`
+	} `json:"steps"`
+
+	// WaitBetweenStepsSeconds Seconds between one step's call ending and the next step dialling.
+	WaitBetweenStepsSeconds int `json:"waitBetweenStepsSeconds"`
+}
+
+// RunPlanFlowSequenceResponseOnStepFailure `STOP` skips the remaining steps when a step does not complete, `CONTINUE` runs them anyway.
+type RunPlanFlowSequenceResponseOnStepFailure string
+
+// RunPlanFlowSequenceStep One step of a flow sequence: one conversation, running one flow.
+type RunPlanFlowSequenceStep struct {
+	// EdgeCase The flow's edge case this step runs. Omitted or null runs the flow's happy path.
+	EdgeCase *struct {
+		// Id The edge case to run.
+		Id *openapi_types.UUID `json:"id,omitempty"`
+
+		// Slug The Roark-curated edge case to run, by its stable slug, matched within this step’s flow.
+		Slug *string `json:"slug,omitempty"`
+	} `json:"edgeCase,omitempty"`
+
+	// Id The customer flow this step runs.
+	Id *openapi_types.UUID `json:"id,omitempty"`
+
+	// Slug The Roark-curated flow this step runs, by its stable slug. Use instead of `id`.
+	Slug *string `json:"slug,omitempty"`
+
+	// Variables `{{variable}}` values, by name. A customer's value wins over the step's, both win over the plan's, and values given when the run starts win over all of them.
+	//
+	// Example: {"accountNumber":"10042"}
+	Variables *map[string]string `json:"variables,omitempty"`
+}
+
 // RunPlanMetricRef defines model for RunPlanMetricRef.
 type RunPlanMetricRef struct {
 	// ConversationSource Which side of an enriched run this metric is scored on. Only meaningful with
@@ -43630,6 +44220,9 @@ type RunPlanResponse struct {
 
 	// ExecutionMode Execution mode (PARALLEL or SEQUENTIAL)
 	ExecutionMode RunPlanResponseExecutionMode `json:"executionMode"`
+
+	// FlowSequences Flow sequences in this run plan, in order. Empty for a plan without any.
+	FlowSequences []RunPlanFlowSequenceResponse `json:"flowSequences"`
 
 	// Flows Customer flows included in this run plan
 	Flows []RunPlanFlowSelection `json:"flows"`
@@ -44769,6 +45362,80 @@ type SimulationCoreMetricRef struct {
 	Slug string `json:"slug"`
 }
 
+// SimulationFlowSequenceRun One customer going through one flow sequence.
+type SimulationFlowSequenceRun struct {
+	// Customer Who went through it. All null for a sequence with no customers listed.
+	Customer struct {
+		Label     *string             `json:"label"`
+		PersonaId *openapi_types.UUID `json:"personaId"`
+
+		// Position The customer's place in the sequence's customer list, from 1. Tells apart two customers with the same persona.
+		Position *int `json:"position"`
+	} `json:"customer"`
+	EndedAt *string `json:"endedAt"`
+
+	// FlowSequenceId The plan's sequence this run came from.
+	FlowSequenceId openapi_types.UUID `json:"flowSequenceId"`
+	Id             openapi_types.UUID `json:"id"`
+
+	// Iteration This customer's run of the sequence, from 1.
+	Iteration int    `json:"iteration"`
+	Name      string `json:"name"`
+
+	// NextStepNotBefore While running: the earliest the next step dials (the previous call end plus the wait).
+	NextStepNotBefore *string `json:"nextStepNotBefore"`
+
+	// StartedAt When its first step started. Null while pending.
+	StartedAt *string `json:"startedAt"`
+
+	// Status `PENDING` until its first step dials, `RUNNING`, `COMPLETED` when every step ran, `STOPPED` when a step did not complete and the rest were skipped, `CANCELLED` with the run.
+	Status SimulationFlowSequenceRunStatus `json:"status"`
+
+	// StepCount Steps in the sequence, skipped ones included.
+	StepCount int `json:"stepCount"`
+	Steps     []struct {
+		// Outcome `WAITING` for its turn, `IN_PROGRESS`, `COMPLETED` when its conversation happened (whatever its checks scored), `DID_NOT_COMPLETE` (no answer, busy, the agent never spoke, the maximum duration, an invalidation, a timeout or a cancel), `SKIPPED` after an earlier step did not complete under `STOP`.
+		Outcome SimulationFlowSequenceRunStepsOutcome `json:"outcome"`
+
+		// SimulationJobId The step's latest attempt.
+		SimulationJobId openapi_types.UUID `json:"simulationJobId"`
+
+		// Step Position in the sequence, from 1.
+		Step int `json:"step"`
+	} `json:"steps"`
+
+	// StopReason Example: Step 2 did not complete: no answer.
+	StopReason *string `json:"stopReason"`
+
+	// StoppedAtStep The step that did not complete, from 1.
+	StoppedAtStep *int `json:"stoppedAtStep"`
+}
+
+// SimulationFlowSequenceRunStatus `PENDING` until its first step dials, `RUNNING`, `COMPLETED` when every step ran, `STOPPED` when a step did not complete and the rest were skipped, `CANCELLED` with the run.
+type SimulationFlowSequenceRunStatus string
+
+// SimulationFlowSequenceRunStepsOutcome `WAITING` for its turn, `IN_PROGRESS`, `COMPLETED` when its conversation happened (whatever its checks scored), `DID_NOT_COMPLETE` (no answer, busy, the agent never spoke, the maximum duration, an invalidation, a timeout or a cancel), `SKIPPED` after an earlier step did not complete under `STOP`.
+type SimulationFlowSequenceRunStepsOutcome string
+
+// SimulationFlowSequenceRunSummary defines model for SimulationFlowSequenceRunSummary.
+type SimulationFlowSequenceRunSummary struct {
+	Cancelled int `json:"cancelled"`
+
+	// Completed Sequence runs whose every step ran.
+	Completed int `json:"completed"`
+	Pending   int `json:"pending"`
+	Running   int `json:"running"`
+
+	// SkippedSteps Steps skipped because an earlier step did not complete.
+	SkippedSteps int `json:"skippedSteps"`
+
+	// Stopped Sequence runs that stopped because a step did not complete. Not zero means part of the run was skipped, whether or not the plan has checks.
+	Stopped int `json:"stopped"`
+
+	// Total Sequence runs: one per customer, iteration and agent endpoint.
+	Total int `json:"total"`
+}
+
 // SimulationGroup A saved, repeatable set of plans that run together. Each run starts one run of every plan and groups them into a run group with one combined report.
 type SimulationGroup struct {
 	// ConfigManaged Whether this group is managed by config as code. A managed group can be run here, but PUT and DELETE on it return 409: change it in the config file.
@@ -45009,6 +45676,15 @@ type SimulationJobFailedWebhookEvent string
 // Example: 1.0
 type SimulationJobFailedWebhookVersion string
 
+// SimulationJobFlowSequence Where this job sits in a flow sequence. Null for a job outside one.
+type SimulationJobFlowSequence struct {
+	FlowSequenceRunId openapi_types.UUID `json:"flowSequenceRunId"`
+
+	// Skipped The step was skipped because an earlier step did not complete. Its status is CANCELLED and it placed no call.
+	Skipped bool `json:"skipped"`
+	Step    int  `json:"step"`
+}
+
 // SimulationJobInvalidation Present when the run was invalidated: the call ended before a step its flow requires for a valid run, or a strict flow went off script at a step whose policy invalidates the run. It keeps its transcript and recording, but nothing scored it and it is excluded from every run total.
 type SimulationJobInvalidation struct {
 	// Detail One sentence: where the script was left and what your agent did instead.
@@ -45026,7 +45702,7 @@ type SimulationJobInvalidationReason string
 
 // SimulationJobResponse Simulation job with related entities
 //
-// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 type SimulationJobResponse struct {
 	// AgentEndpoint Agent endpoint used in a simulation
 	AgentEndpoint AgentEndpointResponse `json:"agentEndpoint"`
@@ -45051,6 +45727,9 @@ type SimulationJobResponse struct {
 
 	// FailureOwner Who a FAILED or TIMED_OUT job failed because of. Null when the job did not fail. `AGENT`: your agent under test did not answer, was busy, declined, hung up or went silent, or its outbound-dial HTTP endpoint refused. This is a real result. `ROARK`: the simulation itself failed on the Roark platform (pipeline, capacity or analysis). It says nothing about your agent, and the run report leaves these jobs out of every count.
 	FailureOwner *SimulationJobResponseFailureOwner `json:"failureOwner"`
+
+	// FlowSequence Where this job sits in a flow sequence. Null for a job outside one.
+	FlowSequence *SimulationJobFlowSequence `json:"flowSequence"`
 
 	// Invalidation Null while the result counts. See SimulationJobInvalidation.
 	Invalidation *SimulationJobInvalidation `json:"invalidation"`
@@ -45316,7 +45995,8 @@ type SimulationPlanConfig struct {
 	EndCallReasons                *[]string                           `json:"endCallReasons,omitempty"`
 	EnrichWithLiveConversation    *bool                               `json:"enrichWithLiveConversation,omitempty"`
 	ExecutionMode                 *SimulationPlanConfigExecutionMode  `json:"executionMode,omitempty"`
-	Flows                         []SimulationPlanFlowConfig          `json:"flows"`
+	FlowSequences                 *[]SimulationPlanFlowSequenceConfig `json:"flowSequences,omitempty"`
+	Flows                         *[]SimulationPlanFlowConfig         `json:"flows,omitempty"`
 	IncludeAutomaticMetrics       *bool                               `json:"includeAutomaticMetrics,omitempty"`
 	IncludeFlowMetrics            *bool                               `json:"includeFlowMetrics,omitempty"`
 	Iterations                    *int                                `json:"iterations,omitempty"`
@@ -45361,6 +46041,34 @@ type SimulationPlanFlowConfig struct {
 	HappyPath       *bool     `json:"happyPath,omitempty"`
 	PersonaOverride *string   `json:"personaOverride,omitempty"`
 	System          *string   `json:"system,omitempty"`
+}
+
+// SimulationPlanFlowSequenceConfig defines model for SimulationPlanFlowSequenceConfig.
+type SimulationPlanFlowSequenceConfig struct {
+	Customers               *[]SimulationPlanFlowSequenceCustomerConfig    `json:"customers,omitempty"`
+	Iterations              *int                                           `json:"iterations,omitempty"`
+	Name                    string                                         `json:"name"`
+	OnStepFailure           *SimulationPlanFlowSequenceConfigOnStepFailure `json:"onStepFailure,omitempty"`
+	Steps                   []SimulationPlanFlowSequenceStepConfig         `json:"steps"`
+	WaitBetweenStepsSeconds *int                                           `json:"waitBetweenStepsSeconds,omitempty"`
+}
+
+// SimulationPlanFlowSequenceConfigOnStepFailure defines model for SimulationPlanFlowSequenceConfig.OnStepFailure.
+type SimulationPlanFlowSequenceConfigOnStepFailure string
+
+// SimulationPlanFlowSequenceCustomerConfig defines model for SimulationPlanFlowSequenceCustomerConfig.
+type SimulationPlanFlowSequenceCustomerConfig struct {
+	Label     *string            `json:"label,omitempty"`
+	Persona   string             `json:"persona"`
+	Variables *map[string]string `json:"variables,omitempty"`
+}
+
+// SimulationPlanFlowSequenceStepConfig defines model for SimulationPlanFlowSequenceStepConfig.
+type SimulationPlanFlowSequenceStepConfig struct {
+	EdgeCase  *string            `json:"edgeCase,omitempty"`
+	Flow      *string            `json:"flow,omitempty"`
+	System    *string            `json:"system,omitempty"`
+	Variables *map[string]string `json:"variables,omitempty"`
 }
 
 // SimulationPlanMetricConfig defines model for SimulationPlanMetricConfig.
@@ -46832,7 +47540,7 @@ type SimulationRunRescoreMetric struct {
 
 // SimulationRunResults Everything the run report shows, in one response.
 //
-// Example: {"attemptSummary":{"attemptCount":10,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":10},"breakdowns":{"byAgent":[],"byPersona":[]},"calls":[{"agentName":"Front desk","attemptNumber":1,"callId":"6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7f8a9b","checks":[{"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricName":"Booked appointment","passed":false}],"counted":true,"durationMs":94000,"passed":false,"personaName":"Ana","retryOfSimulationJobId":null,"simulationJobId":"1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d","status":"COMPLETED","values":[]}],"comparison":null,"debrief":null,"metrics":[{"check":{"evaluatedCalls":10,"failedCalls":3,"passRate":70,"passedCalls":7},"customerFlows":null,"distribution":[{"count":7,"value":"true"},{"count":3,"value":"false"}],"evaluatedCalls":10,"inScopeCalls":10,"isCheck":true,"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricId":"booked_appointment_check","name":"Booked appointment","numeric":null,"outputType":"BOOLEAN","sampleSize":10,"unitSymbol":null}],"run":{"createdAt":"2026-10-11T14:00:00.000Z","durationMs":278000,"endedAt":"2026-10-11T14:04:41.000Z","runNumber":42,"simulationRunPlanId":"550e8400-e29b-41d4-a716-446655440000","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","simulationRunPlanName":"Appointment booking regression","startedAt":"2026-10-11T14:00:03.000Z","status":"COMPLETED","triggeredBy":"TRIGGERED_FROM_API"},"summary":{"callPassRate":70,"checkPassRate":85,"completedCalls":10,"countedCalls":10,"evaluatedCalls":10,"failedCalls":3,"passedCalls":7,"score":85,"totalCalls":10},"sweepAttribution":null,"verdict":null}
+// Example: {"attemptSummary":{"attemptCount":10,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":10},"breakdowns":{"byAgent":[],"byPersona":[]},"calls":[{"agentName":"Front desk","attemptNumber":1,"callId":"6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7f8a9b","checks":[{"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricName":"Booked appointment","passed":false}],"counted":true,"durationMs":94000,"passed":false,"personaName":"Ana","retryOfSimulationJobId":null,"simulationJobId":"1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d","status":"COMPLETED","values":[]}],"comparison":null,"debrief":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"metrics":[{"check":{"evaluatedCalls":10,"failedCalls":3,"passRate":70,"passedCalls":7},"customerFlows":null,"distribution":[{"count":7,"value":"true"},{"count":3,"value":"false"}],"evaluatedCalls":10,"inScopeCalls":10,"isCheck":true,"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricId":"booked_appointment_check","name":"Booked appointment","numeric":null,"outputType":"BOOLEAN","sampleSize":10,"unitSymbol":null}],"run":{"createdAt":"2026-10-11T14:00:00.000Z","durationMs":278000,"endedAt":"2026-10-11T14:04:41.000Z","runNumber":42,"simulationRunPlanId":"550e8400-e29b-41d4-a716-446655440000","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","simulationRunPlanName":"Appointment booking regression","startedAt":"2026-10-11T14:00:03.000Z","status":"COMPLETED","triggeredBy":"TRIGGERED_FROM_API"},"summary":{"callPassRate":70,"checkPassRate":85,"completedCalls":10,"countedCalls":10,"evaluatedCalls":10,"failedCalls":3,"passedCalls":7,"score":85,"totalCalls":10},"sweepAttribution":null,"verdict":null}
 type SimulationRunResults struct {
 	// AttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the plan retries simulations your agent never spoke on.
 	AttemptSummary SimulationRunPlanJobAttemptSummary `json:"attemptSummary"`
@@ -46847,6 +47555,10 @@ type SimulationRunResults struct {
 
 	// Debrief The latest debrief. Null when none was generated, e.g. a run with no graded calls.
 	Debrief *SimulationRunDebrief `json:"debrief"`
+
+	// FlowSequenceRuns One entry per customer going through a flow sequence in this run. Empty for a run without sequences.
+	FlowSequenceRuns    []SimulationFlowSequenceRun      `json:"flowSequenceRuns"`
+	FlowSequenceSummary SimulationFlowSequenceRunSummary `json:"flowSequenceSummary"`
 
 	// Metrics Checks first, then other metrics.
 	Metrics []SimulationRunMetricResult `json:"metrics"`
@@ -47202,6 +47914,19 @@ type SimulationToolMockResponse struct {
 
 // SimulationToolMockResponseSource GENERATED = the scenario-aware model answered; FIXTURE = a pinned deterministic response you configured answered.
 type SimulationToolMockResponseSource string
+
+// ThresholdAlertInput defines model for ThresholdAlertInput.
+type ThresholdAlertInput struct {
+	// Scope Which calls the alert watches: `ALL` (default), `LIVE` (live calls only) or `SIMULATED` (simulated calls only).
+	//
+	// Example: LIVE
+	Scope *ThresholdAlertInputScope `json:"scope,omitempty"`
+}
+
+// ThresholdAlertInputScope Which calls the alert watches: `ALL` (default), `LIVE` (live calls only) or `SIMULATED` (simulated calls only).
+//
+// Example: LIVE
+type ThresholdAlertInputScope string
 
 // ThresholdMetricConfig defines model for ThresholdMetricConfig.
 type ThresholdMetricConfig struct {
@@ -48838,6 +49563,9 @@ type UpdateRunPlanInput struct {
 
 	// ExecutionMode Execution mode (PARALLEL or SEQUENTIAL)
 	ExecutionMode *UpdateRunPlanInputExecutionMode `json:"executionMode,omitempty"`
+
+	// FlowSequences Replaces the plan's flow sequences. Omit to leave them unchanged; send an empty array to remove them all. A sequence sent with the `id` a read returned keeps its identity.
+	FlowSequences *[]RunPlanFlowSequence `json:"flowSequences,omitempty"`
 
 	// Flows Replaces the customer flows attached to this run plan. Omit to leave them unchanged; send an empty array to detach them all.
 	Flows *[]RunPlanFlowSelection `json:"flows,omitempty"`
@@ -67763,7 +68491,7 @@ type ClientInterface interface {
 
 	// PostV1MetricDefinitionsByIdOrSlugThresholdsWithBody Create a threshold on a metric
 	//
-	// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric.
+	// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric. A threshold opens no issue by itself; send `alert` to also create an alert that opens one when a call fails it.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -67772,7 +68500,7 @@ type ClientInterface interface {
 
 	// PostV1MetricDefinitionsByIdOrSlugThresholds Create a threshold on a metric
 	//
-	// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric.
+	// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric. A threshold opens no issue by itself; send `alert` to also create an alert that opens one when a call fails it.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -68592,8 +69320,8 @@ type ClientInterface interface {
 	//
 	// Everything the run report shows, in one request: the summary and score, the pass/fail verdict,
 	// per-metric aggregates, every simulation with its check results, breakdowns by agent and persona,
-	// the comparison against the previous run (or `compareToJobId`), the sweep attribution, and the
-	// written debrief with its executive summary, failure themes and recommendations.
+	// the comparison against the previous run (or `compareToJobId`), the sweep attribution, how each flow
+	// sequence went, and the written debrief with its executive summary, failure themes and recommendations.
 	//
 	// Safe to call while the run is in progress: counts reflect what has landed so far. `verdict` and
 	// `sweepAttribution` stay null until the run ends. The debrief is generated automatically a few
@@ -73292,7 +74020,7 @@ func (c *Client) PutV1MetricDefinitionsByIdOrSlug(ctx context.Context, idOrSlug 
 
 // PostV1MetricDefinitionsByIdOrSlugThresholdsWithBody Create a threshold on a metric
 //
-// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric.
+// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric. A threshold opens no issue by itself; send `alert` to also create an alert that opens one when a call fails it.
 //
 // Takes any type of body and a specified content type.
 //
@@ -73311,7 +74039,7 @@ func (c *Client) PostV1MetricDefinitionsByIdOrSlugThresholdsWithBody(ctx context
 
 // PostV1MetricDefinitionsByIdOrSlugThresholds Create a threshold on a metric
 //
-// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric.
+// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric. A threshold opens no issue by itself; send `alert` to also create an alert that opens one when a call fails it.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -75011,8 +75739,8 @@ func (c *Client) PostV1SimulationPlanJobByJobIdRescore(ctx context.Context, jobI
 //
 // Everything the run report shows, in one request: the summary and score, the pass/fail verdict,
 // per-metric aggregates, every simulation with its check results, breakdowns by agent and persona,
-// the comparison against the previous run (or `compareToJobId`), the sweep attribution, and the
-// written debrief with its executive summary, failure themes and recommendations.
+// the comparison against the previous run (or `compareToJobId`), the sweep attribution, how each flow
+// sequence went, and the written debrief with its executive summary, failure themes and recommendations.
 //
 // Safe to call while the run is in progress: counts reflect what has landed so far. `verdict` and
 // `sweepAttribution` stay null until the run ends. The debrief is generated automatically a few
@@ -90108,7 +90836,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1MetricDefinitionsByIdOrSlugThresholdsWithBodyWithResponse Create a threshold on a metric
 	//
-	// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric.
+	// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric. A threshold opens no issue by itself; send `alert` to also create an alert that opens one when a call fails it.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -90117,7 +90845,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1MetricDefinitionsByIdOrSlugThresholdsWithResponse Create a threshold on a metric
 	//
-	// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric.
+	// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric. A threshold opens no issue by itself; send `alert` to also create an alert that opens one when a call fails it.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -91023,8 +91751,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// Everything the run report shows, in one request: the summary and score, the pass/fail verdict,
 	// per-metric aggregates, every simulation with its check results, breakdowns by agent and persona,
-	// the comparison against the previous run (or `compareToJobId`), the sweep attribution, and the
-	// written debrief with its executive summary, failure themes and recommendations.
+	// the comparison against the previous run (or `compareToJobId`), the sweep attribution, how each flow
+	// sequence went, and the written debrief with its executive summary, failure themes and recommendations.
 	//
 	// Safe to call while the run is in progress: counts reflect what has landed so far. `verdict` and
 	// `sweepAttribution` stay null until the run ends. The debrief is generated automatically a few
@@ -108552,7 +109280,7 @@ type PostV1MetricDefinitionsByIdOrSlugThresholdsResponse struct {
 	HTTPResponse *http.Response
 	// JSON201 the response for an HTTP 201 `application/json` response
 	JSON201 *struct {
-		Data ThresholdMetricResponse `json:"data"`
+		Data CreateThresholdResponse `json:"data"`
 	}
 	// JSON400 the response for an HTTP 400 `application/json` response
 	JSON400 *ErrorResponse
@@ -108570,7 +109298,7 @@ type PostV1MetricDefinitionsByIdOrSlugThresholdsResponse struct {
 
 // GetJSON201 returns the response for an HTTP 201 `application/json` response
 func (r PostV1MetricDefinitionsByIdOrSlugThresholdsResponse) GetJSON201() *struct {
-	Data ThresholdMetricResponse `json:"data"`
+	Data CreateThresholdResponse `json:"data"`
 } {
 	return r.JSON201
 }
@@ -113576,7 +114304,7 @@ type GetV1SimulationJobLookupResponse struct {
 	JSON200 *struct {
 		// Data Simulation job with related entities
 		//
-		// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+		// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 		Data SimulationJobResponse `json:"data"`
 	}
 	// JSON401 the response for an HTTP 401 `application/json` response
@@ -113595,7 +114323,7 @@ type GetV1SimulationJobLookupResponse struct {
 func (r GetV1SimulationJobLookupResponse) GetJSON200() *struct {
 	// Data Simulation job with related entities
 	//
-	// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+	// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 	Data SimulationJobResponse `json:"data"`
 } {
 	return r.JSON200
@@ -113662,7 +114390,7 @@ type GetV1SimulationJobByJobIdResponse struct {
 	JSON200 *struct {
 		// Data Simulation job with related entities
 		//
-		// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+		// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 		Data SimulationJobResponse `json:"data"`
 	}
 	// JSON401 the response for an HTTP 401 `application/json` response
@@ -113681,7 +114409,7 @@ type GetV1SimulationJobByJobIdResponse struct {
 func (r GetV1SimulationJobByJobIdResponse) GetJSON200() *struct {
 	// Data Simulation job with related entities
 	//
-	// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+	// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 	Data SimulationJobResponse `json:"data"`
 } {
 	return r.JSON200
@@ -114155,7 +114883,7 @@ type GetV1SimulationPlanJobByJobIdResponse struct {
 	JSON200 *struct {
 		// Data Simulation run plan job with all associated simulation jobs
 		//
-		// Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
+		// Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
 		Data GetSimulationPlanJobResponse `json:"data"`
 	}
 	// JSON400 the response for an HTTP 400 `application/json` response
@@ -114176,7 +114904,7 @@ type GetV1SimulationPlanJobByJobIdResponse struct {
 func (r GetV1SimulationPlanJobByJobIdResponse) GetJSON200() *struct {
 	// Data Simulation run plan job with all associated simulation jobs
 	//
-	// Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
+	// Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
 	Data GetSimulationPlanJobResponse `json:"data"`
 } {
 	return r.JSON200
@@ -114702,7 +115430,7 @@ type GetV1SimulationPlanJobByJobIdResultsResponse struct {
 	JSON200 *struct {
 		// Data Everything the run report shows, in one response.
 		//
-		// Example: {"attemptSummary":{"attemptCount":10,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":10},"breakdowns":{"byAgent":[],"byPersona":[]},"calls":[{"agentName":"Front desk","attemptNumber":1,"callId":"6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7f8a9b","checks":[{"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricName":"Booked appointment","passed":false}],"counted":true,"durationMs":94000,"passed":false,"personaName":"Ana","retryOfSimulationJobId":null,"simulationJobId":"1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d","status":"COMPLETED","values":[]}],"comparison":null,"debrief":null,"metrics":[{"check":{"evaluatedCalls":10,"failedCalls":3,"passRate":70,"passedCalls":7},"customerFlows":null,"distribution":[{"count":7,"value":"true"},{"count":3,"value":"false"}],"evaluatedCalls":10,"inScopeCalls":10,"isCheck":true,"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricId":"booked_appointment_check","name":"Booked appointment","numeric":null,"outputType":"BOOLEAN","sampleSize":10,"unitSymbol":null}],"run":{"createdAt":"2026-10-11T14:00:00.000Z","durationMs":278000,"endedAt":"2026-10-11T14:04:41.000Z","runNumber":42,"simulationRunPlanId":"550e8400-e29b-41d4-a716-446655440000","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","simulationRunPlanName":"Appointment booking regression","startedAt":"2026-10-11T14:00:03.000Z","status":"COMPLETED","triggeredBy":"TRIGGERED_FROM_API"},"summary":{"callPassRate":70,"checkPassRate":85,"completedCalls":10,"countedCalls":10,"evaluatedCalls":10,"failedCalls":3,"passedCalls":7,"score":85,"totalCalls":10},"sweepAttribution":null,"verdict":null}
+		// Example: {"attemptSummary":{"attemptCount":10,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":10},"breakdowns":{"byAgent":[],"byPersona":[]},"calls":[{"agentName":"Front desk","attemptNumber":1,"callId":"6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7f8a9b","checks":[{"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricName":"Booked appointment","passed":false}],"counted":true,"durationMs":94000,"passed":false,"personaName":"Ana","retryOfSimulationJobId":null,"simulationJobId":"1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d","status":"COMPLETED","values":[]}],"comparison":null,"debrief":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"metrics":[{"check":{"evaluatedCalls":10,"failedCalls":3,"passRate":70,"passedCalls":7},"customerFlows":null,"distribution":[{"count":7,"value":"true"},{"count":3,"value":"false"}],"evaluatedCalls":10,"inScopeCalls":10,"isCheck":true,"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricId":"booked_appointment_check","name":"Booked appointment","numeric":null,"outputType":"BOOLEAN","sampleSize":10,"unitSymbol":null}],"run":{"createdAt":"2026-10-11T14:00:00.000Z","durationMs":278000,"endedAt":"2026-10-11T14:04:41.000Z","runNumber":42,"simulationRunPlanId":"550e8400-e29b-41d4-a716-446655440000","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","simulationRunPlanName":"Appointment booking regression","startedAt":"2026-10-11T14:00:03.000Z","status":"COMPLETED","triggeredBy":"TRIGGERED_FROM_API"},"summary":{"callPassRate":70,"checkPassRate":85,"completedCalls":10,"countedCalls":10,"evaluatedCalls":10,"failedCalls":3,"passedCalls":7,"score":85,"totalCalls":10},"sweepAttribution":null,"verdict":null}
 		Data SimulationRunResults `json:"data"`
 	}
 	// JSON400 the response for an HTTP 400 `application/json` response
@@ -114723,7 +115451,7 @@ type GetV1SimulationPlanJobByJobIdResultsResponse struct {
 func (r GetV1SimulationPlanJobByJobIdResultsResponse) GetJSON200() *struct {
 	// Data Everything the run report shows, in one response.
 	//
-	// Example: {"attemptSummary":{"attemptCount":10,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":10},"breakdowns":{"byAgent":[],"byPersona":[]},"calls":[{"agentName":"Front desk","attemptNumber":1,"callId":"6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7f8a9b","checks":[{"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricName":"Booked appointment","passed":false}],"counted":true,"durationMs":94000,"passed":false,"personaName":"Ana","retryOfSimulationJobId":null,"simulationJobId":"1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d","status":"COMPLETED","values":[]}],"comparison":null,"debrief":null,"metrics":[{"check":{"evaluatedCalls":10,"failedCalls":3,"passRate":70,"passedCalls":7},"customerFlows":null,"distribution":[{"count":7,"value":"true"},{"count":3,"value":"false"}],"evaluatedCalls":10,"inScopeCalls":10,"isCheck":true,"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricId":"booked_appointment_check","name":"Booked appointment","numeric":null,"outputType":"BOOLEAN","sampleSize":10,"unitSymbol":null}],"run":{"createdAt":"2026-10-11T14:00:00.000Z","durationMs":278000,"endedAt":"2026-10-11T14:04:41.000Z","runNumber":42,"simulationRunPlanId":"550e8400-e29b-41d4-a716-446655440000","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","simulationRunPlanName":"Appointment booking regression","startedAt":"2026-10-11T14:00:03.000Z","status":"COMPLETED","triggeredBy":"TRIGGERED_FROM_API"},"summary":{"callPassRate":70,"checkPassRate":85,"completedCalls":10,"countedCalls":10,"evaluatedCalls":10,"failedCalls":3,"passedCalls":7,"score":85,"totalCalls":10},"sweepAttribution":null,"verdict":null}
+	// Example: {"attemptSummary":{"attemptCount":10,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":10},"breakdowns":{"byAgent":[],"byPersona":[]},"calls":[{"agentName":"Front desk","attemptNumber":1,"callId":"6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7f8a9b","checks":[{"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricName":"Booked appointment","passed":false}],"counted":true,"durationMs":94000,"passed":false,"personaName":"Ana","retryOfSimulationJobId":null,"simulationJobId":"1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d","status":"COMPLETED","values":[]}],"comparison":null,"debrief":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"metrics":[{"check":{"evaluatedCalls":10,"failedCalls":3,"passRate":70,"passedCalls":7},"customerFlows":null,"distribution":[{"count":7,"value":"true"},{"count":3,"value":"false"}],"evaluatedCalls":10,"inScopeCalls":10,"isCheck":true,"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricId":"booked_appointment_check","name":"Booked appointment","numeric":null,"outputType":"BOOLEAN","sampleSize":10,"unitSymbol":null}],"run":{"createdAt":"2026-10-11T14:00:00.000Z","durationMs":278000,"endedAt":"2026-10-11T14:04:41.000Z","runNumber":42,"simulationRunPlanId":"550e8400-e29b-41d4-a716-446655440000","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","simulationRunPlanName":"Appointment booking regression","startedAt":"2026-10-11T14:00:03.000Z","status":"COMPLETED","triggeredBy":"TRIGGERED_FROM_API"},"summary":{"callPassRate":70,"checkPassRate":85,"completedCalls":10,"countedCalls":10,"evaluatedCalls":10,"failedCalls":3,"passedCalls":7,"score":85,"totalCalls":10},"sweepAttribution":null,"verdict":null}
 	Data SimulationRunResults `json:"data"`
 } {
 	return r.JSON200
@@ -120562,7 +121290,7 @@ func (c *ClientWithResponses) PutV1MetricDefinitionsByIdOrSlugWithResponse(ctx c
 
 // PostV1MetricDefinitionsByIdOrSlugThresholdsWithBodyWithResponse Create a threshold on a metric
 //
-// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric.
+// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric. A threshold opens no issue by itself; send `alert` to also create an alert that opens one when a call fails it.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -120577,7 +121305,7 @@ func (c *ClientWithResponses) PostV1MetricDefinitionsByIdOrSlugThresholdsWithBod
 
 // PostV1MetricDefinitionsByIdOrSlugThresholdsWithResponse Create a threshold on a metric
 //
-// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric.
+// Create a boolean threshold derived from an existing metric. The source metric is addressed by its UUID or its stable `slug`. The threshold fires when the source metric meets the comparison condition. Scope and supported contexts are inherited from the source metric. A threshold opens no issue by itself; send `alert` to also create an alert that opens one when a call fails it.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -122011,8 +122739,8 @@ func (c *ClientWithResponses) PostV1SimulationPlanJobByJobIdRescoreWithResponse(
 //
 // Everything the run report shows, in one request: the summary and score, the pass/fail verdict,
 // per-metric aggregates, every simulation with its check results, breakdowns by agent and persona,
-// the comparison against the previous run (or `compareToJobId`), the sweep attribution, and the
-// written debrief with its executive summary, failure themes and recommendations.
+// the comparison against the previous run (or `compareToJobId`), the sweep attribution, how each flow
+// sequence went, and the written debrief with its executive summary, failure themes and recommendations.
 //
 // Safe to call while the run is in progress: counts reflect what has landed so far. `verdict` and
 // `sweepAttribution` stay null until the run ends. The debrief is generated automatically a few
@@ -134810,7 +135538,7 @@ func ParsePostV1MetricDefinitionsByIdOrSlugThresholdsResponse(rsp *http.Response
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
 		var dest struct {
-			Data ThresholdMetricResponse `json:"data"`
+			Data CreateThresholdResponse `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -138528,7 +139256,7 @@ func ParseGetV1SimulationJobLookupResponse(rsp *http.Response) (*GetV1Simulation
 		var dest struct {
 			// Data Simulation job with related entities
 			//
-			// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+			// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 			Data SimulationJobResponse `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -138594,7 +139322,7 @@ func ParseGetV1SimulationJobByJobIdResponse(rsp *http.Response) (*GetV1Simulatio
 		var dest struct {
 			// Data Simulation job with related entities
 			//
-			// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+			// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 			Data SimulationJobResponse `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -138982,7 +139710,7 @@ func ParseGetV1SimulationPlanJobByJobIdResponse(rsp *http.Response) (*GetV1Simul
 		var dest struct {
 			// Data Simulation run plan job with all associated simulation jobs
 			//
-			// Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
+			// Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
 			Data GetSimulationPlanJobResponse `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -139418,7 +140146,7 @@ func ParseGetV1SimulationPlanJobByJobIdResultsResponse(rsp *http.Response) (*Get
 		var dest struct {
 			// Data Everything the run report shows, in one response.
 			//
-			// Example: {"attemptSummary":{"attemptCount":10,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":10},"breakdowns":{"byAgent":[],"byPersona":[]},"calls":[{"agentName":"Front desk","attemptNumber":1,"callId":"6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7f8a9b","checks":[{"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricName":"Booked appointment","passed":false}],"counted":true,"durationMs":94000,"passed":false,"personaName":"Ana","retryOfSimulationJobId":null,"simulationJobId":"1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d","status":"COMPLETED","values":[]}],"comparison":null,"debrief":null,"metrics":[{"check":{"evaluatedCalls":10,"failedCalls":3,"passRate":70,"passedCalls":7},"customerFlows":null,"distribution":[{"count":7,"value":"true"},{"count":3,"value":"false"}],"evaluatedCalls":10,"inScopeCalls":10,"isCheck":true,"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricId":"booked_appointment_check","name":"Booked appointment","numeric":null,"outputType":"BOOLEAN","sampleSize":10,"unitSymbol":null}],"run":{"createdAt":"2026-10-11T14:00:00.000Z","durationMs":278000,"endedAt":"2026-10-11T14:04:41.000Z","runNumber":42,"simulationRunPlanId":"550e8400-e29b-41d4-a716-446655440000","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","simulationRunPlanName":"Appointment booking regression","startedAt":"2026-10-11T14:00:03.000Z","status":"COMPLETED","triggeredBy":"TRIGGERED_FROM_API"},"summary":{"callPassRate":70,"checkPassRate":85,"completedCalls":10,"countedCalls":10,"evaluatedCalls":10,"failedCalls":3,"passedCalls":7,"score":85,"totalCalls":10},"sweepAttribution":null,"verdict":null}
+			// Example: {"attemptSummary":{"attemptCount":10,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":10},"breakdowns":{"byAgent":[],"byPersona":[]},"calls":[{"agentName":"Front desk","attemptNumber":1,"callId":"6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7f8a9b","checks":[{"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricName":"Booked appointment","passed":false}],"counted":true,"durationMs":94000,"passed":false,"personaName":"Ana","retryOfSimulationJobId":null,"simulationJobId":"1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d","status":"COMPLETED","values":[]}],"comparison":null,"debrief":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"metrics":[{"check":{"evaluatedCalls":10,"failedCalls":3,"passRate":70,"passedCalls":7},"customerFlows":null,"distribution":[{"count":7,"value":"true"},{"count":3,"value":"false"}],"evaluatedCalls":10,"inScopeCalls":10,"isCheck":true,"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricId":"booked_appointment_check","name":"Booked appointment","numeric":null,"outputType":"BOOLEAN","sampleSize":10,"unitSymbol":null}],"run":{"createdAt":"2026-10-11T14:00:00.000Z","durationMs":278000,"endedAt":"2026-10-11T14:04:41.000Z","runNumber":42,"simulationRunPlanId":"550e8400-e29b-41d4-a716-446655440000","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","simulationRunPlanName":"Appointment booking regression","startedAt":"2026-10-11T14:00:03.000Z","status":"COMPLETED","triggeredBy":"TRIGGERED_FROM_API"},"summary":{"callPassRate":70,"checkPassRate":85,"completedCalls":10,"countedCalls":10,"evaluatedCalls":10,"failedCalls":3,"passedCalls":7,"score":85,"totalCalls":10},"sweepAttribution":null,"verdict":null}
 			Data SimulationRunResults `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {

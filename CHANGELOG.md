@@ -2,6 +2,13 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.27.0, 2026-12-02
+
+- Add an `OffScript` field to transcript entries in `GetV1CallByCallIdTranscriptResponse.JSON200` and `GetV1ChatByIdTranscriptResponse.JSON200`. It holds `Action` (`ADAPT`, `HANGUP`, `HANGUP_INVALIDATE`, `MOVE_ON`), `Cause` (`AGENT_PRESSED`, `AGENT_SAID`, `SILENCE`), `Part` (`ATTEMPT`, `REACTION`), `Reaction` (`REPEAT`, `RESPOND`, `SAY`, `STAY_SILENT`), `Attempt`, `MaxAttempts`, `OccurredAt` and `Step`, each with its own generated enum type. The anonymous struct types behind both `JSON200` fields and their `GetJSON200` methods change, so code that names them must change.
+- Add `RequiredData` (`AGENT_RECORDING`, `AGENT_TOOL_INVOCATIONS`, `AGENT_TRACES`, `AGENT_TRANSCRIPT`) and `LimitRange` to `CreateThresholdResponse`, `ThresholdMetricResponse`, `FormulaMetricResponse`, `HttpRequestMetricResponse`, `LlmJudgeMetricResponse`, `PatternMetricResponse` and `ProviderMetricResponse`, with a `...RequiredData` enum type for each.
+- Add `DisplayName` and `Rule` to `IssueCheck` and `ThresholdMetricDetails`.
+- Add an `AgentId` filter to `GetV1IssueParams`.
+
 ## v0.26.0, 2026-12-01
 
 - Add run plan flow sequences: `RunPlanFlowSequence`, `RunPlanFlowSequenceStep`, `RunPlanFlowSequenceCustomer` and `RunPlanFlowSequenceResponse`, with `OnStepFailure` enums (`CONTINUE`, `STOP`). Add a `FlowSequences` field to `CreateRunPlanFromConfig`, `InlineRunPlanConfig`, `UpdateRunPlanInput`, `RunPlanResponse` and `SimulationPlanConfig`, plus `SimulationPlanFlowSequenceConfig` and its step and customer config types.

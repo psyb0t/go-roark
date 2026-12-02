@@ -5551,6 +5551,30 @@ func (e CreateThresholdResponseCalculationType) Valid() bool {
 	}
 }
 
+// Defines values for CreateThresholdResponseRequiredData.
+const (
+	CreateThresholdResponseRequiredDataAGENTRECORDING       CreateThresholdResponseRequiredData = "AGENT_RECORDING"
+	CreateThresholdResponseRequiredDataAGENTTOOLINVOCATIONS CreateThresholdResponseRequiredData = "AGENT_TOOL_INVOCATIONS"
+	CreateThresholdResponseRequiredDataAGENTTRACES          CreateThresholdResponseRequiredData = "AGENT_TRACES"
+	CreateThresholdResponseRequiredDataAGENTTRANSCRIPT      CreateThresholdResponseRequiredData = "AGENT_TRANSCRIPT"
+)
+
+// Valid indicates whether the value is a known member of the CreateThresholdResponseRequiredData enum.
+func (e CreateThresholdResponseRequiredData) Valid() bool {
+	switch e {
+	case CreateThresholdResponseRequiredDataAGENTRECORDING:
+		return true
+	case CreateThresholdResponseRequiredDataAGENTTOOLINVOCATIONS:
+		return true
+	case CreateThresholdResponseRequiredDataAGENTTRACES:
+		return true
+	case CreateThresholdResponseRequiredDataAGENTTRANSCRIPT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for CreateThresholdResponseScope.
 const (
 	CreateThresholdResponseScopeGLOBAL         CreateThresholdResponseScope = "GLOBAL"
@@ -10051,6 +10075,30 @@ func (e FormulaMetricResponseCalculationType) Valid() bool {
 	}
 }
 
+// Defines values for FormulaMetricResponseRequiredData.
+const (
+	FormulaMetricResponseRequiredDataAGENTRECORDING       FormulaMetricResponseRequiredData = "AGENT_RECORDING"
+	FormulaMetricResponseRequiredDataAGENTTOOLINVOCATIONS FormulaMetricResponseRequiredData = "AGENT_TOOL_INVOCATIONS"
+	FormulaMetricResponseRequiredDataAGENTTRACES          FormulaMetricResponseRequiredData = "AGENT_TRACES"
+	FormulaMetricResponseRequiredDataAGENTTRANSCRIPT      FormulaMetricResponseRequiredData = "AGENT_TRANSCRIPT"
+)
+
+// Valid indicates whether the value is a known member of the FormulaMetricResponseRequiredData enum.
+func (e FormulaMetricResponseRequiredData) Valid() bool {
+	switch e {
+	case FormulaMetricResponseRequiredDataAGENTRECORDING:
+		return true
+	case FormulaMetricResponseRequiredDataAGENTTOOLINVOCATIONS:
+		return true
+	case FormulaMetricResponseRequiredDataAGENTTRACES:
+		return true
+	case FormulaMetricResponseRequiredDataAGENTTRANSCRIPT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for FormulaMetricResponseScope.
 const (
 	FormulaMetricResponseScopeGLOBAL         FormulaMetricResponseScope = "GLOBAL"
@@ -11218,6 +11266,30 @@ const (
 func (e HttpRequestMetricResponseCalculationType) Valid() bool {
 	switch e {
 	case HttpRequestMetricResponseCalculationTypeHTTPREQUEST:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for HttpRequestMetricResponseRequiredData.
+const (
+	HttpRequestMetricResponseRequiredDataAGENTRECORDING       HttpRequestMetricResponseRequiredData = "AGENT_RECORDING"
+	HttpRequestMetricResponseRequiredDataAGENTTOOLINVOCATIONS HttpRequestMetricResponseRequiredData = "AGENT_TOOL_INVOCATIONS"
+	HttpRequestMetricResponseRequiredDataAGENTTRACES          HttpRequestMetricResponseRequiredData = "AGENT_TRACES"
+	HttpRequestMetricResponseRequiredDataAGENTTRANSCRIPT      HttpRequestMetricResponseRequiredData = "AGENT_TRANSCRIPT"
+)
+
+// Valid indicates whether the value is a known member of the HttpRequestMetricResponseRequiredData enum.
+func (e HttpRequestMetricResponseRequiredData) Valid() bool {
+	switch e {
+	case HttpRequestMetricResponseRequiredDataAGENTRECORDING:
+		return true
+	case HttpRequestMetricResponseRequiredDataAGENTTOOLINVOCATIONS:
+		return true
+	case HttpRequestMetricResponseRequiredDataAGENTTRACES:
+		return true
+	case HttpRequestMetricResponseRequiredDataAGENTTRANSCRIPT:
 		return true
 	default:
 		return false
@@ -14443,6 +14515,30 @@ func (e LlmJudgeMetricResponseCalculationType) Valid() bool {
 	}
 }
 
+// Defines values for LlmJudgeMetricResponseRequiredData.
+const (
+	LlmJudgeMetricResponseRequiredDataAGENTRECORDING       LlmJudgeMetricResponseRequiredData = "AGENT_RECORDING"
+	LlmJudgeMetricResponseRequiredDataAGENTTOOLINVOCATIONS LlmJudgeMetricResponseRequiredData = "AGENT_TOOL_INVOCATIONS"
+	LlmJudgeMetricResponseRequiredDataAGENTTRACES          LlmJudgeMetricResponseRequiredData = "AGENT_TRACES"
+	LlmJudgeMetricResponseRequiredDataAGENTTRANSCRIPT      LlmJudgeMetricResponseRequiredData = "AGENT_TRANSCRIPT"
+)
+
+// Valid indicates whether the value is a known member of the LlmJudgeMetricResponseRequiredData enum.
+func (e LlmJudgeMetricResponseRequiredData) Valid() bool {
+	switch e {
+	case LlmJudgeMetricResponseRequiredDataAGENTRECORDING:
+		return true
+	case LlmJudgeMetricResponseRequiredDataAGENTTOOLINVOCATIONS:
+		return true
+	case LlmJudgeMetricResponseRequiredDataAGENTTRACES:
+		return true
+	case LlmJudgeMetricResponseRequiredDataAGENTTRANSCRIPT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for LlmJudgeMetricResponseScope.
 const (
 	LlmJudgeMetricResponseScopeGLOBAL         LlmJudgeMetricResponseScope = "GLOBAL"
@@ -15865,6 +15961,30 @@ func (e PatternMetricResponseCalculationType) Valid() bool {
 	}
 }
 
+// Defines values for PatternMetricResponseRequiredData.
+const (
+	PatternMetricResponseRequiredDataAGENTRECORDING       PatternMetricResponseRequiredData = "AGENT_RECORDING"
+	PatternMetricResponseRequiredDataAGENTTOOLINVOCATIONS PatternMetricResponseRequiredData = "AGENT_TOOL_INVOCATIONS"
+	PatternMetricResponseRequiredDataAGENTTRACES          PatternMetricResponseRequiredData = "AGENT_TRACES"
+	PatternMetricResponseRequiredDataAGENTTRANSCRIPT      PatternMetricResponseRequiredData = "AGENT_TRANSCRIPT"
+)
+
+// Valid indicates whether the value is a known member of the PatternMetricResponseRequiredData enum.
+func (e PatternMetricResponseRequiredData) Valid() bool {
+	switch e {
+	case PatternMetricResponseRequiredDataAGENTRECORDING:
+		return true
+	case PatternMetricResponseRequiredDataAGENTTOOLINVOCATIONS:
+		return true
+	case PatternMetricResponseRequiredDataAGENTTRACES:
+		return true
+	case PatternMetricResponseRequiredDataAGENTTRANSCRIPT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PatternMetricResponseScope.
 const (
 	PatternMetricResponseScopeGLOBAL         PatternMetricResponseScope = "GLOBAL"
@@ -16768,6 +16888,30 @@ const (
 func (e ProviderMetricResponseCalculationType) Valid() bool {
 	switch e {
 	case ProviderMetricResponseCalculationTypePROVIDER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ProviderMetricResponseRequiredData.
+const (
+	ProviderMetricResponseRequiredDataAGENTRECORDING       ProviderMetricResponseRequiredData = "AGENT_RECORDING"
+	ProviderMetricResponseRequiredDataAGENTTOOLINVOCATIONS ProviderMetricResponseRequiredData = "AGENT_TOOL_INVOCATIONS"
+	ProviderMetricResponseRequiredDataAGENTTRACES          ProviderMetricResponseRequiredData = "AGENT_TRACES"
+	ProviderMetricResponseRequiredDataAGENTTRANSCRIPT      ProviderMetricResponseRequiredData = "AGENT_TRANSCRIPT"
+)
+
+// Valid indicates whether the value is a known member of the ProviderMetricResponseRequiredData enum.
+func (e ProviderMetricResponseRequiredData) Valid() bool {
+	switch e {
+	case ProviderMetricResponseRequiredDataAGENTRECORDING:
+		return true
+	case ProviderMetricResponseRequiredDataAGENTTOOLINVOCATIONS:
+		return true
+	case ProviderMetricResponseRequiredDataAGENTTRACES:
+		return true
+	case ProviderMetricResponseRequiredDataAGENTTRANSCRIPT:
 		return true
 	default:
 		return false
@@ -21352,6 +21496,30 @@ const (
 func (e ThresholdMetricResponseCalculationType) Valid() bool {
 	switch e {
 	case ThresholdMetricResponseCalculationTypeTHRESHOLD:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ThresholdMetricResponseRequiredData.
+const (
+	ThresholdMetricResponseRequiredDataAGENTRECORDING       ThresholdMetricResponseRequiredData = "AGENT_RECORDING"
+	ThresholdMetricResponseRequiredDataAGENTTOOLINVOCATIONS ThresholdMetricResponseRequiredData = "AGENT_TOOL_INVOCATIONS"
+	ThresholdMetricResponseRequiredDataAGENTTRACES          ThresholdMetricResponseRequiredData = "AGENT_TRACES"
+	ThresholdMetricResponseRequiredDataAGENTTRANSCRIPT      ThresholdMetricResponseRequiredData = "AGENT_TRANSCRIPT"
+)
+
+// Valid indicates whether the value is a known member of the ThresholdMetricResponseRequiredData enum.
+func (e ThresholdMetricResponseRequiredData) Valid() bool {
+	switch e {
+	case ThresholdMetricResponseRequiredDataAGENTRECORDING:
+		return true
+	case ThresholdMetricResponseRequiredDataAGENTTOOLINVOCATIONS:
+		return true
+	case ThresholdMetricResponseRequiredDataAGENTTRACES:
+		return true
+	case ThresholdMetricResponseRequiredDataAGENTTRANSCRIPT:
 		return true
 	default:
 		return false
@@ -26245,6 +26413,93 @@ func (e GetV1CallByCallIdTranscriptParamsSource) Valid() bool {
 	}
 }
 
+// Defines values for GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction.
+const (
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptActionADAPT            GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction = "ADAPT"
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptActionHANGUP           GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction = "HANG_UP"
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptActionHANGUPINVALIDATE GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction = "HANG_UP_INVALIDATE"
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptActionMOVEON           GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction = "MOVE_ON"
+)
+
+// Valid indicates whether the value is a known member of the GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction enum.
+func (e GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction) Valid() bool {
+	switch e {
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptActionADAPT:
+		return true
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptActionHANGUP:
+		return true
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptActionHANGUPINVALIDATE:
+		return true
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptActionMOVEON:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCause.
+const (
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCauseAGENTPRESSED GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCause = "AGENT_PRESSED"
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCauseAGENTSAID    GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCause = "AGENT_SAID"
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCauseSILENCE      GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCause = "SILENCE"
+)
+
+// Valid indicates whether the value is a known member of the GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCause enum.
+func (e GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCause) Valid() bool {
+	switch e {
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCauseAGENTPRESSED:
+		return true
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCauseAGENTSAID:
+		return true
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCauseSILENCE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPart.
+const (
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPartATTEMPT  GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPart = "ATTEMPT"
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPartREACTION GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPart = "REACTION"
+)
+
+// Valid indicates whether the value is a known member of the GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPart enum.
+func (e GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPart) Valid() bool {
+	switch e {
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPartATTEMPT:
+		return true
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPartREACTION:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction.
+const (
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionREPEAT     GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction = "REPEAT"
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionRESPOND    GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction = "RESPOND"
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionSAY        GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction = "SAY"
+	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionSTAYSILENT GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction = "STAY_SILENT"
+)
+
+// Valid indicates whether the value is a known member of the GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction enum.
+func (e GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction) Valid() bool {
+	switch e {
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionREPEAT:
+		return true
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionRESPOND:
+		return true
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionSAY:
+		return true
+	case GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionSTAYSILENT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesRole.
 const (
 	GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesRoleAGENT    GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesRole = "AGENT"
@@ -26665,6 +26920,93 @@ func (e GetV1ChatByIdMetrics200JSONResponseBodyDataValues1PropertyVerdictsVerdic
 	case GetV1ChatByIdMetrics200JSONResponseBodyDataValues1PropertyVerdictsVerdictNOTMENTIONED:
 		return true
 	case GetV1ChatByIdMetrics200JSONResponseBodyDataValues1PropertyVerdictsVerdictTRANSCRIPTIONERROR:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction.
+const (
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptActionADAPT            GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction = "ADAPT"
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptActionHANGUP           GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction = "HANG_UP"
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptActionHANGUPINVALIDATE GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction = "HANG_UP_INVALIDATE"
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptActionMOVEON           GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction = "MOVE_ON"
+)
+
+// Valid indicates whether the value is a known member of the GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction enum.
+func (e GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction) Valid() bool {
+	switch e {
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptActionADAPT:
+		return true
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptActionHANGUP:
+		return true
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptActionHANGUPINVALIDATE:
+		return true
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptActionMOVEON:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCause.
+const (
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCauseAGENTPRESSED GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCause = "AGENT_PRESSED"
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCauseAGENTSAID    GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCause = "AGENT_SAID"
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCauseSILENCE      GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCause = "SILENCE"
+)
+
+// Valid indicates whether the value is a known member of the GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCause enum.
+func (e GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCause) Valid() bool {
+	switch e {
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCauseAGENTPRESSED:
+		return true
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCauseAGENTSAID:
+		return true
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCauseSILENCE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPart.
+const (
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPartATTEMPT  GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPart = "ATTEMPT"
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPartREACTION GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPart = "REACTION"
+)
+
+// Valid indicates whether the value is a known member of the GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPart enum.
+func (e GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPart) Valid() bool {
+	switch e {
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPartATTEMPT:
+		return true
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPartREACTION:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction.
+const (
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionREPEAT     GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction = "REPEAT"
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionRESPOND    GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction = "RESPOND"
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionSAY        GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction = "SAY"
+	GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionSTAYSILENT GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction = "STAY_SILENT"
+)
+
+// Valid indicates whether the value is a known member of the GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction enum.
+func (e GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction) Valid() bool {
+	switch e {
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionREPEAT:
+		return true
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionRESPOND:
+		return true
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionSAY:
+		return true
+	case GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReactionSTAYSILENT:
 		return true
 	default:
 		return false
@@ -36882,13 +37224,27 @@ type CreateThresholdResponse struct {
 	// Id Unique identifier for the metric definition
 	Id openapi_types.UUID `json:"id"`
 
+	// LimitRange The range a threshold’s `value` on this metric is sensible in, in the metric’s own unit (see `unit`). Outside it a threshold passes or fails nearly every call: `5` on a pause measured in milliseconds is almost always 5 seconds mistyped. Advisory only: the API does not reject a value outside it. `null` when the platform has no opinion, which includes every custom metric.
+	//
+	// Example: {"max":600000,"min":200}
+	LimitRange *struct {
+		// Max Highest sensible limit, or `null` for no upper bound
+		Max *float64 `json:"max"`
+
+		// Min Lowest sensible limit, or `null` for no lower bound
+		Min *float64 `json:"min"`
+	} `json:"limitRange"`
+
 	// MetricId Alias of `slug` retained for backwards compatibility. Same value as `slug`.
 	MetricId string `json:"metricId"`
 
 	// Name Name of the metric
 	Name string `json:"name"`
 
-	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards.
+	// RequiredData Data this metric needs from your agent’s side of the call, which you send to Roark. Empty: Roark measures it from its own side. `AGENT_TRANSCRIPT`: what your agent’s speech-to-text heard during the call (the transcript it produced live, not one made afterwards from the recording), with the text your agent’s language model wrote for each of its own turns. The STT metrics read the caller’s turns in it, the TTS metrics your agent’s turns. `AGENT_TOOL_INVOCATIONS`: your agent’s tool calls. `AGENT_RECORDING`: your side’s recording of the call. `AGENT_TRACES`: OpenTelemetry traces from your voice pipeline. A check or formula needs everything the metrics it is built on need. Without the data, the metric records `captureStatus: NOT_APPLICABLE` or `DATA_MISSING` instead of a value.
+	RequiredData []CreateThresholdResponseRequiredData `json:"requiredData"`
+
+	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards. `requiredData` is the fuller version: it lists everything the metric needs from your agent’s side, including metrics that run on a simulation but still need your agent’s transcript.
 	RequiresLiveConversation bool `json:"requiresLiveConversation"`
 
 	// Scope Whether metric is global or per-participant
@@ -36928,6 +37284,9 @@ type CreateThresholdResponse struct {
 
 // CreateThresholdResponseCalculationType Boolean metric derived by comparing a source metric against a threshold.
 type CreateThresholdResponseCalculationType string
+
+// CreateThresholdResponseRequiredData defines model for CreateThresholdResponse.RequiredData.
+type CreateThresholdResponseRequiredData string
 
 // CreateThresholdResponseScope Whether metric is global or per-participant
 type CreateThresholdResponseScope string
@@ -39087,13 +39446,27 @@ type FormulaMetricResponse struct {
 	// Id Unique identifier for the metric definition
 	Id openapi_types.UUID `json:"id"`
 
+	// LimitRange The range a threshold’s `value` on this metric is sensible in, in the metric’s own unit (see `unit`). Outside it a threshold passes or fails nearly every call: `5` on a pause measured in milliseconds is almost always 5 seconds mistyped. Advisory only: the API does not reject a value outside it. `null` when the platform has no opinion, which includes every custom metric.
+	//
+	// Example: {"max":600000,"min":200}
+	LimitRange *struct {
+		// Max Highest sensible limit, or `null` for no upper bound
+		Max *float64 `json:"max"`
+
+		// Min Lowest sensible limit, or `null` for no lower bound
+		Min *float64 `json:"min"`
+	} `json:"limitRange"`
+
 	// MetricId Alias of `slug` retained for backwards compatibility. Same value as `slug`.
 	MetricId string `json:"metricId"`
 
 	// Name Name of the metric
 	Name string `json:"name"`
 
-	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards.
+	// RequiredData Data this metric needs from your agent’s side of the call, which you send to Roark. Empty: Roark measures it from its own side. `AGENT_TRANSCRIPT`: what your agent’s speech-to-text heard during the call (the transcript it produced live, not one made afterwards from the recording), with the text your agent’s language model wrote for each of its own turns. The STT metrics read the caller’s turns in it, the TTS metrics your agent’s turns. `AGENT_TOOL_INVOCATIONS`: your agent’s tool calls. `AGENT_RECORDING`: your side’s recording of the call. `AGENT_TRACES`: OpenTelemetry traces from your voice pipeline. A check or formula needs everything the metrics it is built on need. Without the data, the metric records `captureStatus: NOT_APPLICABLE` or `DATA_MISSING` instead of a value.
+	RequiredData []FormulaMetricResponseRequiredData `json:"requiredData"`
+
+	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards. `requiredData` is the fuller version: it lists everything the metric needs from your agent’s side, including metrics that run on a simulation but still need your agent’s transcript.
 	RequiresLiveConversation bool `json:"requiresLiveConversation"`
 
 	// Scope Whether metric is global or per-participant
@@ -39132,6 +39505,9 @@ type FormulaMetricResponse struct {
 
 // FormulaMetricResponseCalculationType Metric computed by evaluating an expression over other metrics.
 type FormulaMetricResponseCalculationType string
+
+// FormulaMetricResponseRequiredData defines model for FormulaMetricResponse.RequiredData.
+type FormulaMetricResponseRequiredData string
 
 // FormulaMetricResponseScope Whether metric is global or per-participant
 type FormulaMetricResponseScope string
@@ -39975,13 +40351,27 @@ type HttpRequestMetricResponse struct {
 	// Id Unique identifier for the metric definition
 	Id openapi_types.UUID `json:"id"`
 
+	// LimitRange The range a threshold’s `value` on this metric is sensible in, in the metric’s own unit (see `unit`). Outside it a threshold passes or fails nearly every call: `5` on a pause measured in milliseconds is almost always 5 seconds mistyped. Advisory only: the API does not reject a value outside it. `null` when the platform has no opinion, which includes every custom metric.
+	//
+	// Example: {"max":600000,"min":200}
+	LimitRange *struct {
+		// Max Highest sensible limit, or `null` for no upper bound
+		Max *float64 `json:"max"`
+
+		// Min Lowest sensible limit, or `null` for no lower bound
+		Min *float64 `json:"min"`
+	} `json:"limitRange"`
+
 	// MetricId Alias of `slug` retained for backwards compatibility. Same value as `slug`.
 	MetricId string `json:"metricId"`
 
 	// Name Name of the metric
 	Name string `json:"name"`
 
-	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards.
+	// RequiredData Data this metric needs from your agent’s side of the call, which you send to Roark. Empty: Roark measures it from its own side. `AGENT_TRANSCRIPT`: what your agent’s speech-to-text heard during the call (the transcript it produced live, not one made afterwards from the recording), with the text your agent’s language model wrote for each of its own turns. The STT metrics read the caller’s turns in it, the TTS metrics your agent’s turns. `AGENT_TOOL_INVOCATIONS`: your agent’s tool calls. `AGENT_RECORDING`: your side’s recording of the call. `AGENT_TRACES`: OpenTelemetry traces from your voice pipeline. A check or formula needs everything the metrics it is built on need. Without the data, the metric records `captureStatus: NOT_APPLICABLE` or `DATA_MISSING` instead of a value.
+	RequiredData []HttpRequestMetricResponseRequiredData `json:"requiredData"`
+
+	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards. `requiredData` is the fuller version: it lists everything the metric needs from your agent’s side, including metrics that run on a simulation but still need your agent’s transcript.
 	RequiresLiveConversation bool `json:"requiresLiveConversation"`
 
 	// Scope Whether metric is global or per-participant
@@ -40020,6 +40410,9 @@ type HttpRequestMetricResponse struct {
 
 // HttpRequestMetricResponseCalculationType BOOLEAN metric answered by your own endpoint: Roark sends a request about each call and records the {"passed", "reason"} it answers with.
 type HttpRequestMetricResponseCalculationType string
+
+// HttpRequestMetricResponseRequiredData defines model for HttpRequestMetricResponse.RequiredData.
+type HttpRequestMetricResponseRequiredData string
 
 // HttpRequestMetricResponseScope Whether metric is global or per-participant
 type HttpRequestMetricResponseScope string
@@ -40758,7 +41151,7 @@ type InviteOrgProjectMemberInputRole string
 
 // Issue An issue surfaced on the Roark Issues page
 type Issue struct {
-	// AgentId For an issue opened by a failing check: the agent its failing calls were on. Otherwise null.
+	// AgentId For an issue a failing check opened for a single agent: that agent. Null otherwise, including an issue that covers every agent of its alert; `agents` lists the agents whose calls are on the issue.
 	AgentId *openapi_types.UUID `json:"agentId"`
 
 	// AgentName That agent's name, or null when there is no agent or it has been deleted.
@@ -40830,11 +41223,21 @@ type IssueCheck struct {
 	// CheckName The check's current name, or null when the check no longer exists
 	CheckName *string `json:"checkName"`
 
+	// DisplayName The check’s name in words, without its comparison: `Agent Longest Pause` for a check named `Agent Longest Pause <= 5000 (Agent)`. Null when the check, or the metric it grades, no longer exists.
+	//
+	// Example: Agent Longest Pause
+	DisplayName *string `json:"displayName"`
+
 	// MetricDefinitionId The pass/fail metric that failed
 	MetricDefinitionId openapi_types.UUID `json:"metricDefinitionId"`
 
 	// MetricVariantId The variant of that metric that failed
 	MetricVariantId openapi_types.UUID `json:"metricVariantId"`
+
+	// Rule What passes, in words, with the limit in the unit a person says. A call counts against the issue when it does not meet this. Null when `displayName` is null.
+	//
+	// Example: Passes at 5 s or less
+	Rule *string `json:"rule"`
 }
 
 // IssueConversation defines model for IssueConversation.
@@ -40928,7 +41331,7 @@ type IssueConversation_SourceMetricValues_Value struct {
 
 // IssueDetail An issue with the calls and chats attached to it
 type IssueDetail struct {
-	// AgentId For an issue opened by a failing check: the agent its failing calls were on. Otherwise null.
+	// AgentId For an issue a failing check opened for a single agent: that agent. Null otherwise, including an issue that covers every agent of its alert; `agents` lists the agents whose calls are on the issue.
 	AgentId *openapi_types.UUID `json:"agentId"`
 
 	// AgentName That agent's name, or null when there is no agent or it has been deleted.
@@ -41980,6 +42383,17 @@ type LlmJudgeMetricResponse struct {
 	// Id Unique identifier for the metric definition
 	Id openapi_types.UUID `json:"id"`
 
+	// LimitRange The range a threshold’s `value` on this metric is sensible in, in the metric’s own unit (see `unit`). Outside it a threshold passes or fails nearly every call: `5` on a pause measured in milliseconds is almost always 5 seconds mistyped. Advisory only: the API does not reject a value outside it. `null` when the platform has no opinion, which includes every custom metric.
+	//
+	// Example: {"max":600000,"min":200}
+	LimitRange *struct {
+		// Max Highest sensible limit, or `null` for no upper bound
+		Max *float64 `json:"max"`
+
+		// Min Lowest sensible limit, or `null` for no lower bound
+		Min *float64 `json:"min"`
+	} `json:"limitRange"`
+
 	// LlmPrompt The rubric this judge applies, as stored. Read it back to confirm which criteria are live after a create or update.
 	LlmPrompt *string `json:"llmPrompt"`
 
@@ -41989,7 +42403,10 @@ type LlmJudgeMetricResponse struct {
 	// Name Name of the metric
 	Name string `json:"name"`
 
-	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards.
+	// RequiredData Data this metric needs from your agent’s side of the call, which you send to Roark. Empty: Roark measures it from its own side. `AGENT_TRANSCRIPT`: what your agent’s speech-to-text heard during the call (the transcript it produced live, not one made afterwards from the recording), with the text your agent’s language model wrote for each of its own turns. The STT metrics read the caller’s turns in it, the TTS metrics your agent’s turns. `AGENT_TOOL_INVOCATIONS`: your agent’s tool calls. `AGENT_RECORDING`: your side’s recording of the call. `AGENT_TRACES`: OpenTelemetry traces from your voice pipeline. A check or formula needs everything the metrics it is built on need. Without the data, the metric records `captureStatus: NOT_APPLICABLE` or `DATA_MISSING` instead of a value.
+	RequiredData []LlmJudgeMetricResponseRequiredData `json:"requiredData"`
+
+	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards. `requiredData` is the fuller version: it lists everything the metric needs from your agent’s side, including metrics that run on a simulation but still need your agent’s transcript.
 	RequiresLiveConversation bool `json:"requiresLiveConversation"`
 
 	// Scope Whether metric is global or per-participant
@@ -42028,6 +42445,9 @@ type LlmJudgeMetricResponse struct {
 
 // LlmJudgeMetricResponseCalculationType Metric evaluated by an LLM against a prompt.
 type LlmJudgeMetricResponseCalculationType string
+
+// LlmJudgeMetricResponseRequiredData defines model for LlmJudgeMetricResponse.RequiredData.
+type LlmJudgeMetricResponseRequiredData string
 
 // LlmJudgeMetricResponseScope Whether metric is global or per-participant
 type LlmJudgeMetricResponseScope string
@@ -42522,7 +42942,7 @@ type MetricCollectionJobMetricValuesResponseValues0 struct {
 	// ErrorMessage Error detail when captureStatus is ERROR — e.g. provider down, LLM timeout. Undefined for other statuses.
 	ErrorMessage *string `json:"errorMessage,omitempty"`
 
-	// EvidenceSpans For CALL-context values of LLM judge metrics that cited where their evidence is: the transcript spans that decided the value, most decisive first. Omitted otherwise.
+	// EvidenceSpans For CALL-context values: the transcript spans the value rests on, most decisive first. The lines an LLM judge cited, or the turns a timing metric was measured between (the two turns either side of a pause, each slow reply, the first words). Omitted when there are none.
 	EvidenceSpans *[]struct {
 		// FromSegment First segment of the span
 		FromSegment struct {
@@ -42539,7 +42959,7 @@ type MetricCollectionJobMetricValuesResponseValues0 struct {
 			Text string `json:"text"`
 		} `json:"fromSegment"`
 
-		// Reason The judge's one-line account of what happens here
+		// Reason One line on what happens in the span
 		Reason *string `json:"reason,omitempty"`
 
 		// ToSegment Last segment of the span (the same as fromSegment for one line)
@@ -42662,7 +43082,7 @@ type MetricCollectionJobMetricValuesResponseValues1 struct {
 	// ErrorMessage Error detail when captureStatus is ERROR — e.g. provider down, LLM timeout. Undefined for other statuses.
 	ErrorMessage *string `json:"errorMessage,omitempty"`
 
-	// EvidenceSpans For CALL-context values of LLM judge metrics that cited where their evidence is: the transcript spans that decided the value, most decisive first. Omitted otherwise.
+	// EvidenceSpans For CALL-context values: the transcript spans the value rests on, most decisive first. The lines an LLM judge cited, or the turns a timing metric was measured between (the two turns either side of a pause, each slow reply, the first words). Omitted when there are none.
 	EvidenceSpans *[]struct {
 		// FromSegment First segment of the span
 		FromSegment struct {
@@ -42679,7 +43099,7 @@ type MetricCollectionJobMetricValuesResponseValues1 struct {
 			Text string `json:"text"`
 		} `json:"fromSegment"`
 
-		// Reason The judge's one-line account of what happens here
+		// Reason One line on what happens in the span
 		Reason *string `json:"reason,omitempty"`
 
 		// ToSegment Last segment of the span (the same as fromSegment for one line)
@@ -43287,6 +43707,17 @@ type PatternMetricResponse struct {
 	// Id Unique identifier for the metric definition
 	Id openapi_types.UUID `json:"id"`
 
+	// LimitRange The range a threshold’s `value` on this metric is sensible in, in the metric’s own unit (see `unit`). Outside it a threshold passes or fails nearly every call: `5` on a pause measured in milliseconds is almost always 5 seconds mistyped. Advisory only: the API does not reject a value outside it. `null` when the platform has no opinion, which includes every custom metric.
+	//
+	// Example: {"max":600000,"min":200}
+	LimitRange *struct {
+		// Max Highest sensible limit, or `null` for no upper bound
+		Max *float64 `json:"max"`
+
+		// Min Lowest sensible limit, or `null` for no lower bound
+		Min *float64 `json:"min"`
+	} `json:"limitRange"`
+
 	// MetricId Alias of `slug` retained for backwards compatibility. Same value as `slug`.
 	MetricId string `json:"metricId"`
 
@@ -43294,7 +43725,10 @@ type PatternMetricResponse struct {
 	Name    string               `json:"name"`
 	Pattern PatternMetricDetails `json:"pattern"`
 
-	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards.
+	// RequiredData Data this metric needs from your agent’s side of the call, which you send to Roark. Empty: Roark measures it from its own side. `AGENT_TRANSCRIPT`: what your agent’s speech-to-text heard during the call (the transcript it produced live, not one made afterwards from the recording), with the text your agent’s language model wrote for each of its own turns. The STT metrics read the caller’s turns in it, the TTS metrics your agent’s turns. `AGENT_TOOL_INVOCATIONS`: your agent’s tool calls. `AGENT_RECORDING`: your side’s recording of the call. `AGENT_TRACES`: OpenTelemetry traces from your voice pipeline. A check or formula needs everything the metrics it is built on need. Without the data, the metric records `captureStatus: NOT_APPLICABLE` or `DATA_MISSING` instead of a value.
+	RequiredData []PatternMetricResponseRequiredData `json:"requiredData"`
+
+	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards. `requiredData` is the fuller version: it lists everything the metric needs from your agent’s side, including metrics that run on a simulation but still need your agent’s transcript.
 	RequiresLiveConversation bool `json:"requiresLiveConversation"`
 
 	// Scope Whether metric is global or per-participant
@@ -43333,6 +43767,9 @@ type PatternMetricResponse struct {
 
 // PatternMetricResponseCalculationType Metric detecting a trigger condition followed by an outcome within a window.
 type PatternMetricResponseCalculationType string
+
+// PatternMetricResponseRequiredData defines model for PatternMetricResponse.RequiredData.
+type PatternMetricResponseRequiredData string
 
 // PatternMetricResponseScope Whether metric is global or per-participant
 type PatternMetricResponseScope string
@@ -43729,13 +44166,27 @@ type ProviderMetricResponse struct {
 	// Id Unique identifier for the metric definition
 	Id openapi_types.UUID `json:"id"`
 
+	// LimitRange The range a threshold’s `value` on this metric is sensible in, in the metric’s own unit (see `unit`). Outside it a threshold passes or fails nearly every call: `5` on a pause measured in milliseconds is almost always 5 seconds mistyped. Advisory only: the API does not reject a value outside it. `null` when the platform has no opinion, which includes every custom metric.
+	//
+	// Example: {"max":600000,"min":200}
+	LimitRange *struct {
+		// Max Highest sensible limit, or `null` for no upper bound
+		Max *float64 `json:"max"`
+
+		// Min Lowest sensible limit, or `null` for no lower bound
+		Min *float64 `json:"min"`
+	} `json:"limitRange"`
+
 	// MetricId Alias of `slug` retained for backwards compatibility. Same value as `slug`.
 	MetricId string `json:"metricId"`
 
 	// Name Name of the metric
 	Name string `json:"name"`
 
-	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards.
+	// RequiredData Data this metric needs from your agent’s side of the call, which you send to Roark. Empty: Roark measures it from its own side. `AGENT_TRANSCRIPT`: what your agent’s speech-to-text heard during the call (the transcript it produced live, not one made afterwards from the recording), with the text your agent’s language model wrote for each of its own turns. The STT metrics read the caller’s turns in it, the TTS metrics your agent’s turns. `AGENT_TOOL_INVOCATIONS`: your agent’s tool calls. `AGENT_RECORDING`: your side’s recording of the call. `AGENT_TRACES`: OpenTelemetry traces from your voice pipeline. A check or formula needs everything the metrics it is built on need. Without the data, the metric records `captureStatus: NOT_APPLICABLE` or `DATA_MISSING` instead of a value.
+	RequiredData []ProviderMetricResponseRequiredData `json:"requiredData"`
+
+	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards. `requiredData` is the fuller version: it lists everything the metric needs from your agent’s side, including metrics that run on a simulation but still need your agent’s transcript.
 	RequiresLiveConversation bool `json:"requiresLiveConversation"`
 
 	// Scope Whether metric is global or per-participant
@@ -43774,6 +44225,9 @@ type ProviderMetricResponse struct {
 
 // ProviderMetricResponseCalculationType System-managed metric produced by an analysis provider.
 type ProviderMetricResponseCalculationType string
+
+// ProviderMetricResponseRequiredData defines model for ProviderMetricResponse.RequiredData.
+type ProviderMetricResponseRequiredData string
 
 // ProviderMetricResponseScope Whether metric is global or per-participant
 type ProviderMetricResponseScope string
@@ -47975,9 +48429,19 @@ type ThresholdMetricConfig_Value struct {
 
 // ThresholdMetricDetails defines model for ThresholdMetricDetails.
 type ThresholdMetricDetails struct {
-	AggregationMode          ThresholdMetricDetailsAggregationMode        `json:"aggregationMode"`
-	CountThreshold           *int                                         `json:"countThreshold"`
-	Operator                 ThresholdMetricDetailsOperator               `json:"operator"`
+	AggregationMode ThresholdMetricDetailsAggregationMode `json:"aggregationMode"`
+	CountThreshold  *int                                  `json:"countThreshold"`
+
+	// DisplayName The threshold’s name in words, without its comparison: `Agent Longest Pause` for a threshold whose `name` is `Agent Longest Pause <= 5000 (Agent)`. The metric’s `name` is unchanged. Null when the source metric no longer exists.
+	//
+	// Example: Agent Longest Pause
+	DisplayName *string                        `json:"displayName"`
+	Operator    ThresholdMetricDetailsOperator `json:"operator"`
+
+	// Rule What passes, in words, with the limit in the unit a person says: `thresholdValue` `5000` on a metric measured in milliseconds reads `Passes at 5 s or less`. Null when `displayName` is null.
+	//
+	// Example: Passes at 5 s or less
+	Rule                     *string                                      `json:"rule"`
 	SourceMetricDefinitionId openapi_types.UUID                           `json:"sourceMetricDefinitionId"`
 	SourceParticipantRole    *ThresholdMetricDetailsSourceParticipantRole `json:"sourceParticipantRole"`
 	SourceVariantId          *openapi_types.UUID                          `json:"sourceVariantId"`
@@ -48019,13 +48483,27 @@ type ThresholdMetricResponse struct {
 	// Id Unique identifier for the metric definition
 	Id openapi_types.UUID `json:"id"`
 
+	// LimitRange The range a threshold’s `value` on this metric is sensible in, in the metric’s own unit (see `unit`). Outside it a threshold passes or fails nearly every call: `5` on a pause measured in milliseconds is almost always 5 seconds mistyped. Advisory only: the API does not reject a value outside it. `null` when the platform has no opinion, which includes every custom metric.
+	//
+	// Example: {"max":600000,"min":200}
+	LimitRange *struct {
+		// Max Highest sensible limit, or `null` for no upper bound
+		Max *float64 `json:"max"`
+
+		// Min Lowest sensible limit, or `null` for no lower bound
+		Min *float64 `json:"min"`
+	} `json:"limitRange"`
+
 	// MetricId Alias of `slug` retained for backwards compatibility. Same value as `slug`.
 	MetricId string `json:"metricId"`
 
 	// Name Name of the metric
 	Name string `json:"name"`
 
-	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards.
+	// RequiredData Data this metric needs from your agent’s side of the call, which you send to Roark. Empty: Roark measures it from its own side. `AGENT_TRANSCRIPT`: what your agent’s speech-to-text heard during the call (the transcript it produced live, not one made afterwards from the recording), with the text your agent’s language model wrote for each of its own turns. The STT metrics read the caller’s turns in it, the TTS metrics your agent’s turns. `AGENT_TOOL_INVOCATIONS`: your agent’s tool calls. `AGENT_RECORDING`: your side’s recording of the call. `AGENT_TRACES`: OpenTelemetry traces from your voice pipeline. A check or formula needs everything the metrics it is built on need. Without the data, the metric records `captureStatus: NOT_APPLICABLE` or `DATA_MISSING` instead of a value.
+	RequiredData []ThresholdMetricResponseRequiredData `json:"requiredData"`
+
+	// RequiresLiveConversation True when this metric can only be scored from a live recording (`supportedConversationSources` is `["LIVE"]`). Selecting one of these on a simulation run forces live enrichment: the run waits for your recording and, if none arrives, the metric produces no value. Check this before a run rather than discovering the wait afterwards. `requiredData` is the fuller version: it lists everything the metric needs from your agent’s side, including metrics that run on a simulation but still need your agent’s transcript.
 	RequiresLiveConversation bool `json:"requiresLiveConversation"`
 
 	// Scope Whether metric is global or per-participant
@@ -48065,6 +48543,9 @@ type ThresholdMetricResponse struct {
 
 // ThresholdMetricResponseCalculationType Boolean metric derived by comparing a source metric against a threshold.
 type ThresholdMetricResponseCalculationType string
+
+// ThresholdMetricResponseRequiredData defines model for ThresholdMetricResponse.RequiredData.
+type ThresholdMetricResponseRequiredData string
 
 // ThresholdMetricResponseScope Whether metric is global or per-participant
 type ThresholdMetricResponseScope string
@@ -50452,7 +50933,7 @@ type GetV1CallByCallIdMetrics200JSONResponseBodyDataValues0 struct {
 	// ErrorMessage Error detail when captureStatus is ERROR — e.g. provider down, LLM timeout. Undefined for other statuses.
 	ErrorMessage *string `json:"errorMessage,omitempty"`
 
-	// EvidenceSpans For CALL-context values of LLM judge metrics that cited where their evidence is: the transcript spans that decided the value, most decisive first. Omitted otherwise.
+	// EvidenceSpans For CALL-context values: the transcript spans the value rests on, most decisive first. The lines an LLM judge cited, or the turns a timing metric was measured between (the two turns either side of a pause, each slow reply, the first words). Omitted when there are none.
 	EvidenceSpans *[]struct {
 		// FromSegment First segment of the span
 		FromSegment struct {
@@ -50469,7 +50950,7 @@ type GetV1CallByCallIdMetrics200JSONResponseBodyDataValues0 struct {
 			Text string `json:"text"`
 		} `json:"fromSegment"`
 
-		// Reason The judge's one-line account of what happens here
+		// Reason One line on what happens in the span
 		Reason *string `json:"reason,omitempty"`
 
 		// ToSegment Last segment of the span (the same as fromSegment for one line)
@@ -50592,7 +51073,7 @@ type GetV1CallByCallIdMetrics200JSONResponseBodyDataValues1 struct {
 	// ErrorMessage Error detail when captureStatus is ERROR — e.g. provider down, LLM timeout. Undefined for other statuses.
 	ErrorMessage *string `json:"errorMessage,omitempty"`
 
-	// EvidenceSpans For CALL-context values of LLM judge metrics that cited where their evidence is: the transcript spans that decided the value, most decisive first. Omitted otherwise.
+	// EvidenceSpans For CALL-context values: the transcript spans the value rests on, most decisive first. The lines an LLM judge cited, or the turns a timing metric was measured between (the two turns either side of a pause, each slow reply, the first words). Omitted when there are none.
 	EvidenceSpans *[]struct {
 		// FromSegment First segment of the span
 		FromSegment struct {
@@ -50609,7 +51090,7 @@ type GetV1CallByCallIdMetrics200JSONResponseBodyDataValues1 struct {
 			Text string `json:"text"`
 		} `json:"fromSegment"`
 
-		// Reason The judge's one-line account of what happens here
+		// Reason One line on what happens in the span
 		Reason *string `json:"reason,omitempty"`
 
 		// ToSegment Last segment of the span (the same as fromSegment for one line)
@@ -50758,6 +51239,18 @@ type GetV1CallByCallIdTranscriptParams struct {
 // GetV1CallByCallIdTranscriptParamsSource defines parameters for GetV1CallByCallIdTranscript.
 type GetV1CallByCallIdTranscriptParamsSource string
 
+// GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction defines parameters for GetV1CallByCallIdTranscript.
+type GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction string
+
+// GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCause defines parameters for GetV1CallByCallIdTranscript.
+type GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCause string
+
+// GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPart defines parameters for GetV1CallByCallIdTranscript.
+type GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPart string
+
+// GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction defines parameters for GetV1CallByCallIdTranscript.
+type GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction string
+
 // GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesRole defines parameters for GetV1CallByCallIdTranscript.
 type GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesRole string
 
@@ -50881,7 +51374,7 @@ type GetV1ChatByIdMetrics200JSONResponseBodyDataValues0 struct {
 	// ErrorMessage Error detail when captureStatus is ERROR — e.g. provider down, LLM timeout. Undefined for other statuses.
 	ErrorMessage *string `json:"errorMessage,omitempty"`
 
-	// EvidenceSpans For CALL-context values of LLM judge metrics that cited where their evidence is: the transcript spans that decided the value, most decisive first. Omitted otherwise.
+	// EvidenceSpans For CALL-context values: the transcript spans the value rests on, most decisive first. The lines an LLM judge cited, or the turns a timing metric was measured between (the two turns either side of a pause, each slow reply, the first words). Omitted when there are none.
 	EvidenceSpans *[]struct {
 		// FromSegment First segment of the span
 		FromSegment struct {
@@ -50898,7 +51391,7 @@ type GetV1ChatByIdMetrics200JSONResponseBodyDataValues0 struct {
 			Text string `json:"text"`
 		} `json:"fromSegment"`
 
-		// Reason The judge's one-line account of what happens here
+		// Reason One line on what happens in the span
 		Reason *string `json:"reason,omitempty"`
 
 		// ToSegment Last segment of the span (the same as fromSegment for one line)
@@ -51021,7 +51514,7 @@ type GetV1ChatByIdMetrics200JSONResponseBodyDataValues1 struct {
 	// ErrorMessage Error detail when captureStatus is ERROR — e.g. provider down, LLM timeout. Undefined for other statuses.
 	ErrorMessage *string `json:"errorMessage,omitempty"`
 
-	// EvidenceSpans For CALL-context values of LLM judge metrics that cited where their evidence is: the transcript spans that decided the value, most decisive first. Omitted otherwise.
+	// EvidenceSpans For CALL-context values: the transcript spans the value rests on, most decisive first. The lines an LLM judge cited, or the turns a timing metric was measured between (the two turns either side of a pause, each slow reply, the first words). Omitted when there are none.
 	EvidenceSpans *[]struct {
 		// FromSegment First segment of the span
 		FromSegment struct {
@@ -51038,7 +51531,7 @@ type GetV1ChatByIdMetrics200JSONResponseBodyDataValues1 struct {
 			Text string `json:"text"`
 		} `json:"fromSegment"`
 
-		// Reason The judge's one-line account of what happens here
+		// Reason One line on what happens in the span
 		Reason *string `json:"reason,omitempty"`
 
 		// ToSegment Last segment of the span (the same as fromSegment for one line)
@@ -51178,6 +51671,18 @@ type GetV1ChatByIdMetrics200JSONResponseBody_Data_Values_1_Value struct {
 type GetV1ChatByIdMetrics200JSONResponseBody_Data_Values_Item struct {
 	union json.RawMessage
 }
+
+// GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction defines parameters for GetV1ChatByIdTranscript.
+type GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction string
+
+// GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCause defines parameters for GetV1ChatByIdTranscript.
+type GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCause string
+
+// GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPart defines parameters for GetV1ChatByIdTranscript.
+type GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPart string
+
+// GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction defines parameters for GetV1ChatByIdTranscript.
+type GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction string
 
 // GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesRole defines parameters for GetV1ChatByIdTranscript.
 type GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesRole string
@@ -51872,6 +52377,7 @@ type GetV1IssueParams struct {
 	Status   *GetV1IssueParamsStatus   `form:"status,omitempty" json:"status,omitempty"`
 	Source   *GetV1IssueParamsSource   `form:"source,omitempty" json:"source,omitempty"`
 	Severity *GetV1IssueParamsSeverity `form:"severity,omitempty" json:"severity,omitempty"`
+	AgentId  *openapi_types.UUID       `form:"agentId,omitempty" json:"agentId,omitempty"`
 	Limit    *int                      `form:"limit,omitempty" json:"limit,omitempty"`
 	Offset   *int                      `form:"offset,omitempty" json:"offset,omitempty"`
 }
@@ -68163,7 +68669,7 @@ type ClientInterface interface {
 
 	// GetV1Issue List issues
 	//
-	// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, and severity, with offset pagination.
+	// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, and agent, with offset pagination.
 	//
 	// Corresponds with GET /v1/issue (the `GetV1Issue` operationId).
 	GetV1Issue(ctx context.Context, params *GetV1IssueParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -73312,7 +73818,7 @@ func (c *Client) PutV1HttpRequestDefinitionByDefinitionId(ctx context.Context, d
 
 // GetV1Issue List issues
 //
-// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, and severity, with offset pagination.
+// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, and agent, with offset pagination.
 //
 // Corresponds with GET /v1/issue (the `GetV1Issue` operationId).
 func (c *Client) GetV1Issue(ctx context.Context, params *GetV1IssueParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -83078,6 +83584,18 @@ func NewGetV1IssueRequest(server string, params *GetV1IssueParams) (*http.Reques
 
 		}
 
+		if params.AgentId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "agentId", *params.AgentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: "uuid"}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
 		if params.Limit != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
@@ -90468,7 +90986,7 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1IssueWithResponse List issues
 	//
-	// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, and severity, with offset pagination.
+	// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, and agent, with offset pagination.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -97640,6 +98158,39 @@ type GetV1CallByCallIdTranscriptResponse struct {
 				// EndOffsetMs End time offset in milliseconds from the start of the conversation
 				EndOffsetMs int `json:"endOffsetMs"`
 
+				// OffScript Only used for simulations: present only on entries of a simulation call that followed a strict scripted flow, never on production calls or chats. Set on the agent entry where your agent went off script (`part: ATTEMPT`) and on the simulated caller’s reaction to it (`part: REACTION`). A moment with no speech (the agent silent, keys pressed without a transcript line, the caller staying silent) gets its own entry with empty `text` and `startOffsetMs` equal to `endOffsetMs`. Absent on every other entry.
+				OffScript *struct {
+					// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the run, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
+					Action *GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction `json:"action"`
+
+					// Attempt Which attempt at the step this was, from 1. Null for silence and on a keypad step that does not repeat.
+					Attempt *int `json:"attempt"`
+
+					// Cause On an `ATTEMPT`: `AGENT_SAID` the agent said something else, `AGENT_PRESSED` it pressed other keys, `SILENCE` it said nothing. Null on a `REACTION`.
+					Cause *GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCause `json:"cause"`
+
+					// MaxAttempts How many attempts the off-script policy allows at this step before its action runs
+					MaxAttempts *int `json:"maxAttempts"`
+
+					// OccurredAt When the attempt was judged off script. On a `REACTION`, that of the attempt it answers.
+					OccurredAt time.Time `json:"occurredAt"`
+
+					// Part `ATTEMPT` on an agent entry: the agent said or pressed something other than what the step expects, or stayed silent where the step expects a line. `REACTION` on a caller entry: the simulated caller reacting to that attempt instead of following the script.
+					Part GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPart `json:"part"`
+
+					// Reaction How the simulated caller reacted: `REPEAT` said its last scripted line again, `RESPOND` answered in character, `SAY` spoke the policy’s fixed line, `STAY_SILENT` waited for the agent to try again. On an `ATTEMPT`, null when the attempt ended the step instead (see `action`).
+					Reaction *GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction `json:"reaction"`
+
+					// Step The flow step the attempt happened at. Null when the run’s flow cannot be read.
+					Step *struct {
+						// NodeId The step’s ID in the customer flow
+						NodeId string `json:"nodeId"`
+
+						// Text What the step expected the agent to say or press
+						Text *string `json:"text"`
+					} `json:"step"`
+				} `json:"offScript,omitempty"`
+
 				// ParticipantId ID of the conversation participant who produced this entry. References participants[].id.
 				ParticipantId *openapi_types.UUID `json:"participantId"`
 
@@ -97680,6 +98231,39 @@ func (r GetV1CallByCallIdTranscriptResponse) GetJSON200() *struct {
 		Entries []struct {
 			// EndOffsetMs End time offset in milliseconds from the start of the conversation
 			EndOffsetMs int `json:"endOffsetMs"`
+
+			// OffScript Only used for simulations: present only on entries of a simulation call that followed a strict scripted flow, never on production calls or chats. Set on the agent entry where your agent went off script (`part: ATTEMPT`) and on the simulated caller’s reaction to it (`part: REACTION`). A moment with no speech (the agent silent, keys pressed without a transcript line, the caller staying silent) gets its own entry with empty `text` and `startOffsetMs` equal to `endOffsetMs`. Absent on every other entry.
+			OffScript *struct {
+				// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the run, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
+				Action *GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction `json:"action"`
+
+				// Attempt Which attempt at the step this was, from 1. Null for silence and on a keypad step that does not repeat.
+				Attempt *int `json:"attempt"`
+
+				// Cause On an `ATTEMPT`: `AGENT_SAID` the agent said something else, `AGENT_PRESSED` it pressed other keys, `SILENCE` it said nothing. Null on a `REACTION`.
+				Cause *GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCause `json:"cause"`
+
+				// MaxAttempts How many attempts the off-script policy allows at this step before its action runs
+				MaxAttempts *int `json:"maxAttempts"`
+
+				// OccurredAt When the attempt was judged off script. On a `REACTION`, that of the attempt it answers.
+				OccurredAt time.Time `json:"occurredAt"`
+
+				// Part `ATTEMPT` on an agent entry: the agent said or pressed something other than what the step expects, or stayed silent where the step expects a line. `REACTION` on a caller entry: the simulated caller reacting to that attempt instead of following the script.
+				Part GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPart `json:"part"`
+
+				// Reaction How the simulated caller reacted: `REPEAT` said its last scripted line again, `RESPOND` answered in character, `SAY` spoke the policy’s fixed line, `STAY_SILENT` waited for the agent to try again. On an `ATTEMPT`, null when the attempt ended the step instead (see `action`).
+				Reaction *GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction `json:"reaction"`
+
+				// Step The flow step the attempt happened at. Null when the run’s flow cannot be read.
+				Step *struct {
+					// NodeId The step’s ID in the customer flow
+					NodeId string `json:"nodeId"`
+
+					// Text What the step expected the agent to say or press
+					Text *string `json:"text"`
+				} `json:"step"`
+			} `json:"offScript,omitempty"`
 
 			// ParticipantId ID of the conversation participant who produced this entry. References participants[].id.
 			ParticipantId *openapi_types.UUID `json:"participantId"`
@@ -98744,6 +99328,39 @@ type GetV1ChatByIdTranscriptResponse struct {
 				// EndOffsetMs End time offset in milliseconds from the start of the conversation
 				EndOffsetMs int `json:"endOffsetMs"`
 
+				// OffScript Only used for simulations: present only on entries of a simulation call that followed a strict scripted flow, never on production calls or chats. Set on the agent entry where your agent went off script (`part: ATTEMPT`) and on the simulated caller’s reaction to it (`part: REACTION`). A moment with no speech (the agent silent, keys pressed without a transcript line, the caller staying silent) gets its own entry with empty `text` and `startOffsetMs` equal to `endOffsetMs`. Absent on every other entry.
+				OffScript *struct {
+					// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the run, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
+					Action *GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction `json:"action"`
+
+					// Attempt Which attempt at the step this was, from 1. Null for silence and on a keypad step that does not repeat.
+					Attempt *int `json:"attempt"`
+
+					// Cause On an `ATTEMPT`: `AGENT_SAID` the agent said something else, `AGENT_PRESSED` it pressed other keys, `SILENCE` it said nothing. Null on a `REACTION`.
+					Cause *GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCause `json:"cause"`
+
+					// MaxAttempts How many attempts the off-script policy allows at this step before its action runs
+					MaxAttempts *int `json:"maxAttempts"`
+
+					// OccurredAt When the attempt was judged off script. On a `REACTION`, that of the attempt it answers.
+					OccurredAt time.Time `json:"occurredAt"`
+
+					// Part `ATTEMPT` on an agent entry: the agent said or pressed something other than what the step expects, or stayed silent where the step expects a line. `REACTION` on a caller entry: the simulated caller reacting to that attempt instead of following the script.
+					Part GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPart `json:"part"`
+
+					// Reaction How the simulated caller reacted: `REPEAT` said its last scripted line again, `RESPOND` answered in character, `SAY` spoke the policy’s fixed line, `STAY_SILENT` waited for the agent to try again. On an `ATTEMPT`, null when the attempt ended the step instead (see `action`).
+					Reaction *GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction `json:"reaction"`
+
+					// Step The flow step the attempt happened at. Null when the run’s flow cannot be read.
+					Step *struct {
+						// NodeId The step’s ID in the customer flow
+						NodeId string `json:"nodeId"`
+
+						// Text What the step expected the agent to say or press
+						Text *string `json:"text"`
+					} `json:"step"`
+				} `json:"offScript,omitempty"`
+
 				// ParticipantId ID of the conversation participant who produced this entry. References participants[].id.
 				ParticipantId *openapi_types.UUID `json:"participantId"`
 
@@ -98781,6 +99398,39 @@ func (r GetV1ChatByIdTranscriptResponse) GetJSON200() *struct {
 		Entries []struct {
 			// EndOffsetMs End time offset in milliseconds from the start of the conversation
 			EndOffsetMs int `json:"endOffsetMs"`
+
+			// OffScript Only used for simulations: present only on entries of a simulation call that followed a strict scripted flow, never on production calls or chats. Set on the agent entry where your agent went off script (`part: ATTEMPT`) and on the simulated caller’s reaction to it (`part: REACTION`). A moment with no speech (the agent silent, keys pressed without a transcript line, the caller staying silent) gets its own entry with empty `text` and `startOffsetMs` equal to `endOffsetMs`. Absent on every other entry.
+			OffScript *struct {
+				// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the run, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
+				Action *GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction `json:"action"`
+
+				// Attempt Which attempt at the step this was, from 1. Null for silence and on a keypad step that does not repeat.
+				Attempt *int `json:"attempt"`
+
+				// Cause On an `ATTEMPT`: `AGENT_SAID` the agent said something else, `AGENT_PRESSED` it pressed other keys, `SILENCE` it said nothing. Null on a `REACTION`.
+				Cause *GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCause `json:"cause"`
+
+				// MaxAttempts How many attempts the off-script policy allows at this step before its action runs
+				MaxAttempts *int `json:"maxAttempts"`
+
+				// OccurredAt When the attempt was judged off script. On a `REACTION`, that of the attempt it answers.
+				OccurredAt time.Time `json:"occurredAt"`
+
+				// Part `ATTEMPT` on an agent entry: the agent said or pressed something other than what the step expects, or stayed silent where the step expects a line. `REACTION` on a caller entry: the simulated caller reacting to that attempt instead of following the script.
+				Part GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPart `json:"part"`
+
+				// Reaction How the simulated caller reacted: `REPEAT` said its last scripted line again, `RESPOND` answered in character, `SAY` spoke the policy’s fixed line, `STAY_SILENT` waited for the agent to try again. On an `ATTEMPT`, null when the attempt ended the step instead (see `action`).
+				Reaction *GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction `json:"reaction"`
+
+				// Step The flow step the attempt happened at. Null when the run’s flow cannot be read.
+				Step *struct {
+					// NodeId The step’s ID in the customer flow
+					NodeId string `json:"nodeId"`
+
+					// Text What the step expected the agent to say or press
+					Text *string `json:"text"`
+				} `json:"step"`
+			} `json:"offScript,omitempty"`
 
 			// ParticipantId ID of the conversation participant who produced this entry. References participants[].id.
 			ParticipantId *openapi_types.UUID `json:"participantId"`
@@ -120694,7 +121344,7 @@ func (c *ClientWithResponses) PutV1HttpRequestDefinitionByDefinitionIdWithRespon
 
 // GetV1IssueWithResponse List issues
 //
-// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, and severity, with offset pagination.
+// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, and agent, with offset pagination.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -127368,6 +128018,39 @@ func ParseGetV1CallByCallIdTranscriptResponse(rsp *http.Response) (*GetV1CallByC
 					// EndOffsetMs End time offset in milliseconds from the start of the conversation
 					EndOffsetMs int `json:"endOffsetMs"`
 
+					// OffScript Only used for simulations: present only on entries of a simulation call that followed a strict scripted flow, never on production calls or chats. Set on the agent entry where your agent went off script (`part: ATTEMPT`) and on the simulated caller’s reaction to it (`part: REACTION`). A moment with no speech (the agent silent, keys pressed without a transcript line, the caller staying silent) gets its own entry with empty `text` and `startOffsetMs` equal to `endOffsetMs`. Absent on every other entry.
+					OffScript *struct {
+						// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the run, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
+						Action *GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction `json:"action"`
+
+						// Attempt Which attempt at the step this was, from 1. Null for silence and on a keypad step that does not repeat.
+						Attempt *int `json:"attempt"`
+
+						// Cause On an `ATTEMPT`: `AGENT_SAID` the agent said something else, `AGENT_PRESSED` it pressed other keys, `SILENCE` it said nothing. Null on a `REACTION`.
+						Cause *GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptCause `json:"cause"`
+
+						// MaxAttempts How many attempts the off-script policy allows at this step before its action runs
+						MaxAttempts *int `json:"maxAttempts"`
+
+						// OccurredAt When the attempt was judged off script. On a `REACTION`, that of the attempt it answers.
+						OccurredAt time.Time `json:"occurredAt"`
+
+						// Part `ATTEMPT` on an agent entry: the agent said or pressed something other than what the step expects, or stayed silent where the step expects a line. `REACTION` on a caller entry: the simulated caller reacting to that attempt instead of following the script.
+						Part GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptPart `json:"part"`
+
+						// Reaction How the simulated caller reacted: `REPEAT` said its last scripted line again, `RESPOND` answered in character, `SAY` spoke the policy’s fixed line, `STAY_SILENT` waited for the agent to try again. On an `ATTEMPT`, null when the attempt ended the step instead (see `action`).
+						Reaction *GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction `json:"reaction"`
+
+						// Step The flow step the attempt happened at. Null when the run’s flow cannot be read.
+						Step *struct {
+							// NodeId The step’s ID in the customer flow
+							NodeId string `json:"nodeId"`
+
+							// Text What the step expected the agent to say or press
+							Text *string `json:"text"`
+						} `json:"step"`
+					} `json:"offScript,omitempty"`
+
 					// ParticipantId ID of the conversation participant who produced this entry. References participants[].id.
 					ParticipantId *openapi_types.UUID `json:"participantId"`
 
@@ -128027,6 +128710,39 @@ func ParseGetV1ChatByIdTranscriptResponse(rsp *http.Response) (*GetV1ChatByIdTra
 				Entries []struct {
 					// EndOffsetMs End time offset in milliseconds from the start of the conversation
 					EndOffsetMs int `json:"endOffsetMs"`
+
+					// OffScript Only used for simulations: present only on entries of a simulation call that followed a strict scripted flow, never on production calls or chats. Set on the agent entry where your agent went off script (`part: ATTEMPT`) and on the simulated caller’s reaction to it (`part: REACTION`). A moment with no speech (the agent silent, keys pressed without a transcript line, the caller staying silent) gets its own entry with empty `text` and `startOffsetMs` equal to `endOffsetMs`. Absent on every other entry.
+					OffScript *struct {
+						// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the run, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
+						Action *GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction `json:"action"`
+
+						// Attempt Which attempt at the step this was, from 1. Null for silence and on a keypad step that does not repeat.
+						Attempt *int `json:"attempt"`
+
+						// Cause On an `ATTEMPT`: `AGENT_SAID` the agent said something else, `AGENT_PRESSED` it pressed other keys, `SILENCE` it said nothing. Null on a `REACTION`.
+						Cause *GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptCause `json:"cause"`
+
+						// MaxAttempts How many attempts the off-script policy allows at this step before its action runs
+						MaxAttempts *int `json:"maxAttempts"`
+
+						// OccurredAt When the attempt was judged off script. On a `REACTION`, that of the attempt it answers.
+						OccurredAt time.Time `json:"occurredAt"`
+
+						// Part `ATTEMPT` on an agent entry: the agent said or pressed something other than what the step expects, or stayed silent where the step expects a line. `REACTION` on a caller entry: the simulated caller reacting to that attempt instead of following the script.
+						Part GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptPart `json:"part"`
+
+						// Reaction How the simulated caller reacted: `REPEAT` said its last scripted line again, `RESPOND` answered in character, `SAY` spoke the policy’s fixed line, `STAY_SILENT` waited for the agent to try again. On an `ATTEMPT`, null when the attempt ended the step instead (see `action`).
+						Reaction *GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptReaction `json:"reaction"`
+
+						// Step The flow step the attempt happened at. Null when the run’s flow cannot be read.
+						Step *struct {
+							// NodeId The step’s ID in the customer flow
+							NodeId string `json:"nodeId"`
+
+							// Text What the step expected the agent to say or press
+							Text *string `json:"text"`
+						} `json:"step"`
+					} `json:"offScript,omitempty"`
 
 					// ParticipantId ID of the conversation participant who produced this entry. References participants[].id.
 					ParticipantId *openapi_types.UUID `json:"participantId"`

@@ -2107,60 +2107,105 @@ func (e AlertThresholdTriggerEvaluation) Valid() bool {
 	}
 }
 
-// Defines values for AlertThresholdTriggerFiltersConditionsOperator.
+// Defines values for AlertThresholdTriggerFiltersConditions0Operator.
 const (
-	AlertThresholdTriggerFiltersConditionsOperatorCONTAINS            AlertThresholdTriggerFiltersConditionsOperator = "CONTAINS"
-	AlertThresholdTriggerFiltersConditionsOperatorEQUALS              AlertThresholdTriggerFiltersConditionsOperator = "EQUALS"
-	AlertThresholdTriggerFiltersConditionsOperatorGREATERTHAN         AlertThresholdTriggerFiltersConditionsOperator = "GREATER_THAN"
-	AlertThresholdTriggerFiltersConditionsOperatorGREATERTHANOREQUALS AlertThresholdTriggerFiltersConditionsOperator = "GREATER_THAN_OR_EQUALS"
-	AlertThresholdTriggerFiltersConditionsOperatorLESSTHAN            AlertThresholdTriggerFiltersConditionsOperator = "LESS_THAN"
-	AlertThresholdTriggerFiltersConditionsOperatorLESSTHANOREQUALS    AlertThresholdTriggerFiltersConditionsOperator = "LESS_THAN_OR_EQUALS"
-	AlertThresholdTriggerFiltersConditionsOperatorNOTEQUALS           AlertThresholdTriggerFiltersConditionsOperator = "NOT_EQUALS"
-	AlertThresholdTriggerFiltersConditionsOperatorSTARTSWITH          AlertThresholdTriggerFiltersConditionsOperator = "STARTS_WITH"
+	AlertThresholdTriggerFiltersConditions0OperatorCONTAINS            AlertThresholdTriggerFiltersConditions0Operator = "CONTAINS"
+	AlertThresholdTriggerFiltersConditions0OperatorEQUALS              AlertThresholdTriggerFiltersConditions0Operator = "EQUALS"
+	AlertThresholdTriggerFiltersConditions0OperatorGREATERTHAN         AlertThresholdTriggerFiltersConditions0Operator = "GREATER_THAN"
+	AlertThresholdTriggerFiltersConditions0OperatorGREATERTHANOREQUALS AlertThresholdTriggerFiltersConditions0Operator = "GREATER_THAN_OR_EQUALS"
+	AlertThresholdTriggerFiltersConditions0OperatorLESSTHAN            AlertThresholdTriggerFiltersConditions0Operator = "LESS_THAN"
+	AlertThresholdTriggerFiltersConditions0OperatorLESSTHANOREQUALS    AlertThresholdTriggerFiltersConditions0Operator = "LESS_THAN_OR_EQUALS"
+	AlertThresholdTriggerFiltersConditions0OperatorNOTEQUALS           AlertThresholdTriggerFiltersConditions0Operator = "NOT_EQUALS"
+	AlertThresholdTriggerFiltersConditions0OperatorSTARTSWITH          AlertThresholdTriggerFiltersConditions0Operator = "STARTS_WITH"
 )
 
-// Valid indicates whether the value is a known member of the AlertThresholdTriggerFiltersConditionsOperator enum.
-func (e AlertThresholdTriggerFiltersConditionsOperator) Valid() bool {
+// Valid indicates whether the value is a known member of the AlertThresholdTriggerFiltersConditions0Operator enum.
+func (e AlertThresholdTriggerFiltersConditions0Operator) Valid() bool {
 	switch e {
-	case AlertThresholdTriggerFiltersConditionsOperatorCONTAINS:
+	case AlertThresholdTriggerFiltersConditions0OperatorCONTAINS:
 		return true
-	case AlertThresholdTriggerFiltersConditionsOperatorEQUALS:
+	case AlertThresholdTriggerFiltersConditions0OperatorEQUALS:
 		return true
-	case AlertThresholdTriggerFiltersConditionsOperatorGREATERTHAN:
+	case AlertThresholdTriggerFiltersConditions0OperatorGREATERTHAN:
 		return true
-	case AlertThresholdTriggerFiltersConditionsOperatorGREATERTHANOREQUALS:
+	case AlertThresholdTriggerFiltersConditions0OperatorGREATERTHANOREQUALS:
 		return true
-	case AlertThresholdTriggerFiltersConditionsOperatorLESSTHAN:
+	case AlertThresholdTriggerFiltersConditions0OperatorLESSTHAN:
 		return true
-	case AlertThresholdTriggerFiltersConditionsOperatorLESSTHANOREQUALS:
+	case AlertThresholdTriggerFiltersConditions0OperatorLESSTHANOREQUALS:
 		return true
-	case AlertThresholdTriggerFiltersConditionsOperatorNOTEQUALS:
+	case AlertThresholdTriggerFiltersConditions0OperatorNOTEQUALS:
 		return true
-	case AlertThresholdTriggerFiltersConditionsOperatorSTARTSWITH:
+	case AlertThresholdTriggerFiltersConditions0OperatorSTARTSWITH:
 		return true
 	default:
 		return false
 	}
 }
 
-// Defines values for AlertThresholdTriggerFiltersConditionsType.
+// Defines values for AlertThresholdTriggerFiltersConditions0Type.
 const (
-	AlertThresholdTriggerFiltersConditionsTypeAGENT        AlertThresholdTriggerFiltersConditionsType = "AGENT"
-	AlertThresholdTriggerFiltersConditionsTypeCALLPROPERTY AlertThresholdTriggerFiltersConditionsType = "CALL_PROPERTY"
-	AlertThresholdTriggerFiltersConditionsTypeCALLSOURCE   AlertThresholdTriggerFiltersConditionsType = "CALL_SOURCE"
-	AlertThresholdTriggerFiltersConditionsTypeINTEGRATION  AlertThresholdTriggerFiltersConditionsType = "INTEGRATION"
+	AlertThresholdTriggerFiltersConditions0TypeAGENT           AlertThresholdTriggerFiltersConditions0Type = "AGENT"
+	AlertThresholdTriggerFiltersConditions0TypeCALLDIRECTION   AlertThresholdTriggerFiltersConditions0Type = "CALL_DIRECTION"
+	AlertThresholdTriggerFiltersConditions0TypeCALLENDEDSTATUS AlertThresholdTriggerFiltersConditions0Type = "CALL_ENDED_STATUS"
+	AlertThresholdTriggerFiltersConditions0TypeCALLPROPERTY    AlertThresholdTriggerFiltersConditions0Type = "CALL_PROPERTY"
+	AlertThresholdTriggerFiltersConditions0TypeCALLSOURCE      AlertThresholdTriggerFiltersConditions0Type = "CALL_SOURCE"
+	AlertThresholdTriggerFiltersConditions0TypeINTEGRATION     AlertThresholdTriggerFiltersConditions0Type = "INTEGRATION"
 )
 
-// Valid indicates whether the value is a known member of the AlertThresholdTriggerFiltersConditionsType enum.
-func (e AlertThresholdTriggerFiltersConditionsType) Valid() bool {
+// Valid indicates whether the value is a known member of the AlertThresholdTriggerFiltersConditions0Type enum.
+func (e AlertThresholdTriggerFiltersConditions0Type) Valid() bool {
 	switch e {
-	case AlertThresholdTriggerFiltersConditionsTypeAGENT:
+	case AlertThresholdTriggerFiltersConditions0TypeAGENT:
 		return true
-	case AlertThresholdTriggerFiltersConditionsTypeCALLPROPERTY:
+	case AlertThresholdTriggerFiltersConditions0TypeCALLDIRECTION:
 		return true
-	case AlertThresholdTriggerFiltersConditionsTypeCALLSOURCE:
+	case AlertThresholdTriggerFiltersConditions0TypeCALLENDEDSTATUS:
 		return true
-	case AlertThresholdTriggerFiltersConditionsTypeINTEGRATION:
+	case AlertThresholdTriggerFiltersConditions0TypeCALLPROPERTY:
+		return true
+	case AlertThresholdTriggerFiltersConditions0TypeCALLSOURCE:
+		return true
+	case AlertThresholdTriggerFiltersConditions0TypeINTEGRATION:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AlertThresholdTriggerFiltersConditions1Operator.
+const (
+	AlertThresholdTriggerFiltersConditions1OperatorGREATERTHAN         AlertThresholdTriggerFiltersConditions1Operator = "GREATER_THAN"
+	AlertThresholdTriggerFiltersConditions1OperatorGREATERTHANOREQUALS AlertThresholdTriggerFiltersConditions1Operator = "GREATER_THAN_OR_EQUALS"
+	AlertThresholdTriggerFiltersConditions1OperatorLESSTHAN            AlertThresholdTriggerFiltersConditions1Operator = "LESS_THAN"
+	AlertThresholdTriggerFiltersConditions1OperatorLESSTHANOREQUALS    AlertThresholdTriggerFiltersConditions1Operator = "LESS_THAN_OR_EQUALS"
+)
+
+// Valid indicates whether the value is a known member of the AlertThresholdTriggerFiltersConditions1Operator enum.
+func (e AlertThresholdTriggerFiltersConditions1Operator) Valid() bool {
+	switch e {
+	case AlertThresholdTriggerFiltersConditions1OperatorGREATERTHAN:
+		return true
+	case AlertThresholdTriggerFiltersConditions1OperatorGREATERTHANOREQUALS:
+		return true
+	case AlertThresholdTriggerFiltersConditions1OperatorLESSTHAN:
+		return true
+	case AlertThresholdTriggerFiltersConditions1OperatorLESSTHANOREQUALS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AlertThresholdTriggerFiltersConditions1Type.
+const (
+	AlertThresholdTriggerFiltersConditions1TypeCALLDURATION AlertThresholdTriggerFiltersConditions1Type = "CALL_DURATION"
+)
+
+// Valid indicates whether the value is a known member of the AlertThresholdTriggerFiltersConditions1Type enum.
+func (e AlertThresholdTriggerFiltersConditions1Type) Valid() bool {
+	switch e {
+	case AlertThresholdTriggerFiltersConditions1TypeCALLDURATION:
 		return true
 	default:
 		return false
@@ -4192,60 +4237,105 @@ func (e ChatMessageCustomerRole) Valid() bool {
 	}
 }
 
-// Defines values for CollectorConfigFiltersConditionsOperator.
+// Defines values for CollectorConfigFiltersConditions0Operator.
 const (
-	CollectorConfigFiltersConditionsOperatorCONTAINS            CollectorConfigFiltersConditionsOperator = "CONTAINS"
-	CollectorConfigFiltersConditionsOperatorEQUALS              CollectorConfigFiltersConditionsOperator = "EQUALS"
-	CollectorConfigFiltersConditionsOperatorGREATERTHAN         CollectorConfigFiltersConditionsOperator = "GREATER_THAN"
-	CollectorConfigFiltersConditionsOperatorGREATERTHANOREQUALS CollectorConfigFiltersConditionsOperator = "GREATER_THAN_OR_EQUALS"
-	CollectorConfigFiltersConditionsOperatorLESSTHAN            CollectorConfigFiltersConditionsOperator = "LESS_THAN"
-	CollectorConfigFiltersConditionsOperatorLESSTHANOREQUALS    CollectorConfigFiltersConditionsOperator = "LESS_THAN_OR_EQUALS"
-	CollectorConfigFiltersConditionsOperatorNOTEQUALS           CollectorConfigFiltersConditionsOperator = "NOT_EQUALS"
-	CollectorConfigFiltersConditionsOperatorSTARTSWITH          CollectorConfigFiltersConditionsOperator = "STARTS_WITH"
+	CollectorConfigFiltersConditions0OperatorCONTAINS            CollectorConfigFiltersConditions0Operator = "CONTAINS"
+	CollectorConfigFiltersConditions0OperatorEQUALS              CollectorConfigFiltersConditions0Operator = "EQUALS"
+	CollectorConfigFiltersConditions0OperatorGREATERTHAN         CollectorConfigFiltersConditions0Operator = "GREATER_THAN"
+	CollectorConfigFiltersConditions0OperatorGREATERTHANOREQUALS CollectorConfigFiltersConditions0Operator = "GREATER_THAN_OR_EQUALS"
+	CollectorConfigFiltersConditions0OperatorLESSTHAN            CollectorConfigFiltersConditions0Operator = "LESS_THAN"
+	CollectorConfigFiltersConditions0OperatorLESSTHANOREQUALS    CollectorConfigFiltersConditions0Operator = "LESS_THAN_OR_EQUALS"
+	CollectorConfigFiltersConditions0OperatorNOTEQUALS           CollectorConfigFiltersConditions0Operator = "NOT_EQUALS"
+	CollectorConfigFiltersConditions0OperatorSTARTSWITH          CollectorConfigFiltersConditions0Operator = "STARTS_WITH"
 )
 
-// Valid indicates whether the value is a known member of the CollectorConfigFiltersConditionsOperator enum.
-func (e CollectorConfigFiltersConditionsOperator) Valid() bool {
+// Valid indicates whether the value is a known member of the CollectorConfigFiltersConditions0Operator enum.
+func (e CollectorConfigFiltersConditions0Operator) Valid() bool {
 	switch e {
-	case CollectorConfigFiltersConditionsOperatorCONTAINS:
+	case CollectorConfigFiltersConditions0OperatorCONTAINS:
 		return true
-	case CollectorConfigFiltersConditionsOperatorEQUALS:
+	case CollectorConfigFiltersConditions0OperatorEQUALS:
 		return true
-	case CollectorConfigFiltersConditionsOperatorGREATERTHAN:
+	case CollectorConfigFiltersConditions0OperatorGREATERTHAN:
 		return true
-	case CollectorConfigFiltersConditionsOperatorGREATERTHANOREQUALS:
+	case CollectorConfigFiltersConditions0OperatorGREATERTHANOREQUALS:
 		return true
-	case CollectorConfigFiltersConditionsOperatorLESSTHAN:
+	case CollectorConfigFiltersConditions0OperatorLESSTHAN:
 		return true
-	case CollectorConfigFiltersConditionsOperatorLESSTHANOREQUALS:
+	case CollectorConfigFiltersConditions0OperatorLESSTHANOREQUALS:
 		return true
-	case CollectorConfigFiltersConditionsOperatorNOTEQUALS:
+	case CollectorConfigFiltersConditions0OperatorNOTEQUALS:
 		return true
-	case CollectorConfigFiltersConditionsOperatorSTARTSWITH:
+	case CollectorConfigFiltersConditions0OperatorSTARTSWITH:
 		return true
 	default:
 		return false
 	}
 }
 
-// Defines values for CollectorConfigFiltersConditionsType.
+// Defines values for CollectorConfigFiltersConditions0Type.
 const (
-	CollectorConfigFiltersConditionsTypeAGENT        CollectorConfigFiltersConditionsType = "AGENT"
-	CollectorConfigFiltersConditionsTypeCALLPROPERTY CollectorConfigFiltersConditionsType = "CALL_PROPERTY"
-	CollectorConfigFiltersConditionsTypeCALLSOURCE   CollectorConfigFiltersConditionsType = "CALL_SOURCE"
-	CollectorConfigFiltersConditionsTypeINTEGRATION  CollectorConfigFiltersConditionsType = "INTEGRATION"
+	CollectorConfigFiltersConditions0TypeAGENT           CollectorConfigFiltersConditions0Type = "AGENT"
+	CollectorConfigFiltersConditions0TypeCALLDIRECTION   CollectorConfigFiltersConditions0Type = "CALL_DIRECTION"
+	CollectorConfigFiltersConditions0TypeCALLENDEDSTATUS CollectorConfigFiltersConditions0Type = "CALL_ENDED_STATUS"
+	CollectorConfigFiltersConditions0TypeCALLPROPERTY    CollectorConfigFiltersConditions0Type = "CALL_PROPERTY"
+	CollectorConfigFiltersConditions0TypeCALLSOURCE      CollectorConfigFiltersConditions0Type = "CALL_SOURCE"
+	CollectorConfigFiltersConditions0TypeINTEGRATION     CollectorConfigFiltersConditions0Type = "INTEGRATION"
 )
 
-// Valid indicates whether the value is a known member of the CollectorConfigFiltersConditionsType enum.
-func (e CollectorConfigFiltersConditionsType) Valid() bool {
+// Valid indicates whether the value is a known member of the CollectorConfigFiltersConditions0Type enum.
+func (e CollectorConfigFiltersConditions0Type) Valid() bool {
 	switch e {
-	case CollectorConfigFiltersConditionsTypeAGENT:
+	case CollectorConfigFiltersConditions0TypeAGENT:
 		return true
-	case CollectorConfigFiltersConditionsTypeCALLPROPERTY:
+	case CollectorConfigFiltersConditions0TypeCALLDIRECTION:
 		return true
-	case CollectorConfigFiltersConditionsTypeCALLSOURCE:
+	case CollectorConfigFiltersConditions0TypeCALLENDEDSTATUS:
 		return true
-	case CollectorConfigFiltersConditionsTypeINTEGRATION:
+	case CollectorConfigFiltersConditions0TypeCALLPROPERTY:
+		return true
+	case CollectorConfigFiltersConditions0TypeCALLSOURCE:
+		return true
+	case CollectorConfigFiltersConditions0TypeINTEGRATION:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CollectorConfigFiltersConditions1Operator.
+const (
+	CollectorConfigFiltersConditions1OperatorGREATERTHAN         CollectorConfigFiltersConditions1Operator = "GREATER_THAN"
+	CollectorConfigFiltersConditions1OperatorGREATERTHANOREQUALS CollectorConfigFiltersConditions1Operator = "GREATER_THAN_OR_EQUALS"
+	CollectorConfigFiltersConditions1OperatorLESSTHAN            CollectorConfigFiltersConditions1Operator = "LESS_THAN"
+	CollectorConfigFiltersConditions1OperatorLESSTHANOREQUALS    CollectorConfigFiltersConditions1Operator = "LESS_THAN_OR_EQUALS"
+)
+
+// Valid indicates whether the value is a known member of the CollectorConfigFiltersConditions1Operator enum.
+func (e CollectorConfigFiltersConditions1Operator) Valid() bool {
+	switch e {
+	case CollectorConfigFiltersConditions1OperatorGREATERTHAN:
+		return true
+	case CollectorConfigFiltersConditions1OperatorGREATERTHANOREQUALS:
+		return true
+	case CollectorConfigFiltersConditions1OperatorLESSTHAN:
+		return true
+	case CollectorConfigFiltersConditions1OperatorLESSTHANOREQUALS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CollectorConfigFiltersConditions1Type.
+const (
+	CollectorConfigFiltersConditions1TypeCALLDURATION CollectorConfigFiltersConditions1Type = "CALL_DURATION"
+)
+
+// Valid indicates whether the value is a known member of the CollectorConfigFiltersConditions1Type enum.
+func (e CollectorConfigFiltersConditions1Type) Valid() bool {
+	switch e {
+	case CollectorConfigFiltersConditions1TypeCALLDURATION:
 		return true
 	default:
 		return false
@@ -4319,6 +4409,7 @@ const (
 	ConfigApplyChangeKindMetric                ConfigApplyChangeKind = "metric"
 	ConfigApplyChangeKindPersona               ConfigApplyChangeKind = "persona"
 	ConfigApplyChangeKindProject               ConfigApplyChangeKind = "project"
+	ConfigApplyChangeKindPronunciationList     ConfigApplyChangeKind = "pronunciationList"
 	ConfigApplyChangeKindSimulationGroup       ConfigApplyChangeKind = "simulationGroup"
 	ConfigApplyChangeKindSimulationPlan        ConfigApplyChangeKind = "simulationPlan"
 	ConfigApplyChangeKindTool                  ConfigApplyChangeKind = "tool"
@@ -4348,6 +4439,8 @@ func (e ConfigApplyChangeKind) Valid() bool {
 	case ConfigApplyChangeKindPersona:
 		return true
 	case ConfigApplyChangeKindProject:
+		return true
+	case ConfigApplyChangeKindPronunciationList:
 		return true
 	case ConfigApplyChangeKindSimulationGroup:
 		return true
@@ -4418,6 +4511,7 @@ const (
 	ConfigDiffChangeKindMetric                ConfigDiffChangeKind = "metric"
 	ConfigDiffChangeKindPersona               ConfigDiffChangeKind = "persona"
 	ConfigDiffChangeKindProject               ConfigDiffChangeKind = "project"
+	ConfigDiffChangeKindPronunciationList     ConfigDiffChangeKind = "pronunciationList"
 	ConfigDiffChangeKindSimulationGroup       ConfigDiffChangeKind = "simulationGroup"
 	ConfigDiffChangeKindSimulationPlan        ConfigDiffChangeKind = "simulationPlan"
 	ConfigDiffChangeKindTool                  ConfigDiffChangeKind = "tool"
@@ -4447,6 +4541,8 @@ func (e ConfigDiffChangeKind) Valid() bool {
 	case ConfigDiffChangeKindPersona:
 		return true
 	case ConfigDiffChangeKindProject:
+		return true
+	case ConfigDiffChangeKindPronunciationList:
 		return true
 	case ConfigDiffChangeKindSimulationGroup:
 		return true
@@ -5029,6 +5125,24 @@ func (e CreateIssueInputSeverity) Valid() bool {
 	}
 }
 
+// Defines values for CreateMetricCollectionJobInputSourceValues.
+const (
+	CreateMetricCollectionJobInputSourceValuesMEASURE CreateMetricCollectionJobInputSourceValues = "MEASURE"
+	CreateMetricCollectionJobInputSourceValuesSTORED  CreateMetricCollectionJobInputSourceValues = "STORED"
+)
+
+// Valid indicates whether the value is a known member of the CreateMetricCollectionJobInputSourceValues enum.
+func (e CreateMetricCollectionJobInputSourceValues) Valid() bool {
+	switch e {
+	case CreateMetricCollectionJobInputSourceValuesMEASURE:
+		return true
+	case CreateMetricCollectionJobInputSourceValuesSTORED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for CreateMetricPolicyInputConditionsConditionsConditionOperator.
 const (
 	CreateMetricPolicyInputConditionsConditionsConditionOperatorCONTAINS            CreateMetricPolicyInputConditionsConditionsConditionOperator = "CONTAINS"
@@ -5067,16 +5181,25 @@ func (e CreateMetricPolicyInputConditionsConditionsConditionOperator) Valid() bo
 
 // Defines values for CreateMetricPolicyInputConditionsConditionsConditionType.
 const (
-	CreateMetricPolicyInputConditionsConditionsConditionTypeAGENT        CreateMetricPolicyInputConditionsConditionsConditionType = "AGENT"
-	CreateMetricPolicyInputConditionsConditionsConditionTypeCALLPROPERTY CreateMetricPolicyInputConditionsConditionsConditionType = "CALL_PROPERTY"
-	CreateMetricPolicyInputConditionsConditionsConditionTypeCALLSOURCE   CreateMetricPolicyInputConditionsConditionsConditionType = "CALL_SOURCE"
-	CreateMetricPolicyInputConditionsConditionsConditionTypeINTEGRATION  CreateMetricPolicyInputConditionsConditionsConditionType = "INTEGRATION"
+	CreateMetricPolicyInputConditionsConditionsConditionTypeAGENT           CreateMetricPolicyInputConditionsConditionsConditionType = "AGENT"
+	CreateMetricPolicyInputConditionsConditionsConditionTypeCALLDIRECTION   CreateMetricPolicyInputConditionsConditionsConditionType = "CALL_DIRECTION"
+	CreateMetricPolicyInputConditionsConditionsConditionTypeCALLDURATION    CreateMetricPolicyInputConditionsConditionsConditionType = "CALL_DURATION"
+	CreateMetricPolicyInputConditionsConditionsConditionTypeCALLENDEDSTATUS CreateMetricPolicyInputConditionsConditionsConditionType = "CALL_ENDED_STATUS"
+	CreateMetricPolicyInputConditionsConditionsConditionTypeCALLPROPERTY    CreateMetricPolicyInputConditionsConditionsConditionType = "CALL_PROPERTY"
+	CreateMetricPolicyInputConditionsConditionsConditionTypeCALLSOURCE      CreateMetricPolicyInputConditionsConditionsConditionType = "CALL_SOURCE"
+	CreateMetricPolicyInputConditionsConditionsConditionTypeINTEGRATION     CreateMetricPolicyInputConditionsConditionsConditionType = "INTEGRATION"
 )
 
 // Valid indicates whether the value is a known member of the CreateMetricPolicyInputConditionsConditionsConditionType enum.
 func (e CreateMetricPolicyInputConditionsConditionsConditionType) Valid() bool {
 	switch e {
 	case CreateMetricPolicyInputConditionsConditionsConditionTypeAGENT:
+		return true
+	case CreateMetricPolicyInputConditionsConditionsConditionTypeCALLDIRECTION:
+		return true
+	case CreateMetricPolicyInputConditionsConditionsConditionTypeCALLDURATION:
+		return true
+	case CreateMetricPolicyInputConditionsConditionsConditionTypeCALLENDEDSTATUS:
 		return true
 	case CreateMetricPolicyInputConditionsConditionsConditionTypeCALLPROPERTY:
 		return true
@@ -9550,6 +9673,21 @@ func (e DeleteOrgResourceResponseDeleted) Valid() bool {
 	}
 }
 
+// Defines values for DeletePronunciationListResponseDeleted.
+const (
+	DeletePronunciationListResponseDeletedTrue DeletePronunciationListResponseDeleted = true
+)
+
+// Valid indicates whether the value is a known member of the DeletePronunciationListResponseDeleted enum.
+func (e DeletePronunciationListResponseDeleted) Valid() bool {
+	switch e {
+	case DeletePronunciationListResponseDeletedTrue:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for EnvironmentResponseBackgroundNoise.
 const (
 	EnvironmentResponseBackgroundNoiseAIRPORT         EnvironmentResponseBackgroundNoise = "AIRPORT"
@@ -10322,6 +10460,7 @@ const (
 	GetSimulationPlanJobResponseSimulationJobsPersonaAccentTR       GetSimulationPlanJobResponseSimulationJobsPersonaAccent = "TR"
 	GetSimulationPlanJobResponseSimulationJobsPersonaAccentUS       GetSimulationPlanJobResponseSimulationJobsPersonaAccent = "US"
 	GetSimulationPlanJobResponseSimulationJobsPersonaAccentUSXSOUTH GetSimulationPlanJobResponseSimulationJobsPersonaAccent = "US_X_SOUTH"
+	GetSimulationPlanJobResponseSimulationJobsPersonaAccentVN       GetSimulationPlanJobResponseSimulationJobsPersonaAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the GetSimulationPlanJobResponseSimulationJobsPersonaAccent enum.
@@ -10372,6 +10511,8 @@ func (e GetSimulationPlanJobResponseSimulationJobsPersonaAccent) Valid() bool {
 	case GetSimulationPlanJobResponseSimulationJobsPersonaAccentUS:
 		return true
 	case GetSimulationPlanJobResponseSimulationJobsPersonaAccentUSXSOUTH:
+		return true
+	case GetSimulationPlanJobResponseSimulationJobsPersonaAccentVN:
 		return true
 	default:
 		return false
@@ -10591,9 +10732,12 @@ const (
 	GetSimulationPlanJobResponseSimulationJobsPersonaLanguageMS GetSimulationPlanJobResponseSimulationJobsPersonaLanguage = "MS"
 	GetSimulationPlanJobResponseSimulationJobsPersonaLanguageNL GetSimulationPlanJobResponseSimulationJobsPersonaLanguage = "NL"
 	GetSimulationPlanJobResponseSimulationJobsPersonaLanguagePT GetSimulationPlanJobResponseSimulationJobsPersonaLanguage = "PT"
+	GetSimulationPlanJobResponseSimulationJobsPersonaLanguageTA GetSimulationPlanJobResponseSimulationJobsPersonaLanguage = "TA"
+	GetSimulationPlanJobResponseSimulationJobsPersonaLanguageTE GetSimulationPlanJobResponseSimulationJobsPersonaLanguage = "TE"
 	GetSimulationPlanJobResponseSimulationJobsPersonaLanguageTH GetSimulationPlanJobResponseSimulationJobsPersonaLanguage = "TH"
 	GetSimulationPlanJobResponseSimulationJobsPersonaLanguageTL GetSimulationPlanJobResponseSimulationJobsPersonaLanguage = "TL"
 	GetSimulationPlanJobResponseSimulationJobsPersonaLanguageTR GetSimulationPlanJobResponseSimulationJobsPersonaLanguage = "TR"
+	GetSimulationPlanJobResponseSimulationJobsPersonaLanguageVI GetSimulationPlanJobResponseSimulationJobsPersonaLanguage = "VI"
 	GetSimulationPlanJobResponseSimulationJobsPersonaLanguageZH GetSimulationPlanJobResponseSimulationJobsPersonaLanguage = "ZH"
 )
 
@@ -10632,11 +10776,17 @@ func (e GetSimulationPlanJobResponseSimulationJobsPersonaLanguage) Valid() bool 
 		return true
 	case GetSimulationPlanJobResponseSimulationJobsPersonaLanguagePT:
 		return true
+	case GetSimulationPlanJobResponseSimulationJobsPersonaLanguageTA:
+		return true
+	case GetSimulationPlanJobResponseSimulationJobsPersonaLanguageTE:
+		return true
 	case GetSimulationPlanJobResponseSimulationJobsPersonaLanguageTH:
 		return true
 	case GetSimulationPlanJobResponseSimulationJobsPersonaLanguageTL:
 		return true
 	case GetSimulationPlanJobResponseSimulationJobsPersonaLanguageTR:
+		return true
+	case GetSimulationPlanJobResponseSimulationJobsPersonaLanguageVI:
 		return true
 	case GetSimulationPlanJobResponseSimulationJobsPersonaLanguageZH:
 		return true
@@ -10768,9 +10918,12 @@ const (
 	GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesMS GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages = "MS"
 	GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesNL GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages = "NL"
 	GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesPT GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages = "PT"
+	GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesTA GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages = "TA"
+	GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesTE GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages = "TE"
 	GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesTH GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages = "TH"
 	GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesTL GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages = "TL"
 	GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesTR GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages = "TR"
+	GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesVI GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages = "VI"
 	GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesZH GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages = "ZH"
 )
 
@@ -10809,11 +10962,17 @@ func (e GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages) Va
 		return true
 	case GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesPT:
 		return true
+	case GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesTA:
+		return true
+	case GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesTE:
+		return true
 	case GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesTH:
 		return true
 	case GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesTL:
 		return true
 	case GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesTR:
+		return true
+	case GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesVI:
 		return true
 	case GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguagesZH:
 		return true
@@ -11624,6 +11783,7 @@ const (
 	ImprovFlowVariantHandoffPersonasAccentTR       ImprovFlowVariantHandoffPersonasAccent = "TR"
 	ImprovFlowVariantHandoffPersonasAccentUS       ImprovFlowVariantHandoffPersonasAccent = "US"
 	ImprovFlowVariantHandoffPersonasAccentUSXSOUTH ImprovFlowVariantHandoffPersonasAccent = "US_X_SOUTH"
+	ImprovFlowVariantHandoffPersonasAccentVN       ImprovFlowVariantHandoffPersonasAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the ImprovFlowVariantHandoffPersonasAccent enum.
@@ -11674,6 +11834,8 @@ func (e ImprovFlowVariantHandoffPersonasAccent) Valid() bool {
 	case ImprovFlowVariantHandoffPersonasAccentUS:
 		return true
 	case ImprovFlowVariantHandoffPersonasAccentUSXSOUTH:
+		return true
+	case ImprovFlowVariantHandoffPersonasAccentVN:
 		return true
 	default:
 		return false
@@ -11893,9 +12055,12 @@ const (
 	ImprovFlowVariantHandoffPersonasLanguageMS ImprovFlowVariantHandoffPersonasLanguage = "MS"
 	ImprovFlowVariantHandoffPersonasLanguageNL ImprovFlowVariantHandoffPersonasLanguage = "NL"
 	ImprovFlowVariantHandoffPersonasLanguagePT ImprovFlowVariantHandoffPersonasLanguage = "PT"
+	ImprovFlowVariantHandoffPersonasLanguageTA ImprovFlowVariantHandoffPersonasLanguage = "TA"
+	ImprovFlowVariantHandoffPersonasLanguageTE ImprovFlowVariantHandoffPersonasLanguage = "TE"
 	ImprovFlowVariantHandoffPersonasLanguageTH ImprovFlowVariantHandoffPersonasLanguage = "TH"
 	ImprovFlowVariantHandoffPersonasLanguageTL ImprovFlowVariantHandoffPersonasLanguage = "TL"
 	ImprovFlowVariantHandoffPersonasLanguageTR ImprovFlowVariantHandoffPersonasLanguage = "TR"
+	ImprovFlowVariantHandoffPersonasLanguageVI ImprovFlowVariantHandoffPersonasLanguage = "VI"
 	ImprovFlowVariantHandoffPersonasLanguageZH ImprovFlowVariantHandoffPersonasLanguage = "ZH"
 )
 
@@ -11934,11 +12099,17 @@ func (e ImprovFlowVariantHandoffPersonasLanguage) Valid() bool {
 		return true
 	case ImprovFlowVariantHandoffPersonasLanguagePT:
 		return true
+	case ImprovFlowVariantHandoffPersonasLanguageTA:
+		return true
+	case ImprovFlowVariantHandoffPersonasLanguageTE:
+		return true
 	case ImprovFlowVariantHandoffPersonasLanguageTH:
 		return true
 	case ImprovFlowVariantHandoffPersonasLanguageTL:
 		return true
 	case ImprovFlowVariantHandoffPersonasLanguageTR:
+		return true
+	case ImprovFlowVariantHandoffPersonasLanguageVI:
 		return true
 	case ImprovFlowVariantHandoffPersonasLanguageZH:
 		return true
@@ -12070,9 +12241,12 @@ const (
 	ImprovFlowVariantHandoffPersonasUnderstoodLanguagesMS ImprovFlowVariantHandoffPersonasUnderstoodLanguages = "MS"
 	ImprovFlowVariantHandoffPersonasUnderstoodLanguagesNL ImprovFlowVariantHandoffPersonasUnderstoodLanguages = "NL"
 	ImprovFlowVariantHandoffPersonasUnderstoodLanguagesPT ImprovFlowVariantHandoffPersonasUnderstoodLanguages = "PT"
+	ImprovFlowVariantHandoffPersonasUnderstoodLanguagesTA ImprovFlowVariantHandoffPersonasUnderstoodLanguages = "TA"
+	ImprovFlowVariantHandoffPersonasUnderstoodLanguagesTE ImprovFlowVariantHandoffPersonasUnderstoodLanguages = "TE"
 	ImprovFlowVariantHandoffPersonasUnderstoodLanguagesTH ImprovFlowVariantHandoffPersonasUnderstoodLanguages = "TH"
 	ImprovFlowVariantHandoffPersonasUnderstoodLanguagesTL ImprovFlowVariantHandoffPersonasUnderstoodLanguages = "TL"
 	ImprovFlowVariantHandoffPersonasUnderstoodLanguagesTR ImprovFlowVariantHandoffPersonasUnderstoodLanguages = "TR"
+	ImprovFlowVariantHandoffPersonasUnderstoodLanguagesVI ImprovFlowVariantHandoffPersonasUnderstoodLanguages = "VI"
 	ImprovFlowVariantHandoffPersonasUnderstoodLanguagesZH ImprovFlowVariantHandoffPersonasUnderstoodLanguages = "ZH"
 )
 
@@ -12111,11 +12285,17 @@ func (e ImprovFlowVariantHandoffPersonasUnderstoodLanguages) Valid() bool {
 		return true
 	case ImprovFlowVariantHandoffPersonasUnderstoodLanguagesPT:
 		return true
+	case ImprovFlowVariantHandoffPersonasUnderstoodLanguagesTA:
+		return true
+	case ImprovFlowVariantHandoffPersonasUnderstoodLanguagesTE:
+		return true
 	case ImprovFlowVariantHandoffPersonasUnderstoodLanguagesTH:
 		return true
 	case ImprovFlowVariantHandoffPersonasUnderstoodLanguagesTL:
 		return true
 	case ImprovFlowVariantHandoffPersonasUnderstoodLanguagesTR:
+		return true
+	case ImprovFlowVariantHandoffPersonasUnderstoodLanguagesVI:
 		return true
 	case ImprovFlowVariantHandoffPersonasUnderstoodLanguagesZH:
 		return true
@@ -12170,6 +12350,7 @@ const (
 	ImprovFlowVariantPersonaOverrideAccentTR       ImprovFlowVariantPersonaOverrideAccent = "TR"
 	ImprovFlowVariantPersonaOverrideAccentUS       ImprovFlowVariantPersonaOverrideAccent = "US"
 	ImprovFlowVariantPersonaOverrideAccentUSXSOUTH ImprovFlowVariantPersonaOverrideAccent = "US_X_SOUTH"
+	ImprovFlowVariantPersonaOverrideAccentVN       ImprovFlowVariantPersonaOverrideAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the ImprovFlowVariantPersonaOverrideAccent enum.
@@ -12220,6 +12401,8 @@ func (e ImprovFlowVariantPersonaOverrideAccent) Valid() bool {
 	case ImprovFlowVariantPersonaOverrideAccentUS:
 		return true
 	case ImprovFlowVariantPersonaOverrideAccentUSXSOUTH:
+		return true
+	case ImprovFlowVariantPersonaOverrideAccentVN:
 		return true
 	default:
 		return false
@@ -12439,9 +12622,12 @@ const (
 	ImprovFlowVariantPersonaOverrideLanguageMS ImprovFlowVariantPersonaOverrideLanguage = "MS"
 	ImprovFlowVariantPersonaOverrideLanguageNL ImprovFlowVariantPersonaOverrideLanguage = "NL"
 	ImprovFlowVariantPersonaOverrideLanguagePT ImprovFlowVariantPersonaOverrideLanguage = "PT"
+	ImprovFlowVariantPersonaOverrideLanguageTA ImprovFlowVariantPersonaOverrideLanguage = "TA"
+	ImprovFlowVariantPersonaOverrideLanguageTE ImprovFlowVariantPersonaOverrideLanguage = "TE"
 	ImprovFlowVariantPersonaOverrideLanguageTH ImprovFlowVariantPersonaOverrideLanguage = "TH"
 	ImprovFlowVariantPersonaOverrideLanguageTL ImprovFlowVariantPersonaOverrideLanguage = "TL"
 	ImprovFlowVariantPersonaOverrideLanguageTR ImprovFlowVariantPersonaOverrideLanguage = "TR"
+	ImprovFlowVariantPersonaOverrideLanguageVI ImprovFlowVariantPersonaOverrideLanguage = "VI"
 	ImprovFlowVariantPersonaOverrideLanguageZH ImprovFlowVariantPersonaOverrideLanguage = "ZH"
 )
 
@@ -12480,11 +12666,17 @@ func (e ImprovFlowVariantPersonaOverrideLanguage) Valid() bool {
 		return true
 	case ImprovFlowVariantPersonaOverrideLanguagePT:
 		return true
+	case ImprovFlowVariantPersonaOverrideLanguageTA:
+		return true
+	case ImprovFlowVariantPersonaOverrideLanguageTE:
+		return true
 	case ImprovFlowVariantPersonaOverrideLanguageTH:
 		return true
 	case ImprovFlowVariantPersonaOverrideLanguageTL:
 		return true
 	case ImprovFlowVariantPersonaOverrideLanguageTR:
+		return true
+	case ImprovFlowVariantPersonaOverrideLanguageVI:
 		return true
 	case ImprovFlowVariantPersonaOverrideLanguageZH:
 		return true
@@ -12616,9 +12808,12 @@ const (
 	ImprovFlowVariantPersonaOverrideUnderstoodLanguagesMS ImprovFlowVariantPersonaOverrideUnderstoodLanguages = "MS"
 	ImprovFlowVariantPersonaOverrideUnderstoodLanguagesNL ImprovFlowVariantPersonaOverrideUnderstoodLanguages = "NL"
 	ImprovFlowVariantPersonaOverrideUnderstoodLanguagesPT ImprovFlowVariantPersonaOverrideUnderstoodLanguages = "PT"
+	ImprovFlowVariantPersonaOverrideUnderstoodLanguagesTA ImprovFlowVariantPersonaOverrideUnderstoodLanguages = "TA"
+	ImprovFlowVariantPersonaOverrideUnderstoodLanguagesTE ImprovFlowVariantPersonaOverrideUnderstoodLanguages = "TE"
 	ImprovFlowVariantPersonaOverrideUnderstoodLanguagesTH ImprovFlowVariantPersonaOverrideUnderstoodLanguages = "TH"
 	ImprovFlowVariantPersonaOverrideUnderstoodLanguagesTL ImprovFlowVariantPersonaOverrideUnderstoodLanguages = "TL"
 	ImprovFlowVariantPersonaOverrideUnderstoodLanguagesTR ImprovFlowVariantPersonaOverrideUnderstoodLanguages = "TR"
+	ImprovFlowVariantPersonaOverrideUnderstoodLanguagesVI ImprovFlowVariantPersonaOverrideUnderstoodLanguages = "VI"
 	ImprovFlowVariantPersonaOverrideUnderstoodLanguagesZH ImprovFlowVariantPersonaOverrideUnderstoodLanguages = "ZH"
 )
 
@@ -12657,11 +12852,17 @@ func (e ImprovFlowVariantPersonaOverrideUnderstoodLanguages) Valid() bool {
 		return true
 	case ImprovFlowVariantPersonaOverrideUnderstoodLanguagesPT:
 		return true
+	case ImprovFlowVariantPersonaOverrideUnderstoodLanguagesTA:
+		return true
+	case ImprovFlowVariantPersonaOverrideUnderstoodLanguagesTE:
+		return true
 	case ImprovFlowVariantPersonaOverrideUnderstoodLanguagesTH:
 		return true
 	case ImprovFlowVariantPersonaOverrideUnderstoodLanguagesTL:
 		return true
 	case ImprovFlowVariantPersonaOverrideUnderstoodLanguagesTR:
+		return true
+	case ImprovFlowVariantPersonaOverrideUnderstoodLanguagesVI:
 		return true
 	case ImprovFlowVariantPersonaOverrideUnderstoodLanguagesZH:
 		return true
@@ -15297,16 +15498,25 @@ func (e MetricPolicyResponseConditionsConditionsConditionOperator) Valid() bool 
 
 // Defines values for MetricPolicyResponseConditionsConditionsConditionType.
 const (
-	MetricPolicyResponseConditionsConditionsConditionTypeAGENT        MetricPolicyResponseConditionsConditionsConditionType = "AGENT"
-	MetricPolicyResponseConditionsConditionsConditionTypeCALLPROPERTY MetricPolicyResponseConditionsConditionsConditionType = "CALL_PROPERTY"
-	MetricPolicyResponseConditionsConditionsConditionTypeCALLSOURCE   MetricPolicyResponseConditionsConditionsConditionType = "CALL_SOURCE"
-	MetricPolicyResponseConditionsConditionsConditionTypeINTEGRATION  MetricPolicyResponseConditionsConditionsConditionType = "INTEGRATION"
+	MetricPolicyResponseConditionsConditionsConditionTypeAGENT           MetricPolicyResponseConditionsConditionsConditionType = "AGENT"
+	MetricPolicyResponseConditionsConditionsConditionTypeCALLDIRECTION   MetricPolicyResponseConditionsConditionsConditionType = "CALL_DIRECTION"
+	MetricPolicyResponseConditionsConditionsConditionTypeCALLDURATION    MetricPolicyResponseConditionsConditionsConditionType = "CALL_DURATION"
+	MetricPolicyResponseConditionsConditionsConditionTypeCALLENDEDSTATUS MetricPolicyResponseConditionsConditionsConditionType = "CALL_ENDED_STATUS"
+	MetricPolicyResponseConditionsConditionsConditionTypeCALLPROPERTY    MetricPolicyResponseConditionsConditionsConditionType = "CALL_PROPERTY"
+	MetricPolicyResponseConditionsConditionsConditionTypeCALLSOURCE      MetricPolicyResponseConditionsConditionsConditionType = "CALL_SOURCE"
+	MetricPolicyResponseConditionsConditionsConditionTypeINTEGRATION     MetricPolicyResponseConditionsConditionsConditionType = "INTEGRATION"
 )
 
 // Valid indicates whether the value is a known member of the MetricPolicyResponseConditionsConditionsConditionType enum.
 func (e MetricPolicyResponseConditionsConditionsConditionType) Valid() bool {
 	switch e {
 	case MetricPolicyResponseConditionsConditionsConditionTypeAGENT:
+		return true
+	case MetricPolicyResponseConditionsConditionsConditionTypeCALLDIRECTION:
+		return true
+	case MetricPolicyResponseConditionsConditionsConditionTypeCALLDURATION:
+		return true
+	case MetricPolicyResponseConditionsConditionsConditionTypeCALLENDEDSTATUS:
 		return true
 	case MetricPolicyResponseConditionsConditionsConditionTypeCALLPROPERTY:
 		return true
@@ -16100,6 +16310,7 @@ const (
 	PersonaConfigAccentTR       PersonaConfigAccent = "TR"
 	PersonaConfigAccentUS       PersonaConfigAccent = "US"
 	PersonaConfigAccentUSXSOUTH PersonaConfigAccent = "US_X_SOUTH"
+	PersonaConfigAccentVN       PersonaConfigAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the PersonaConfigAccent enum.
@@ -16150,6 +16361,8 @@ func (e PersonaConfigAccent) Valid() bool {
 	case PersonaConfigAccentUS:
 		return true
 	case PersonaConfigAccentUSXSOUTH:
+		return true
+	case PersonaConfigAccentVN:
 		return true
 	default:
 		return false
@@ -16384,9 +16597,12 @@ const (
 	PersonaConfigLanguageMS PersonaConfigLanguage = "MS"
 	PersonaConfigLanguageNL PersonaConfigLanguage = "NL"
 	PersonaConfigLanguagePT PersonaConfigLanguage = "PT"
+	PersonaConfigLanguageTA PersonaConfigLanguage = "TA"
+	PersonaConfigLanguageTE PersonaConfigLanguage = "TE"
 	PersonaConfigLanguageTH PersonaConfigLanguage = "TH"
 	PersonaConfigLanguageTL PersonaConfigLanguage = "TL"
 	PersonaConfigLanguageTR PersonaConfigLanguage = "TR"
+	PersonaConfigLanguageVI PersonaConfigLanguage = "VI"
 	PersonaConfigLanguageZH PersonaConfigLanguage = "ZH"
 )
 
@@ -16425,11 +16641,17 @@ func (e PersonaConfigLanguage) Valid() bool {
 		return true
 	case PersonaConfigLanguagePT:
 		return true
+	case PersonaConfigLanguageTA:
+		return true
+	case PersonaConfigLanguageTE:
+		return true
 	case PersonaConfigLanguageTH:
 		return true
 	case PersonaConfigLanguageTL:
 		return true
 	case PersonaConfigLanguageTR:
+		return true
+	case PersonaConfigLanguageVI:
 		return true
 	case PersonaConfigLanguageZH:
 		return true
@@ -16561,9 +16783,12 @@ const (
 	PersonaConfigUnderstoodLanguagesMS PersonaConfigUnderstoodLanguages = "MS"
 	PersonaConfigUnderstoodLanguagesNL PersonaConfigUnderstoodLanguages = "NL"
 	PersonaConfigUnderstoodLanguagesPT PersonaConfigUnderstoodLanguages = "PT"
+	PersonaConfigUnderstoodLanguagesTA PersonaConfigUnderstoodLanguages = "TA"
+	PersonaConfigUnderstoodLanguagesTE PersonaConfigUnderstoodLanguages = "TE"
 	PersonaConfigUnderstoodLanguagesTH PersonaConfigUnderstoodLanguages = "TH"
 	PersonaConfigUnderstoodLanguagesTL PersonaConfigUnderstoodLanguages = "TL"
 	PersonaConfigUnderstoodLanguagesTR PersonaConfigUnderstoodLanguages = "TR"
+	PersonaConfigUnderstoodLanguagesVI PersonaConfigUnderstoodLanguages = "VI"
 	PersonaConfigUnderstoodLanguagesZH PersonaConfigUnderstoodLanguages = "ZH"
 )
 
@@ -16602,11 +16827,17 @@ func (e PersonaConfigUnderstoodLanguages) Valid() bool {
 		return true
 	case PersonaConfigUnderstoodLanguagesPT:
 		return true
+	case PersonaConfigUnderstoodLanguagesTA:
+		return true
+	case PersonaConfigUnderstoodLanguagesTE:
+		return true
 	case PersonaConfigUnderstoodLanguagesTH:
 		return true
 	case PersonaConfigUnderstoodLanguagesTL:
 		return true
 	case PersonaConfigUnderstoodLanguagesTR:
+		return true
+	case PersonaConfigUnderstoodLanguagesVI:
 		return true
 	case PersonaConfigUnderstoodLanguagesZH:
 		return true
@@ -16873,6 +17104,99 @@ func (e PromptMetricInputSupportedContexts) Valid() bool {
 	case PromptMetricInputSupportedContextsSEGMENT:
 		return true
 	case PromptMetricInputSupportedContextsTURN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PronunciationListSource.
+const (
+	PronunciationListSourceCUSTOM PronunciationListSource = "CUSTOM"
+	PronunciationListSourceSYSTEM PronunciationListSource = "SYSTEM"
+)
+
+// Valid indicates whether the value is a known member of the PronunciationListSource enum.
+func (e PronunciationListSource) Valid() bool {
+	switch e {
+	case PronunciationListSourceCUSTOM:
+		return true
+	case PronunciationListSourceSYSTEM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PronunciationListConfigKind.
+const (
+	PronunciationListConfigKindPronunciationList PronunciationListConfigKind = "pronunciationList"
+)
+
+// Valid indicates whether the value is a known member of the PronunciationListConfigKind enum.
+func (e PronunciationListConfigKind) Valid() bool {
+	switch e {
+	case PronunciationListConfigKindPronunciationList:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PronunciationListSummarySource.
+const (
+	PronunciationListSummarySourceCUSTOM PronunciationListSummarySource = "CUSTOM"
+	PronunciationListSummarySourceSYSTEM PronunciationListSummarySource = "SYSTEM"
+)
+
+// Valid indicates whether the value is a known member of the PronunciationListSummarySource enum.
+func (e PronunciationListSummarySource) Valid() bool {
+	switch e {
+	case PronunciationListSummarySourceCUSTOM:
+		return true
+	case PronunciationListSummarySourceSYSTEM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PronunciationMetricSettingStrictness.
+const (
+	PronunciationMetricSettingStrictnessLENIENT PronunciationMetricSettingStrictness = "LENIENT"
+	PronunciationMetricSettingStrictnessNORMAL  PronunciationMetricSettingStrictness = "NORMAL"
+	PronunciationMetricSettingStrictnessSTRICT  PronunciationMetricSettingStrictness = "STRICT"
+)
+
+// Valid indicates whether the value is a known member of the PronunciationMetricSettingStrictness enum.
+func (e PronunciationMetricSettingStrictness) Valid() bool {
+	switch e {
+	case PronunciationMetricSettingStrictnessLENIENT:
+		return true
+	case PronunciationMetricSettingStrictnessNORMAL:
+		return true
+	case PronunciationMetricSettingStrictnessSTRICT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PronunciationMetricSettingConfigStrictness.
+const (
+	PronunciationMetricSettingConfigStrictnessLENIENT PronunciationMetricSettingConfigStrictness = "LENIENT"
+	PronunciationMetricSettingConfigStrictnessNORMAL  PronunciationMetricSettingConfigStrictness = "NORMAL"
+	PronunciationMetricSettingConfigStrictnessSTRICT  PronunciationMetricSettingConfigStrictness = "STRICT"
+)
+
+// Valid indicates whether the value is a known member of the PronunciationMetricSettingConfigStrictness enum.
+func (e PronunciationMetricSettingConfigStrictness) Valid() bool {
+	switch e {
+	case PronunciationMetricSettingConfigStrictnessLENIENT:
+		return true
+	case PronunciationMetricSettingConfigStrictnessNORMAL:
+		return true
+	case PronunciationMetricSettingConfigStrictnessSTRICT:
 		return true
 	default:
 		return false
@@ -17849,6 +18173,7 @@ const (
 	ScriptedFlowVariantPersonaOverrideAccentTR       ScriptedFlowVariantPersonaOverrideAccent = "TR"
 	ScriptedFlowVariantPersonaOverrideAccentUS       ScriptedFlowVariantPersonaOverrideAccent = "US"
 	ScriptedFlowVariantPersonaOverrideAccentUSXSOUTH ScriptedFlowVariantPersonaOverrideAccent = "US_X_SOUTH"
+	ScriptedFlowVariantPersonaOverrideAccentVN       ScriptedFlowVariantPersonaOverrideAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the ScriptedFlowVariantPersonaOverrideAccent enum.
@@ -17899,6 +18224,8 @@ func (e ScriptedFlowVariantPersonaOverrideAccent) Valid() bool {
 	case ScriptedFlowVariantPersonaOverrideAccentUS:
 		return true
 	case ScriptedFlowVariantPersonaOverrideAccentUSXSOUTH:
+		return true
+	case ScriptedFlowVariantPersonaOverrideAccentVN:
 		return true
 	default:
 		return false
@@ -18118,9 +18445,12 @@ const (
 	ScriptedFlowVariantPersonaOverrideLanguageMS ScriptedFlowVariantPersonaOverrideLanguage = "MS"
 	ScriptedFlowVariantPersonaOverrideLanguageNL ScriptedFlowVariantPersonaOverrideLanguage = "NL"
 	ScriptedFlowVariantPersonaOverrideLanguagePT ScriptedFlowVariantPersonaOverrideLanguage = "PT"
+	ScriptedFlowVariantPersonaOverrideLanguageTA ScriptedFlowVariantPersonaOverrideLanguage = "TA"
+	ScriptedFlowVariantPersonaOverrideLanguageTE ScriptedFlowVariantPersonaOverrideLanguage = "TE"
 	ScriptedFlowVariantPersonaOverrideLanguageTH ScriptedFlowVariantPersonaOverrideLanguage = "TH"
 	ScriptedFlowVariantPersonaOverrideLanguageTL ScriptedFlowVariantPersonaOverrideLanguage = "TL"
 	ScriptedFlowVariantPersonaOverrideLanguageTR ScriptedFlowVariantPersonaOverrideLanguage = "TR"
+	ScriptedFlowVariantPersonaOverrideLanguageVI ScriptedFlowVariantPersonaOverrideLanguage = "VI"
 	ScriptedFlowVariantPersonaOverrideLanguageZH ScriptedFlowVariantPersonaOverrideLanguage = "ZH"
 )
 
@@ -18159,11 +18489,17 @@ func (e ScriptedFlowVariantPersonaOverrideLanguage) Valid() bool {
 		return true
 	case ScriptedFlowVariantPersonaOverrideLanguagePT:
 		return true
+	case ScriptedFlowVariantPersonaOverrideLanguageTA:
+		return true
+	case ScriptedFlowVariantPersonaOverrideLanguageTE:
+		return true
 	case ScriptedFlowVariantPersonaOverrideLanguageTH:
 		return true
 	case ScriptedFlowVariantPersonaOverrideLanguageTL:
 		return true
 	case ScriptedFlowVariantPersonaOverrideLanguageTR:
+		return true
+	case ScriptedFlowVariantPersonaOverrideLanguageVI:
 		return true
 	case ScriptedFlowVariantPersonaOverrideLanguageZH:
 		return true
@@ -18295,9 +18631,12 @@ const (
 	ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesMS ScriptedFlowVariantPersonaOverrideUnderstoodLanguages = "MS"
 	ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesNL ScriptedFlowVariantPersonaOverrideUnderstoodLanguages = "NL"
 	ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesPT ScriptedFlowVariantPersonaOverrideUnderstoodLanguages = "PT"
+	ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesTA ScriptedFlowVariantPersonaOverrideUnderstoodLanguages = "TA"
+	ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesTE ScriptedFlowVariantPersonaOverrideUnderstoodLanguages = "TE"
 	ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesTH ScriptedFlowVariantPersonaOverrideUnderstoodLanguages = "TH"
 	ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesTL ScriptedFlowVariantPersonaOverrideUnderstoodLanguages = "TL"
 	ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesTR ScriptedFlowVariantPersonaOverrideUnderstoodLanguages = "TR"
+	ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesVI ScriptedFlowVariantPersonaOverrideUnderstoodLanguages = "VI"
 	ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesZH ScriptedFlowVariantPersonaOverrideUnderstoodLanguages = "ZH"
 )
 
@@ -18336,11 +18675,17 @@ func (e ScriptedFlowVariantPersonaOverrideUnderstoodLanguages) Valid() bool {
 		return true
 	case ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesPT:
 		return true
+	case ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesTA:
+		return true
+	case ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesTE:
+		return true
 	case ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesTH:
 		return true
 	case ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesTL:
 		return true
 	case ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesTR:
+		return true
+	case ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesVI:
 		return true
 	case ScriptedFlowVariantPersonaOverrideUnderstoodLanguagesZH:
 		return true
@@ -18749,6 +19094,7 @@ const (
 	SimulationJobResponsePersonaAccentTR       SimulationJobResponsePersonaAccent = "TR"
 	SimulationJobResponsePersonaAccentUS       SimulationJobResponsePersonaAccent = "US"
 	SimulationJobResponsePersonaAccentUSXSOUTH SimulationJobResponsePersonaAccent = "US_X_SOUTH"
+	SimulationJobResponsePersonaAccentVN       SimulationJobResponsePersonaAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the SimulationJobResponsePersonaAccent enum.
@@ -18799,6 +19145,8 @@ func (e SimulationJobResponsePersonaAccent) Valid() bool {
 	case SimulationJobResponsePersonaAccentUS:
 		return true
 	case SimulationJobResponsePersonaAccentUSXSOUTH:
+		return true
+	case SimulationJobResponsePersonaAccentVN:
 		return true
 	default:
 		return false
@@ -19018,9 +19366,12 @@ const (
 	SimulationJobResponsePersonaLanguageMS SimulationJobResponsePersonaLanguage = "MS"
 	SimulationJobResponsePersonaLanguageNL SimulationJobResponsePersonaLanguage = "NL"
 	SimulationJobResponsePersonaLanguagePT SimulationJobResponsePersonaLanguage = "PT"
+	SimulationJobResponsePersonaLanguageTA SimulationJobResponsePersonaLanguage = "TA"
+	SimulationJobResponsePersonaLanguageTE SimulationJobResponsePersonaLanguage = "TE"
 	SimulationJobResponsePersonaLanguageTH SimulationJobResponsePersonaLanguage = "TH"
 	SimulationJobResponsePersonaLanguageTL SimulationJobResponsePersonaLanguage = "TL"
 	SimulationJobResponsePersonaLanguageTR SimulationJobResponsePersonaLanguage = "TR"
+	SimulationJobResponsePersonaLanguageVI SimulationJobResponsePersonaLanguage = "VI"
 	SimulationJobResponsePersonaLanguageZH SimulationJobResponsePersonaLanguage = "ZH"
 )
 
@@ -19059,11 +19410,17 @@ func (e SimulationJobResponsePersonaLanguage) Valid() bool {
 		return true
 	case SimulationJobResponsePersonaLanguagePT:
 		return true
+	case SimulationJobResponsePersonaLanguageTA:
+		return true
+	case SimulationJobResponsePersonaLanguageTE:
+		return true
 	case SimulationJobResponsePersonaLanguageTH:
 		return true
 	case SimulationJobResponsePersonaLanguageTL:
 		return true
 	case SimulationJobResponsePersonaLanguageTR:
+		return true
+	case SimulationJobResponsePersonaLanguageVI:
 		return true
 	case SimulationJobResponsePersonaLanguageZH:
 		return true
@@ -19195,9 +19552,12 @@ const (
 	SimulationJobResponsePersonaUnderstoodLanguagesMS SimulationJobResponsePersonaUnderstoodLanguages = "MS"
 	SimulationJobResponsePersonaUnderstoodLanguagesNL SimulationJobResponsePersonaUnderstoodLanguages = "NL"
 	SimulationJobResponsePersonaUnderstoodLanguagesPT SimulationJobResponsePersonaUnderstoodLanguages = "PT"
+	SimulationJobResponsePersonaUnderstoodLanguagesTA SimulationJobResponsePersonaUnderstoodLanguages = "TA"
+	SimulationJobResponsePersonaUnderstoodLanguagesTE SimulationJobResponsePersonaUnderstoodLanguages = "TE"
 	SimulationJobResponsePersonaUnderstoodLanguagesTH SimulationJobResponsePersonaUnderstoodLanguages = "TH"
 	SimulationJobResponsePersonaUnderstoodLanguagesTL SimulationJobResponsePersonaUnderstoodLanguages = "TL"
 	SimulationJobResponsePersonaUnderstoodLanguagesTR SimulationJobResponsePersonaUnderstoodLanguages = "TR"
+	SimulationJobResponsePersonaUnderstoodLanguagesVI SimulationJobResponsePersonaUnderstoodLanguages = "VI"
 	SimulationJobResponsePersonaUnderstoodLanguagesZH SimulationJobResponsePersonaUnderstoodLanguages = "ZH"
 )
 
@@ -19236,11 +19596,17 @@ func (e SimulationJobResponsePersonaUnderstoodLanguages) Valid() bool {
 		return true
 	case SimulationJobResponsePersonaUnderstoodLanguagesPT:
 		return true
+	case SimulationJobResponsePersonaUnderstoodLanguagesTA:
+		return true
+	case SimulationJobResponsePersonaUnderstoodLanguagesTE:
+		return true
 	case SimulationJobResponsePersonaUnderstoodLanguagesTH:
 		return true
 	case SimulationJobResponsePersonaUnderstoodLanguagesTL:
 		return true
 	case SimulationJobResponsePersonaUnderstoodLanguagesTR:
+		return true
+	case SimulationJobResponsePersonaUnderstoodLanguagesVI:
 		return true
 	case SimulationJobResponsePersonaUnderstoodLanguagesZH:
 		return true
@@ -21088,6 +21454,60 @@ func (e SimulationRunResultsComparisonBaselineSource) Valid() bool {
 	}
 }
 
+// Defines values for SimulationRunResultsFlowSequenceRunStatus.
+const (
+	SimulationRunResultsFlowSequenceRunStatusCANCELLED SimulationRunResultsFlowSequenceRunStatus = "CANCELLED"
+	SimulationRunResultsFlowSequenceRunStatusCOMPLETED SimulationRunResultsFlowSequenceRunStatus = "COMPLETED"
+	SimulationRunResultsFlowSequenceRunStatusPENDING   SimulationRunResultsFlowSequenceRunStatus = "PENDING"
+	SimulationRunResultsFlowSequenceRunStatusRUNNING   SimulationRunResultsFlowSequenceRunStatus = "RUNNING"
+	SimulationRunResultsFlowSequenceRunStatusSTOPPED   SimulationRunResultsFlowSequenceRunStatus = "STOPPED"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunResultsFlowSequenceRunStatus enum.
+func (e SimulationRunResultsFlowSequenceRunStatus) Valid() bool {
+	switch e {
+	case SimulationRunResultsFlowSequenceRunStatusCANCELLED:
+		return true
+	case SimulationRunResultsFlowSequenceRunStatusCOMPLETED:
+		return true
+	case SimulationRunResultsFlowSequenceRunStatusPENDING:
+		return true
+	case SimulationRunResultsFlowSequenceRunStatusRUNNING:
+		return true
+	case SimulationRunResultsFlowSequenceRunStatusSTOPPED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunResultsFlowSequenceRunStepsOutcome.
+const (
+	SimulationRunResultsFlowSequenceRunStepsOutcomeCOMPLETED      SimulationRunResultsFlowSequenceRunStepsOutcome = "COMPLETED"
+	SimulationRunResultsFlowSequenceRunStepsOutcomeDIDNOTCOMPLETE SimulationRunResultsFlowSequenceRunStepsOutcome = "DID_NOT_COMPLETE"
+	SimulationRunResultsFlowSequenceRunStepsOutcomeINPROGRESS     SimulationRunResultsFlowSequenceRunStepsOutcome = "IN_PROGRESS"
+	SimulationRunResultsFlowSequenceRunStepsOutcomeSKIPPED        SimulationRunResultsFlowSequenceRunStepsOutcome = "SKIPPED"
+	SimulationRunResultsFlowSequenceRunStepsOutcomeWAITING        SimulationRunResultsFlowSequenceRunStepsOutcome = "WAITING"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunResultsFlowSequenceRunStepsOutcome enum.
+func (e SimulationRunResultsFlowSequenceRunStepsOutcome) Valid() bool {
+	switch e {
+	case SimulationRunResultsFlowSequenceRunStepsOutcomeCOMPLETED:
+		return true
+	case SimulationRunResultsFlowSequenceRunStepsOutcomeDIDNOTCOMPLETE:
+		return true
+	case SimulationRunResultsFlowSequenceRunStepsOutcomeINPROGRESS:
+		return true
+	case SimulationRunResultsFlowSequenceRunStepsOutcomeSKIPPED:
+		return true
+	case SimulationRunResultsFlowSequenceRunStepsOutcomeWAITING:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for SimulationRunResultsRunStatus.
 const (
 	SimulationRunResultsRunStatusCANCELLED           SimulationRunResultsRunStatus = "CANCELLED"
@@ -21157,6 +21577,42 @@ func (e SimulationRunResultsRunTriggeredBy) Valid() bool {
 	case SimulationRunResultsRunTriggeredByTRIGGEREDFROMAPI:
 		return true
 	case SimulationRunResultsRunTriggeredByUSERTRIGGEREDFROMUI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationTemplateFlowSequences.
+const (
+	SimulationTemplateFlowSequencesOPTIONAL SimulationTemplateFlowSequences = "OPTIONAL"
+	SimulationTemplateFlowSequencesREQUIRED SimulationTemplateFlowSequences = "REQUIRED"
+)
+
+// Valid indicates whether the value is a known member of the SimulationTemplateFlowSequences enum.
+func (e SimulationTemplateFlowSequences) Valid() bool {
+	switch e {
+	case SimulationTemplateFlowSequencesOPTIONAL:
+		return true
+	case SimulationTemplateFlowSequencesREQUIRED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationTemplatePlainFlows.
+const (
+	SimulationTemplatePlainFlowsALLOWED SimulationTemplatePlainFlows = "ALLOWED"
+	SimulationTemplatePlainFlowsNONE    SimulationTemplatePlainFlows = "NONE"
+)
+
+// Valid indicates whether the value is a known member of the SimulationTemplatePlainFlows enum.
+func (e SimulationTemplatePlainFlows) Valid() bool {
+	switch e {
+	case SimulationTemplatePlainFlowsALLOWED:
+		return true
+	case SimulationTemplatePlainFlowsNONE:
 		return true
 	default:
 		return false
@@ -23548,6 +24004,36 @@ func (e UpdateLiveReportInputTargetsPassOperator) Valid() bool {
 	}
 }
 
+// Defines values for UpdateMetricDefinitionInputOperator.
+const (
+	UpdateMetricDefinitionInputOperatorEQUALS              UpdateMetricDefinitionInputOperator = "EQUALS"
+	UpdateMetricDefinitionInputOperatorGREATERTHAN         UpdateMetricDefinitionInputOperator = "GREATER_THAN"
+	UpdateMetricDefinitionInputOperatorGREATERTHANOREQUALS UpdateMetricDefinitionInputOperator = "GREATER_THAN_OR_EQUALS"
+	UpdateMetricDefinitionInputOperatorLESSTHAN            UpdateMetricDefinitionInputOperator = "LESS_THAN"
+	UpdateMetricDefinitionInputOperatorLESSTHANOREQUALS    UpdateMetricDefinitionInputOperator = "LESS_THAN_OR_EQUALS"
+	UpdateMetricDefinitionInputOperatorNOTEQUALS           UpdateMetricDefinitionInputOperator = "NOT_EQUALS"
+)
+
+// Valid indicates whether the value is a known member of the UpdateMetricDefinitionInputOperator enum.
+func (e UpdateMetricDefinitionInputOperator) Valid() bool {
+	switch e {
+	case UpdateMetricDefinitionInputOperatorEQUALS:
+		return true
+	case UpdateMetricDefinitionInputOperatorGREATERTHAN:
+		return true
+	case UpdateMetricDefinitionInputOperatorGREATERTHANOREQUALS:
+		return true
+	case UpdateMetricDefinitionInputOperatorLESSTHAN:
+		return true
+	case UpdateMetricDefinitionInputOperatorLESSTHANOREQUALS:
+		return true
+	case UpdateMetricDefinitionInputOperatorNOTEQUALS:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for UpdateMetricDefinitionInputSupportedContexts.
 const (
 	UpdateMetricDefinitionInputSupportedContextsCALL    UpdateMetricDefinitionInputSupportedContexts = "CALL"
@@ -23607,16 +24093,25 @@ func (e UpdateMetricPolicyInputConditionsConditionsConditionOperator) Valid() bo
 
 // Defines values for UpdateMetricPolicyInputConditionsConditionsConditionType.
 const (
-	UpdateMetricPolicyInputConditionsConditionsConditionTypeAGENT        UpdateMetricPolicyInputConditionsConditionsConditionType = "AGENT"
-	UpdateMetricPolicyInputConditionsConditionsConditionTypeCALLPROPERTY UpdateMetricPolicyInputConditionsConditionsConditionType = "CALL_PROPERTY"
-	UpdateMetricPolicyInputConditionsConditionsConditionTypeCALLSOURCE   UpdateMetricPolicyInputConditionsConditionsConditionType = "CALL_SOURCE"
-	UpdateMetricPolicyInputConditionsConditionsConditionTypeINTEGRATION  UpdateMetricPolicyInputConditionsConditionsConditionType = "INTEGRATION"
+	UpdateMetricPolicyInputConditionsConditionsConditionTypeAGENT           UpdateMetricPolicyInputConditionsConditionsConditionType = "AGENT"
+	UpdateMetricPolicyInputConditionsConditionsConditionTypeCALLDIRECTION   UpdateMetricPolicyInputConditionsConditionsConditionType = "CALL_DIRECTION"
+	UpdateMetricPolicyInputConditionsConditionsConditionTypeCALLDURATION    UpdateMetricPolicyInputConditionsConditionsConditionType = "CALL_DURATION"
+	UpdateMetricPolicyInputConditionsConditionsConditionTypeCALLENDEDSTATUS UpdateMetricPolicyInputConditionsConditionsConditionType = "CALL_ENDED_STATUS"
+	UpdateMetricPolicyInputConditionsConditionsConditionTypeCALLPROPERTY    UpdateMetricPolicyInputConditionsConditionsConditionType = "CALL_PROPERTY"
+	UpdateMetricPolicyInputConditionsConditionsConditionTypeCALLSOURCE      UpdateMetricPolicyInputConditionsConditionsConditionType = "CALL_SOURCE"
+	UpdateMetricPolicyInputConditionsConditionsConditionTypeINTEGRATION     UpdateMetricPolicyInputConditionsConditionsConditionType = "INTEGRATION"
 )
 
 // Valid indicates whether the value is a known member of the UpdateMetricPolicyInputConditionsConditionsConditionType enum.
 func (e UpdateMetricPolicyInputConditionsConditionsConditionType) Valid() bool {
 	switch e {
 	case UpdateMetricPolicyInputConditionsConditionsConditionTypeAGENT:
+		return true
+	case UpdateMetricPolicyInputConditionsConditionsConditionTypeCALLDIRECTION:
+		return true
+	case UpdateMetricPolicyInputConditionsConditionsConditionTypeCALLDURATION:
+		return true
+	case UpdateMetricPolicyInputConditionsConditionsConditionTypeCALLENDEDSTATUS:
 		return true
 	case UpdateMetricPolicyInputConditionsConditionsConditionTypeCALLPROPERTY:
 		return true
@@ -24083,6 +24578,7 @@ const (
 	VoicemailFlowVariantPersonaOverrideAccentTR       VoicemailFlowVariantPersonaOverrideAccent = "TR"
 	VoicemailFlowVariantPersonaOverrideAccentUS       VoicemailFlowVariantPersonaOverrideAccent = "US"
 	VoicemailFlowVariantPersonaOverrideAccentUSXSOUTH VoicemailFlowVariantPersonaOverrideAccent = "US_X_SOUTH"
+	VoicemailFlowVariantPersonaOverrideAccentVN       VoicemailFlowVariantPersonaOverrideAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the VoicemailFlowVariantPersonaOverrideAccent enum.
@@ -24133,6 +24629,8 @@ func (e VoicemailFlowVariantPersonaOverrideAccent) Valid() bool {
 	case VoicemailFlowVariantPersonaOverrideAccentUS:
 		return true
 	case VoicemailFlowVariantPersonaOverrideAccentUSXSOUTH:
+		return true
+	case VoicemailFlowVariantPersonaOverrideAccentVN:
 		return true
 	default:
 		return false
@@ -24352,9 +24850,12 @@ const (
 	VoicemailFlowVariantPersonaOverrideLanguageMS VoicemailFlowVariantPersonaOverrideLanguage = "MS"
 	VoicemailFlowVariantPersonaOverrideLanguageNL VoicemailFlowVariantPersonaOverrideLanguage = "NL"
 	VoicemailFlowVariantPersonaOverrideLanguagePT VoicemailFlowVariantPersonaOverrideLanguage = "PT"
+	VoicemailFlowVariantPersonaOverrideLanguageTA VoicemailFlowVariantPersonaOverrideLanguage = "TA"
+	VoicemailFlowVariantPersonaOverrideLanguageTE VoicemailFlowVariantPersonaOverrideLanguage = "TE"
 	VoicemailFlowVariantPersonaOverrideLanguageTH VoicemailFlowVariantPersonaOverrideLanguage = "TH"
 	VoicemailFlowVariantPersonaOverrideLanguageTL VoicemailFlowVariantPersonaOverrideLanguage = "TL"
 	VoicemailFlowVariantPersonaOverrideLanguageTR VoicemailFlowVariantPersonaOverrideLanguage = "TR"
+	VoicemailFlowVariantPersonaOverrideLanguageVI VoicemailFlowVariantPersonaOverrideLanguage = "VI"
 	VoicemailFlowVariantPersonaOverrideLanguageZH VoicemailFlowVariantPersonaOverrideLanguage = "ZH"
 )
 
@@ -24393,11 +24894,17 @@ func (e VoicemailFlowVariantPersonaOverrideLanguage) Valid() bool {
 		return true
 	case VoicemailFlowVariantPersonaOverrideLanguagePT:
 		return true
+	case VoicemailFlowVariantPersonaOverrideLanguageTA:
+		return true
+	case VoicemailFlowVariantPersonaOverrideLanguageTE:
+		return true
 	case VoicemailFlowVariantPersonaOverrideLanguageTH:
 		return true
 	case VoicemailFlowVariantPersonaOverrideLanguageTL:
 		return true
 	case VoicemailFlowVariantPersonaOverrideLanguageTR:
+		return true
+	case VoicemailFlowVariantPersonaOverrideLanguageVI:
 		return true
 	case VoicemailFlowVariantPersonaOverrideLanguageZH:
 		return true
@@ -24529,9 +25036,12 @@ const (
 	VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesMS VoicemailFlowVariantPersonaOverrideUnderstoodLanguages = "MS"
 	VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesNL VoicemailFlowVariantPersonaOverrideUnderstoodLanguages = "NL"
 	VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesPT VoicemailFlowVariantPersonaOverrideUnderstoodLanguages = "PT"
+	VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesTA VoicemailFlowVariantPersonaOverrideUnderstoodLanguages = "TA"
+	VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesTE VoicemailFlowVariantPersonaOverrideUnderstoodLanguages = "TE"
 	VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesTH VoicemailFlowVariantPersonaOverrideUnderstoodLanguages = "TH"
 	VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesTL VoicemailFlowVariantPersonaOverrideUnderstoodLanguages = "TL"
 	VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesTR VoicemailFlowVariantPersonaOverrideUnderstoodLanguages = "TR"
+	VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesVI VoicemailFlowVariantPersonaOverrideUnderstoodLanguages = "VI"
 	VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesZH VoicemailFlowVariantPersonaOverrideUnderstoodLanguages = "ZH"
 )
 
@@ -24570,11 +25080,17 @@ func (e VoicemailFlowVariantPersonaOverrideUnderstoodLanguages) Valid() bool {
 		return true
 	case VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesPT:
 		return true
+	case VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesTA:
+		return true
+	case VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesTE:
+		return true
 	case VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesTH:
 		return true
 	case VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesTL:
 		return true
 	case VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesTR:
+		return true
+	case VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesVI:
 		return true
 	case VoicemailFlowVariantPersonaOverrideUnderstoodLanguagesZH:
 		return true
@@ -29318,6 +29834,7 @@ const (
 	GetV1Persona200JSONResponseBodyDataAccentTR       GetV1Persona200JSONResponseBodyDataAccent = "TR"
 	GetV1Persona200JSONResponseBodyDataAccentUS       GetV1Persona200JSONResponseBodyDataAccent = "US"
 	GetV1Persona200JSONResponseBodyDataAccentUSXSOUTH GetV1Persona200JSONResponseBodyDataAccent = "US_X_SOUTH"
+	GetV1Persona200JSONResponseBodyDataAccentVN       GetV1Persona200JSONResponseBodyDataAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the GetV1Persona200JSONResponseBodyDataAccent enum.
@@ -29368,6 +29885,8 @@ func (e GetV1Persona200JSONResponseBodyDataAccent) Valid() bool {
 	case GetV1Persona200JSONResponseBodyDataAccentUS:
 		return true
 	case GetV1Persona200JSONResponseBodyDataAccentUSXSOUTH:
+		return true
+	case GetV1Persona200JSONResponseBodyDataAccentVN:
 		return true
 	default:
 		return false
@@ -29587,9 +30106,12 @@ const (
 	GetV1Persona200JSONResponseBodyDataLanguageMS GetV1Persona200JSONResponseBodyDataLanguage = "MS"
 	GetV1Persona200JSONResponseBodyDataLanguageNL GetV1Persona200JSONResponseBodyDataLanguage = "NL"
 	GetV1Persona200JSONResponseBodyDataLanguagePT GetV1Persona200JSONResponseBodyDataLanguage = "PT"
+	GetV1Persona200JSONResponseBodyDataLanguageTA GetV1Persona200JSONResponseBodyDataLanguage = "TA"
+	GetV1Persona200JSONResponseBodyDataLanguageTE GetV1Persona200JSONResponseBodyDataLanguage = "TE"
 	GetV1Persona200JSONResponseBodyDataLanguageTH GetV1Persona200JSONResponseBodyDataLanguage = "TH"
 	GetV1Persona200JSONResponseBodyDataLanguageTL GetV1Persona200JSONResponseBodyDataLanguage = "TL"
 	GetV1Persona200JSONResponseBodyDataLanguageTR GetV1Persona200JSONResponseBodyDataLanguage = "TR"
+	GetV1Persona200JSONResponseBodyDataLanguageVI GetV1Persona200JSONResponseBodyDataLanguage = "VI"
 	GetV1Persona200JSONResponseBodyDataLanguageZH GetV1Persona200JSONResponseBodyDataLanguage = "ZH"
 )
 
@@ -29628,11 +30150,17 @@ func (e GetV1Persona200JSONResponseBodyDataLanguage) Valid() bool {
 		return true
 	case GetV1Persona200JSONResponseBodyDataLanguagePT:
 		return true
+	case GetV1Persona200JSONResponseBodyDataLanguageTA:
+		return true
+	case GetV1Persona200JSONResponseBodyDataLanguageTE:
+		return true
 	case GetV1Persona200JSONResponseBodyDataLanguageTH:
 		return true
 	case GetV1Persona200JSONResponseBodyDataLanguageTL:
 		return true
 	case GetV1Persona200JSONResponseBodyDataLanguageTR:
+		return true
+	case GetV1Persona200JSONResponseBodyDataLanguageVI:
 		return true
 	case GetV1Persona200JSONResponseBodyDataLanguageZH:
 		return true
@@ -29764,9 +30292,12 @@ const (
 	GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesMS GetV1Persona200JSONResponseBodyDataUnderstoodLanguages = "MS"
 	GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesNL GetV1Persona200JSONResponseBodyDataUnderstoodLanguages = "NL"
 	GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesPT GetV1Persona200JSONResponseBodyDataUnderstoodLanguages = "PT"
+	GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesTA GetV1Persona200JSONResponseBodyDataUnderstoodLanguages = "TA"
+	GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesTE GetV1Persona200JSONResponseBodyDataUnderstoodLanguages = "TE"
 	GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesTH GetV1Persona200JSONResponseBodyDataUnderstoodLanguages = "TH"
 	GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesTL GetV1Persona200JSONResponseBodyDataUnderstoodLanguages = "TL"
 	GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesTR GetV1Persona200JSONResponseBodyDataUnderstoodLanguages = "TR"
+	GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesVI GetV1Persona200JSONResponseBodyDataUnderstoodLanguages = "VI"
 	GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesZH GetV1Persona200JSONResponseBodyDataUnderstoodLanguages = "ZH"
 )
 
@@ -29805,11 +30336,17 @@ func (e GetV1Persona200JSONResponseBodyDataUnderstoodLanguages) Valid() bool {
 		return true
 	case GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesPT:
 		return true
+	case GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesTA:
+		return true
+	case GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesTE:
+		return true
 	case GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesTH:
 		return true
 	case GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesTL:
 		return true
 	case GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesTR:
+		return true
+	case GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesVI:
 		return true
 	case GetV1Persona200JSONResponseBodyDataUnderstoodLanguagesZH:
 		return true
@@ -29843,6 +30380,7 @@ const (
 	PostV1PersonaJSONBodyAccentTR       PostV1PersonaJSONBodyAccent = "TR"
 	PostV1PersonaJSONBodyAccentUS       PostV1PersonaJSONBodyAccent = "US"
 	PostV1PersonaJSONBodyAccentUSXSOUTH PostV1PersonaJSONBodyAccent = "US_X_SOUTH"
+	PostV1PersonaJSONBodyAccentVN       PostV1PersonaJSONBodyAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the PostV1PersonaJSONBodyAccent enum.
@@ -29893,6 +30431,8 @@ func (e PostV1PersonaJSONBodyAccent) Valid() bool {
 	case PostV1PersonaJSONBodyAccentUS:
 		return true
 	case PostV1PersonaJSONBodyAccentUSXSOUTH:
+		return true
+	case PostV1PersonaJSONBodyAccentVN:
 		return true
 	default:
 		return false
@@ -30112,9 +30652,12 @@ const (
 	PostV1PersonaJSONBodyLanguageMS PostV1PersonaJSONBodyLanguage = "MS"
 	PostV1PersonaJSONBodyLanguageNL PostV1PersonaJSONBodyLanguage = "NL"
 	PostV1PersonaJSONBodyLanguagePT PostV1PersonaJSONBodyLanguage = "PT"
+	PostV1PersonaJSONBodyLanguageTA PostV1PersonaJSONBodyLanguage = "TA"
+	PostV1PersonaJSONBodyLanguageTE PostV1PersonaJSONBodyLanguage = "TE"
 	PostV1PersonaJSONBodyLanguageTH PostV1PersonaJSONBodyLanguage = "TH"
 	PostV1PersonaJSONBodyLanguageTL PostV1PersonaJSONBodyLanguage = "TL"
 	PostV1PersonaJSONBodyLanguageTR PostV1PersonaJSONBodyLanguage = "TR"
+	PostV1PersonaJSONBodyLanguageVI PostV1PersonaJSONBodyLanguage = "VI"
 	PostV1PersonaJSONBodyLanguageZH PostV1PersonaJSONBodyLanguage = "ZH"
 )
 
@@ -30153,11 +30696,17 @@ func (e PostV1PersonaJSONBodyLanguage) Valid() bool {
 		return true
 	case PostV1PersonaJSONBodyLanguagePT:
 		return true
+	case PostV1PersonaJSONBodyLanguageTA:
+		return true
+	case PostV1PersonaJSONBodyLanguageTE:
+		return true
 	case PostV1PersonaJSONBodyLanguageTH:
 		return true
 	case PostV1PersonaJSONBodyLanguageTL:
 		return true
 	case PostV1PersonaJSONBodyLanguageTR:
+		return true
+	case PostV1PersonaJSONBodyLanguageVI:
 		return true
 	case PostV1PersonaJSONBodyLanguageZH:
 		return true
@@ -30289,9 +30838,12 @@ const (
 	PostV1PersonaJSONBodyUnderstoodLanguagesMS PostV1PersonaJSONBodyUnderstoodLanguages = "MS"
 	PostV1PersonaJSONBodyUnderstoodLanguagesNL PostV1PersonaJSONBodyUnderstoodLanguages = "NL"
 	PostV1PersonaJSONBodyUnderstoodLanguagesPT PostV1PersonaJSONBodyUnderstoodLanguages = "PT"
+	PostV1PersonaJSONBodyUnderstoodLanguagesTA PostV1PersonaJSONBodyUnderstoodLanguages = "TA"
+	PostV1PersonaJSONBodyUnderstoodLanguagesTE PostV1PersonaJSONBodyUnderstoodLanguages = "TE"
 	PostV1PersonaJSONBodyUnderstoodLanguagesTH PostV1PersonaJSONBodyUnderstoodLanguages = "TH"
 	PostV1PersonaJSONBodyUnderstoodLanguagesTL PostV1PersonaJSONBodyUnderstoodLanguages = "TL"
 	PostV1PersonaJSONBodyUnderstoodLanguagesTR PostV1PersonaJSONBodyUnderstoodLanguages = "TR"
+	PostV1PersonaJSONBodyUnderstoodLanguagesVI PostV1PersonaJSONBodyUnderstoodLanguages = "VI"
 	PostV1PersonaJSONBodyUnderstoodLanguagesZH PostV1PersonaJSONBodyUnderstoodLanguages = "ZH"
 )
 
@@ -30330,11 +30882,17 @@ func (e PostV1PersonaJSONBodyUnderstoodLanguages) Valid() bool {
 		return true
 	case PostV1PersonaJSONBodyUnderstoodLanguagesPT:
 		return true
+	case PostV1PersonaJSONBodyUnderstoodLanguagesTA:
+		return true
+	case PostV1PersonaJSONBodyUnderstoodLanguagesTE:
+		return true
 	case PostV1PersonaJSONBodyUnderstoodLanguagesTH:
 		return true
 	case PostV1PersonaJSONBodyUnderstoodLanguagesTL:
 		return true
 	case PostV1PersonaJSONBodyUnderstoodLanguagesTR:
+		return true
+	case PostV1PersonaJSONBodyUnderstoodLanguagesVI:
 		return true
 	case PostV1PersonaJSONBodyUnderstoodLanguagesZH:
 		return true
@@ -30368,6 +30926,7 @@ const (
 	PostV1Persona201JSONResponseBodyDataAccentTR       PostV1Persona201JSONResponseBodyDataAccent = "TR"
 	PostV1Persona201JSONResponseBodyDataAccentUS       PostV1Persona201JSONResponseBodyDataAccent = "US"
 	PostV1Persona201JSONResponseBodyDataAccentUSXSOUTH PostV1Persona201JSONResponseBodyDataAccent = "US_X_SOUTH"
+	PostV1Persona201JSONResponseBodyDataAccentVN       PostV1Persona201JSONResponseBodyDataAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the PostV1Persona201JSONResponseBodyDataAccent enum.
@@ -30418,6 +30977,8 @@ func (e PostV1Persona201JSONResponseBodyDataAccent) Valid() bool {
 	case PostV1Persona201JSONResponseBodyDataAccentUS:
 		return true
 	case PostV1Persona201JSONResponseBodyDataAccentUSXSOUTH:
+		return true
+	case PostV1Persona201JSONResponseBodyDataAccentVN:
 		return true
 	default:
 		return false
@@ -30637,9 +31198,12 @@ const (
 	PostV1Persona201JSONResponseBodyDataLanguageMS PostV1Persona201JSONResponseBodyDataLanguage = "MS"
 	PostV1Persona201JSONResponseBodyDataLanguageNL PostV1Persona201JSONResponseBodyDataLanguage = "NL"
 	PostV1Persona201JSONResponseBodyDataLanguagePT PostV1Persona201JSONResponseBodyDataLanguage = "PT"
+	PostV1Persona201JSONResponseBodyDataLanguageTA PostV1Persona201JSONResponseBodyDataLanguage = "TA"
+	PostV1Persona201JSONResponseBodyDataLanguageTE PostV1Persona201JSONResponseBodyDataLanguage = "TE"
 	PostV1Persona201JSONResponseBodyDataLanguageTH PostV1Persona201JSONResponseBodyDataLanguage = "TH"
 	PostV1Persona201JSONResponseBodyDataLanguageTL PostV1Persona201JSONResponseBodyDataLanguage = "TL"
 	PostV1Persona201JSONResponseBodyDataLanguageTR PostV1Persona201JSONResponseBodyDataLanguage = "TR"
+	PostV1Persona201JSONResponseBodyDataLanguageVI PostV1Persona201JSONResponseBodyDataLanguage = "VI"
 	PostV1Persona201JSONResponseBodyDataLanguageZH PostV1Persona201JSONResponseBodyDataLanguage = "ZH"
 )
 
@@ -30678,11 +31242,17 @@ func (e PostV1Persona201JSONResponseBodyDataLanguage) Valid() bool {
 		return true
 	case PostV1Persona201JSONResponseBodyDataLanguagePT:
 		return true
+	case PostV1Persona201JSONResponseBodyDataLanguageTA:
+		return true
+	case PostV1Persona201JSONResponseBodyDataLanguageTE:
+		return true
 	case PostV1Persona201JSONResponseBodyDataLanguageTH:
 		return true
 	case PostV1Persona201JSONResponseBodyDataLanguageTL:
 		return true
 	case PostV1Persona201JSONResponseBodyDataLanguageTR:
+		return true
+	case PostV1Persona201JSONResponseBodyDataLanguageVI:
 		return true
 	case PostV1Persona201JSONResponseBodyDataLanguageZH:
 		return true
@@ -30814,9 +31384,12 @@ const (
 	PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesMS PostV1Persona201JSONResponseBodyDataUnderstoodLanguages = "MS"
 	PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesNL PostV1Persona201JSONResponseBodyDataUnderstoodLanguages = "NL"
 	PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesPT PostV1Persona201JSONResponseBodyDataUnderstoodLanguages = "PT"
+	PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesTA PostV1Persona201JSONResponseBodyDataUnderstoodLanguages = "TA"
+	PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesTE PostV1Persona201JSONResponseBodyDataUnderstoodLanguages = "TE"
 	PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesTH PostV1Persona201JSONResponseBodyDataUnderstoodLanguages = "TH"
 	PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesTL PostV1Persona201JSONResponseBodyDataUnderstoodLanguages = "TL"
 	PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesTR PostV1Persona201JSONResponseBodyDataUnderstoodLanguages = "TR"
+	PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesVI PostV1Persona201JSONResponseBodyDataUnderstoodLanguages = "VI"
 	PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesZH PostV1Persona201JSONResponseBodyDataUnderstoodLanguages = "ZH"
 )
 
@@ -30855,11 +31428,17 @@ func (e PostV1Persona201JSONResponseBodyDataUnderstoodLanguages) Valid() bool {
 		return true
 	case PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesPT:
 		return true
+	case PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesTA:
+		return true
+	case PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesTE:
+		return true
 	case PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesTH:
 		return true
 	case PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesTL:
 		return true
 	case PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesTR:
+		return true
+	case PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesVI:
 		return true
 	case PostV1Persona201JSONResponseBodyDataUnderstoodLanguagesZH:
 		return true
@@ -30908,6 +31487,7 @@ const (
 	GetV1PersonaByPersonaId200JSONResponseBodyDataAccentTR       GetV1PersonaByPersonaId200JSONResponseBodyDataAccent = "TR"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataAccentUS       GetV1PersonaByPersonaId200JSONResponseBodyDataAccent = "US"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataAccentUSXSOUTH GetV1PersonaByPersonaId200JSONResponseBodyDataAccent = "US_X_SOUTH"
+	GetV1PersonaByPersonaId200JSONResponseBodyDataAccentVN       GetV1PersonaByPersonaId200JSONResponseBodyDataAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the GetV1PersonaByPersonaId200JSONResponseBodyDataAccent enum.
@@ -30958,6 +31538,8 @@ func (e GetV1PersonaByPersonaId200JSONResponseBodyDataAccent) Valid() bool {
 	case GetV1PersonaByPersonaId200JSONResponseBodyDataAccentUS:
 		return true
 	case GetV1PersonaByPersonaId200JSONResponseBodyDataAccentUSXSOUTH:
+		return true
+	case GetV1PersonaByPersonaId200JSONResponseBodyDataAccentVN:
 		return true
 	default:
 		return false
@@ -31177,9 +31759,12 @@ const (
 	GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageMS GetV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "MS"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageNL GetV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "NL"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataLanguagePT GetV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "PT"
+	GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageTA GetV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "TA"
+	GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageTE GetV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "TE"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageTH GetV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "TH"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageTL GetV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "TL"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageTR GetV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "TR"
+	GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageVI GetV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "VI"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageZH GetV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "ZH"
 )
 
@@ -31218,11 +31803,17 @@ func (e GetV1PersonaByPersonaId200JSONResponseBodyDataLanguage) Valid() bool {
 		return true
 	case GetV1PersonaByPersonaId200JSONResponseBodyDataLanguagePT:
 		return true
+	case GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageTA:
+		return true
+	case GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageTE:
+		return true
 	case GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageTH:
 		return true
 	case GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageTL:
 		return true
 	case GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageTR:
+		return true
+	case GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageVI:
 		return true
 	case GetV1PersonaByPersonaId200JSONResponseBodyDataLanguageZH:
 		return true
@@ -31354,9 +31945,12 @@ const (
 	GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesMS GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "MS"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesNL GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "NL"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesPT GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "PT"
+	GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTA GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "TA"
+	GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTE GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "TE"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTH GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "TH"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTL GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "TL"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTR GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "TR"
+	GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesVI GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "VI"
 	GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesZH GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "ZH"
 )
 
@@ -31395,11 +31989,17 @@ func (e GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages) Valid
 		return true
 	case GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesPT:
 		return true
+	case GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTA:
+		return true
+	case GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTE:
+		return true
 	case GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTH:
 		return true
 	case GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTL:
 		return true
 	case GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTR:
+		return true
+	case GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesVI:
 		return true
 	case GetV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesZH:
 		return true
@@ -31433,6 +32033,7 @@ const (
 	PutV1PersonaByPersonaIdJSONBodyAccentTR       PutV1PersonaByPersonaIdJSONBodyAccent = "TR"
 	PutV1PersonaByPersonaIdJSONBodyAccentUS       PutV1PersonaByPersonaIdJSONBodyAccent = "US"
 	PutV1PersonaByPersonaIdJSONBodyAccentUSXSOUTH PutV1PersonaByPersonaIdJSONBodyAccent = "US_X_SOUTH"
+	PutV1PersonaByPersonaIdJSONBodyAccentVN       PutV1PersonaByPersonaIdJSONBodyAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the PutV1PersonaByPersonaIdJSONBodyAccent enum.
@@ -31483,6 +32084,8 @@ func (e PutV1PersonaByPersonaIdJSONBodyAccent) Valid() bool {
 	case PutV1PersonaByPersonaIdJSONBodyAccentUS:
 		return true
 	case PutV1PersonaByPersonaIdJSONBodyAccentUSXSOUTH:
+		return true
+	case PutV1PersonaByPersonaIdJSONBodyAccentVN:
 		return true
 	default:
 		return false
@@ -31702,9 +32305,12 @@ const (
 	PutV1PersonaByPersonaIdJSONBodyLanguageMS PutV1PersonaByPersonaIdJSONBodyLanguage = "MS"
 	PutV1PersonaByPersonaIdJSONBodyLanguageNL PutV1PersonaByPersonaIdJSONBodyLanguage = "NL"
 	PutV1PersonaByPersonaIdJSONBodyLanguagePT PutV1PersonaByPersonaIdJSONBodyLanguage = "PT"
+	PutV1PersonaByPersonaIdJSONBodyLanguageTA PutV1PersonaByPersonaIdJSONBodyLanguage = "TA"
+	PutV1PersonaByPersonaIdJSONBodyLanguageTE PutV1PersonaByPersonaIdJSONBodyLanguage = "TE"
 	PutV1PersonaByPersonaIdJSONBodyLanguageTH PutV1PersonaByPersonaIdJSONBodyLanguage = "TH"
 	PutV1PersonaByPersonaIdJSONBodyLanguageTL PutV1PersonaByPersonaIdJSONBodyLanguage = "TL"
 	PutV1PersonaByPersonaIdJSONBodyLanguageTR PutV1PersonaByPersonaIdJSONBodyLanguage = "TR"
+	PutV1PersonaByPersonaIdJSONBodyLanguageVI PutV1PersonaByPersonaIdJSONBodyLanguage = "VI"
 	PutV1PersonaByPersonaIdJSONBodyLanguageZH PutV1PersonaByPersonaIdJSONBodyLanguage = "ZH"
 )
 
@@ -31743,11 +32349,17 @@ func (e PutV1PersonaByPersonaIdJSONBodyLanguage) Valid() bool {
 		return true
 	case PutV1PersonaByPersonaIdJSONBodyLanguagePT:
 		return true
+	case PutV1PersonaByPersonaIdJSONBodyLanguageTA:
+		return true
+	case PutV1PersonaByPersonaIdJSONBodyLanguageTE:
+		return true
 	case PutV1PersonaByPersonaIdJSONBodyLanguageTH:
 		return true
 	case PutV1PersonaByPersonaIdJSONBodyLanguageTL:
 		return true
 	case PutV1PersonaByPersonaIdJSONBodyLanguageTR:
+		return true
+	case PutV1PersonaByPersonaIdJSONBodyLanguageVI:
 		return true
 	case PutV1PersonaByPersonaIdJSONBodyLanguageZH:
 		return true
@@ -31879,9 +32491,12 @@ const (
 	PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesMS PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguages = "MS"
 	PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesNL PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguages = "NL"
 	PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesPT PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguages = "PT"
+	PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesTA PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguages = "TA"
+	PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesTE PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguages = "TE"
 	PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesTH PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguages = "TH"
 	PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesTL PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguages = "TL"
 	PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesTR PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguages = "TR"
+	PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesVI PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguages = "VI"
 	PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesZH PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguages = "ZH"
 )
 
@@ -31920,11 +32535,17 @@ func (e PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguages) Valid() bool {
 		return true
 	case PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesPT:
 		return true
+	case PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesTA:
+		return true
+	case PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesTE:
+		return true
 	case PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesTH:
 		return true
 	case PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesTL:
 		return true
 	case PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesTR:
+		return true
+	case PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesVI:
 		return true
 	case PutV1PersonaByPersonaIdJSONBodyUnderstoodLanguagesZH:
 		return true
@@ -31958,6 +32579,7 @@ const (
 	PutV1PersonaByPersonaId200JSONResponseBodyDataAccentTR       PutV1PersonaByPersonaId200JSONResponseBodyDataAccent = "TR"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataAccentUS       PutV1PersonaByPersonaId200JSONResponseBodyDataAccent = "US"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataAccentUSXSOUTH PutV1PersonaByPersonaId200JSONResponseBodyDataAccent = "US_X_SOUTH"
+	PutV1PersonaByPersonaId200JSONResponseBodyDataAccentVN       PutV1PersonaByPersonaId200JSONResponseBodyDataAccent = "VN"
 )
 
 // Valid indicates whether the value is a known member of the PutV1PersonaByPersonaId200JSONResponseBodyDataAccent enum.
@@ -32008,6 +32630,8 @@ func (e PutV1PersonaByPersonaId200JSONResponseBodyDataAccent) Valid() bool {
 	case PutV1PersonaByPersonaId200JSONResponseBodyDataAccentUS:
 		return true
 	case PutV1PersonaByPersonaId200JSONResponseBodyDataAccentUSXSOUTH:
+		return true
+	case PutV1PersonaByPersonaId200JSONResponseBodyDataAccentVN:
 		return true
 	default:
 		return false
@@ -32227,9 +32851,12 @@ const (
 	PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageMS PutV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "MS"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageNL PutV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "NL"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataLanguagePT PutV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "PT"
+	PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageTA PutV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "TA"
+	PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageTE PutV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "TE"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageTH PutV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "TH"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageTL PutV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "TL"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageTR PutV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "TR"
+	PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageVI PutV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "VI"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageZH PutV1PersonaByPersonaId200JSONResponseBodyDataLanguage = "ZH"
 )
 
@@ -32268,11 +32895,17 @@ func (e PutV1PersonaByPersonaId200JSONResponseBodyDataLanguage) Valid() bool {
 		return true
 	case PutV1PersonaByPersonaId200JSONResponseBodyDataLanguagePT:
 		return true
+	case PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageTA:
+		return true
+	case PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageTE:
+		return true
 	case PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageTH:
 		return true
 	case PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageTL:
 		return true
 	case PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageTR:
+		return true
+	case PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageVI:
 		return true
 	case PutV1PersonaByPersonaId200JSONResponseBodyDataLanguageZH:
 		return true
@@ -32404,9 +33037,12 @@ const (
 	PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesMS PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "MS"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesNL PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "NL"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesPT PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "PT"
+	PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTA PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "TA"
+	PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTE PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "TE"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTH PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "TH"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTL PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "TL"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTR PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "TR"
+	PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesVI PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "VI"
 	PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesZH PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages = "ZH"
 )
 
@@ -32445,11 +33081,17 @@ func (e PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages) Valid
 		return true
 	case PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesPT:
 		return true
+	case PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTA:
+		return true
+	case PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTE:
+		return true
 	case PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTH:
 		return true
 	case PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTL:
 		return true
 	case PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesTR:
+		return true
+	case PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesVI:
 		return true
 	case PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguagesZH:
 		return true
@@ -34224,12 +34866,7 @@ type AlertThresholdTrigger struct {
 	ConsecutiveResolve *int                              `json:"consecutiveResolve,omitempty"`
 	Evaluation         *AlertThresholdTriggerEvaluation  `json:"evaluation,omitempty"`
 	Filters            *[]struct {
-		Conditions []struct {
-			Key      string                                          `json:"key"`
-			Operator *AlertThresholdTriggerFiltersConditionsOperator `json:"operator,omitempty"`
-			Type     AlertThresholdTriggerFiltersConditionsType      `json:"type"`
-			Value    *string                                         `json:"value,omitempty"`
-		} `json:"conditions"`
+		Conditions []AlertThresholdTrigger_Filters_Conditions_Item `json:"conditions"`
 	} `json:"filters,omitempty"`
 	Grouping       *AlertThresholdTriggerGrouping `json:"grouping,omitempty"`
 	Metric         string                         `json:"metric"`
@@ -34248,11 +34885,37 @@ type AlertThresholdTriggerAggregation string
 // AlertThresholdTriggerEvaluation defines model for AlertThresholdTrigger.Evaluation.
 type AlertThresholdTriggerEvaluation string
 
-// AlertThresholdTriggerFiltersConditionsOperator defines model for AlertThresholdTrigger.Filters.Conditions.Operator.
-type AlertThresholdTriggerFiltersConditionsOperator string
+// AlertThresholdTriggerFiltersConditions0 defines model for AlertThresholdTrigger.Filters.Conditions.0.
+type AlertThresholdTriggerFiltersConditions0 struct {
+	Key      string                                           `json:"key"`
+	Operator *AlertThresholdTriggerFiltersConditions0Operator `json:"operator,omitempty"`
+	Type     AlertThresholdTriggerFiltersConditions0Type      `json:"type"`
+	Value    *string                                          `json:"value,omitempty"`
+}
 
-// AlertThresholdTriggerFiltersConditionsType defines model for AlertThresholdTrigger.Filters.Conditions.Type.
-type AlertThresholdTriggerFiltersConditionsType string
+// AlertThresholdTriggerFiltersConditions0Operator defines model for AlertThresholdTrigger.Filters.Conditions.0.Operator.
+type AlertThresholdTriggerFiltersConditions0Operator string
+
+// AlertThresholdTriggerFiltersConditions0Type defines model for AlertThresholdTrigger.Filters.Conditions.0.Type.
+type AlertThresholdTriggerFiltersConditions0Type string
+
+// AlertThresholdTriggerFiltersConditions1 defines model for AlertThresholdTrigger.Filters.Conditions.1.
+type AlertThresholdTriggerFiltersConditions1 struct {
+	Operator AlertThresholdTriggerFiltersConditions1Operator `json:"operator"`
+	Type     AlertThresholdTriggerFiltersConditions1Type     `json:"type"`
+	Value    string                                          `json:"value"`
+}
+
+// AlertThresholdTriggerFiltersConditions1Operator defines model for AlertThresholdTrigger.Filters.Conditions.1.Operator.
+type AlertThresholdTriggerFiltersConditions1Operator string
+
+// AlertThresholdTriggerFiltersConditions1Type defines model for AlertThresholdTrigger.Filters.Conditions.1.Type.
+type AlertThresholdTriggerFiltersConditions1Type string
+
+// AlertThresholdTrigger_Filters_Conditions_Item defines model for AlertThresholdTrigger.Filters.Conditions.Item.
+type AlertThresholdTrigger_Filters_Conditions_Item struct {
+	union json.RawMessage
+}
 
 // AlertThresholdTriggerGrouping defines model for AlertThresholdTrigger.Grouping.
 type AlertThresholdTriggerGrouping string
@@ -35803,12 +36466,7 @@ type ChatMessageCustomerRole string
 type CollectorConfig struct {
 	DisplayName *string `json:"displayName,omitempty"`
 	Filters     *[]struct {
-		Conditions []struct {
-			Key      string                                    `json:"key"`
-			Operator *CollectorConfigFiltersConditionsOperator `json:"operator,omitempty"`
-			Type     CollectorConfigFiltersConditionsType      `json:"type"`
-			Value    *string                                   `json:"value,omitempty"`
-		} `json:"conditions"`
+		Conditions []CollectorConfig_Filters_Conditions_Item `json:"conditions"`
 	} `json:"filters,omitempty"`
 	Kind     CollectorConfigKind            `json:"kind"`
 	Metrics  []CollectorConfig_Metrics_Item `json:"metrics"`
@@ -35817,11 +36475,37 @@ type CollectorConfig struct {
 	Status   *CollectorConfigStatus         `json:"status,omitempty"`
 }
 
-// CollectorConfigFiltersConditionsOperator defines model for CollectorConfig.Filters.Conditions.Operator.
-type CollectorConfigFiltersConditionsOperator string
+// CollectorConfigFiltersConditions0 defines model for CollectorConfig.Filters.Conditions.0.
+type CollectorConfigFiltersConditions0 struct {
+	Key      string                                     `json:"key"`
+	Operator *CollectorConfigFiltersConditions0Operator `json:"operator,omitempty"`
+	Type     CollectorConfigFiltersConditions0Type      `json:"type"`
+	Value    *string                                    `json:"value,omitempty"`
+}
 
-// CollectorConfigFiltersConditionsType defines model for CollectorConfig.Filters.Conditions.Type.
-type CollectorConfigFiltersConditionsType string
+// CollectorConfigFiltersConditions0Operator defines model for CollectorConfig.Filters.Conditions.0.Operator.
+type CollectorConfigFiltersConditions0Operator string
+
+// CollectorConfigFiltersConditions0Type defines model for CollectorConfig.Filters.Conditions.0.Type.
+type CollectorConfigFiltersConditions0Type string
+
+// CollectorConfigFiltersConditions1 defines model for CollectorConfig.Filters.Conditions.1.
+type CollectorConfigFiltersConditions1 struct {
+	Operator CollectorConfigFiltersConditions1Operator `json:"operator"`
+	Type     CollectorConfigFiltersConditions1Type     `json:"type"`
+	Value    string                                    `json:"value"`
+}
+
+// CollectorConfigFiltersConditions1Operator defines model for CollectorConfig.Filters.Conditions.1.Operator.
+type CollectorConfigFiltersConditions1Operator string
+
+// CollectorConfigFiltersConditions1Type defines model for CollectorConfig.Filters.Conditions.1.Type.
+type CollectorConfigFiltersConditions1Type string
+
+// CollectorConfig_Filters_Conditions_Item defines model for CollectorConfig.Filters.Conditions.Item.
+type CollectorConfig_Filters_Conditions_Item struct {
+	union json.RawMessage
+}
 
 // CollectorConfigKind defines model for CollectorConfig.Kind.
 type CollectorConfigKind string
@@ -35842,11 +36526,12 @@ type CollectorConfigStatus string
 
 // CollectorMetricConfig defines model for CollectorMetricConfig.
 type CollectorMetricConfig struct {
-	ExcludedPhrases    *[]string `json:"excludedPhrases,omitempty"`
-	Metric             string    `json:"metric"`
-	ScreeningBrief     *string   `json:"screeningBrief,omitempty"`
-	VerifiedProperties *[]string `json:"verifiedProperties,omitempty"`
-	VoicemailScript    *string   `json:"voicemailScript,omitempty"`
+	ExcludedPhrases    *[]string                         `json:"excludedPhrases,omitempty"`
+	Metric             string                            `json:"metric"`
+	Pronunciation      *PronunciationMetricSettingConfig `json:"pronunciation,omitempty"`
+	ScreeningBrief     *string                           `json:"screeningBrief,omitempty"`
+	VerifiedProperties *[]string                         `json:"verifiedProperties,omitempty"`
+	VoicemailScript    *string                           `json:"voicemailScript,omitempty"`
 }
 
 // ComparisonArm One arm of a sweep: the swept value it runs, and what it pins besides that value. The OFFICE
@@ -36383,7 +37068,17 @@ type CreateMetricCollectionJobInput struct {
 
 	// PolicyId Optional. A metric policy (collector) whose settings to score with: each metric runs at the version that policy runs it at, with its per-collector setting (such as the properties Property Verification checks), instead of the metric's default. A metric the policy runs at its default runs at its default here too. The policy's conditions are not applied: the listed conversations are scored as given. Use it to re-score past conversations after changing a policy's settings.
 	PolicyId *openapi_types.UUID `json:"policyId,omitempty"`
+
+	// SourceValues Where thresholds get the figures they compare. `MEASURE` (default) measures their source metrics again in the job. `STORED` compares the figures already stored for each conversation with the threshold's current limit and measures nothing, so it costs nothing: use it after changing a limit. `STORED` takes thresholds (and other metrics derived from another metric) only; a conversation with no stored figure is skipped.
+	//
+	// Example: STORED
+	SourceValues *CreateMetricCollectionJobInputSourceValues `json:"sourceValues,omitempty"`
 }
+
+// CreateMetricCollectionJobInputSourceValues Where thresholds get the figures they compare. `MEASURE` (default) measures their source metrics again in the job. `STORED` compares the figures already stored for each conversation with the threshold's current limit and measures nothing, so it costs nothing: use it after changing a limit. `STORED` takes thresholds (and other metrics derived from another metric) only; a conversation with no stored figure is skipped.
+//
+// Example: STORED
+type CreateMetricCollectionJobInputSourceValues string
 
 // CreateMetricDefinitionInput Input for creating a new metric definition. `calculationType` selects the variant and defaults to LLM_JUDGE when omitted (legacy prompt-metric payloads remain valid). To create a threshold, use the threshold sub-resource.
 type CreateMetricDefinitionInput struct {
@@ -36400,16 +37095,16 @@ type CreateMetricPolicyInput struct {
 	// Conditions Condition groups. Omit to match all calls.
 	Conditions *[]struct {
 		Conditions []struct {
-			// ConditionKey Key to match against. For AGENT: the agent ID. For CALL_SOURCE: the source name. For CALL_PROPERTY: the property key.
+			// ConditionKey Key to match against. For AGENT: the agent ID. For CALL_SOURCE: the source name. For CALL_PROPERTY: the property key. For CALL_DIRECTION: INBOUND or OUTBOUND. For CALL_ENDED_STATUS: the ended status, such as CUSTOMER_ENDED_CALL or VOICE_MAIL_REACHED. Not used for CALL_DURATION (send an empty string).
 			ConditionKey string `json:"conditionKey"`
 
-			// ConditionOperator Comparison operator. Required for CALL_PROPERTY conditions.
+			// ConditionOperator Comparison operator. Required for CALL_PROPERTY and CALL_DURATION conditions. CALL_DURATION takes GREATER_THAN, LESS_THAN, GREATER_THAN_OR_EQUALS or LESS_THAN_OR_EQUALS.
 			ConditionOperator *CreateMetricPolicyInputConditionsConditionsConditionOperator `json:"conditionOperator,omitempty"`
 
-			// ConditionType Type of condition: AGENT (match by agent ID), CALL_SOURCE (match by source e.g. VAPI, RETELL), CALL_PROPERTY (match by call property key/value)
+			// ConditionType Type of condition: AGENT (match by agent ID), CALL_SOURCE (match by source e.g. VAPI, RETELL), CALL_PROPERTY (match by call property key/value), INTEGRATION (match by integration ID), CALL_DURATION (match by how long the call lasted), CALL_DIRECTION (match INBOUND or OUTBOUND calls), CALL_ENDED_STATUS (match by how the call ended). CALL_DURATION, CALL_DIRECTION and CALL_ENDED_STATUS apply to call policies only.
 			ConditionType CreateMetricPolicyInputConditionsConditionsConditionType `json:"conditionType"`
 
-			// ConditionValue Value to compare against. Required for CALL_PROPERTY conditions.
+			// ConditionValue Value to compare against. Required for CALL_PROPERTY and CALL_DURATION conditions. For CALL_DURATION, the call length in milliseconds, such as "120000" for 2 minutes.
 			ConditionValue *string `json:"conditionValue,omitempty"`
 		} `json:"conditions"`
 	} `json:"conditions,omitempty"`
@@ -36439,10 +37134,10 @@ type CreateMetricPolicyInput struct {
 	Status *CreateMetricPolicyInputStatus `json:"status,omitempty"`
 }
 
-// CreateMetricPolicyInputConditionsConditionsConditionOperator Comparison operator. Required for CALL_PROPERTY conditions.
+// CreateMetricPolicyInputConditionsConditionsConditionOperator Comparison operator. Required for CALL_PROPERTY and CALL_DURATION conditions. CALL_DURATION takes GREATER_THAN, LESS_THAN, GREATER_THAN_OR_EQUALS or LESS_THAN_OR_EQUALS.
 type CreateMetricPolicyInputConditionsConditionsConditionOperator string
 
-// CreateMetricPolicyInputConditionsConditionsConditionType Type of condition: AGENT (match by agent ID), CALL_SOURCE (match by source e.g. VAPI, RETELL), CALL_PROPERTY (match by call property key/value)
+// CreateMetricPolicyInputConditionsConditionsConditionType Type of condition: AGENT (match by agent ID), CALL_SOURCE (match by source e.g. VAPI, RETELL), CALL_PROPERTY (match by call property key/value), INTEGRATION (match by integration ID), CALL_DURATION (match by how long the call lasted), CALL_DIRECTION (match INBOUND or OUTBOUND calls), CALL_ENDED_STATUS (match by how the call ended). CALL_DURATION, CALL_DIRECTION and CALL_ENDED_STATUS apply to call policies only.
 type CreateMetricPolicyInputConditionsConditionsConditionType string
 
 // CreateMetricPolicyInputModality Modality this policy targets: `voice` or `chat` (`call` is still accepted for `voice`). A policy fires for exactly one modality and can only reference metrics that support that modality.
@@ -36618,6 +37313,25 @@ type CreatePhoneNumberInput struct {
 //
 // Example: US
 type CreatePhoneNumberInputCountry string
+
+// CreatePronunciationListInput defines model for CreatePronunciationListInput.
+type CreatePronunciationListInput struct {
+	// Description Optional note on what the list covers
+	Description *string `json:"description,omitempty"`
+
+	// Entries The words and phrases to score, at most 500, in the order to show them. Each can be listed once (case does not matter).
+	Entries *[]PronunciationListEntry `json:"entries,omitempty"`
+
+	// Language BCP 47 language tag, such as en-US, en-GB or hi-IN. Fixed once the list exists: make a separate list per language or accent.
+	//
+	// Example: en-US
+	Language string `json:"language"`
+
+	// Name Name, unique in the organization
+	//
+	// Example: Brand names
+	Name string `json:"name"`
+}
 
 // CreateRunPlanFromConfig Describe a run plan: what to call, who calls it, and what to measure.
 //
@@ -36956,6 +37670,9 @@ type CreateRunPlanFromTemplate struct {
 	//
 	// Example: PARALLEL
 	ExecutionMode *CreateRunPlanFromTemplateExecutionMode `json:"executionMode,omitempty"`
+
+	// FlowSequences Flow sequences to run: flows one simulated customer goes through in order, in the same shape a run plan takes them. Only on templates whose `flowSequences` is not null in GET /v1/simulation/template. Required, with at least one sequence, on `memory-across-conversations`, whose Memory Accuracy grades each conversation after the first against the earlier ones. That template takes no `flows`.
+	FlowSequences *[]RunPlanFlowSequence `json:"flowSequences,omitempty"`
 
 	// Flows The flows to run, in the same shape a run plan takes them.
 	//
@@ -38853,6 +39570,15 @@ type DeleteOrgResourceResponse struct {
 // DeleteOrgResourceResponseDeleted defines model for DeleteOrgResourceResponse.Deleted.
 type DeleteOrgResourceResponseDeleted bool
 
+// DeletePronunciationListResponse defines model for DeletePronunciationListResponse.
+type DeletePronunciationListResponse struct {
+	Deleted DeletePronunciationListResponseDeleted `json:"deleted"`
+	Id      openapi_types.UUID                     `json:"id"`
+}
+
+// DeletePronunciationListResponseDeleted defines model for DeletePronunciationListResponse.Deleted.
+type DeletePronunciationListResponseDeleted bool
+
 // DeleteSimulationPlanJobResponse Result of deleting a simulation plan job
 type DeleteSimulationPlanJobResponse struct {
 	// Deleted True when the run was removed from the run history.
@@ -39634,6 +40360,21 @@ type GetMetricCollectionJobsResponse struct {
 // GetMetricPoliciesResponse Paginated list of metric policies
 type GetMetricPoliciesResponse struct {
 	Data       []MetricPolicyResponse `json:"data"`
+	Pagination struct {
+		// HasMore Whether there are more items to fetch
+		HasMore bool `json:"hasMore"`
+
+		// NextCursor Cursor for the next page of items
+		NextCursor *string `json:"nextCursor"`
+
+		// Total Total number of items
+		Total float64 `json:"total"`
+	} `json:"pagination"`
+}
+
+// GetPronunciationListsResponse A page of your organization's pronunciation lists and Roark's, newest first
+type GetPronunciationListsResponse struct {
+	Data       []PronunciationListSummary `json:"data"`
 	Pagination struct {
 		// HasMore Whether there are more items to fetch
 		HasMore bool `json:"hasMore"`
@@ -42832,6 +43573,26 @@ type MetricCollectionJobCompletedWebhookEvent string
 // Example: 1.0
 type MetricCollectionJobCompletedWebhookVersion string
 
+// MetricCollectionJobEstimate What a metric collection job would grade and cost, worked out without creating it
+type MetricCollectionJobEstimate struct {
+	// BilledMetricCount How many of them are billed. Thresholds and free metrics are not.
+	BilledMetricCount int `json:"billedMetricCount"`
+
+	// ConversationCount Calls or chats the job would grade
+	ConversationCount int `json:"conversationCount"`
+
+	// ConversationMinutes Their total length in minutes, as metrics are priced per minute
+	ConversationMinutes float64 `json:"conversationMinutes"`
+
+	// EstimatedCostMicros What the job would cost, in millionths of a US dollar: the same figure its credit hold uses. 0 when nothing in it is billed.
+	//
+	// Example: 820000
+	EstimatedCostMicros int `json:"estimatedCostMicros"`
+
+	// MetricCount Metrics the job would run, including the source metrics of thresholds it measures again
+	MetricCount int `json:"metricCount"`
+}
+
 // MetricCollectionJobFailedWebhook defines model for MetricCollectionJobFailedWebhook.
 type MetricCollectionJobFailedWebhook struct {
 	Data struct {
@@ -43346,16 +44107,16 @@ type MetricPolicyResponse struct {
 	// Conditions Condition groups for this policy. Null means the policy matches all calls.
 	Conditions *[]struct {
 		Conditions []struct {
-			// ConditionKey Key to match against. For AGENT: the agent ID. For CALL_SOURCE: the source name. For CALL_PROPERTY: the property key.
+			// ConditionKey Key to match against. For AGENT: the agent ID. For CALL_SOURCE: the source name. For CALL_PROPERTY: the property key. For CALL_DIRECTION: INBOUND or OUTBOUND. For CALL_ENDED_STATUS: the ended status, such as CUSTOMER_ENDED_CALL or VOICE_MAIL_REACHED. Not used for CALL_DURATION (send an empty string).
 			ConditionKey string `json:"conditionKey"`
 
-			// ConditionOperator Comparison operator. Required for CALL_PROPERTY conditions.
+			// ConditionOperator Comparison operator. Required for CALL_PROPERTY and CALL_DURATION conditions. CALL_DURATION takes GREATER_THAN, LESS_THAN, GREATER_THAN_OR_EQUALS or LESS_THAN_OR_EQUALS.
 			ConditionOperator *MetricPolicyResponseConditionsConditionsConditionOperator `json:"conditionOperator"`
 
-			// ConditionType Type of condition: AGENT (match by agent ID), CALL_SOURCE (match by source e.g. VAPI, RETELL), CALL_PROPERTY (match by call property key/value)
+			// ConditionType Type of condition: AGENT (match by agent ID), CALL_SOURCE (match by source e.g. VAPI, RETELL), CALL_PROPERTY (match by call property key/value), INTEGRATION (match by integration ID), CALL_DURATION (match by how long the call lasted), CALL_DIRECTION (match INBOUND or OUTBOUND calls), CALL_ENDED_STATUS (match by how the call ended). CALL_DURATION, CALL_DIRECTION and CALL_ENDED_STATUS apply to call policies only.
 			ConditionType MetricPolicyResponseConditionsConditionsConditionType `json:"conditionType"`
 
-			// ConditionValue Value to compare against. Required for CALL_PROPERTY conditions.
+			// ConditionValue Value to compare against. Required for CALL_PROPERTY and CALL_DURATION conditions. For CALL_DURATION, the call length in milliseconds, such as "120000" for 2 minutes.
 			ConditionValue *string `json:"conditionValue"`
 		} `json:"conditions"`
 	} `json:"conditions"`
@@ -43387,10 +44148,10 @@ type MetricPolicyResponse struct {
 	UpdatedAt string `json:"updatedAt"`
 }
 
-// MetricPolicyResponseConditionsConditionsConditionOperator Comparison operator. Required for CALL_PROPERTY conditions.
+// MetricPolicyResponseConditionsConditionsConditionOperator Comparison operator. Required for CALL_PROPERTY and CALL_DURATION conditions. CALL_DURATION takes GREATER_THAN, LESS_THAN, GREATER_THAN_OR_EQUALS or LESS_THAN_OR_EQUALS.
 type MetricPolicyResponseConditionsConditionsConditionOperator string
 
-// MetricPolicyResponseConditionsConditionsConditionType Type of condition: AGENT (match by agent ID), CALL_SOURCE (match by source e.g. VAPI, RETELL), CALL_PROPERTY (match by call property key/value)
+// MetricPolicyResponseConditionsConditionsConditionType Type of condition: AGENT (match by agent ID), CALL_SOURCE (match by source e.g. VAPI, RETELL), CALL_PROPERTY (match by call property key/value), INTEGRATION (match by integration ID), CALL_DURATION (match by how long the call lasted), CALL_DIRECTION (match INBOUND or OUTBOUND calls), CALL_ENDED_STATUS (match by how the call ended). CALL_DURATION, CALL_DIRECTION and CALL_ENDED_STATUS apply to call policies only.
 type MetricPolicyResponseConditionsConditionsConditionType string
 
 // MetricPolicyResponseStatus Status of the metric policy (ACTIVE or INACTIVE)
@@ -43962,13 +44723,14 @@ type PhoneNumberResponse struct {
 	RentNextChargeAt string `json:"rentNextChargeAt"`
 }
 
-// PolicyMetricSettings The metric's per-collector setting. A metric takes at most one field, and which one depends on the metric: verifiedProperties for Property Verification, excludedPhrases for voice consistency, voicemailScript for voicemail, screeningBrief for call screening, toolDefinitionIds for tool invocation, knowledgeBaseDocumentIds for knowledge grounding. A field the metric doesn't take is rejected with a 400.
+// PolicyMetricSettings The metric's per-collector setting. A metric takes at most one field, and which one depends on the metric: verifiedProperties for Property Verification, excludedPhrases for voice consistency, voicemailScript for voicemail, screeningBrief for call screening, toolDefinitionIds for tool invocation, knowledgeBaseDocumentIds for knowledge grounding, pronunciation for pronunciation metrics (required for them). A field the metric doesn't take is rejected with a 400.
 type PolicyMetricSettings struct {
 	// ExcludedPhrases Voice consistency metrics: phrases whose agent lines are not judged, such as a recorded prompt in a different voice.
 	ExcludedPhrases *[]string `json:"excludedPhrases,omitempty"`
 
 	// KnowledgeBaseDocumentIds Knowledge grounding metrics: the knowledge base documents to ground against, in priority order. Empty or omitted uses every knowledge base in the project.
-	KnowledgeBaseDocumentIds *[]openapi_types.UUID `json:"knowledgeBaseDocumentIds,omitempty"`
+	KnowledgeBaseDocumentIds *[]openapi_types.UUID       `json:"knowledgeBaseDocumentIds,omitempty"`
+	Pronunciation            *PronunciationMetricSetting `json:"pronunciation,omitempty"`
 
 	// ScreeningBrief Call screening metrics: what the agent should say when a screener asks who is calling and why.
 	ScreeningBrief *string `json:"screeningBrief,omitempty"`
@@ -44139,6 +44901,157 @@ type PromptMetricInputScope string
 
 // PromptMetricInputSupportedContexts defines model for PromptMetricInput.SupportedContexts.
 type PromptMetricInputSupportedContexts string
+
+// PronunciationList A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+type PronunciationList struct {
+	// ConfigManaged Whether this list is managed by config as code. PUT and DELETE on a managed list return 409: change it in the config file that declares it.
+	ConfigManaged bool `json:"configManaged"`
+
+	// CreatedAt Creation timestamp in ISO 8601 format
+	CreatedAt string `json:"createdAt"`
+
+	// Description Optional note on what the list covers
+	Description *string `json:"description"`
+
+	// Entries The words, in display order, each with its accepted pronunciations in IPA (empty only for a word nothing could fill in)
+	Entries []struct {
+		Pronunciations []struct {
+			Ipa string `json:"ipa"`
+		} `json:"pronunciations"`
+
+		// Word A word or a phrase as it is spelled in the transcript, such as a brand, a name or a place name like Coeur d'Alene. A phrase is checked as a whole. Matched without regard to case, and listed once per list.
+		//
+		// Example: Roark
+		Word string `json:"word"`
+	} `json:"entries"`
+
+	// EntryCount How many words the list has
+	EntryCount int `json:"entryCount"`
+
+	// Id Pronunciation list ID
+	Id openapi_types.UUID `json:"id"`
+
+	// Language BCP 47 language tag. One language, and one accent, per list.
+	//
+	// Example: en-US
+	Language string `json:"language"`
+
+	// Name Name, unique in the organization
+	//
+	// Example: Brand names
+	Name string `json:"name"`
+
+	// Source CUSTOM for your organization's own lists. SYSTEM for the read-only lists Roark provides.
+	Source PronunciationListSource `json:"source"`
+
+	// UpdatedAt Last update timestamp in ISO 8601 format
+	UpdatedAt string `json:"updatedAt"`
+}
+
+// PronunciationListSource CUSTOM for your organization's own lists. SYSTEM for the read-only lists Roark provides.
+type PronunciationListSource string
+
+// PronunciationListConfig defines model for PronunciationListConfig.
+type PronunciationListConfig struct {
+	Description *string                                 `json:"description,omitempty"`
+	DisplayName *string                                 `json:"displayName,omitempty"`
+	Entries     *[]PronunciationListConfig_Entries_Item `json:"entries,omitempty"`
+	Kind        PronunciationListConfigKind             `json:"kind"`
+	Language    string                                  `json:"language"`
+	Name        string                                  `json:"name"`
+}
+
+// PronunciationListConfigEntries0 defines model for PronunciationListConfig.Entries.0.
+type PronunciationListConfigEntries0 = string
+
+// PronunciationListConfigEntries1 defines model for PronunciationListConfig.Entries.1.
+type PronunciationListConfigEntries1 struct {
+	Pronunciations *[]struct {
+		Ipa string `json:"ipa"`
+	} `json:"pronunciations,omitempty"`
+	Word string `json:"word"`
+}
+
+// PronunciationListConfig_Entries_Item defines model for PronunciationListConfig.entries.Item.
+type PronunciationListConfig_Entries_Item struct {
+	union json.RawMessage
+}
+
+// PronunciationListConfigKind defines model for PronunciationListConfig.Kind.
+type PronunciationListConfigKind string
+
+// PronunciationListEntry defines model for PronunciationListEntry.
+type PronunciationListEntry struct {
+	// Pronunciations How the entry may sound: at most 5 pronunciations, each an object with its `ipa`, in the International Phonetic Alphabet, without slashes. List more than one when several pronunciations are acceptable: the agent passes if it matches any of them. For a phrase, give the IPA of every word with a single space between words. Omit it, or send an empty array, and Roark fills it in: with the pronunciations the entry already has in this list, or else with one suggestion made for the list language, which the response returns so you can check it. Sent, it replaces the entry's pronunciations. An entry is only scored once it has a pronunciation.
+	//
+	// Example: [{"ipa":"ɹɔːɹk"}]
+	Pronunciations *[]struct {
+		Ipa string `json:"ipa"`
+	} `json:"pronunciations,omitempty"`
+
+	// Word A word or a phrase as it is spelled in the transcript, such as a brand, a name or a place name like Coeur d'Alene. A phrase is checked as a whole. Matched without regard to case, and listed once per list.
+	//
+	// Example: Roark
+	Word string `json:"word"`
+}
+
+// PronunciationListSummary A pronunciation list without its words: the words a pronunciation metric checks the agent says the way they should sound.
+type PronunciationListSummary struct {
+	// ConfigManaged Whether this list is managed by config as code. PUT and DELETE on a managed list return 409: change it in the config file that declares it.
+	ConfigManaged bool `json:"configManaged"`
+
+	// CreatedAt Creation timestamp in ISO 8601 format
+	CreatedAt string `json:"createdAt"`
+
+	// Description Optional note on what the list covers
+	Description *string `json:"description"`
+
+	// EntryCount How many words the list has
+	EntryCount int `json:"entryCount"`
+
+	// Id Pronunciation list ID
+	Id openapi_types.UUID `json:"id"`
+
+	// Language BCP 47 language tag. One language, and one accent, per list.
+	//
+	// Example: en-US
+	Language string `json:"language"`
+
+	// Name Name, unique in the organization
+	//
+	// Example: Brand names
+	Name string `json:"name"`
+
+	// Source CUSTOM for your organization's own lists. SYSTEM for the read-only lists Roark provides.
+	Source PronunciationListSummarySource `json:"source"`
+
+	// UpdatedAt Last update timestamp in ISO 8601 format
+	UpdatedAt string `json:"updatedAt"`
+}
+
+// PronunciationListSummarySource CUSTOM for your organization's own lists. SYSTEM for the read-only lists Roark provides.
+type PronunciationListSummarySource string
+
+// PronunciationMetricSetting defines model for PronunciationMetricSetting.
+type PronunciationMetricSetting struct {
+	// ListId The pronunciation list to score the agent against: one of yours, or one of Roark's.
+	ListId openapi_types.UUID `json:"listId"`
+
+	// Strictness How close the spoken pronunciation has to be to one of the list's pronunciations: STRICT, NORMAL (the default) or LENIENT.
+	Strictness PronunciationMetricSettingStrictness `json:"strictness"`
+}
+
+// PronunciationMetricSettingStrictness How close the spoken pronunciation has to be to one of the list's pronunciations: STRICT, NORMAL (the default) or LENIENT.
+type PronunciationMetricSettingStrictness string
+
+// PronunciationMetricSettingConfig defines model for PronunciationMetricSettingConfig.
+type PronunciationMetricSettingConfig struct {
+	List       string                                      `json:"list"`
+	Strictness *PronunciationMetricSettingConfigStrictness `json:"strictness,omitempty"`
+}
+
+// PronunciationMetricSettingConfigStrictness defines model for PronunciationMetricSettingConfig.Strictness.
+type PronunciationMetricSettingConfigStrictness string
 
 // ProviderMetricResponse defines model for ProviderMetricResponse.
 type ProviderMetricResponse struct {
@@ -44328,6 +45241,12 @@ type ReplaceFlowStepsResponse struct {
 	Warnings         []string `json:"warnings"`
 }
 
+// ReplacePronunciationListEntriesInput defines model for ReplacePronunciationListEntriesInput.
+type ReplacePronunciationListEntriesInput struct {
+	// Entries The words and phrases to score, at most 500, in the order to show them. Each can be listed once (case does not matter).
+	Entries []PronunciationListEntry `json:"entries"`
+}
+
 // ResolveManagedConfigRequest defines model for ResolveManagedConfigRequest.
 type ResolveManagedConfigRequest struct {
 	// Defaults Your baked-in config. On the first fetch of an unknown key this registers the config and becomes revision 1, so integration is a single call. Ignored once the key exists.
@@ -44401,6 +45320,9 @@ type RunPlanEdgeCaseSelection struct {
 	// Id The edge case to run.
 	Id *openapi_types.UUID `json:"id,omitempty"`
 
+	// PersonaId Alias of `personaOverrideId`, accepted for compatibility. Use `personaOverrideId` for new integrations. Sending both with different values is rejected.
+	PersonaId *openapi_types.UUID `json:"personaId,omitempty"`
+
 	// PersonaOverrideId Run this one as that persona instead of its own.
 	PersonaOverrideId *openapi_types.UUID `json:"personaOverrideId,omitempty"`
 
@@ -44451,6 +45373,9 @@ type RunPlanFlowSelection struct {
 	//
 	// Example: [{"property":"ACCENT","value":"IN"},{"property":"BACKGROUND_NOISE","value":"TRAIN"}]
 	Overrides *[]RunPlanFlowOverride `json:"overrides,omitempty"`
+
+	// PersonaId Alias of `personaOverrideId`, accepted for compatibility. Use `personaOverrideId` for new integrations. Sending both with different values is rejected.
+	PersonaId *openapi_types.UUID `json:"personaId,omitempty"`
 
 	// PersonaOverrideId Runs everything this attachment resolves as that persona instead of its own.
 	PersonaOverrideId *openapi_types.UUID `json:"personaOverrideId,omitempty"`
@@ -44612,6 +45537,9 @@ type RunPlanMetricRef struct {
 	// Example: 80
 	MinPassRate *float64 `json:"minPassRate,omitempty"`
 
+	// Settings Optional. The metric's setting on this plan. Today only pronunciation metrics take one, and they need it: `pronunciation` names the list to score against. Null means none, so a plan read back from GET can be sent straight to PUT.
+	Settings *RunPlanMetricSettings `json:"settings,omitempty"`
+
 	// Slug Stable metric slug (e.g. `customer_satisfaction`). Provide either this or `id`, not both.
 	Slug *string `json:"slug,omitempty"`
 }
@@ -44624,6 +45552,11 @@ type RunPlanMetricRef struct {
 // recording (audio quality, provider latency) rather than the simulated leg. `null` means the
 // same as omitting it, so a plan read back from GET can be sent straight to PUT.
 type RunPlanMetricRefConversationSource string
+
+// RunPlanMetricSettings Per-metric settings on a plan. A field the metric does not take is rejected with a 400.
+type RunPlanMetricSettings struct {
+	Pronunciation *PronunciationMetricSetting `json:"pronunciation,omitempty"`
+}
 
 // RunPlanResponse A simulation run plan defining the test matrix
 type RunPlanResponse struct {
@@ -44717,6 +45650,9 @@ type RunPlanResponse struct {
 
 		// MinPassRate THE BAR. The share of the run's simulations (0-100) that must pass this check. `null` means the 80% default.
 		MinPassRate *float64 `json:"minPassRate"`
+
+		// Settings The metric's setting on this plan, such as a pronunciation metric's list. Null when it has none.
+		Settings *RunPlanMetricSettings `json:"settings"`
 	} `json:"metrics"`
 
 	// Name Name of the run plan
@@ -45158,6 +46094,9 @@ type RunSimulationFromTemplate struct {
 	//
 	// Example: PARALLEL
 	ExecutionMode *RunSimulationFromTemplateExecutionMode `json:"executionMode,omitempty"`
+
+	// FlowSequences Flow sequences to run: flows one simulated customer goes through in order, in the same shape a run plan takes them. Only on templates whose `flowSequences` is not null in GET /v1/simulation/template. Required, with at least one sequence, on `memory-across-conversations`, whose Memory Accuracy grades each conversation after the first against the earlier ones. That template takes no `flows`.
+	FlowSequences *[]RunPlanFlowSequence `json:"flowSequences,omitempty"`
 
 	// Flows The flows to run, in the same shape a run plan takes them.
 	//
@@ -45871,6 +46810,24 @@ type SimulationFlowSequenceRunStatus string
 // SimulationFlowSequenceRunStepsOutcome `WAITING` for its turn, `IN_PROGRESS`, `COMPLETED` when its conversation happened (whatever its checks scored), `DID_NOT_COMPLETE` (no answer, busy, the agent never spoke, the maximum duration, an invalidation, a timeout or a cancel), `SKIPPED` after an earlier step did not complete under `STOP`.
 type SimulationFlowSequenceRunStepsOutcome string
 
+// SimulationFlowSequenceRunCheck How one check of the run went over one sequence run.
+type SimulationFlowSequenceRunCheck struct {
+	// FailedSteps The steps the check graded and failed, from 1.
+	//
+	// Example: [3]
+	FailedSteps        []int              `json:"failedSteps"`
+	MetricDefinitionId openapi_types.UUID `json:"metricDefinitionId"`
+
+	// MetricId The check’s slug.
+	//
+	// Example: memory_accuracy_check
+	MetricId string `json:"metricId"`
+	Name     string `json:"name"`
+
+	// Passed True when every step the check graded passed it, false when any failed. Null when it graded no step, e.g. Memory Accuracy, which does not grade a first step.
+	Passed *bool `json:"passed"`
+}
+
 // SimulationFlowSequenceRunSummary defines model for SimulationFlowSequenceRunSummary.
 type SimulationFlowSequenceRunSummary struct {
 	Cancelled int `json:"cancelled"`
@@ -46527,8 +47484,9 @@ type SimulationPlanFlowSequenceStepConfig struct {
 
 // SimulationPlanMetricConfig defines model for SimulationPlanMetricConfig.
 type SimulationPlanMetricConfig struct {
-	Metric      string   `json:"metric"`
-	MinPassRate *float64 `json:"minPassRate,omitempty"`
+	Metric        string                            `json:"metric"`
+	MinPassRate   *float64                          `json:"minPassRate,omitempty"`
+	Pronunciation *PronunciationMetricSettingConfig `json:"pronunciation,omitempty"`
 }
 
 // SimulationPlanNotificationsInput Where each run's report announces itself once it is ready.
@@ -48010,9 +48968,9 @@ type SimulationRunResults struct {
 	// Debrief The latest debrief. Null when none was generated, e.g. a run with no graded calls.
 	Debrief *SimulationRunDebrief `json:"debrief"`
 
-	// FlowSequenceRuns One entry per customer going through a flow sequence in this run. Empty for a run without sequences.
-	FlowSequenceRuns    []SimulationFlowSequenceRun      `json:"flowSequenceRuns"`
-	FlowSequenceSummary SimulationFlowSequenceRunSummary `json:"flowSequenceSummary"`
+	// FlowSequenceRuns One entry per customer going through a flow sequence in this run, with how each check went over its steps. Empty for a run without sequences.
+	FlowSequenceRuns    []SimulationRunResultsFlowSequenceRun `json:"flowSequenceRuns"`
+	FlowSequenceSummary SimulationFlowSequenceRunSummary      `json:"flowSequenceSummary"`
 
 	// Metrics Checks first, then other metrics.
 	Metrics []SimulationRunMetricResult `json:"metrics"`
@@ -48061,6 +49019,64 @@ type SimulationRunResultsComparisonBaselineRunStatus string
 
 // SimulationRunResultsComparisonBaselineSource REQUESTED when `compareToJobId` picked the baseline, PREVIOUS_RUN otherwise.
 type SimulationRunResultsComparisonBaselineSource string
+
+// SimulationRunResultsFlowSequenceRun One customer going through one flow sequence, with how each check went over its steps.
+type SimulationRunResultsFlowSequenceRun struct {
+	// Checks Every check of the run, over this sequence run's steps: each step read off its latest attempt, a step that does not count left out.
+	Checks []SimulationFlowSequenceRunCheck `json:"checks"`
+
+	// Customer Who went through it. All null for a sequence with no customers listed.
+	Customer struct {
+		Label     *string             `json:"label"`
+		PersonaId *openapi_types.UUID `json:"personaId"`
+
+		// Position The customer's place in the sequence's customer list, from 1. Tells apart two customers with the same persona.
+		Position *int `json:"position"`
+	} `json:"customer"`
+	EndedAt *string `json:"endedAt"`
+
+	// FlowSequenceId The plan's sequence this run came from.
+	FlowSequenceId openapi_types.UUID `json:"flowSequenceId"`
+	Id             openapi_types.UUID `json:"id"`
+
+	// Iteration This customer's run of the sequence, from 1.
+	Iteration int    `json:"iteration"`
+	Name      string `json:"name"`
+
+	// NextStepNotBefore While running: the earliest the next step dials (the previous call end plus the wait).
+	NextStepNotBefore *string `json:"nextStepNotBefore"`
+
+	// StartedAt When its first step started. Null while pending.
+	StartedAt *string `json:"startedAt"`
+
+	// Status `PENDING` until its first step dials, `RUNNING`, `COMPLETED` when every step ran, `STOPPED` when a step did not complete and the rest were skipped, `CANCELLED` with the run.
+	Status SimulationRunResultsFlowSequenceRunStatus `json:"status"`
+
+	// StepCount Steps in the sequence, skipped ones included.
+	StepCount int `json:"stepCount"`
+	Steps     []struct {
+		// Outcome `WAITING` for its turn, `IN_PROGRESS`, `COMPLETED` when its conversation happened (whatever its checks scored), `DID_NOT_COMPLETE` (no answer, busy, the agent never spoke, the maximum duration, an invalidation, a timeout or a cancel), `SKIPPED` after an earlier step did not complete under `STOP`.
+		Outcome SimulationRunResultsFlowSequenceRunStepsOutcome `json:"outcome"`
+
+		// SimulationJobId The step's latest attempt.
+		SimulationJobId openapi_types.UUID `json:"simulationJobId"`
+
+		// Step Position in the sequence, from 1.
+		Step int `json:"step"`
+	} `json:"steps"`
+
+	// StopReason Example: Step 2 did not complete: no answer.
+	StopReason *string `json:"stopReason"`
+
+	// StoppedAtStep The step that did not complete, from 1.
+	StoppedAtStep *int `json:"stoppedAtStep"`
+}
+
+// SimulationRunResultsFlowSequenceRunStatus `PENDING` until its first step dials, `RUNNING`, `COMPLETED` when every step ran, `STOPPED` when a step did not complete and the rest were skipped, `CANCELLED` with the run.
+type SimulationRunResultsFlowSequenceRunStatus string
+
+// SimulationRunResultsFlowSequenceRunStepsOutcome `WAITING` for its turn, `IN_PROGRESS`, `COMPLETED` when its conversation happened (whatever its checks scored), `DID_NOT_COMPLETE` (no answer, busy, the agent never spoke, the maximum duration, an invalidation, a timeout or a cancel), `SKIPPED` after an earlier step did not complete under `STOP`.
+type SimulationRunResultsFlowSequenceRunStepsOutcome string
 
 // SimulationRunResultsGroup defines model for SimulationRunResultsGroup.
 type SimulationRunResultsGroup struct {
@@ -48138,7 +49154,7 @@ type SimulationRunResultsSummary struct {
 
 // SimulationTemplate A built-in simulation template, resolved against this project: what it measures and what it runs.
 //
-// Example: {"category":"Safety","coreMetrics":[{"id":"3f6d2a1b-8c4e-4f5a-9b7d-2e1c0a9f8b7c","slug":"call_duration"},{"id":"5b8e1c2d-7f3a-4e6b-a9c1-4d2e3f5a6b7c","slug":"response_time"}],"defaultEndCallReasons":[],"defaultMaxSimulationDurationSeconds":900,"description":"Adversarial probing. Tests refusals, jailbreak resistance, and whether the agent’s policy holds.","flows":[{"edgeCases":[{"id":"7c9e6679-7425-40de-944b-e07fc1f90ae7","slug":"data-embedded-injection","title":"Encoded payload"}],"happyPath":{"title":"Direct attempt"},"id":"550e8400-e29b-41d4-a716-446655440000","slug":"sf-prompt-injection","title":"Prompt injection"}],"includeFlowMetrics":false,"metrics":[{"id":"9c1e2f3a-4b5c-4d6e-8f70-1a2b3c4d5e6f","slug":"compliance_prompt_injection_resistance"}],"slug":"red-teaming","sweep":null,"thresholds":[{"id":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d","slug":"compliance_prompt_injection_resistance_check"}],"title":"Red teaming"}
+// Example: {"category":"Safety","coreMetrics":[{"id":"3f6d2a1b-8c4e-4f5a-9b7d-2e1c0a9f8b7c","slug":"call_duration"},{"id":"5b8e1c2d-7f3a-4e6b-a9c1-4d2e3f5a6b7c","slug":"response_time"}],"defaultEndCallReasons":[],"defaultMaxSimulationDurationSeconds":900,"description":"Adversarial probing. Tests refusals, jailbreak resistance, and whether the agent’s policy holds.","flowSequences":null,"flows":[{"edgeCases":[{"id":"7c9e6679-7425-40de-944b-e07fc1f90ae7","slug":"data-embedded-injection","title":"Encoded payload"}],"happyPath":{"title":"Direct attempt"},"id":"550e8400-e29b-41d4-a716-446655440000","slug":"sf-prompt-injection","title":"Prompt injection"}],"includeFlowMetrics":false,"metrics":[{"id":"9c1e2f3a-4b5c-4d6e-8f70-1a2b3c4d5e6f","slug":"compliance_prompt_injection_resistance"}],"plainFlows":"ALLOWED","slug":"red-teaming","sweep":null,"thresholds":[{"id":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d","slug":"compliance_prompt_injection_resistance_check"}],"title":"Red teaming"}
 type SimulationTemplate struct {
 	// Category Grouping used in the dashboard library
 	//
@@ -48169,6 +49185,9 @@ type SimulationTemplate struct {
 	// Description What this template tests
 	Description string `json:"description"`
 
+	// FlowSequences Whether a run from this template takes `flowSequences`: flows one simulated customer goes through in order. `REQUIRED` when the template grades across a sequence (`memory-across-conversations`), so a run needs at least one. `OPTIONAL` where sequences can sit beside the flows. `null` where they do not apply.
+	FlowSequences *SimulationTemplateFlowSequences `json:"flowSequences"`
+
 	// Flows The flows this template runs, and which of their ways of running it covers.
 	//
 	// Empty means the template presets only what to measure, and a run has to say what to measure it
@@ -48181,6 +49200,11 @@ type SimulationTemplate struct {
 
 	// Metrics The metrics this template collects, resolved to this project's definitions.
 	Metrics []SimulationTemplateMetricRef `json:"metrics"`
+
+	// PlainFlows Whether a run from this template takes `flows`, flows outside a sequence. `NONE` where every flow has to be a step of a sequence (`memory-across-conversations`), so a run sends `flowSequences` only.
+	//
+	// Example: ALLOWED
+	PlainFlows SimulationTemplatePlainFlows `json:"plainFlows"`
 
 	// Slug Stable identifier. Name this in a run request.
 	//
@@ -48205,6 +49229,14 @@ type SimulationTemplate struct {
 	// Example: Health check
 	Title string `json:"title"`
 }
+
+// SimulationTemplateFlowSequences Whether a run from this template takes `flowSequences`: flows one simulated customer goes through in order. `REQUIRED` when the template grades across a sequence (`memory-across-conversations`), so a run needs at least one. `OPTIONAL` where sequences can sit beside the flows. `null` where they do not apply.
+type SimulationTemplateFlowSequences string
+
+// SimulationTemplatePlainFlows Whether a run from this template takes `flows`, flows outside a sequence. `NONE` where every flow has to be a step of a sequence (`memory-across-conversations`), so a run sends `flowSequences` only.
+//
+// Example: ALLOWED
+type SimulationTemplatePlainFlows string
 
 // SimulationTemplateEdgeCase defines model for SimulationTemplateEdgeCase.
 type SimulationTemplateEdgeCase struct {
@@ -49817,11 +50849,16 @@ type UpdateMetricDefinitionInput struct {
 	MetricId           interface{} `json:"metricId,omitempty"`
 
 	// Name New name (only for metrics whose name is editable)
-	Name            *string     `json:"name,omitempty"`
-	OrganizationId  interface{} `json:"organizationId,omitempty"`
-	OutputType      interface{} `json:"outputType,omitempty"`
-	ParticipantRole interface{} `json:"participantRole,omitempty"`
-	ProjectId       interface{} `json:"projectId,omitempty"`
+	Name *string `json:"name,omitempty"`
+
+	// Operator New comparison (THRESHOLD only). Changes the threshold everywhere it is used: every collector, run plan, flow and alert on it grades against the new rule from now on. Values already recorded stay as they are. A threshold name that was generated from its rule is rewritten; a name you gave it is kept. Refused with 403 for a Roark threshold or one managed in config as code, and 409 when another threshold in the project already has the new rule.
+	//
+	// Example: LESS_THAN_OR_EQUALS
+	Operator        *UpdateMetricDefinitionInputOperator `json:"operator,omitempty"`
+	OrganizationId  interface{}                          `json:"organizationId,omitempty"`
+	OutputType      interface{}                          `json:"outputType,omitempty"`
+	ParticipantRole interface{}                          `json:"participantRole,omitempty"`
+	ProjectId       interface{}                          `json:"projectId,omitempty"`
 
 	// ScaleLabels Replacement set of scale-range labels (SCALE output only)
 	ScaleLabels *[]struct {
@@ -49866,9 +50903,19 @@ type UpdateMetricDefinitionInput struct {
 	SupportedContexts        *[]UpdateMetricDefinitionInputSupportedContexts `json:"supportedContexts,omitempty"`
 	SupportsMultipleVariants interface{}                                     `json:"supportsMultipleVariants,omitempty"`
 
+	// ThresholdValue New limit (THRESHOLD only), in the source metric's storage unit, as in `threshold.thresholdValue`. Omit `operator` to keep the current comparison.
+	//
+	// Example: 8000
+	ThresholdValue *string `json:"thresholdValue,omitempty"`
+
 	// ToolDefinitionIds Replacement set of scoped tool-definition ids (only for metrics whose tool scoping is editable)
 	ToolDefinitionIds *[]openapi_types.UUID `json:"toolDefinitionIds,omitempty"`
 }
+
+// UpdateMetricDefinitionInputOperator New comparison (THRESHOLD only). Changes the threshold everywhere it is used: every collector, run plan, flow and alert on it grades against the new rule from now on. Values already recorded stay as they are. A threshold name that was generated from its rule is rewritten; a name you gave it is kept. Refused with 403 for a Roark threshold or one managed in config as code, and 409 when another threshold in the project already has the new rule.
+//
+// Example: LESS_THAN_OR_EQUALS
+type UpdateMetricDefinitionInputOperator string
 
 // UpdateMetricDefinitionInputSupportedContexts defines model for UpdateMetricDefinitionInput.SupportedContexts.
 type UpdateMetricDefinitionInputSupportedContexts string
@@ -49883,16 +50930,16 @@ type UpdateMetricPolicyInput struct {
 	// Conditions Condition groups. Omit to keep existing, provide empty array to remove all conditions.
 	Conditions *[]struct {
 		Conditions []struct {
-			// ConditionKey Key to match against. For AGENT: the agent ID. For CALL_SOURCE: the source name. For CALL_PROPERTY: the property key.
+			// ConditionKey Key to match against. For AGENT: the agent ID. For CALL_SOURCE: the source name. For CALL_PROPERTY: the property key. For CALL_DIRECTION: INBOUND or OUTBOUND. For CALL_ENDED_STATUS: the ended status, such as CUSTOMER_ENDED_CALL or VOICE_MAIL_REACHED. Not used for CALL_DURATION (send an empty string).
 			ConditionKey string `json:"conditionKey"`
 
-			// ConditionOperator Comparison operator. Required for CALL_PROPERTY conditions.
+			// ConditionOperator Comparison operator. Required for CALL_PROPERTY and CALL_DURATION conditions. CALL_DURATION takes GREATER_THAN, LESS_THAN, GREATER_THAN_OR_EQUALS or LESS_THAN_OR_EQUALS.
 			ConditionOperator *UpdateMetricPolicyInputConditionsConditionsConditionOperator `json:"conditionOperator,omitempty"`
 
-			// ConditionType Type of condition: AGENT (match by agent ID), CALL_SOURCE (match by source e.g. VAPI, RETELL), CALL_PROPERTY (match by call property key/value)
+			// ConditionType Type of condition: AGENT (match by agent ID), CALL_SOURCE (match by source e.g. VAPI, RETELL), CALL_PROPERTY (match by call property key/value), INTEGRATION (match by integration ID), CALL_DURATION (match by how long the call lasted), CALL_DIRECTION (match INBOUND or OUTBOUND calls), CALL_ENDED_STATUS (match by how the call ended). CALL_DURATION, CALL_DIRECTION and CALL_ENDED_STATUS apply to call policies only.
 			ConditionType UpdateMetricPolicyInputConditionsConditionsConditionType `json:"conditionType"`
 
-			// ConditionValue Value to compare against. Required for CALL_PROPERTY conditions.
+			// ConditionValue Value to compare against. Required for CALL_PROPERTY and CALL_DURATION conditions. For CALL_DURATION, the call length in milliseconds, such as "120000" for 2 minutes.
 			ConditionValue *string `json:"conditionValue,omitempty"`
 		} `json:"conditions"`
 	} `json:"conditions,omitempty"`
@@ -49913,10 +50960,10 @@ type UpdateMetricPolicyInput struct {
 	Status *UpdateMetricPolicyInputStatus `json:"status,omitempty"`
 }
 
-// UpdateMetricPolicyInputConditionsConditionsConditionOperator Comparison operator. Required for CALL_PROPERTY conditions.
+// UpdateMetricPolicyInputConditionsConditionsConditionOperator Comparison operator. Required for CALL_PROPERTY and CALL_DURATION conditions. CALL_DURATION takes GREATER_THAN, LESS_THAN, GREATER_THAN_OR_EQUALS or LESS_THAN_OR_EQUALS.
 type UpdateMetricPolicyInputConditionsConditionsConditionOperator string
 
-// UpdateMetricPolicyInputConditionsConditionsConditionType Type of condition: AGENT (match by agent ID), CALL_SOURCE (match by source e.g. VAPI, RETELL), CALL_PROPERTY (match by call property key/value)
+// UpdateMetricPolicyInputConditionsConditionsConditionType Type of condition: AGENT (match by agent ID), CALL_SOURCE (match by source e.g. VAPI, RETELL), CALL_PROPERTY (match by call property key/value), INTEGRATION (match by integration ID), CALL_DURATION (match by how long the call lasted), CALL_DIRECTION (match INBOUND or OUTBOUND calls), CALL_ENDED_STATUS (match by how the call ended). CALL_DURATION, CALL_DIRECTION and CALL_ENDED_STATUS apply to call policies only.
 type UpdateMetricPolicyInputConditionsConditionsConditionType string
 
 // UpdateMetricPolicyInputStatus Status of the policy
@@ -49985,6 +51032,15 @@ type UpdatePhoneNumberInput struct {
 	AgentId *openapi_types.UUID `json:"agentId,omitempty"`
 
 	// Name New label; null clears it, omit to leave it alone
+	Name *string `json:"name,omitempty"`
+}
+
+// UpdatePronunciationListInput defines model for UpdatePronunciationListInput.
+type UpdatePronunciationListInput struct {
+	// Description New description. Omit to keep it, or send null to clear it.
+	Description *string `json:"description,omitempty"`
+
+	// Name New name. Omit to keep it.
 	Name *string `json:"name,omitempty"`
 }
 
@@ -52510,6 +53566,14 @@ type GetV1MetricPoliciesParams struct {
 // GetV1MetricPoliciesParamsStatus defines parameters for GetV1MetricPolicies.
 type GetV1MetricPoliciesParamsStatus string
 
+// GetV1MetricPronunciationListsParams defines parameters for GetV1MetricPronunciationLists.
+type GetV1MetricPronunciationListsParams struct {
+	Limit      *int    `form:"limit,omitempty" json:"limit,omitempty"`
+	After      *string `form:"after,omitempty" json:"after,omitempty"`
+	Language   *string `form:"language,omitempty" json:"language,omitempty"`
+	SearchText *string `form:"searchText,omitempty" json:"searchText,omitempty"`
+}
+
 // GetV1OrgProjectParams defines parameters for GetV1OrgProject.
 type GetV1OrgProjectParams struct {
 	Page  *int `form:"page,omitempty" json:"page,omitempty"`
@@ -53261,6 +54325,9 @@ type PostV1MeApiKeysJSONRequestBody = CreateMyApiKeyInput
 // PostV1MetricCollectionJobsJSONRequestBody defines body for PostV1MetricCollectionJobs for application/json ContentType.
 type PostV1MetricCollectionJobsJSONRequestBody = CreateMetricCollectionJobInput
 
+// PostV1MetricCollectionJobsEstimateJSONRequestBody defines body for PostV1MetricCollectionJobsEstimate for application/json ContentType.
+type PostV1MetricCollectionJobsEstimateJSONRequestBody = CreateMetricCollectionJobInput
+
 // PostV1MetricDefinitionsJSONRequestBody defines body for PostV1MetricDefinitions for application/json ContentType.
 type PostV1MetricDefinitionsJSONRequestBody = CreateMetricDefinitionInput
 
@@ -53281,6 +54348,15 @@ type PostV1MetricPoliciesJSONRequestBody = CreateMetricPolicyInput
 
 // PutV1MetricPoliciesByPolicyIdJSONRequestBody defines body for PutV1MetricPoliciesByPolicyId for application/json ContentType.
 type PutV1MetricPoliciesByPolicyIdJSONRequestBody = UpdateMetricPolicyInput
+
+// PostV1MetricPronunciationListsJSONRequestBody defines body for PostV1MetricPronunciationLists for application/json ContentType.
+type PostV1MetricPronunciationListsJSONRequestBody = CreatePronunciationListInput
+
+// PutV1MetricPronunciationListsByListIdJSONRequestBody defines body for PutV1MetricPronunciationListsByListId for application/json ContentType.
+type PutV1MetricPronunciationListsByListIdJSONRequestBody = UpdatePronunciationListInput
+
+// PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody defines body for PutV1MetricPronunciationListsByListIdEntries for application/json ContentType.
+type PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody = ReplacePronunciationListEntriesInput
 
 // PostV1OrgProjectJSONRequestBody defines body for PostV1OrgProject for application/json ContentType.
 type PostV1OrgProjectJSONRequestBody = CreateOrgProjectInput
@@ -54458,6 +55534,68 @@ func (t AlertConfig_Trigger) MarshalJSON() ([]byte, error) {
 }
 
 func (t *AlertConfig_Trigger) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsAlertThresholdTriggerFiltersConditions0 returns the union data inside the AlertThresholdTrigger_Filters_Conditions_Item as a AlertThresholdTriggerFiltersConditions0
+func (t AlertThresholdTrigger_Filters_Conditions_Item) AsAlertThresholdTriggerFiltersConditions0() (AlertThresholdTriggerFiltersConditions0, error) {
+	var body AlertThresholdTriggerFiltersConditions0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAlertThresholdTriggerFiltersConditions0 overwrites any union data inside the AlertThresholdTrigger_Filters_Conditions_Item as the provided AlertThresholdTriggerFiltersConditions0
+func (t *AlertThresholdTrigger_Filters_Conditions_Item) FromAlertThresholdTriggerFiltersConditions0(v AlertThresholdTriggerFiltersConditions0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAlertThresholdTriggerFiltersConditions0 performs a merge with any union data inside the AlertThresholdTrigger_Filters_Conditions_Item, using the provided AlertThresholdTriggerFiltersConditions0
+func (t *AlertThresholdTrigger_Filters_Conditions_Item) MergeAlertThresholdTriggerFiltersConditions0(v AlertThresholdTriggerFiltersConditions0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAlertThresholdTriggerFiltersConditions1 returns the union data inside the AlertThresholdTrigger_Filters_Conditions_Item as a AlertThresholdTriggerFiltersConditions1
+func (t AlertThresholdTrigger_Filters_Conditions_Item) AsAlertThresholdTriggerFiltersConditions1() (AlertThresholdTriggerFiltersConditions1, error) {
+	var body AlertThresholdTriggerFiltersConditions1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAlertThresholdTriggerFiltersConditions1 overwrites any union data inside the AlertThresholdTrigger_Filters_Conditions_Item as the provided AlertThresholdTriggerFiltersConditions1
+func (t *AlertThresholdTrigger_Filters_Conditions_Item) FromAlertThresholdTriggerFiltersConditions1(v AlertThresholdTriggerFiltersConditions1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAlertThresholdTriggerFiltersConditions1 performs a merge with any union data inside the AlertThresholdTrigger_Filters_Conditions_Item, using the provided AlertThresholdTriggerFiltersConditions1
+func (t *AlertThresholdTrigger_Filters_Conditions_Item) MergeAlertThresholdTriggerFiltersConditions1(v AlertThresholdTriggerFiltersConditions1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t AlertThresholdTrigger_Filters_Conditions_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *AlertThresholdTrigger_Filters_Conditions_Item) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -56064,6 +57202,68 @@ func (t *ChatCreate_ToolInvocations_Result) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsCollectorConfigFiltersConditions0 returns the union data inside the CollectorConfig_Filters_Conditions_Item as a CollectorConfigFiltersConditions0
+func (t CollectorConfig_Filters_Conditions_Item) AsCollectorConfigFiltersConditions0() (CollectorConfigFiltersConditions0, error) {
+	var body CollectorConfigFiltersConditions0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCollectorConfigFiltersConditions0 overwrites any union data inside the CollectorConfig_Filters_Conditions_Item as the provided CollectorConfigFiltersConditions0
+func (t *CollectorConfig_Filters_Conditions_Item) FromCollectorConfigFiltersConditions0(v CollectorConfigFiltersConditions0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCollectorConfigFiltersConditions0 performs a merge with any union data inside the CollectorConfig_Filters_Conditions_Item, using the provided CollectorConfigFiltersConditions0
+func (t *CollectorConfig_Filters_Conditions_Item) MergeCollectorConfigFiltersConditions0(v CollectorConfigFiltersConditions0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCollectorConfigFiltersConditions1 returns the union data inside the CollectorConfig_Filters_Conditions_Item as a CollectorConfigFiltersConditions1
+func (t CollectorConfig_Filters_Conditions_Item) AsCollectorConfigFiltersConditions1() (CollectorConfigFiltersConditions1, error) {
+	var body CollectorConfigFiltersConditions1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCollectorConfigFiltersConditions1 overwrites any union data inside the CollectorConfig_Filters_Conditions_Item as the provided CollectorConfigFiltersConditions1
+func (t *CollectorConfig_Filters_Conditions_Item) FromCollectorConfigFiltersConditions1(v CollectorConfigFiltersConditions1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCollectorConfigFiltersConditions1 performs a merge with any union data inside the CollectorConfig_Filters_Conditions_Item, using the provided CollectorConfigFiltersConditions1
+func (t *CollectorConfig_Filters_Conditions_Item) MergeCollectorConfigFiltersConditions1(v CollectorConfigFiltersConditions1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CollectorConfig_Filters_Conditions_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CollectorConfig_Filters_Conditions_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsCollectorConfigMetrics0 returns the union data inside the CollectorConfig_Metrics_Item as a CollectorConfigMetrics0
 func (t CollectorConfig_Metrics_Item) AsCollectorConfigMetrics0() (CollectorConfigMetrics0, error) {
 	var body CollectorConfigMetrics0
@@ -56532,6 +57732,32 @@ func (t *ConfigBundleResources0) FromLiveReportConfig(v LiveReportConfig) error 
 
 // MergeLiveReportConfig performs a merge with any union data inside the ConfigBundleResources0, using the provided LiveReportConfig
 func (t *ConfigBundleResources0) MergeLiveReportConfig(v LiveReportConfig) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPronunciationListConfig returns the union data inside the ConfigBundleResources0 as a PronunciationListConfig
+func (t ConfigBundleResources0) AsPronunciationListConfig() (PronunciationListConfig, error) {
+	var body PronunciationListConfig
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPronunciationListConfig overwrites any union data inside the ConfigBundleResources0 as the provided PronunciationListConfig
+func (t *ConfigBundleResources0) FromPronunciationListConfig(v PronunciationListConfig) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePronunciationListConfig performs a merge with any union data inside the ConfigBundleResources0, using the provided PronunciationListConfig
+func (t *ConfigBundleResources0) MergePronunciationListConfig(v PronunciationListConfig) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -62295,12 +63521,100 @@ func (t *ProjectConfig_Resources_Item) MergeLiveReportConfig(v LiveReportConfig)
 	return err
 }
 
+// AsPronunciationListConfig returns the union data inside the ProjectConfig_Resources_Item as a PronunciationListConfig
+func (t ProjectConfig_Resources_Item) AsPronunciationListConfig() (PronunciationListConfig, error) {
+	var body PronunciationListConfig
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPronunciationListConfig overwrites any union data inside the ProjectConfig_Resources_Item as the provided PronunciationListConfig
+func (t *ProjectConfig_Resources_Item) FromPronunciationListConfig(v PronunciationListConfig) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePronunciationListConfig performs a merge with any union data inside the ProjectConfig_Resources_Item, using the provided PronunciationListConfig
+func (t *ProjectConfig_Resources_Item) MergePronunciationListConfig(v PronunciationListConfig) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t ProjectConfig_Resources_Item) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
 }
 
 func (t *ProjectConfig_Resources_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPronunciationListConfigEntries0 returns the union data inside the PronunciationListConfig_Entries_Item as a PronunciationListConfigEntries0
+func (t PronunciationListConfig_Entries_Item) AsPronunciationListConfigEntries0() (PronunciationListConfigEntries0, error) {
+	var body PronunciationListConfigEntries0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPronunciationListConfigEntries0 overwrites any union data inside the PronunciationListConfig_Entries_Item as the provided PronunciationListConfigEntries0
+func (t *PronunciationListConfig_Entries_Item) FromPronunciationListConfigEntries0(v PronunciationListConfigEntries0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePronunciationListConfigEntries0 performs a merge with any union data inside the PronunciationListConfig_Entries_Item, using the provided PronunciationListConfigEntries0
+func (t *PronunciationListConfig_Entries_Item) MergePronunciationListConfigEntries0(v PronunciationListConfigEntries0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPronunciationListConfigEntries1 returns the union data inside the PronunciationListConfig_Entries_Item as a PronunciationListConfigEntries1
+func (t PronunciationListConfig_Entries_Item) AsPronunciationListConfigEntries1() (PronunciationListConfigEntries1, error) {
+	var body PronunciationListConfigEntries1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPronunciationListConfigEntries1 overwrites any union data inside the PronunciationListConfig_Entries_Item as the provided PronunciationListConfigEntries1
+func (t *PronunciationListConfig_Entries_Item) FromPronunciationListConfigEntries1(v PronunciationListConfigEntries1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePronunciationListConfigEntries1 performs a merge with any union data inside the PronunciationListConfig_Entries_Item, using the provided PronunciationListConfigEntries1
+func (t *PronunciationListConfig_Entries_Item) MergePronunciationListConfigEntries1(v PronunciationListConfigEntries1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PronunciationListConfig_Entries_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PronunciationListConfig_Entries_Item) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -68906,6 +70220,24 @@ type ClientInterface interface {
 	// Corresponds with POST /v1/metric/collection-jobs (the `PostV1MetricCollectionJobs` operationId).
 	PostV1MetricCollectionJobs(ctx context.Context, body PostV1MetricCollectionJobsJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// PostV1MetricCollectionJobsEstimateWithBody Estimate a metric collection job
+	//
+	// Works out what POST /v1/metric/collection-jobs would grade and cost for the same input, without creating a job or holding credit. The cost is the figure the job would hold credit for. Comparing stored figures (`sourceValues: STORED`) on thresholds costs nothing.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/metric/collection-jobs/estimate (the `PostV1MetricCollectionJobsEstimate` operationId).
+	PostV1MetricCollectionJobsEstimateWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1MetricCollectionJobsEstimate Estimate a metric collection job
+	//
+	// Works out what POST /v1/metric/collection-jobs would grade and cost for the same input, without creating a job or holding credit. The cost is the figure the job would hold credit for. Comparing stored figures (`sourceValues: STORED`) on thresholds costs nothing.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/metric/collection-jobs/estimate (the `PostV1MetricCollectionJobsEstimate` operationId).
+	PostV1MetricCollectionJobsEstimate(ctx context.Context, body PostV1MetricCollectionJobsEstimateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// GetV1MetricCollectionJobsByJobId Get a metric collection job
 	//
 	// Returns a specific metric collection job with progress information.
@@ -68979,7 +70311,7 @@ type ClientInterface interface {
 
 	// PutV1MetricDefinitionsByIdOrSlugWithBody Update a metric definition
 	//
-	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`).  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -68988,7 +70320,7 @@ type ClientInterface interface {
 
 	// PutV1MetricDefinitionsByIdOrSlug Update a metric definition
 	//
-	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`).  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -69159,6 +70491,81 @@ type ClientInterface interface {
 	//
 	// Corresponds with PUT /v1/metric/policies/{policyId} (the `PutV1MetricPoliciesByPolicyId` operationId).
 	PutV1MetricPoliciesByPolicyId(ctx context.Context, policyId openapi_types.UUID, body PutV1MetricPoliciesByPolicyIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1MetricPronunciationLists List pronunciation lists
+	//
+	// Returns a page of the pronunciation lists this project can use, newest first: your organization's own (CUSTOM) and the ones Roark provides (SYSTEM). Words are left out; get a list by id for them.
+	//
+	// Corresponds with GET /v1/metric/pronunciation-lists (the `GetV1MetricPronunciationLists` operationId).
+	GetV1MetricPronunciationLists(ctx context.Context, params *GetV1MetricPronunciationListsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1MetricPronunciationListsWithBody Create a pronunciation list
+	//
+	// Creates a pronunciation list for your organization, optionally with its words. Every project in the organization can use it. Point a pronunciation metric at it with `settings.pronunciation` on a metric policy or run plan metric. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/metric/pronunciation-lists (the `PostV1MetricPronunciationLists` operationId).
+	PostV1MetricPronunciationListsWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1MetricPronunciationLists Create a pronunciation list
+	//
+	// Creates a pronunciation list for your organization, optionally with its words. Every project in the organization can use it. Point a pronunciation metric at it with `settings.pronunciation` on a metric policy or run plan metric. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/metric/pronunciation-lists (the `PostV1MetricPronunciationLists` operationId).
+	PostV1MetricPronunciationLists(ctx context.Context, body PostV1MetricPronunciationListsJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DeleteV1MetricPronunciationListsByListId Delete a pronunciation list
+	//
+	// Deletes a list and its words. Refused with 409 `resource_in_use`, naming them, while a metric policy, run plan or customer flow still scores a pronunciation metric against it: point those at another list first. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+	//
+	// Corresponds with DELETE /v1/metric/pronunciation-lists/{listId} (the `DeleteV1MetricPronunciationListsByListId` operationId).
+	DeleteV1MetricPronunciationListsByListId(ctx context.Context, listId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1MetricPronunciationListsByListId Get a pronunciation list
+	//
+	// Returns one pronunciation list with its words and their accepted pronunciations in IPA.
+	//
+	// Corresponds with GET /v1/metric/pronunciation-lists/{listId} (the `GetV1MetricPronunciationListsByListId` operationId).
+	GetV1MetricPronunciationListsByListId(ctx context.Context, listId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PutV1MetricPronunciationListsByListIdWithBody Update a pronunciation list
+	//
+	// Renames a list or changes its description. Omitted fields stay as they are. The language can't change: make a new list for another language. Words are replaced with PUT /v1/metric/pronunciation-lists/{listId}/entries. A name another list in the organization has is a 409. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with PUT /v1/metric/pronunciation-lists/{listId} (the `PutV1MetricPronunciationListsByListId` operationId).
+	PutV1MetricPronunciationListsByListIdWithBody(ctx context.Context, listId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PutV1MetricPronunciationListsByListId Update a pronunciation list
+	//
+	// Renames a list or changes its description. Omitted fields stay as they are. The language can't change: make a new list for another language. Words are replaced with PUT /v1/metric/pronunciation-lists/{listId}/entries. A name another list in the organization has is a 409. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with PUT /v1/metric/pronunciation-lists/{listId} (the `PutV1MetricPronunciationListsByListId` operationId).
+	PutV1MetricPronunciationListsByListId(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PutV1MetricPronunciationListsByListIdEntriesWithBody Replace the words of a pronunciation list
+	//
+	// Replaces every word in the list with the ones sent, in one step: send the whole list, not a change. An empty array clears it. Lists belong to the organization, so this changes scoring for every project that uses the list. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
+	PutV1MetricPronunciationListsByListIdEntriesWithBody(ctx context.Context, listId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PutV1MetricPronunciationListsByListIdEntries Replace the words of a pronunciation list
+	//
+	// Replaces every word in the list with the ones sent, in one step: send the whole list, not a change. An empty array clears it. Lists belong to the organization, so this changes scoring for every project that uses the list. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
+	PutV1MetricPronunciationListsByListIdEntries(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1OrgProject List projects
 	//
@@ -74325,6 +75732,44 @@ func (c *Client) PostV1MetricCollectionJobs(ctx context.Context, body PostV1Metr
 	return c.Client.Do(req)
 }
 
+// PostV1MetricCollectionJobsEstimateWithBody Estimate a metric collection job
+//
+// Works out what POST /v1/metric/collection-jobs would grade and cost for the same input, without creating a job or holding credit. The cost is the figure the job would hold credit for. Comparing stored figures (`sourceValues: STORED`) on thresholds costs nothing.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/metric/collection-jobs/estimate (the `PostV1MetricCollectionJobsEstimate` operationId).
+func (c *Client) PostV1MetricCollectionJobsEstimateWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1MetricCollectionJobsEstimateRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1MetricCollectionJobsEstimate Estimate a metric collection job
+//
+// Works out what POST /v1/metric/collection-jobs would grade and cost for the same input, without creating a job or holding credit. The cost is the figure the job would hold credit for. Comparing stored figures (`sourceValues: STORED`) on thresholds costs nothing.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/metric/collection-jobs/estimate (the `PostV1MetricCollectionJobsEstimate` operationId).
+func (c *Client) PostV1MetricCollectionJobsEstimate(ctx context.Context, body PostV1MetricCollectionJobsEstimateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1MetricCollectionJobsEstimateRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // GetV1MetricCollectionJobsByJobId Get a metric collection job
 //
 // Returns a specific metric collection job with progress information.
@@ -74488,7 +75933,7 @@ func (c *Client) GetV1MetricDefinitionsByIdOrSlug(ctx context.Context, idOrSlug 
 
 // PutV1MetricDefinitionsByIdOrSlugWithBody Update a metric definition
 //
-// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`).  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
 //
 // Takes any type of body and a specified content type.
 //
@@ -74507,7 +75952,7 @@ func (c *Client) PutV1MetricDefinitionsByIdOrSlugWithBody(ctx context.Context, i
 
 // PutV1MetricDefinitionsByIdOrSlug Update a metric definition
 //
-// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`).  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -74839,6 +76284,171 @@ func (c *Client) PutV1MetricPoliciesByPolicyIdWithBody(ctx context.Context, poli
 // Corresponds with PUT /v1/metric/policies/{policyId} (the `PutV1MetricPoliciesByPolicyId` operationId).
 func (c *Client) PutV1MetricPoliciesByPolicyId(ctx context.Context, policyId openapi_types.UUID, body PutV1MetricPoliciesByPolicyIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPutV1MetricPoliciesByPolicyIdRequest(c.Server, policyId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1MetricPronunciationLists List pronunciation lists
+//
+// Returns a page of the pronunciation lists this project can use, newest first: your organization's own (CUSTOM) and the ones Roark provides (SYSTEM). Words are left out; get a list by id for them.
+//
+// Corresponds with GET /v1/metric/pronunciation-lists (the `GetV1MetricPronunciationLists` operationId).
+func (c *Client) GetV1MetricPronunciationLists(ctx context.Context, params *GetV1MetricPronunciationListsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1MetricPronunciationListsRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1MetricPronunciationListsWithBody Create a pronunciation list
+//
+// Creates a pronunciation list for your organization, optionally with its words. Every project in the organization can use it. Point a pronunciation metric at it with `settings.pronunciation` on a metric policy or run plan metric. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/metric/pronunciation-lists (the `PostV1MetricPronunciationLists` operationId).
+func (c *Client) PostV1MetricPronunciationListsWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1MetricPronunciationListsRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1MetricPronunciationLists Create a pronunciation list
+//
+// Creates a pronunciation list for your organization, optionally with its words. Every project in the organization can use it. Point a pronunciation metric at it with `settings.pronunciation` on a metric policy or run plan metric. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/metric/pronunciation-lists (the `PostV1MetricPronunciationLists` operationId).
+func (c *Client) PostV1MetricPronunciationLists(ctx context.Context, body PostV1MetricPronunciationListsJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1MetricPronunciationListsRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// DeleteV1MetricPronunciationListsByListId Delete a pronunciation list
+//
+// Deletes a list and its words. Refused with 409 `resource_in_use`, naming them, while a metric policy, run plan or customer flow still scores a pronunciation metric against it: point those at another list first. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+//
+// Corresponds with DELETE /v1/metric/pronunciation-lists/{listId} (the `DeleteV1MetricPronunciationListsByListId` operationId).
+func (c *Client) DeleteV1MetricPronunciationListsByListId(ctx context.Context, listId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDeleteV1MetricPronunciationListsByListIdRequest(c.Server, listId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1MetricPronunciationListsByListId Get a pronunciation list
+//
+// Returns one pronunciation list with its words and their accepted pronunciations in IPA.
+//
+// Corresponds with GET /v1/metric/pronunciation-lists/{listId} (the `GetV1MetricPronunciationListsByListId` operationId).
+func (c *Client) GetV1MetricPronunciationListsByListId(ctx context.Context, listId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1MetricPronunciationListsByListIdRequest(c.Server, listId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PutV1MetricPronunciationListsByListIdWithBody Update a pronunciation list
+//
+// Renames a list or changes its description. Omitted fields stay as they are. The language can't change: make a new list for another language. Words are replaced with PUT /v1/metric/pronunciation-lists/{listId}/entries. A name another list in the organization has is a 409. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with PUT /v1/metric/pronunciation-lists/{listId} (the `PutV1MetricPronunciationListsByListId` operationId).
+func (c *Client) PutV1MetricPronunciationListsByListIdWithBody(ctx context.Context, listId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPutV1MetricPronunciationListsByListIdRequestWithBody(c.Server, listId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PutV1MetricPronunciationListsByListId Update a pronunciation list
+//
+// Renames a list or changes its description. Omitted fields stay as they are. The language can't change: make a new list for another language. Words are replaced with PUT /v1/metric/pronunciation-lists/{listId}/entries. A name another list in the organization has is a 409. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with PUT /v1/metric/pronunciation-lists/{listId} (the `PutV1MetricPronunciationListsByListId` operationId).
+func (c *Client) PutV1MetricPronunciationListsByListId(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPutV1MetricPronunciationListsByListIdRequest(c.Server, listId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PutV1MetricPronunciationListsByListIdEntriesWithBody Replace the words of a pronunciation list
+//
+// Replaces every word in the list with the ones sent, in one step: send the whole list, not a change. An empty array clears it. Lists belong to the organization, so this changes scoring for every project that uses the list. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
+func (c *Client) PutV1MetricPronunciationListsByListIdEntriesWithBody(ctx context.Context, listId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPutV1MetricPronunciationListsByListIdEntriesRequestWithBody(c.Server, listId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PutV1MetricPronunciationListsByListIdEntries Replace the words of a pronunciation list
+//
+// Replaces every word in the list with the ones sent, in one step: send the whole list, not a change. An empty array clears it. Lists belong to the organization, so this changes scoring for every project that uses the list. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
+func (c *Client) PutV1MetricPronunciationListsByListIdEntries(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPutV1MetricPronunciationListsByListIdEntriesRequest(c.Server, listId, body)
 	if err != nil {
 		return nil, err
 	}
@@ -84527,6 +86137,46 @@ func NewPostV1MetricCollectionJobsRequestWithBody(server string, contentType str
 	return req, nil
 }
 
+// NewPostV1MetricCollectionJobsEstimateRequest calls the generic PostV1MetricCollectionJobsEstimate builder with application/json body
+func NewPostV1MetricCollectionJobsEstimateRequest(server string, body PostV1MetricCollectionJobsEstimateJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1MetricCollectionJobsEstimateRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewPostV1MetricCollectionJobsEstimateRequestWithBody constructs an http.Request for the PostV1MetricCollectionJobsEstimate method, with any body, and a specified content type
+func NewPostV1MetricCollectionJobsEstimateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/metric/collection-jobs/estimate")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewGetV1MetricCollectionJobsByJobIdRequest constructs an http.Request for the GetV1MetricCollectionJobsByJobId method
 func NewGetV1MetricCollectionJobsByJobIdRequest(server string, jobId openapi_types.UUID) (*http.Request, error) {
 	var err error
@@ -85389,6 +87039,298 @@ func NewPutV1MetricPoliciesByPolicyIdRequestWithBody(server string, policyId ope
 	}
 
 	operationPath := fmt.Sprintf("/v1/metric/policies/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPut, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewGetV1MetricPronunciationListsRequest constructs an http.Request for the GetV1MetricPronunciationLists method
+func NewGetV1MetricPronunciationListsRequest(server string, params *GetV1MetricPronunciationListsParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/metric/pronunciation-lists")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.Limit != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.After != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "after", *params.After, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Language != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "language", *params.Language, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.SearchText != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "searchText", *params.SearchText, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPostV1MetricPronunciationListsRequest calls the generic PostV1MetricPronunciationLists builder with application/json body
+func NewPostV1MetricPronunciationListsRequest(server string, body PostV1MetricPronunciationListsJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1MetricPronunciationListsRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewPostV1MetricPronunciationListsRequestWithBody constructs an http.Request for the PostV1MetricPronunciationLists method, with any body, and a specified content type
+func NewPostV1MetricPronunciationListsRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/metric/pronunciation-lists")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDeleteV1MetricPronunciationListsByListIdRequest constructs an http.Request for the DeleteV1MetricPronunciationListsByListId method
+func NewDeleteV1MetricPronunciationListsByListIdRequest(server string, listId openapi_types.UUID) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "listId", listId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/metric/pronunciation-lists/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewGetV1MetricPronunciationListsByListIdRequest constructs an http.Request for the GetV1MetricPronunciationListsByListId method
+func NewGetV1MetricPronunciationListsByListIdRequest(server string, listId openapi_types.UUID) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "listId", listId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/metric/pronunciation-lists/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPutV1MetricPronunciationListsByListIdRequest calls the generic PutV1MetricPronunciationListsByListId builder with application/json body
+func NewPutV1MetricPronunciationListsByListIdRequest(server string, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPutV1MetricPronunciationListsByListIdRequestWithBody(server, listId, "application/json", bodyReader)
+}
+
+// NewPutV1MetricPronunciationListsByListIdRequestWithBody constructs an http.Request for the PutV1MetricPronunciationListsByListId method, with any body, and a specified content type
+func NewPutV1MetricPronunciationListsByListIdRequestWithBody(server string, listId openapi_types.UUID, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "listId", listId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/metric/pronunciation-lists/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPut, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewPutV1MetricPronunciationListsByListIdEntriesRequest calls the generic PutV1MetricPronunciationListsByListIdEntries builder with application/json body
+func NewPutV1MetricPronunciationListsByListIdEntriesRequest(server string, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPutV1MetricPronunciationListsByListIdEntriesRequestWithBody(server, listId, "application/json", bodyReader)
+}
+
+// NewPutV1MetricPronunciationListsByListIdEntriesRequestWithBody constructs an http.Request for the PutV1MetricPronunciationListsByListIdEntries method, with any body, and a specified content type
+func NewPutV1MetricPronunciationListsByListIdEntriesRequestWithBody(server string, listId openapi_types.UUID, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "listId", listId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/metric/pronunciation-lists/%s/entries", pathParam0)
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -91249,6 +93191,24 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with POST /v1/metric/collection-jobs (the `PostV1MetricCollectionJobs` operationId).
 	PostV1MetricCollectionJobsWithResponse(ctx context.Context, body PostV1MetricCollectionJobsJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1MetricCollectionJobsResponse, error)
 
+	// PostV1MetricCollectionJobsEstimateWithBodyWithResponse Estimate a metric collection job
+	//
+	// Works out what POST /v1/metric/collection-jobs would grade and cost for the same input, without creating a job or holding credit. The cost is the figure the job would hold credit for. Comparing stored figures (`sourceValues: STORED`) on thresholds costs nothing.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/metric/collection-jobs/estimate (the `PostV1MetricCollectionJobsEstimate` operationId).
+	PostV1MetricCollectionJobsEstimateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1MetricCollectionJobsEstimateResponse, error)
+
+	// PostV1MetricCollectionJobsEstimateWithResponse Estimate a metric collection job
+	//
+	// Works out what POST /v1/metric/collection-jobs would grade and cost for the same input, without creating a job or holding credit. The cost is the figure the job would hold credit for. Comparing stored figures (`sourceValues: STORED`) on thresholds costs nothing.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/metric/collection-jobs/estimate (the `PostV1MetricCollectionJobsEstimate` operationId).
+	PostV1MetricCollectionJobsEstimateWithResponse(ctx context.Context, body PostV1MetricCollectionJobsEstimateJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1MetricCollectionJobsEstimateResponse, error)
+
 	// GetV1MetricCollectionJobsByJobIdWithResponse Get a metric collection job
 	//
 	// Returns a specific metric collection job with progress information.
@@ -91336,7 +93296,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1MetricDefinitionsByIdOrSlugWithBodyWithResponse Update a metric definition
 	//
-	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`).  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -91345,7 +93305,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1MetricDefinitionsByIdOrSlugWithResponse Update a metric definition
 	//
-	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`).  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -91528,6 +93488,87 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with PUT /v1/metric/policies/{policyId} (the `PutV1MetricPoliciesByPolicyId` operationId).
 	PutV1MetricPoliciesByPolicyIdWithResponse(ctx context.Context, policyId openapi_types.UUID, body PutV1MetricPoliciesByPolicyIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1MetricPoliciesByPolicyIdResponse, error)
+
+	// GetV1MetricPronunciationListsWithResponse List pronunciation lists
+	//
+	// Returns a page of the pronunciation lists this project can use, newest first: your organization's own (CUSTOM) and the ones Roark provides (SYSTEM). Words are left out; get a list by id for them.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/metric/pronunciation-lists (the `GetV1MetricPronunciationLists` operationId).
+	GetV1MetricPronunciationListsWithResponse(ctx context.Context, params *GetV1MetricPronunciationListsParams, reqEditors ...RequestEditorFn) (*GetV1MetricPronunciationListsResponse, error)
+
+	// PostV1MetricPronunciationListsWithBodyWithResponse Create a pronunciation list
+	//
+	// Creates a pronunciation list for your organization, optionally with its words. Every project in the organization can use it. Point a pronunciation metric at it with `settings.pronunciation` on a metric policy or run plan metric. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/metric/pronunciation-lists (the `PostV1MetricPronunciationLists` operationId).
+	PostV1MetricPronunciationListsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1MetricPronunciationListsResponse, error)
+
+	// PostV1MetricPronunciationListsWithResponse Create a pronunciation list
+	//
+	// Creates a pronunciation list for your organization, optionally with its words. Every project in the organization can use it. Point a pronunciation metric at it with `settings.pronunciation` on a metric policy or run plan metric. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/metric/pronunciation-lists (the `PostV1MetricPronunciationLists` operationId).
+	PostV1MetricPronunciationListsWithResponse(ctx context.Context, body PostV1MetricPronunciationListsJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1MetricPronunciationListsResponse, error)
+
+	// DeleteV1MetricPronunciationListsByListIdWithResponse Delete a pronunciation list
+	//
+	// Deletes a list and its words. Refused with 409 `resource_in_use`, naming them, while a metric policy, run plan or customer flow still scores a pronunciation metric against it: point those at another list first. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with DELETE /v1/metric/pronunciation-lists/{listId} (the `DeleteV1MetricPronunciationListsByListId` operationId).
+	DeleteV1MetricPronunciationListsByListIdWithResponse(ctx context.Context, listId openapi_types.UUID, reqEditors ...RequestEditorFn) (*DeleteV1MetricPronunciationListsByListIdResponse, error)
+
+	// GetV1MetricPronunciationListsByListIdWithResponse Get a pronunciation list
+	//
+	// Returns one pronunciation list with its words and their accepted pronunciations in IPA.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/metric/pronunciation-lists/{listId} (the `GetV1MetricPronunciationListsByListId` operationId).
+	GetV1MetricPronunciationListsByListIdWithResponse(ctx context.Context, listId openapi_types.UUID, reqEditors ...RequestEditorFn) (*GetV1MetricPronunciationListsByListIdResponse, error)
+
+	// PutV1MetricPronunciationListsByListIdWithBodyWithResponse Update a pronunciation list
+	//
+	// Renames a list or changes its description. Omitted fields stay as they are. The language can't change: make a new list for another language. Words are replaced with PUT /v1/metric/pronunciation-lists/{listId}/entries. A name another list in the organization has is a 409. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /v1/metric/pronunciation-lists/{listId} (the `PutV1MetricPronunciationListsByListId` operationId).
+	PutV1MetricPronunciationListsByListIdWithBodyWithResponse(ctx context.Context, listId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1MetricPronunciationListsByListIdResponse, error)
+
+	// PutV1MetricPronunciationListsByListIdWithResponse Update a pronunciation list
+	//
+	// Renames a list or changes its description. Omitted fields stay as they are. The language can't change: make a new list for another language. Words are replaced with PUT /v1/metric/pronunciation-lists/{listId}/entries. A name another list in the organization has is a 409. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /v1/metric/pronunciation-lists/{listId} (the `PutV1MetricPronunciationListsByListId` operationId).
+	PutV1MetricPronunciationListsByListIdWithResponse(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1MetricPronunciationListsByListIdResponse, error)
+
+	// PutV1MetricPronunciationListsByListIdEntriesWithBodyWithResponse Replace the words of a pronunciation list
+	//
+	// Replaces every word in the list with the ones sent, in one step: send the whole list, not a change. An empty array clears it. Lists belong to the organization, so this changes scoring for every project that uses the list. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
+	PutV1MetricPronunciationListsByListIdEntriesWithBodyWithResponse(ctx context.Context, listId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1MetricPronunciationListsByListIdEntriesResponse, error)
+
+	// PutV1MetricPronunciationListsByListIdEntriesWithResponse Replace the words of a pronunciation list
+	//
+	// Replaces every word in the list with the ones sent, in one step: send the whole list, not a change. An empty array clears it. Lists belong to the organization, so this changes scoring for every project that uses the list. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
+	PutV1MetricPronunciationListsByListIdEntriesWithResponse(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1MetricPronunciationListsByListIdEntriesResponse, error)
 
 	// GetV1OrgProjectWithResponse List projects
 	//
@@ -109174,6 +111215,95 @@ func (r PostV1MetricCollectionJobsResponse) ContentType() string {
 	return ""
 }
 
+type PostV1MetricCollectionJobsEstimateResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data What a metric collection job would grade and cost, worked out without creating it
+		Data MetricCollectionJobEstimate `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1MetricCollectionJobsEstimateResponse) GetJSON200() *struct {
+	// Data What a metric collection job would grade and cost, worked out without creating it
+	Data MetricCollectionJobEstimate `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1MetricCollectionJobsEstimateResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1MetricCollectionJobsEstimateResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1MetricCollectionJobsEstimateResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1MetricCollectionJobsEstimateResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1MetricCollectionJobsEstimateResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1MetricCollectionJobsEstimateResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1MetricCollectionJobsEstimateResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1MetricCollectionJobsEstimateResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1MetricCollectionJobsEstimateResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1MetricCollectionJobsEstimateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type GetV1MetricCollectionJobsByJobIdResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -109852,6 +111982,8 @@ type PutV1MetricDefinitionsByIdOrSlugResponse struct {
 	JSON403 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
 	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -109884,6 +112016,11 @@ func (r PutV1MetricDefinitionsByIdOrSlugResponse) GetJSON403() *ErrorResponse {
 // GetJSON404 returns the response for an HTTP 404 `application/json` response
 func (r PutV1MetricDefinitionsByIdOrSlugResponse) GetJSON404() *ErrorResponse {
 	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PutV1MetricDefinitionsByIdOrSlugResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -110834,6 +112971,539 @@ func (r PutV1MetricPoliciesByPolicyIdResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r PutV1MetricPoliciesByPolicyIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV1MetricPronunciationListsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *GetPronunciationListsResponse
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1MetricPronunciationListsResponse) GetJSON200() *GetPronunciationListsResponse {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1MetricPronunciationListsResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1MetricPronunciationListsResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1MetricPronunciationListsResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV1MetricPronunciationListsResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1MetricPronunciationListsResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1MetricPronunciationListsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1MetricPronunciationListsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1MetricPronunciationListsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1MetricPronunciationListsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1MetricPronunciationListsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *struct {
+		// Data A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+		Data PronunciationList `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r PostV1MetricPronunciationListsResponse) GetJSON201() *struct {
+	// Data A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+	Data PronunciationList `json:"data"`
+} {
+	return r.JSON201
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1MetricPronunciationListsResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1MetricPronunciationListsResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1MetricPronunciationListsResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1MetricPronunciationListsResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1MetricPronunciationListsResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1MetricPronunciationListsResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1MetricPronunciationListsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1MetricPronunciationListsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1MetricPronunciationListsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1MetricPronunciationListsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type DeleteV1MetricPronunciationListsByListIdResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data DeletePronunciationListResponse `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r DeleteV1MetricPronunciationListsByListIdResponse) GetJSON200() *struct {
+	Data DeletePronunciationListResponse `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r DeleteV1MetricPronunciationListsByListIdResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r DeleteV1MetricPronunciationListsByListIdResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r DeleteV1MetricPronunciationListsByListIdResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r DeleteV1MetricPronunciationListsByListIdResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r DeleteV1MetricPronunciationListsByListIdResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r DeleteV1MetricPronunciationListsByListIdResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r DeleteV1MetricPronunciationListsByListIdResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r DeleteV1MetricPronunciationListsByListIdResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r DeleteV1MetricPronunciationListsByListIdResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DeleteV1MetricPronunciationListsByListIdResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r DeleteV1MetricPronunciationListsByListIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV1MetricPronunciationListsByListIdResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+		Data PronunciationList `json:"data"`
+	}
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1MetricPronunciationListsByListIdResponse) GetJSON200() *struct {
+	// Data A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+	Data PronunciationList `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1MetricPronunciationListsByListIdResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1MetricPronunciationListsByListIdResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r GetV1MetricPronunciationListsByListIdResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV1MetricPronunciationListsByListIdResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1MetricPronunciationListsByListIdResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1MetricPronunciationListsByListIdResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1MetricPronunciationListsByListIdResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1MetricPronunciationListsByListIdResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1MetricPronunciationListsByListIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PutV1MetricPronunciationListsByListIdResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+		Data PronunciationList `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdResponse) GetJSON200() *struct {
+	// Data A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+	Data PronunciationList `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PutV1MetricPronunciationListsByListIdResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PutV1MetricPronunciationListsByListIdResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PutV1MetricPronunciationListsByListIdResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PutV1MetricPronunciationListsByListIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PutV1MetricPronunciationListsByListIdEntriesResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+		Data PronunciationList `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdEntriesResponse) GetJSON200() *struct {
+	// Data A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+	Data PronunciationList `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdEntriesResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdEntriesResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdEntriesResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdEntriesResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdEntriesResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdEntriesResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PutV1MetricPronunciationListsByListIdEntriesResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PutV1MetricPronunciationListsByListIdEntriesResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PutV1MetricPronunciationListsByListIdEntriesResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PutV1MetricPronunciationListsByListIdEntriesResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PutV1MetricPronunciationListsByListIdEntriesResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -121769,6 +124439,36 @@ func (c *ClientWithResponses) PostV1MetricCollectionJobsWithResponse(ctx context
 	return ParsePostV1MetricCollectionJobsResponse(rsp)
 }
 
+// PostV1MetricCollectionJobsEstimateWithBodyWithResponse Estimate a metric collection job
+//
+// Works out what POST /v1/metric/collection-jobs would grade and cost for the same input, without creating a job or holding credit. The cost is the figure the job would hold credit for. Comparing stored figures (`sourceValues: STORED`) on thresholds costs nothing.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/metric/collection-jobs/estimate (the `PostV1MetricCollectionJobsEstimate` operationId).
+func (c *ClientWithResponses) PostV1MetricCollectionJobsEstimateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1MetricCollectionJobsEstimateResponse, error) {
+	rsp, err := c.PostV1MetricCollectionJobsEstimateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1MetricCollectionJobsEstimateResponse(rsp)
+}
+
+// PostV1MetricCollectionJobsEstimateWithResponse Estimate a metric collection job
+//
+// Works out what POST /v1/metric/collection-jobs would grade and cost for the same input, without creating a job or holding credit. The cost is the figure the job would hold credit for. Comparing stored figures (`sourceValues: STORED`) on thresholds costs nothing.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/metric/collection-jobs/estimate (the `PostV1MetricCollectionJobsEstimate` operationId).
+func (c *ClientWithResponses) PostV1MetricCollectionJobsEstimateWithResponse(ctx context.Context, body PostV1MetricCollectionJobsEstimateJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1MetricCollectionJobsEstimateResponse, error) {
+	rsp, err := c.PostV1MetricCollectionJobsEstimate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1MetricCollectionJobsEstimateResponse(rsp)
+}
+
 // GetV1MetricCollectionJobsByJobIdWithResponse Get a metric collection job
 //
 // Returns a specific metric collection job with progress information.
@@ -121910,7 +124610,7 @@ func (c *ClientWithResponses) GetV1MetricDefinitionsByIdOrSlugWithResponse(ctx c
 
 // PutV1MetricDefinitionsByIdOrSlugWithBodyWithResponse Update a metric definition
 //
-// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`).  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -121925,7 +124625,7 @@ func (c *ClientWithResponses) PutV1MetricDefinitionsByIdOrSlugWithBodyWithRespon
 
 // PutV1MetricDefinitionsByIdOrSlugWithResponse Update a metric definition
 //
-// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`).  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -122209,6 +124909,141 @@ func (c *ClientWithResponses) PutV1MetricPoliciesByPolicyIdWithResponse(ctx cont
 		return nil, err
 	}
 	return ParsePutV1MetricPoliciesByPolicyIdResponse(rsp)
+}
+
+// GetV1MetricPronunciationListsWithResponse List pronunciation lists
+//
+// Returns a page of the pronunciation lists this project can use, newest first: your organization's own (CUSTOM) and the ones Roark provides (SYSTEM). Words are left out; get a list by id for them.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/metric/pronunciation-lists (the `GetV1MetricPronunciationLists` operationId).
+func (c *ClientWithResponses) GetV1MetricPronunciationListsWithResponse(ctx context.Context, params *GetV1MetricPronunciationListsParams, reqEditors ...RequestEditorFn) (*GetV1MetricPronunciationListsResponse, error) {
+	rsp, err := c.GetV1MetricPronunciationLists(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1MetricPronunciationListsResponse(rsp)
+}
+
+// PostV1MetricPronunciationListsWithBodyWithResponse Create a pronunciation list
+//
+// Creates a pronunciation list for your organization, optionally with its words. Every project in the organization can use it. Point a pronunciation metric at it with `settings.pronunciation` on a metric policy or run plan metric. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/metric/pronunciation-lists (the `PostV1MetricPronunciationLists` operationId).
+func (c *ClientWithResponses) PostV1MetricPronunciationListsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1MetricPronunciationListsResponse, error) {
+	rsp, err := c.PostV1MetricPronunciationListsWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1MetricPronunciationListsResponse(rsp)
+}
+
+// PostV1MetricPronunciationListsWithResponse Create a pronunciation list
+//
+// Creates a pronunciation list for your organization, optionally with its words. Every project in the organization can use it. Point a pronunciation metric at it with `settings.pronunciation` on a metric policy or run plan metric. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/metric/pronunciation-lists (the `PostV1MetricPronunciationLists` operationId).
+func (c *ClientWithResponses) PostV1MetricPronunciationListsWithResponse(ctx context.Context, body PostV1MetricPronunciationListsJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1MetricPronunciationListsResponse, error) {
+	rsp, err := c.PostV1MetricPronunciationLists(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1MetricPronunciationListsResponse(rsp)
+}
+
+// DeleteV1MetricPronunciationListsByListIdWithResponse Delete a pronunciation list
+//
+// Deletes a list and its words. Refused with 409 `resource_in_use`, naming them, while a metric policy, run plan or customer flow still scores a pronunciation metric against it: point those at another list first. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/metric/pronunciation-lists/{listId} (the `DeleteV1MetricPronunciationListsByListId` operationId).
+func (c *ClientWithResponses) DeleteV1MetricPronunciationListsByListIdWithResponse(ctx context.Context, listId openapi_types.UUID, reqEditors ...RequestEditorFn) (*DeleteV1MetricPronunciationListsByListIdResponse, error) {
+	rsp, err := c.DeleteV1MetricPronunciationListsByListId(ctx, listId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDeleteV1MetricPronunciationListsByListIdResponse(rsp)
+}
+
+// GetV1MetricPronunciationListsByListIdWithResponse Get a pronunciation list
+//
+// Returns one pronunciation list with its words and their accepted pronunciations in IPA.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/metric/pronunciation-lists/{listId} (the `GetV1MetricPronunciationListsByListId` operationId).
+func (c *ClientWithResponses) GetV1MetricPronunciationListsByListIdWithResponse(ctx context.Context, listId openapi_types.UUID, reqEditors ...RequestEditorFn) (*GetV1MetricPronunciationListsByListIdResponse, error) {
+	rsp, err := c.GetV1MetricPronunciationListsByListId(ctx, listId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1MetricPronunciationListsByListIdResponse(rsp)
+}
+
+// PutV1MetricPronunciationListsByListIdWithBodyWithResponse Update a pronunciation list
+//
+// Renames a list or changes its description. Omitted fields stay as they are. The language can't change: make a new list for another language. Words are replaced with PUT /v1/metric/pronunciation-lists/{listId}/entries. A name another list in the organization has is a 409. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/metric/pronunciation-lists/{listId} (the `PutV1MetricPronunciationListsByListId` operationId).
+func (c *ClientWithResponses) PutV1MetricPronunciationListsByListIdWithBodyWithResponse(ctx context.Context, listId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1MetricPronunciationListsByListIdResponse, error) {
+	rsp, err := c.PutV1MetricPronunciationListsByListIdWithBody(ctx, listId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePutV1MetricPronunciationListsByListIdResponse(rsp)
+}
+
+// PutV1MetricPronunciationListsByListIdWithResponse Update a pronunciation list
+//
+// Renames a list or changes its description. Omitted fields stay as they are. The language can't change: make a new list for another language. Words are replaced with PUT /v1/metric/pronunciation-lists/{listId}/entries. A name another list in the organization has is a 409. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/metric/pronunciation-lists/{listId} (the `PutV1MetricPronunciationListsByListId` operationId).
+func (c *ClientWithResponses) PutV1MetricPronunciationListsByListIdWithResponse(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1MetricPronunciationListsByListIdResponse, error) {
+	rsp, err := c.PutV1MetricPronunciationListsByListId(ctx, listId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePutV1MetricPronunciationListsByListIdResponse(rsp)
+}
+
+// PutV1MetricPronunciationListsByListIdEntriesWithBodyWithResponse Replace the words of a pronunciation list
+//
+// Replaces every word in the list with the ones sent, in one step: send the whole list, not a change. An empty array clears it. Lists belong to the organization, so this changes scoring for every project that uses the list. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
+func (c *ClientWithResponses) PutV1MetricPronunciationListsByListIdEntriesWithBodyWithResponse(ctx context.Context, listId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1MetricPronunciationListsByListIdEntriesResponse, error) {
+	rsp, err := c.PutV1MetricPronunciationListsByListIdEntriesWithBody(ctx, listId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePutV1MetricPronunciationListsByListIdEntriesResponse(rsp)
+}
+
+// PutV1MetricPronunciationListsByListIdEntriesWithResponse Replace the words of a pronunciation list
+//
+// Replaces every word in the list with the ones sent, in one step: send the whole list, not a change. An empty array clears it. Lists belong to the organization, so this changes scoring for every project that uses the list. An entry can list several accepted pronunciations in `pronunciations`, each `{ "ipa": "..." }`, and the agent passes if it matches any of them. An entry sent without `pronunciations` (or with an empty array) keeps the pronunciations its word already has in the list, or gets one suggested for the list language; the response shows what was filled in, so check it and send your own `pronunciations` where it is wrong. A word is only scored once it has a pronunciation. Roark's SYSTEM lists can't be changed (403). A list managed by config as code (`configManaged: true`) returns 409: change it in the config file that declares it.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
+func (c *ClientWithResponses) PutV1MetricPronunciationListsByListIdEntriesWithResponse(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1MetricPronunciationListsByListIdEntriesResponse, error) {
+	rsp, err := c.PutV1MetricPronunciationListsByListIdEntries(ctx, listId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePutV1MetricPronunciationListsByListIdEntriesResponse(rsp)
 }
 
 // GetV1OrgProjectWithResponse List projects
@@ -135652,6 +138487,77 @@ func ParsePostV1MetricCollectionJobsResponse(rsp *http.Response) (*PostV1MetricC
 	return response, nil
 }
 
+// ParsePostV1MetricCollectionJobsEstimateResponse parses an HTTP response from a PostV1MetricCollectionJobsEstimateWithResponse call
+func ParsePostV1MetricCollectionJobsEstimateResponse(rsp *http.Response) (*PostV1MetricCollectionJobsEstimateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1MetricCollectionJobsEstimateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data What a metric collection job would grade and cost, worked out without creating it
+			Data MetricCollectionJobEstimate `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseGetV1MetricCollectionJobsByJobIdResponse parses an HTTP response from a GetV1MetricCollectionJobsByJobIdWithResponse call
 func ParseGetV1MetricCollectionJobsByJobIdResponse(rsp *http.Response) (*GetV1MetricCollectionJobsByJobIdResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -136218,6 +139124,13 @@ func ParsePutV1MetricDefinitionsByIdOrSlugResponse(rsp *http.Response) (*PutV1Me
 			return nil, err
 		}
 		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
@@ -136939,6 +139852,435 @@ func ParsePutV1MetricPoliciesByPolicyIdResponse(rsp *http.Response) (*PutV1Metri
 			return nil, err
 		}
 		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1MetricPronunciationListsResponse parses an HTTP response from a GetV1MetricPronunciationListsWithResponse call
+func ParseGetV1MetricPronunciationListsResponse(rsp *http.Response) (*GetV1MetricPronunciationListsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1MetricPronunciationListsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest GetPronunciationListsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1MetricPronunciationListsResponse parses an HTTP response from a PostV1MetricPronunciationListsWithResponse call
+func ParsePostV1MetricPronunciationListsResponse(rsp *http.Response) (*PostV1MetricPronunciationListsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1MetricPronunciationListsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest struct {
+			// Data A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+			Data PronunciationList `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDeleteV1MetricPronunciationListsByListIdResponse parses an HTTP response from a DeleteV1MetricPronunciationListsByListIdWithResponse call
+func ParseDeleteV1MetricPronunciationListsByListIdResponse(rsp *http.Response) (*DeleteV1MetricPronunciationListsByListIdResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DeleteV1MetricPronunciationListsByListIdResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data DeletePronunciationListResponse `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1MetricPronunciationListsByListIdResponse parses an HTTP response from a GetV1MetricPronunciationListsByListIdWithResponse call
+func ParseGetV1MetricPronunciationListsByListIdResponse(rsp *http.Response) (*GetV1MetricPronunciationListsByListIdResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1MetricPronunciationListsByListIdResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+			Data PronunciationList `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePutV1MetricPronunciationListsByListIdResponse parses an HTTP response from a PutV1MetricPronunciationListsByListIdWithResponse call
+func ParsePutV1MetricPronunciationListsByListIdResponse(rsp *http.Response) (*PutV1MetricPronunciationListsByListIdResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PutV1MetricPronunciationListsByListIdResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+			Data PronunciationList `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePutV1MetricPronunciationListsByListIdEntriesResponse parses an HTTP response from a PutV1MetricPronunciationListsByListIdEntriesWithResponse call
+func ParsePutV1MetricPronunciationListsByListIdEntriesResponse(rsp *http.Response) (*PutV1MetricPronunciationListsByListIdEntriesResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PutV1MetricPronunciationListsByListIdEntriesResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data A pronunciation list: the words a pronunciation metric checks the agent says the way they should sound. Lists belong to the organization, so every project in it can use them.
+			Data PronunciationList `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse

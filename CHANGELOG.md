@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.28.0, 2026-12-03
+
+- Add pronunciation list endpoints: `GetV1MetricPronunciationLists`, `PostV1MetricPronunciationLists`, `GetV1MetricPronunciationListsByListId`, `PutV1MetricPronunciationListsByListId`, `PutV1MetricPronunciationListsByListIdEntries` and `DeleteV1MetricPronunciationListsByListId`, with `WithBody` and `WithResponse` variants. Add `CreatePronunciationListInput`, `GetV1MetricPronunciationListsParams`, `PronunciationList` config helpers on `ProjectConfig_Resources_Item` and `ConfigBundleResources0`, and the `PronunciationList` change kinds on `ConfigApplyChangeKind` and `ConfigDiffChangeKind`. Add `Pronunciation` to `CollectorMetricConfig`.
+- Add `PostV1MetricCollectionJobsEstimate` and the `MetricCollectionJobEstimate` type. Add `SourceValues` (`MEASURE`, `STORED`) to `CreateMetricCollectionJobInput`.
+- Add `FlowSequences` to `CreateRunPlanFromTemplate`.
+- Add condition types `CALLDIRECTION`, `CALLENDEDSTATUS` and `CALLDURATION` to metric policy and filter conditions.
+- Add accents and languages `VN`, `TA`, `TE` and `VI` to improv flow variant persona and handoff persona enums.
+- Breaking: `Filters` on `AlertThresholdTrigger` and `CollectorConfig` now holds conditions as `AlertThresholdTrigger_Filters_Conditions_Item` and `CollectorConfig_Filters_Conditions_Item`, a union of `...Conditions0` and `...Conditions1`. The old `...FiltersConditionsOperator` and `...FiltersConditionsType` types and their constants are removed.
+- Breaking: the `SimulationFlowSequenceRun` type, its status enum and its step outcome enum changed definition, so code that names them must change.
+
 ## v0.27.0, 2026-12-02
 
 - Add an `OffScript` field to transcript entries in `GetV1CallByCallIdTranscriptResponse.JSON200` and `GetV1ChatByIdTranscriptResponse.JSON200`. It holds `Action` (`ADAPT`, `HANGUP`, `HANGUP_INVALIDATE`, `MOVE_ON`), `Cause` (`AGENT_PRESSED`, `AGENT_SAID`, `SILENCE`), `Part` (`ATTEMPT`, `REACTION`), `Reaction` (`REPEAT`, `RESPOND`, `SAY`, `STAY_SILENT`), `Attempt`, `MaxAttempts`, `OccurredAt` and `Step`, each with its own generated enum type. The anonymous struct types behind both `JSON200` fields and their `GetJSON200` methods change, so code that names them must change.

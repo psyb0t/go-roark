@@ -2,6 +2,13 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.29.0, 2026-12-04
+
+- Add the `AIRCAPS` speech-to-text provider: `AgentConfigSttProviderAIRCAPS`, `AgentSttConfigProviderAIRCAPS`, `PostV1AgentBuildJSONBodySttProviderAIRCAPS` and `UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProviderAIRCAPS`.
+- Add `SimulationRunGroup.History` (`SimulationRunGroupHistoryPoint`) and `SimulationRunGroup.RunAggregates` (`SimulationRunGroupRunAggregates`).
+- Add the `ParticipantRole` enums with `AGENT` and `CUSTOMER` values for the history point, run aggregate and report document aggregates, plus the matching `IsCore` enums.
+- Change the anonymous struct type of `SimulationRunGroupReportDocument.Aggregates`: its elements gain the optional `MetricDefinitionId` and `ParticipantRole` fields. Code that builds or assigns the old struct type must change.
+
 ## v0.28.0, 2026-12-03
 
 - Add pronunciation list endpoints: `GetV1MetricPronunciationLists`, `PostV1MetricPronunciationLists`, `GetV1MetricPronunciationListsByListId`, `PutV1MetricPronunciationListsByListId`, `PutV1MetricPronunciationListsByListIdEntries` and `DeleteV1MetricPronunciationListsByListId`, with `WithBody` and `WithResponse` variants. Add `CreatePronunciationListInput`, `GetV1MetricPronunciationListsParams`, `PronunciationList` config helpers on `ProjectConfig_Resources_Item` and `ConfigBundleResources0`, and the `PronunciationList` change kinds on `ConfigApplyChangeKind` and `ConfigDiffChangeKind`. Add `Pronunciation` to `CollectorMetricConfig`.

@@ -231,6 +231,7 @@ func (e AgentConfigProvider) Valid() bool {
 
 // Defines values for AgentConfigSttProvider.
 const (
+	AgentConfigSttProviderAIRCAPS       AgentConfigSttProvider = "AIRCAPS"
 	AgentConfigSttProviderASSEMBLYAI    AgentConfigSttProvider = "ASSEMBLYAI"
 	AgentConfigSttProviderDEEPGRAM      AgentConfigSttProvider = "DEEPGRAM"
 	AgentConfigSttProviderELEVENLABS    AgentConfigSttProvider = "ELEVENLABS"
@@ -243,6 +244,8 @@ const (
 // Valid indicates whether the value is a known member of the AgentConfigSttProvider enum.
 func (e AgentConfigSttProvider) Valid() bool {
 	switch e {
+	case AgentConfigSttProviderAIRCAPS:
+		return true
 	case AgentConfigSttProviderASSEMBLYAI:
 		return true
 	case AgentConfigSttProviderDEEPGRAM:
@@ -1575,6 +1578,7 @@ func (e AgentSpeechToSpeechModelConfigType) Valid() bool {
 
 // Defines values for AgentSttConfigProvider.
 const (
+	AgentSttConfigProviderAIRCAPS       AgentSttConfigProvider = "AIRCAPS"
 	AgentSttConfigProviderASSEMBLYAI    AgentSttConfigProvider = "ASSEMBLYAI"
 	AgentSttConfigProviderDEEPGRAM      AgentSttConfigProvider = "DEEPGRAM"
 	AgentSttConfigProviderELEVENLABS    AgentSttConfigProvider = "ELEVENLABS"
@@ -1587,6 +1591,8 @@ const (
 // Valid indicates whether the value is a known member of the AgentSttConfigProvider enum.
 func (e AgentSttConfigProvider) Valid() bool {
 	switch e {
+	case AgentSttConfigProviderAIRCAPS:
+		return true
 	case AgentSttConfigProviderASSEMBLYAI:
 		return true
 	case AgentSttConfigProviderDEEPGRAM:
@@ -20698,6 +20704,39 @@ func (e SimulationRunDebriefReportVerdict) Valid() bool {
 	}
 }
 
+// Defines values for SimulationRunGroupHistoryPointAggregatesIsCore.
+const (
+	SimulationRunGroupHistoryPointAggregatesIsCoreTrue SimulationRunGroupHistoryPointAggregatesIsCore = true
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunGroupHistoryPointAggregatesIsCore enum.
+func (e SimulationRunGroupHistoryPointAggregatesIsCore) Valid() bool {
+	switch e {
+	case SimulationRunGroupHistoryPointAggregatesIsCoreTrue:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunGroupHistoryPointAggregatesParticipantRole.
+const (
+	SimulationRunGroupHistoryPointAggregatesParticipantRoleAGENT    SimulationRunGroupHistoryPointAggregatesParticipantRole = "AGENT"
+	SimulationRunGroupHistoryPointAggregatesParticipantRoleCUSTOMER SimulationRunGroupHistoryPointAggregatesParticipantRole = "CUSTOMER"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunGroupHistoryPointAggregatesParticipantRole enum.
+func (e SimulationRunGroupHistoryPointAggregatesParticipantRole) Valid() bool {
+	switch e {
+	case SimulationRunGroupHistoryPointAggregatesParticipantRoleAGENT:
+		return true
+	case SimulationRunGroupHistoryPointAggregatesParticipantRoleCUSTOMER:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for SimulationRunGroupReportStatus.
 const (
 	SimulationRunGroupReportStatusFAILED     SimulationRunGroupReportStatus = "FAILED"
@@ -20731,6 +20770,24 @@ const (
 func (e SimulationRunGroupReportDocumentAggregatesIsCore) Valid() bool {
 	switch e {
 	case SimulationRunGroupReportDocumentAggregatesIsCoreTrue:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunGroupReportDocumentAggregatesParticipantRole.
+const (
+	SimulationRunGroupReportDocumentAggregatesParticipantRoleAGENT    SimulationRunGroupReportDocumentAggregatesParticipantRole = "AGENT"
+	SimulationRunGroupReportDocumentAggregatesParticipantRoleCUSTOMER SimulationRunGroupReportDocumentAggregatesParticipantRole = "CUSTOMER"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentAggregatesParticipantRole enum.
+func (e SimulationRunGroupReportDocumentAggregatesParticipantRole) Valid() bool {
+	switch e {
+	case SimulationRunGroupReportDocumentAggregatesParticipantRoleAGENT:
+		return true
+	case SimulationRunGroupReportDocumentAggregatesParticipantRoleCUSTOMER:
 		return true
 	default:
 		return false
@@ -21064,6 +21121,39 @@ func (e SimulationRunGroupRunStatus) Valid() bool {
 	case SimulationRunGroupRunStatusRUNNINGSIMULATIONS:
 		return true
 	case SimulationRunGroupRunStatusTIMEDOUT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunGroupRunAggregatesAggregatesIsCore.
+const (
+	SimulationRunGroupRunAggregatesAggregatesIsCoreTrue SimulationRunGroupRunAggregatesAggregatesIsCore = true
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunGroupRunAggregatesAggregatesIsCore enum.
+func (e SimulationRunGroupRunAggregatesAggregatesIsCore) Valid() bool {
+	switch e {
+	case SimulationRunGroupRunAggregatesAggregatesIsCoreTrue:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunGroupRunAggregatesAggregatesParticipantRole.
+const (
+	SimulationRunGroupRunAggregatesAggregatesParticipantRoleAGENT    SimulationRunGroupRunAggregatesAggregatesParticipantRole = "AGENT"
+	SimulationRunGroupRunAggregatesAggregatesParticipantRoleCUSTOMER SimulationRunGroupRunAggregatesAggregatesParticipantRole = "CUSTOMER"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunGroupRunAggregatesAggregatesParticipantRole enum.
+func (e SimulationRunGroupRunAggregatesAggregatesParticipantRole) Valid() bool {
+	switch e {
+	case SimulationRunGroupRunAggregatesAggregatesParticipantRoleAGENT:
+		return true
+	case SimulationRunGroupRunAggregatesAggregatesParticipantRoleCUSTOMER:
 		return true
 	default:
 		return false
@@ -22620,6 +22710,7 @@ func (e UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProvider) Valid() 
 
 // Defines values for UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProvider.
 const (
+	UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProviderAIRCAPS       UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProvider = "AIRCAPS"
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProviderASSEMBLYAI    UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProvider = "ASSEMBLYAI"
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProviderDEEPGRAM      UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProvider = "DEEPGRAM"
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProviderELEVENLABS    UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProvider = "ELEVENLABS"
@@ -22632,6 +22723,8 @@ const (
 // Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProvider enum.
 func (e UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProvider) Valid() bool {
 	switch e {
+	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProviderAIRCAPS:
+		return true
 	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProviderASSEMBLYAI:
 		return true
 	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProviderDEEPGRAM:
@@ -25689,6 +25782,7 @@ func (e PostV1AgentBuildJSONBodyLlmProvider) Valid() bool {
 
 // Defines values for PostV1AgentBuildJSONBodySttProvider.
 const (
+	PostV1AgentBuildJSONBodySttProviderAIRCAPS       PostV1AgentBuildJSONBodySttProvider = "AIRCAPS"
 	PostV1AgentBuildJSONBodySttProviderASSEMBLYAI    PostV1AgentBuildJSONBodySttProvider = "ASSEMBLYAI"
 	PostV1AgentBuildJSONBodySttProviderDEEPGRAM      PostV1AgentBuildJSONBodySttProvider = "DEEPGRAM"
 	PostV1AgentBuildJSONBodySttProviderELEVENLABS    PostV1AgentBuildJSONBodySttProvider = "ELEVENLABS"
@@ -25701,6 +25795,8 @@ const (
 // Valid indicates whether the value is a known member of the PostV1AgentBuildJSONBodySttProvider enum.
 func (e PostV1AgentBuildJSONBodySttProvider) Valid() bool {
 	switch e {
+	case PostV1AgentBuildJSONBodySttProviderAIRCAPS:
+		return true
 	case PostV1AgentBuildJSONBodySttProviderASSEMBLYAI:
 		return true
 	case PostV1AgentBuildJSONBodySttProviderDEEPGRAM:
@@ -48095,15 +48191,49 @@ type SimulationRunDebriefReportVerdict string
 // SimulationRunGroup Several simulation runs read as one.
 type SimulationRunGroup struct {
 	// CreatedAt ISO 8601
-	CreatedAt string             `json:"createdAt"`
-	Id        openapi_types.UUID `json:"id"`
+	CreatedAt string `json:"createdAt"`
+
+	// History The saved group's runs up to and including this one (the latest 10), oldest to newest, each with its latest ready report's metric figures, so a metric can be compared across reruns. Empty for a group no saved group started.
+	History []SimulationRunGroupHistoryPoint `json:"history"`
+	Id      openapi_types.UUID               `json:"id"`
 
 	// LatestReport The latest group report in any status. Null when none has been requested.
 	LatestReport *SimulationRunGroupReport `json:"latestReport"`
 	Name         string                    `json:"name"`
-	RunCount     int                       `json:"runCount"`
-	Runs         []SimulationRunGroupRun   `json:"runs"`
+
+	// RunAggregates Each run's metric figures, for the runs with a ready run summary, so a metric can be compared run by run. A run with no ready summary is absent.
+	RunAggregates []SimulationRunGroupRunAggregates `json:"runAggregates"`
+	RunCount      int                               `json:"runCount"`
+	Runs          []SimulationRunGroupRun           `json:"runs"`
 }
+
+// SimulationRunGroupHistoryPoint defines model for SimulationRunGroupHistoryPoint.
+type SimulationRunGroupHistoryPoint struct {
+	// Aggregates That run's metric figures, from its latest ready group report.
+	Aggregates []struct {
+		AverageLabel       *string                                                  `json:"averageLabel"`
+		EvaluatedCount     int                                                      `json:"evaluatedCount"`
+		IsCore             *SimulationRunGroupHistoryPointAggregatesIsCore          `json:"isCore,omitempty"`
+		MedianLabel        *string                                                  `json:"medianLabel"`
+		MetricDefinitionId *string                                                  `json:"metricDefinitionId,omitempty"`
+		MetricName         string                                                   `json:"metricName"`
+		NonZeroCount       *int                                                     `json:"nonZeroCount,omitempty"`
+		P95Label           *string                                                  `json:"p95Label"`
+		ParticipantRole    *SimulationRunGroupHistoryPointAggregatesParticipantRole `json:"participantRole,omitempty"`
+	} `json:"aggregates"`
+
+	// CreatedAt ISO 8601
+	CreatedAt string `json:"createdAt"`
+
+	// SimulationRunGroupId A run of the same saved group.
+	SimulationRunGroupId openapi_types.UUID `json:"simulationRunGroupId"`
+}
+
+// SimulationRunGroupHistoryPointAggregatesIsCore defines model for SimulationRunGroupHistoryPoint.Aggregates.IsCore.
+type SimulationRunGroupHistoryPointAggregatesIsCore bool
+
+// SimulationRunGroupHistoryPointAggregatesParticipantRole defines model for SimulationRunGroupHistoryPoint.Aggregates.ParticipantRole.
+type SimulationRunGroupHistoryPointAggregatesParticipantRole string
 
 // SimulationRunGroupListItem defines model for SimulationRunGroupListItem.
 type SimulationRunGroupListItem struct {
@@ -48141,13 +48271,15 @@ type SimulationRunGroupReportStatus string
 // SimulationRunGroupReportDocument The group report: the runs it covers, a scorecard summed across them, what went well, and the issues found, each merged from the per-run debriefs with call-level evidence. Every figure is computed from the runs; the prose is AI-written around those facts.
 type SimulationRunGroupReportDocument struct {
 	Aggregates []struct {
-		AverageLabel   *string                                           `json:"averageLabel"`
-		EvaluatedCount int                                               `json:"evaluatedCount"`
-		IsCore         *SimulationRunGroupReportDocumentAggregatesIsCore `json:"isCore,omitempty"`
-		MedianLabel    *string                                           `json:"medianLabel"`
-		MetricName     string                                            `json:"metricName"`
-		NonZeroCount   *int                                              `json:"nonZeroCount,omitempty"`
-		P95Label       *string                                           `json:"p95Label"`
+		AverageLabel       *string                                                    `json:"averageLabel"`
+		EvaluatedCount     int                                                        `json:"evaluatedCount"`
+		IsCore             *SimulationRunGroupReportDocumentAggregatesIsCore          `json:"isCore,omitempty"`
+		MedianLabel        *string                                                    `json:"medianLabel"`
+		MetricDefinitionId *string                                                    `json:"metricDefinitionId,omitempty"`
+		MetricName         string                                                     `json:"metricName"`
+		NonZeroCount       *int                                                       `json:"nonZeroCount,omitempty"`
+		P95Label           *string                                                    `json:"p95Label"`
+		ParticipantRole    *SimulationRunGroupReportDocumentAggregatesParticipantRole `json:"participantRole,omitempty"`
 	} `json:"aggregates"`
 	ExecutiveSummary []struct {
 		Body    string `json:"body"`
@@ -48277,6 +48409,9 @@ type SimulationRunGroupReportDocument struct {
 // SimulationRunGroupReportDocumentAggregatesIsCore defines model for SimulationRunGroupReportDocument.Aggregates.IsCore.
 type SimulationRunGroupReportDocumentAggregatesIsCore bool
 
+// SimulationRunGroupReportDocumentAggregatesParticipantRole defines model for SimulationRunGroupReportDocument.Aggregates.ParticipantRole.
+type SimulationRunGroupReportDocumentAggregatesParticipantRole string
+
 // SimulationRunGroupReportDocumentHeadlineStatTilesDeltaDirection defines model for SimulationRunGroupReportDocument.Headline.StatTiles.DeltaDirection.
 type SimulationRunGroupReportDocumentHeadlineStatTilesDeltaDirection string
 
@@ -48345,6 +48480,28 @@ type SimulationRunGroupRun struct {
 
 // SimulationRunGroupRunStatus defines model for SimulationRunGroupRun.Status.
 type SimulationRunGroupRunStatus string
+
+// SimulationRunGroupRunAggregates One run's metric figures from its latest ready run summary: each metric's average, median, 95th percentile and how many values it rests on, labelled in the metric's unit.
+type SimulationRunGroupRunAggregates struct {
+	Aggregates []struct {
+		AverageLabel       *string                                                   `json:"averageLabel"`
+		EvaluatedCount     int                                                       `json:"evaluatedCount"`
+		IsCore             *SimulationRunGroupRunAggregatesAggregatesIsCore          `json:"isCore,omitempty"`
+		MedianLabel        *string                                                   `json:"medianLabel"`
+		MetricDefinitionId *string                                                   `json:"metricDefinitionId,omitempty"`
+		MetricName         string                                                    `json:"metricName"`
+		NonZeroCount       *int                                                      `json:"nonZeroCount,omitempty"`
+		P95Label           *string                                                   `json:"p95Label"`
+		ParticipantRole    *SimulationRunGroupRunAggregatesAggregatesParticipantRole `json:"participantRole,omitempty"`
+	} `json:"aggregates"`
+	SimulationRunPlanJobId string `json:"simulationRunPlanJobId"`
+}
+
+// SimulationRunGroupRunAggregatesAggregatesIsCore defines model for SimulationRunGroupRunAggregates.Aggregates.IsCore.
+type SimulationRunGroupRunAggregatesAggregatesIsCore bool
+
+// SimulationRunGroupRunAggregatesAggregatesParticipantRole defines model for SimulationRunGroupRunAggregates.Aggregates.ParticipantRole.
+type SimulationRunGroupRunAggregatesAggregatesParticipantRole string
 
 // SimulationRunMetricFlow A flow one of the run's metrics is attached to.
 type SimulationRunMetricFlow struct {

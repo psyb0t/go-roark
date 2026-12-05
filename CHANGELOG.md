@@ -2,6 +2,10 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.29.1, 2026-12-05
+
+- Add the `AZURE` LLM and speech-to-speech provider: `AgentConfigLlmProviderAZURE`, `AgentLlmConfigProviderAZURE`, `AgentSpeechToSpeechConfigProviderAZURE`, `PostV1AgentBuildJSONBodyLlmProviderAZURE`, `UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProviderAZURE` and `UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProviderAZURE`. Each matching `Valid()` method accepts the new value.
+
 ## v0.29.0, 2026-12-04
 
 - Add the `AIRCAPS` speech-to-text provider: `AgentConfigSttProviderAIRCAPS`, `AgentSttConfigProviderAIRCAPS`, `PostV1AgentBuildJSONBodySttProviderAIRCAPS` and `UpdateAgentDraftInputSettingsSubAgentsModelConfigs0SttProviderAIRCAPS`.

@@ -110,6 +110,7 @@ func (e AgentConfigKind) Valid() bool {
 const (
 	AgentConfigLlmProviderANTHROPIC  AgentConfigLlmProvider = "ANTHROPIC"
 	AgentConfigLlmProviderAWS        AgentConfigLlmProvider = "AWS"
+	AgentConfigLlmProviderAZURE      AgentConfigLlmProvider = "AZURE"
 	AgentConfigLlmProviderELEVENLABS AgentConfigLlmProvider = "ELEVENLABS"
 	AgentConfigLlmProviderGOOGLE     AgentConfigLlmProvider = "GOOGLE"
 	AgentConfigLlmProviderGROQ       AgentConfigLlmProvider = "GROQ"
@@ -128,6 +129,8 @@ func (e AgentConfigLlmProvider) Valid() bool {
 	case AgentConfigLlmProviderANTHROPIC:
 		return true
 	case AgentConfigLlmProviderAWS:
+		return true
+	case AgentConfigLlmProviderAZURE:
 		return true
 	case AgentConfigLlmProviderELEVENLABS:
 		return true
@@ -1424,6 +1427,7 @@ func (e AgentEndpointResponseType) Valid() bool {
 const (
 	AgentLlmConfigProviderANTHROPIC  AgentLlmConfigProvider = "ANTHROPIC"
 	AgentLlmConfigProviderAWS        AgentLlmConfigProvider = "AWS"
+	AgentLlmConfigProviderAZURE      AgentLlmConfigProvider = "AZURE"
 	AgentLlmConfigProviderELEVENLABS AgentLlmConfigProvider = "ELEVENLABS"
 	AgentLlmConfigProviderGOOGLE     AgentLlmConfigProvider = "GOOGLE"
 	AgentLlmConfigProviderGROQ       AgentLlmConfigProvider = "GROQ"
@@ -1442,6 +1446,8 @@ func (e AgentLlmConfigProvider) Valid() bool {
 	case AgentLlmConfigProviderANTHROPIC:
 		return true
 	case AgentLlmConfigProviderAWS:
+		return true
+	case AgentLlmConfigProviderAZURE:
 		return true
 	case AgentLlmConfigProviderELEVENLABS:
 		return true
@@ -1517,6 +1523,7 @@ func (e AgentPromptResponseSource) Valid() bool {
 const (
 	AgentSpeechToSpeechConfigProviderANTHROPIC  AgentSpeechToSpeechConfigProvider = "ANTHROPIC"
 	AgentSpeechToSpeechConfigProviderAWS        AgentSpeechToSpeechConfigProvider = "AWS"
+	AgentSpeechToSpeechConfigProviderAZURE      AgentSpeechToSpeechConfigProvider = "AZURE"
 	AgentSpeechToSpeechConfigProviderELEVENLABS AgentSpeechToSpeechConfigProvider = "ELEVENLABS"
 	AgentSpeechToSpeechConfigProviderGOOGLE     AgentSpeechToSpeechConfigProvider = "GOOGLE"
 	AgentSpeechToSpeechConfigProviderGROQ       AgentSpeechToSpeechConfigProvider = "GROQ"
@@ -1535,6 +1542,8 @@ func (e AgentSpeechToSpeechConfigProvider) Valid() bool {
 	case AgentSpeechToSpeechConfigProviderANTHROPIC:
 		return true
 	case AgentSpeechToSpeechConfigProviderAWS:
+		return true
+	case AgentSpeechToSpeechConfigProviderAZURE:
 		return true
 	case AgentSpeechToSpeechConfigProviderELEVENLABS:
 		return true
@@ -22664,6 +22673,7 @@ func (e UpdateAgentDraftInputSettingsSubAgentsKey0) Valid() bool {
 const (
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProviderANTHROPIC  UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProvider = "ANTHROPIC"
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProviderAWS        UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProvider = "AWS"
+	UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProviderAZURE      UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProvider = "AZURE"
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProviderELEVENLABS UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProvider = "ELEVENLABS"
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProviderGOOGLE     UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProvider = "GOOGLE"
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProviderGROQ       UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProvider = "GROQ"
@@ -22682,6 +22692,8 @@ func (e UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProvider) Valid() 
 	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProviderANTHROPIC:
 		return true
 	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProviderAWS:
+		return true
+	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProviderAZURE:
 		return true
 	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProviderELEVENLABS:
 		return true
@@ -22817,6 +22829,7 @@ func (e UpdateAgentDraftInputSettingsSubAgentsModelConfigs0Type) Valid() bool {
 const (
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProviderANTHROPIC  UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "ANTHROPIC"
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProviderAWS        UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "AWS"
+	UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProviderAZURE      UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "AZURE"
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProviderELEVENLABS UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "ELEVENLABS"
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProviderGOOGLE     UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "GOOGLE"
 	UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProviderGROQ       UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "GROQ"
@@ -22835,6 +22848,8 @@ func (e UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProvide
 	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProviderANTHROPIC:
 		return true
 	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProviderAWS:
+		return true
+	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProviderAZURE:
 		return true
 	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProviderELEVENLABS:
 		return true
@@ -25736,6 +25751,7 @@ func (e PostV1AgentBuildJSONBodyIndustry) Valid() bool {
 const (
 	PostV1AgentBuildJSONBodyLlmProviderANTHROPIC  PostV1AgentBuildJSONBodyLlmProvider = "ANTHROPIC"
 	PostV1AgentBuildJSONBodyLlmProviderAWS        PostV1AgentBuildJSONBodyLlmProvider = "AWS"
+	PostV1AgentBuildJSONBodyLlmProviderAZURE      PostV1AgentBuildJSONBodyLlmProvider = "AZURE"
 	PostV1AgentBuildJSONBodyLlmProviderELEVENLABS PostV1AgentBuildJSONBodyLlmProvider = "ELEVENLABS"
 	PostV1AgentBuildJSONBodyLlmProviderGOOGLE     PostV1AgentBuildJSONBodyLlmProvider = "GOOGLE"
 	PostV1AgentBuildJSONBodyLlmProviderGROQ       PostV1AgentBuildJSONBodyLlmProvider = "GROQ"
@@ -25754,6 +25770,8 @@ func (e PostV1AgentBuildJSONBodyLlmProvider) Valid() bool {
 	case PostV1AgentBuildJSONBodyLlmProviderANTHROPIC:
 		return true
 	case PostV1AgentBuildJSONBodyLlmProviderAWS:
+		return true
+	case PostV1AgentBuildJSONBodyLlmProviderAZURE:
 		return true
 	case PostV1AgentBuildJSONBodyLlmProviderELEVENLABS:
 		return true

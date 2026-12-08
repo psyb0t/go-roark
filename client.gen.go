@@ -2269,6 +2269,24 @@ func (e AlertThresholdTriggerOperator) Valid() bool {
 	}
 }
 
+// Defines values for AlertThresholdTriggerResolveWhen.
+const (
+	AlertThresholdTriggerResolveWhenCHECKSPASS    AlertThresholdTriggerResolveWhen = "CHECKS_PASS"
+	AlertThresholdTriggerResolveWhenNOFAILURESFOR AlertThresholdTriggerResolveWhen = "NO_FAILURES_FOR"
+)
+
+// Valid indicates whether the value is a known member of the AlertThresholdTriggerResolveWhen enum.
+func (e AlertThresholdTriggerResolveWhen) Valid() bool {
+	switch e {
+	case AlertThresholdTriggerResolveWhenCHECKSPASS:
+		return true
+	case AlertThresholdTriggerResolveWhenNOFAILURESFOR:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AlertThresholdTriggerScope.
 const (
 	AlertThresholdTriggerScopeALL       AlertThresholdTriggerScope = "ALL"
@@ -13291,6 +13309,39 @@ func (e IssueOpenedWebhookVersion) Valid() bool {
 	}
 }
 
+// Defines values for IssueResolutionReason.
+const (
+	IssueResolutionReasonALERTCHANGED IssueResolutionReason = "ALERT_CHANGED"
+	IssueResolutionReasonCALLSPASSED  IssueResolutionReason = "CALLS_PASSED"
+	IssueResolutionReasonCHECKSPASSED IssueResolutionReason = "CHECKS_PASSED"
+	IssueResolutionReasonMANUAL       IssueResolutionReason = "MANUAL"
+	IssueResolutionReasonNOFAILURES   IssueResolutionReason = "NO_FAILURES"
+	IssueResolutionReasonQUIET        IssueResolutionReason = "QUIET"
+	IssueResolutionReasonREGRADED     IssueResolutionReason = "REGRADED"
+)
+
+// Valid indicates whether the value is a known member of the IssueResolutionReason enum.
+func (e IssueResolutionReason) Valid() bool {
+	switch e {
+	case IssueResolutionReasonALERTCHANGED:
+		return true
+	case IssueResolutionReasonCALLSPASSED:
+		return true
+	case IssueResolutionReasonCHECKSPASSED:
+		return true
+	case IssueResolutionReasonMANUAL:
+		return true
+	case IssueResolutionReasonNOFAILURES:
+		return true
+	case IssueResolutionReasonQUIET:
+		return true
+	case IssueResolutionReasonREGRADED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for IssueResolvedWebhookDataSeverity.
 const (
 	IssueResolvedWebhookDataSeverityCRITICAL IssueResolvedWebhookDataSeverity = "CRITICAL"
@@ -14317,6 +14368,24 @@ func (e LiveReportDocumentDocumentThemesSeverity) Valid() bool {
 	case LiveReportDocumentDocumentThemesSeverityLOW:
 		return true
 	case LiveReportDocumentDocumentThemesSeverityMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDocumentThemesSource.
+const (
+	LiveReportDocumentDocumentThemesSourceCHECK  LiveReportDocumentDocumentThemesSource = "CHECK"
+	LiveReportDocumentDocumentThemesSourceREVIEW LiveReportDocumentDocumentThemesSource = "REVIEW"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDocumentThemesSource enum.
+func (e LiveReportDocumentDocumentThemesSource) Valid() bool {
+	switch e {
+	case LiveReportDocumentDocumentThemesSourceCHECK:
+		return true
+	case LiveReportDocumentDocumentThemesSourceREVIEW:
 		return true
 	default:
 		return false
@@ -20494,6 +20563,30 @@ func (e SimulationRunDebriefStatus) Valid() bool {
 	}
 }
 
+// Defines values for SimulationRunDebriefReportQuestionsImpact.
+const (
+	SimulationRunDebriefReportQuestionsImpactCRITICAL SimulationRunDebriefReportQuestionsImpact = "CRITICAL"
+	SimulationRunDebriefReportQuestionsImpactHIGH     SimulationRunDebriefReportQuestionsImpact = "HIGH"
+	SimulationRunDebriefReportQuestionsImpactLOW      SimulationRunDebriefReportQuestionsImpact = "LOW"
+	SimulationRunDebriefReportQuestionsImpactMEDIUM   SimulationRunDebriefReportQuestionsImpact = "MEDIUM"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportQuestionsImpact enum.
+func (e SimulationRunDebriefReportQuestionsImpact) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportQuestionsImpactCRITICAL:
+		return true
+	case SimulationRunDebriefReportQuestionsImpactHIGH:
+		return true
+	case SimulationRunDebriefReportQuestionsImpactLOW:
+		return true
+	case SimulationRunDebriefReportQuestionsImpactMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for SimulationRunDebriefReportRecommendationsChannel.
 const (
 	SimulationRunDebriefReportRecommendationsChannelEXTERNAL    SimulationRunDebriefReportRecommendationsChannel = "EXTERNAL"
@@ -20665,6 +20758,63 @@ func (e SimulationRunDebriefReportThemesSeverity) Valid() bool {
 	case SimulationRunDebriefReportThemesSeverityLOW:
 		return true
 	case SimulationRunDebriefReportThemesSeverityMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunDebriefReportThemesSource.
+const (
+	SimulationRunDebriefReportThemesSourceCHECK  SimulationRunDebriefReportThemesSource = "CHECK"
+	SimulationRunDebriefReportThemesSourceREVIEW SimulationRunDebriefReportThemesSource = "REVIEW"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportThemesSource enum.
+func (e SimulationRunDebriefReportThemesSource) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportThemesSourceCHECK:
+		return true
+	case SimulationRunDebriefReportThemesSourceREVIEW:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunDebriefReportThemesSuggestedMetricKind.
+const (
+	SimulationRunDebriefReportThemesSuggestedMetricKindADDMETRIC    SimulationRunDebriefReportThemesSuggestedMetricKind = "ADD_METRIC"
+	SimulationRunDebriefReportThemesSuggestedMetricKindCREATEMETRIC SimulationRunDebriefReportThemesSuggestedMetricKind = "CREATE_METRIC"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportThemesSuggestedMetricKind enum.
+func (e SimulationRunDebriefReportThemesSuggestedMetricKind) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportThemesSuggestedMetricKindADDMETRIC:
+		return true
+	case SimulationRunDebriefReportThemesSuggestedMetricKindCREATEMETRIC:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunDebriefReportThemesSuggestedMetricStatus.
+const (
+	SimulationRunDebriefReportThemesSuggestedMetricStatusAPPLIED   SimulationRunDebriefReportThemesSuggestedMetricStatus = "APPLIED"
+	SimulationRunDebriefReportThemesSuggestedMetricStatusDISMISSED SimulationRunDebriefReportThemesSuggestedMetricStatus = "DISMISSED"
+	SimulationRunDebriefReportThemesSuggestedMetricStatusPROPOSED  SimulationRunDebriefReportThemesSuggestedMetricStatus = "PROPOSED"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportThemesSuggestedMetricStatus enum.
+func (e SimulationRunDebriefReportThemesSuggestedMetricStatus) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportThemesSuggestedMetricStatusAPPLIED:
+		return true
+	case SimulationRunDebriefReportThemesSuggestedMetricStatusDISMISSED:
+		return true
+	case SimulationRunDebriefReportThemesSuggestedMetricStatusPROPOSED:
 		return true
 	default:
 		return false
@@ -20896,6 +21046,48 @@ func (e SimulationRunGroupReportDocumentIssuesSeverity) Valid() bool {
 	}
 }
 
+// Defines values for SimulationRunGroupReportDocumentIssuesSource.
+const (
+	SimulationRunGroupReportDocumentIssuesSourceCHECK  SimulationRunGroupReportDocumentIssuesSource = "CHECK"
+	SimulationRunGroupReportDocumentIssuesSourceREVIEW SimulationRunGroupReportDocumentIssuesSource = "REVIEW"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentIssuesSource enum.
+func (e SimulationRunGroupReportDocumentIssuesSource) Valid() bool {
+	switch e {
+	case SimulationRunGroupReportDocumentIssuesSourceCHECK:
+		return true
+	case SimulationRunGroupReportDocumentIssuesSourceREVIEW:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunGroupReportDocumentQuestionsImpact.
+const (
+	SimulationRunGroupReportDocumentQuestionsImpactCRITICAL SimulationRunGroupReportDocumentQuestionsImpact = "CRITICAL"
+	SimulationRunGroupReportDocumentQuestionsImpactHIGH     SimulationRunGroupReportDocumentQuestionsImpact = "HIGH"
+	SimulationRunGroupReportDocumentQuestionsImpactLOW      SimulationRunGroupReportDocumentQuestionsImpact = "LOW"
+	SimulationRunGroupReportDocumentQuestionsImpactMEDIUM   SimulationRunGroupReportDocumentQuestionsImpact = "MEDIUM"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentQuestionsImpact enum.
+func (e SimulationRunGroupReportDocumentQuestionsImpact) Valid() bool {
+	switch e {
+	case SimulationRunGroupReportDocumentQuestionsImpactCRITICAL:
+		return true
+	case SimulationRunGroupReportDocumentQuestionsImpactHIGH:
+		return true
+	case SimulationRunGroupReportDocumentQuestionsImpactLOW:
+		return true
+	case SimulationRunGroupReportDocumentQuestionsImpactMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for SimulationRunGroupReportDocumentRecommendationsChannel.
 const (
 	SimulationRunGroupReportDocumentRecommendationsChannelEXTERNAL    SimulationRunGroupReportDocumentRecommendationsChannel = "EXTERNAL"
@@ -21043,6 +21235,24 @@ func (e SimulationRunGroupReportDocumentSmallerItemsSeverity) Valid() bool {
 	case SimulationRunGroupReportDocumentSmallerItemsSeverityLOW:
 		return true
 	case SimulationRunGroupReportDocumentSmallerItemsSeverityMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunGroupReportDocumentSmallerItemsSource.
+const (
+	SimulationRunGroupReportDocumentSmallerItemsSourceCHECK  SimulationRunGroupReportDocumentSmallerItemsSource = "CHECK"
+	SimulationRunGroupReportDocumentSmallerItemsSourceREVIEW SimulationRunGroupReportDocumentSmallerItemsSource = "REVIEW"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentSmallerItemsSource enum.
+func (e SimulationRunGroupReportDocumentSmallerItemsSource) Valid() bool {
+	switch e {
+	case SimulationRunGroupReportDocumentSmallerItemsSourceCHECK:
+		return true
+	case SimulationRunGroupReportDocumentSmallerItemsSourceREVIEW:
 		return true
 	default:
 		return false
@@ -34982,15 +35192,16 @@ type AlertThresholdTrigger struct {
 	Filters            *[]struct {
 		Conditions []AlertThresholdTrigger_Filters_Conditions_Item `json:"conditions"`
 	} `json:"filters,omitempty"`
-	Grouping       *AlertThresholdTriggerGrouping `json:"grouping,omitempty"`
-	Metric         string                         `json:"metric"`
-	MetricVariant  *string                        `json:"metricVariant,omitempty"`
-	MinSampleSize  *int                           `json:"minSampleSize,omitempty"`
-	Operator       *AlertThresholdTriggerOperator `json:"operator,omitempty"`
-	Scope          *AlertThresholdTriggerScope    `json:"scope,omitempty"`
-	ThresholdValue *float64                       `json:"thresholdValue,omitempty"`
-	Type           AlertThresholdTriggerType      `json:"type"`
-	WindowMinutes  *int                           `json:"windowMinutes,omitempty"`
+	Grouping       *AlertThresholdTriggerGrouping    `json:"grouping,omitempty"`
+	Metric         string                            `json:"metric"`
+	MetricVariant  *string                           `json:"metricVariant,omitempty"`
+	MinSampleSize  *int                              `json:"minSampleSize,omitempty"`
+	Operator       *AlertThresholdTriggerOperator    `json:"operator,omitempty"`
+	ResolveWhen    *AlertThresholdTriggerResolveWhen `json:"resolveWhen,omitempty"`
+	Scope          *AlertThresholdTriggerScope       `json:"scope,omitempty"`
+	ThresholdValue *float64                          `json:"thresholdValue,omitempty"`
+	Type           AlertThresholdTriggerType         `json:"type"`
+	WindowMinutes  *int                              `json:"windowMinutes,omitempty"`
 }
 
 // AlertThresholdTriggerAggregation defines model for AlertThresholdTrigger.Aggregation.
@@ -35036,6 +35247,9 @@ type AlertThresholdTriggerGrouping string
 
 // AlertThresholdTriggerOperator defines model for AlertThresholdTrigger.Operator.
 type AlertThresholdTriggerOperator string
+
+// AlertThresholdTriggerResolveWhen defines model for AlertThresholdTrigger.ResolveWhen.
+type AlertThresholdTriggerResolveWhen string
 
 // AlertThresholdTriggerScope defines model for AlertThresholdTrigger.Scope.
 type AlertThresholdTriggerScope string
@@ -42041,7 +42255,10 @@ type Issue struct {
 	OpenedAt       string             `json:"openedAt"`
 	OrganizationId openapi_types.UUID `json:"organizationId"`
 	ProjectId      openapi_types.UUID `json:"projectId"`
-	ResolvedAt     *string            `json:"resolvedAt"`
+
+	// Resolution Why the issue resolved. Null while it is active, and on issues resolved before reasons were kept.
+	Resolution *IssueResolution `json:"resolution"`
+	ResolvedAt *string          `json:"resolvedAt"`
 
 	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
 	Severity *IssueSeverity `json:"severity"`
@@ -42224,7 +42441,10 @@ type IssueDetail struct {
 	OpenedAt       string             `json:"openedAt"`
 	OrganizationId openapi_types.UUID `json:"organizationId"`
 	ProjectId      openapi_types.UUID `json:"projectId"`
-	ResolvedAt     *string            `json:"resolvedAt"`
+
+	// Resolution Why the issue resolved. Null while it is active, and on issues resolved before reasons were kept.
+	Resolution *IssueResolution `json:"resolution"`
+	ResolvedAt *string          `json:"resolvedAt"`
 
 	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
 	Severity *IssueDetailSeverity `json:"severity"`
@@ -42323,6 +42543,26 @@ type IssueOpenedWebhookEvent string
 //
 // Example: 1.0
 type IssueOpenedWebhookVersion string
+
+// IssueResolution Why an issue resolved
+type IssueResolution struct {
+	// Count CHECKS_PASSED: checks that passed in a row. NO_FAILURES: checks in a row without a failure. CALLS_PASSED: calls that passed in a row. Otherwise null.
+	Count *int `json:"count"`
+
+	// Minutes NO_FAILURES: minutes since the last failing check. QUIET: minutes since the last occurrence. Otherwise null.
+	Minutes *int `json:"minutes"`
+
+	// Reason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while.
+	Reason IssueResolutionReason `json:"reason"`
+
+	// Summary The reason in one sentence
+	//
+	// Example: 3 checks in a row passed
+	Summary string `json:"summary"`
+}
+
+// IssueResolutionReason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while.
+type IssueResolutionReason string
 
 // IssueResolvedWebhook defines model for IssueResolvedWebhook.
 type IssueResolvedWebhook struct {
@@ -42869,10 +43109,13 @@ type LiveReportDocument struct {
 			} `json:"memberCalls,omitempty"`
 			MemberConversationIds  []string                                          `json:"memberConversationIds"`
 			MetricDefinitionIds    []string                                          `json:"metricDefinitionIds"`
+			MissedByMetrics        *[]string                                         `json:"missedByMetrics,omitempty"`
 			Prevalence             *LiveReportDocumentDocumentThemesPrevalence       `json:"prevalence"`
+			ReviewFindingId        *string                                           `json:"reviewFindingId,omitempty"`
 			RootCauseChannel       *LiveReportDocumentDocumentThemesRootCauseChannel `json:"rootCauseChannel"`
 			Severity               LiveReportDocumentDocumentThemesSeverity          `json:"severity"`
 			Slug                   string                                            `json:"slug"`
+			Source                 *LiveReportDocumentDocumentThemesSource           `json:"source,omitempty"`
 			SupportedByTranscript  *bool                                             `json:"supportedByTranscript,omitempty"`
 			Title                  string                                            `json:"title"`
 			TotalConversationCount int                                               `json:"totalConversationCount"`
@@ -43020,6 +43263,9 @@ type LiveReportDocumentDocumentThemesRootCauseChannel string
 
 // LiveReportDocumentDocumentThemesSeverity defines model for LiveReportDocument.Document.Themes.Severity.
 type LiveReportDocumentDocumentThemesSeverity string
+
+// LiveReportDocumentDocumentThemesSource defines model for LiveReportDocument.Document.Themes.Source.
+type LiveReportDocumentDocumentThemesSource string
 
 // LiveReportDocumentDocumentVersion defines model for LiveReportDocument.Document.Version.
 type LiveReportDocumentDocumentVersion float64
@@ -48118,6 +48364,18 @@ type SimulationRunDebriefReport struct {
 		ThemeSlugs []string `json:"themeSlugs"`
 		Title      string   `json:"title"`
 	} `json:"keyFindings"`
+
+	// Questions Behaviour the blindspot review saw that may be intended. Each is a question for the agent owner, with the calls it was seen on.
+	Questions []struct {
+		AffectedCallCount int                                       `json:"affectedCallCount"`
+		Analysis          string                                    `json:"analysis"`
+		CallIds           []string                                  `json:"callIds"`
+		Impact            SimulationRunDebriefReportQuestionsImpact `json:"impact"`
+		Question          string                                    `json:"question"`
+		Slug              string                                    `json:"slug"`
+		Title             string                                    `json:"title"`
+		TotalCallCount    int                                       `json:"totalCallCount"`
+	} `json:"questions"`
 	Recommendations []struct {
 		Body    string                                            `json:"body"`
 		Channel *SimulationRunDebriefReportRecommendationsChannel `json:"channel"`
@@ -48135,18 +48393,51 @@ type SimulationRunDebriefReport struct {
 
 	// Themes Failure themes, clustered across the run’s failing calls.
 	Themes []struct {
-		AffectedCallCount int                                               `json:"affectedCallCount"`
-		Analysis          string                                            `json:"analysis"`
-		CallIds           []string                                          `json:"callIds"`
-		CheckNames        []string                                          `json:"checkNames"`
-		Impact            *SimulationRunDebriefReportThemesImpact           `json:"impact"`
-		Lifecycle         *SimulationRunDebriefReportThemesLifecycle        `json:"lifecycle"`
-		Prevalence        *SimulationRunDebriefReportThemesPrevalence       `json:"prevalence"`
-		RootCauseChannel  *SimulationRunDebriefReportThemesRootCauseChannel `json:"rootCauseChannel"`
-		Severity          SimulationRunDebriefReportThemesSeverity          `json:"severity"`
-		Slug              string                                            `json:"slug"`
-		Title             string                                            `json:"title"`
-		TotalCallCount    int                                               `json:"totalCallCount"`
+		AffectedCallCount int                                        `json:"affectedCallCount"`
+		Analysis          string                                     `json:"analysis"`
+		CallIds           []string                                   `json:"callIds"`
+		CheckNames        []string                                   `json:"checkNames"`
+		Impact            *SimulationRunDebriefReportThemesImpact    `json:"impact"`
+		Lifecycle         *SimulationRunDebriefReportThemesLifecycle `json:"lifecycle"`
+
+		// MissedByMetrics On a REVIEW theme: the measured metrics that judge this behaviour and did not flag these calls. Empty when none covers it.
+		MissedByMetrics  []string                                          `json:"missedByMetrics"`
+		Prevalence       *SimulationRunDebriefReportThemesPrevalence       `json:"prevalence"`
+		RootCauseChannel *SimulationRunDebriefReportThemesRootCauseChannel `json:"rootCauseChannel"`
+		Severity         SimulationRunDebriefReportThemesSeverity          `json:"severity"`
+		Slug             string                                            `json:"slug"`
+
+		// Source CHECK when a check on the run failed. REVIEW when the blindspot review found it and no measured metric did.
+		Source SimulationRunDebriefReportThemesSource `json:"source"`
+
+		// SuggestedMetric On a REVIEW theme: a metric that would measure this on later runs. Null when none is suggested, and for a short while after the report is ready, while suggestions are worked out.
+		SuggestedMetric *struct {
+			// Description What the metric measures. For CREATE_METRIC this is the rule the agent is held to: use it as the instructions of a new custom metric.
+			Description string `json:"description"`
+
+			// Kind ADD_METRIC: a metric the project already has measures this and was not on the run. CREATE_METRIC: a yes/no metric drafted for it.
+			Kind SimulationRunDebriefReportThemesSuggestedMetricKind `json:"kind"`
+
+			// MetricDefinitionId The metric to add to the run plan: the existing one for ADD_METRIC, and the created one once a CREATE_METRIC suggestion is APPLIED. Null for a drafted metric that has not been created.
+			MetricDefinitionId *string `json:"metricDefinitionId"`
+
+			// MinPassRate The suggested share of calls that must pass, 0 to 100. Null when the metric is measured without counting towards the result.
+			MinPassRate *float64 `json:"minPassRate"`
+			Name        string   `json:"name"`
+
+			// Status PROPOSED until it is added to the run plan, then APPLIED.
+			Status SimulationRunDebriefReportThemesSuggestedMetricStatus `json:"status"`
+
+			// Trial For CREATE_METRIC: how the drafted metric did on this run's calls. It was tried on the calls the theme rests on and on other calls of the run.
+			Trial *struct {
+				FindingCallsFailed int `json:"findingCallsFailed"`
+				FindingCallsTried  int `json:"findingCallsTried"`
+				OtherCallsFailed   int `json:"otherCallsFailed"`
+				OtherCallsTried    int `json:"otherCallsTried"`
+			} `json:"trial"`
+		} `json:"suggestedMetric"`
+		Title          string `json:"title"`
+		TotalCallCount int    `json:"totalCallCount"`
 	} `json:"themes"`
 
 	// Trend The checks against the previous run, as of generation.
@@ -48179,6 +48470,9 @@ type SimulationRunDebriefReport struct {
 	} `json:"wentWell"`
 }
 
+// SimulationRunDebriefReportQuestionsImpact defines model for SimulationRunDebriefReport.Questions.Impact.
+type SimulationRunDebriefReportQuestionsImpact string
+
 // SimulationRunDebriefReportRecommendationsChannel defines model for SimulationRunDebriefReport.Recommendations.Channel.
 type SimulationRunDebriefReportRecommendationsChannel string
 
@@ -48199,6 +48493,15 @@ type SimulationRunDebriefReportThemesRootCauseChannel string
 
 // SimulationRunDebriefReportThemesSeverity defines model for SimulationRunDebriefReport.Themes.Severity.
 type SimulationRunDebriefReportThemesSeverity string
+
+// SimulationRunDebriefReportThemesSource CHECK when a check on the run failed. REVIEW when the blindspot review found it and no measured metric did.
+type SimulationRunDebriefReportThemesSource string
+
+// SimulationRunDebriefReportThemesSuggestedMetricKind ADD_METRIC: a metric the project already has measures this and was not on the run. CREATE_METRIC: a yes/no metric drafted for it.
+type SimulationRunDebriefReportThemesSuggestedMetricKind string
+
+// SimulationRunDebriefReportThemesSuggestedMetricStatus PROPOSED until it is added to the run plan, then APPLIED.
+type SimulationRunDebriefReportThemesSuggestedMetricStatus string
 
 // SimulationRunDebriefReportTrendRowsLifecycle defines model for SimulationRunDebriefReport.Trend.Rows.Lifecycle.
 type SimulationRunDebriefReportTrendRowsLifecycle string
@@ -48339,18 +48642,40 @@ type SimulationRunGroupReportDocument struct {
 			SimulationRunPlanJobId string  `json:"simulationRunPlanJobId"`
 			Text                   string  `json:"text"`
 		} `json:"evidence"`
+		MissedByMetrics  *[]string                                               `json:"missedByMetrics,omitempty"`
 		Order            int                                                     `json:"order"`
 		RootCauseChannel *SimulationRunGroupReportDocumentIssuesRootCauseChannel `json:"rootCauseChannel"`
 		RunLabels        []string                                                `json:"runLabels"`
 		Severity         SimulationRunGroupReportDocumentIssuesSeverity          `json:"severity"`
+		Source           *SimulationRunGroupReportDocumentIssuesSource           `json:"source,omitempty"`
 		SourceThemes     []struct {
 			SimulationRunPlanJobId string `json:"simulationRunPlanJobId"`
 			Slug                   string `json:"slug"`
 		} `json:"sourceThemes"`
 		Title string `json:"title"`
 	} `json:"issues"`
-	Methodology     string `json:"methodology"`
-	Model           string `json:"model"`
+	Methodology string `json:"methodology"`
+	Model       string `json:"model"`
+	Questions   *[]struct {
+		AffectedCallCount int    `json:"affectedCallCount"`
+		Body              string `json:"body"`
+		Calls             []struct {
+			CallId                 *string `json:"callId"`
+			ConversationId         string  `json:"conversationId"`
+			CueMs                  *int    `json:"cueMs"`
+			PersonaName            *string `json:"personaName"`
+			SimulationRunPlanJobId string  `json:"simulationRunPlanJobId"`
+		} `json:"calls"`
+		Impact          SimulationRunGroupReportDocumentQuestionsImpact `json:"impact"`
+		Order           int                                             `json:"order"`
+		Question        string                                          `json:"question"`
+		RunLabels       []string                                        `json:"runLabels"`
+		SourceQuestions []struct {
+			SimulationRunPlanJobId string `json:"simulationRunPlanJobId"`
+			Slug                   string `json:"slug"`
+		} `json:"sourceQuestions"`
+		Title string `json:"title"`
+	} `json:"questions,omitempty"`
 	Recommendations []struct {
 		Body        string                                                  `json:"body"`
 		Channel     *SimulationRunGroupReportDocumentRecommendationsChannel `json:"channel"`
@@ -48399,10 +48724,12 @@ type SimulationRunGroupReportDocument struct {
 			SimulationRunPlanJobId string  `json:"simulationRunPlanJobId"`
 			Text                   string  `json:"text"`
 		} `json:"evidence"`
+		MissedByMetrics  *[]string                                                     `json:"missedByMetrics,omitempty"`
 		Order            int                                                           `json:"order"`
 		RootCauseChannel *SimulationRunGroupReportDocumentSmallerItemsRootCauseChannel `json:"rootCauseChannel"`
 		RunLabels        []string                                                      `json:"runLabels"`
 		Severity         SimulationRunGroupReportDocumentSmallerItemsSeverity          `json:"severity"`
+		Source           *SimulationRunGroupReportDocumentSmallerItemsSource           `json:"source,omitempty"`
 		SourceThemes     []struct {
 			SimulationRunPlanJobId string `json:"simulationRunPlanJobId"`
 			Slug                   string `json:"slug"`
@@ -48442,6 +48769,12 @@ type SimulationRunGroupReportDocumentIssuesRootCauseChannel string
 // SimulationRunGroupReportDocumentIssuesSeverity defines model for SimulationRunGroupReportDocument.Issues.Severity.
 type SimulationRunGroupReportDocumentIssuesSeverity string
 
+// SimulationRunGroupReportDocumentIssuesSource defines model for SimulationRunGroupReportDocument.Issues.Source.
+type SimulationRunGroupReportDocumentIssuesSource string
+
+// SimulationRunGroupReportDocumentQuestionsImpact defines model for SimulationRunGroupReportDocument.Questions.Impact.
+type SimulationRunGroupReportDocumentQuestionsImpact string
+
 // SimulationRunGroupReportDocumentRecommendationsChannel defines model for SimulationRunGroupReportDocument.Recommendations.Channel.
 type SimulationRunGroupReportDocumentRecommendationsChannel string
 
@@ -48456,6 +48789,9 @@ type SimulationRunGroupReportDocumentSmallerItemsRootCauseChannel string
 
 // SimulationRunGroupReportDocumentSmallerItemsSeverity defines model for SimulationRunGroupReportDocument.SmallerItems.Severity.
 type SimulationRunGroupReportDocumentSmallerItemsSeverity string
+
+// SimulationRunGroupReportDocumentSmallerItemsSource defines model for SimulationRunGroupReportDocument.SmallerItems.Source.
+type SimulationRunGroupReportDocumentSmallerItemsSource string
 
 // SimulationRunGroupReportDocumentVersion defines model for SimulationRunGroupReportDocument.Version.
 type SimulationRunGroupReportDocumentVersion float64
@@ -53441,6 +53777,7 @@ type GetV1CustomerFlowParams struct {
 	SearchText        *string                                   `form:"searchText,omitempty" json:"searchText,omitempty"`
 	Type              *GetV1CustomerFlowParamsType              `form:"type,omitempty" json:"type,omitempty"`
 	FolderId          *openapi_types.UUID                       `form:"folderId,omitempty" json:"folderId,omitempty"`
+	AgentId           *openapi_types.UUID                       `form:"agentId,omitempty" json:"agentId,omitempty"`
 	IncludeSubfolders *GetV1CustomerFlowParamsIncludeSubfolders `form:"includeSubfolders,omitempty" json:"includeSubfolders,omitempty"`
 	IncludeSystem     *GetV1CustomerFlowParamsIncludeSystem     `form:"includeSystem,omitempty" json:"includeSystem,omitempty"`
 }
@@ -83471,6 +83808,18 @@ func NewGetV1CustomerFlowRequest(server string, params *GetV1CustomerFlowParams)
 		if params.FolderId != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "folderId", *params.FolderId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: "uuid"}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.AgentId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "agentId", *params.AgentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: "uuid"}); err != nil {
 				return nil, err
 			} else {
 				for _, qp := range strings.Split(queryFrag, "&") {

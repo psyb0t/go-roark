@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.30.0, 2026-12-08
+
+- Add `AlertThresholdTrigger.ResolveWhen` with the `AlertThresholdTriggerResolveWhen` enum (`CHECKS_PASS`, `NO_FAILURES_FOR`).
+- Add `Issue.Resolution` and `IssueDetail.Resolution` (`IssueResolution`), with the `IssueResolutionReason` enum (`ALERT_CHANGED`, `CALLS_PASSED`, `CHECKS_PASSED`, `MANUAL`, `NO_FAILURES`, `QUIET`, `REGRADED`).
+- Add the optional `AgentId` field to `GetV1CustomerFlowParams`.
+- Add `SimulationRunDebriefReport.Questions` and `SimulationRunGroupReportDocument.Questions`, with the `...QuestionsImpact` enums (`LOW`, `MEDIUM`, `HIGH`, `CRITICAL`).
+- Add a `Source` field (`CHECK` or `REVIEW`) to report themes, issues and smaller items: `SimulationRunDebriefReportThemesSource`, `SimulationRunGroupReportDocumentIssuesSource`, `SimulationRunGroupReportDocumentSmallerItemsSource` and `LiveReportDocumentDocumentThemesSource`.
+- Add a suggested metric to debrief themes, with the `SimulationRunDebriefReportThemesSuggestedMetricKind` (`ADD_METRIC`, `CREATE_METRIC`) and `SimulationRunDebriefReportThemesSuggestedMetricStatus` (`PROPOSED`, `APPLIED`, `DISMISSED`) enums.
+- Change the anonymous struct types of `LiveReportDocument.Document`, `SimulationRunDebriefReport.Themes`, `SimulationRunGroupReportDocument.Issues` and `SimulationRunGroupReportDocument.SmallerItems`: their elements gain new fields. Code that builds or assigns the old struct types must change.
+
 ## v0.29.1, 2026-12-05
 
 - Add the `AZURE` LLM and speech-to-speech provider: `AgentConfigLlmProviderAZURE`, `AgentLlmConfigProviderAZURE`, `AgentSpeechToSpeechConfigProviderAZURE`, `PostV1AgentBuildJSONBodyLlmProviderAZURE`, `UpdateAgentDraftInputSettingsSubAgentsModelConfigs0LlmProviderAZURE` and `UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProviderAZURE`. Each matching `Valid()` method accepts the new value.

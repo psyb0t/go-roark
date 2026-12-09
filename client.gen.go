@@ -13039,6 +13039,24 @@ func (e InviteOrgProjectMemberInputRole) Valid() bool {
 	}
 }
 
+// Defines values for IssueScope.
+const (
+	IssueScopeLIVE      IssueScope = "LIVE"
+	IssueScopeSIMULATED IssueScope = "SIMULATED"
+)
+
+// Valid indicates whether the value is a known member of the IssueScope enum.
+func (e IssueScope) Valid() bool {
+	switch e {
+	case IssueScopeLIVE:
+		return true
+	case IssueScopeSIMULATED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for IssueSeverity.
 const (
 	IssueSeverityCRITICAL IssueSeverity = "CRITICAL"
@@ -13144,6 +13162,24 @@ func (e IssueConversationSourceMetricValuesParticipantRole) Valid() bool {
 	case IssueConversationSourceMetricValuesParticipantRoleAgent:
 		return true
 	case IssueConversationSourceMetricValuesParticipantRoleCustomer:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for IssueDetailScope.
+const (
+	IssueDetailScopeLIVE      IssueDetailScope = "LIVE"
+	IssueDetailScopeSIMULATED IssueDetailScope = "SIMULATED"
+)
+
+// Valid indicates whether the value is a known member of the IssueDetailScope enum.
+func (e IssueDetailScope) Valid() bool {
+	switch e {
+	case IssueDetailScopeLIVE:
+		return true
+	case IssueDetailScopeSIMULATED:
 		return true
 	default:
 		return false
@@ -13311,13 +13347,15 @@ func (e IssueOpenedWebhookVersion) Valid() bool {
 
 // Defines values for IssueResolutionReason.
 const (
-	IssueResolutionReasonALERTCHANGED IssueResolutionReason = "ALERT_CHANGED"
-	IssueResolutionReasonCALLSPASSED  IssueResolutionReason = "CALLS_PASSED"
-	IssueResolutionReasonCHECKSPASSED IssueResolutionReason = "CHECKS_PASSED"
-	IssueResolutionReasonMANUAL       IssueResolutionReason = "MANUAL"
-	IssueResolutionReasonNOFAILURES   IssueResolutionReason = "NO_FAILURES"
-	IssueResolutionReasonQUIET        IssueResolutionReason = "QUIET"
-	IssueResolutionReasonREGRADED     IssueResolutionReason = "REGRADED"
+	IssueResolutionReasonALERTCHANGED   IssueResolutionReason = "ALERT_CHANGED"
+	IssueResolutionReasonCALLSPASSED    IssueResolutionReason = "CALLS_PASSED"
+	IssueResolutionReasonCHECKSPASSED   IssueResolutionReason = "CHECKS_PASSED"
+	IssueResolutionReasonGROUPEDBYCAUSE IssueResolutionReason = "GROUPED_BY_CAUSE"
+	IssueResolutionReasonMANUAL         IssueResolutionReason = "MANUAL"
+	IssueResolutionReasonMERGED         IssueResolutionReason = "MERGED"
+	IssueResolutionReasonNOFAILURES     IssueResolutionReason = "NO_FAILURES"
+	IssueResolutionReasonQUIET          IssueResolutionReason = "QUIET"
+	IssueResolutionReasonREGRADED       IssueResolutionReason = "REGRADED"
 )
 
 // Valid indicates whether the value is a known member of the IssueResolutionReason enum.
@@ -13329,7 +13367,11 @@ func (e IssueResolutionReason) Valid() bool {
 		return true
 	case IssueResolutionReasonCHECKSPASSED:
 		return true
+	case IssueResolutionReasonGROUPEDBYCAUSE:
+		return true
 	case IssueResolutionReasonMANUAL:
+		return true
+	case IssueResolutionReasonMERGED:
 		return true
 	case IssueResolutionReasonNOFAILURES:
 		return true
@@ -19112,6 +19154,7 @@ func (e SimulationJobFailedWebhookVersion) Valid() bool {
 const (
 	SimulationJobInvalidationReasonAGENTNEVERSPOKE         SimulationJobInvalidationReason = "AGENT_NEVER_SPOKE"
 	SimulationJobInvalidationReasonCALLERNEVERTOOKOVER     SimulationJobInvalidationReason = "CALLER_NEVER_TOOK_OVER"
+	SimulationJobInvalidationReasonHARNESSFAULT            SimulationJobInvalidationReason = "HARNESS_FAULT"
 	SimulationJobInvalidationReasonREQUIREDSTAGEINCOMPLETE SimulationJobInvalidationReason = "REQUIRED_STAGE_INCOMPLETE"
 	SimulationJobInvalidationReasonREQUIREDSTEPNOTREACHED  SimulationJobInvalidationReason = "REQUIRED_STEP_NOT_REACHED"
 	SimulationJobInvalidationReasonSCRIPTDIVERGED          SimulationJobInvalidationReason = "SCRIPT_DIVERGED"
@@ -19123,6 +19166,8 @@ func (e SimulationJobInvalidationReason) Valid() bool {
 	case SimulationJobInvalidationReasonAGENTNEVERSPOKE:
 		return true
 	case SimulationJobInvalidationReasonCALLERNEVERTOOKOVER:
+		return true
+	case SimulationJobInvalidationReasonHARNESSFAULT:
 		return true
 	case SimulationJobInvalidationReasonREQUIREDSTAGEINCOMPLETE:
 		return true
@@ -20563,6 +20608,207 @@ func (e SimulationRunDebriefStatus) Valid() bool {
 	}
 }
 
+// Defines values for SimulationRunDebriefReportAcknowledgedThemesImpact.
+const (
+	SimulationRunDebriefReportAcknowledgedThemesImpactCRITICAL SimulationRunDebriefReportAcknowledgedThemesImpact = "CRITICAL"
+	SimulationRunDebriefReportAcknowledgedThemesImpactHIGH     SimulationRunDebriefReportAcknowledgedThemesImpact = "HIGH"
+	SimulationRunDebriefReportAcknowledgedThemesImpactLOW      SimulationRunDebriefReportAcknowledgedThemesImpact = "LOW"
+	SimulationRunDebriefReportAcknowledgedThemesImpactMEDIUM   SimulationRunDebriefReportAcknowledgedThemesImpact = "MEDIUM"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportAcknowledgedThemesImpact enum.
+func (e SimulationRunDebriefReportAcknowledgedThemesImpact) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportAcknowledgedThemesImpactCRITICAL:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesImpactHIGH:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesImpactLOW:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesImpactMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunDebriefReportAcknowledgedThemesIssueStatus.
+const (
+	SimulationRunDebriefReportAcknowledgedThemesIssueStatusACKED    SimulationRunDebriefReportAcknowledgedThemesIssueStatus = "ACKED"
+	SimulationRunDebriefReportAcknowledgedThemesIssueStatusOPEN     SimulationRunDebriefReportAcknowledgedThemesIssueStatus = "OPEN"
+	SimulationRunDebriefReportAcknowledgedThemesIssueStatusRESOLVED SimulationRunDebriefReportAcknowledgedThemesIssueStatus = "RESOLVED"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportAcknowledgedThemesIssueStatus enum.
+func (e SimulationRunDebriefReportAcknowledgedThemesIssueStatus) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportAcknowledgedThemesIssueStatusACKED:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesIssueStatusOPEN:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesIssueStatusRESOLVED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunDebriefReportAcknowledgedThemesLifecycle.
+const (
+	SimulationRunDebriefReportAcknowledgedThemesLifecycleFIXED      SimulationRunDebriefReportAcknowledgedThemesLifecycle = "FIXED"
+	SimulationRunDebriefReportAcknowledgedThemesLifecycleIMPROVING  SimulationRunDebriefReportAcknowledgedThemesLifecycle = "IMPROVING"
+	SimulationRunDebriefReportAcknowledgedThemesLifecycleNEW        SimulationRunDebriefReportAcknowledgedThemesLifecycle = "NEW"
+	SimulationRunDebriefReportAcknowledgedThemesLifecyclePERSISTENT SimulationRunDebriefReportAcknowledgedThemesLifecycle = "PERSISTENT"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportAcknowledgedThemesLifecycle enum.
+func (e SimulationRunDebriefReportAcknowledgedThemesLifecycle) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportAcknowledgedThemesLifecycleFIXED:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesLifecycleIMPROVING:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesLifecycleNEW:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesLifecyclePERSISTENT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunDebriefReportAcknowledgedThemesPrevalence.
+const (
+	SimulationRunDebriefReportAcknowledgedThemesPrevalenceISOLATED   SimulationRunDebriefReportAcknowledgedThemesPrevalence = "ISOLATED"
+	SimulationRunDebriefReportAcknowledgedThemesPrevalenceRECURRING  SimulationRunDebriefReportAcknowledgedThemesPrevalence = "RECURRING"
+	SimulationRunDebriefReportAcknowledgedThemesPrevalenceWIDESPREAD SimulationRunDebriefReportAcknowledgedThemesPrevalence = "WIDESPREAD"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportAcknowledgedThemesPrevalence enum.
+func (e SimulationRunDebriefReportAcknowledgedThemesPrevalence) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportAcknowledgedThemesPrevalenceISOLATED:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesPrevalenceRECURRING:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesPrevalenceWIDESPREAD:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel.
+const (
+	SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelEXTERNAL    SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel = "EXTERNAL"
+	SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelINFRA       SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel = "INFRA"
+	SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelLLMMODEL    SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel = "LLM_MODEL"
+	SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelPROMPT      SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel = "PROMPT"
+	SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelSPEECHMODEL SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel = "SPEECH_MODEL"
+	SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelSTT         SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel = "STT"
+	SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelVOICECONFIG SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel = "VOICE_CONFIG"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel enum.
+func (e SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelEXTERNAL:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelINFRA:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelLLMMODEL:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelPROMPT:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelSPEECHMODEL:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelSTT:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesRootCauseChannelVOICECONFIG:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunDebriefReportAcknowledgedThemesSeverity.
+const (
+	SimulationRunDebriefReportAcknowledgedThemesSeverityHIGH   SimulationRunDebriefReportAcknowledgedThemesSeverity = "HIGH"
+	SimulationRunDebriefReportAcknowledgedThemesSeverityLOW    SimulationRunDebriefReportAcknowledgedThemesSeverity = "LOW"
+	SimulationRunDebriefReportAcknowledgedThemesSeverityMEDIUM SimulationRunDebriefReportAcknowledgedThemesSeverity = "MEDIUM"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportAcknowledgedThemesSeverity enum.
+func (e SimulationRunDebriefReportAcknowledgedThemesSeverity) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportAcknowledgedThemesSeverityHIGH:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesSeverityLOW:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesSeverityMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunDebriefReportAcknowledgedThemesSource.
+const (
+	SimulationRunDebriefReportAcknowledgedThemesSourceCHECK  SimulationRunDebriefReportAcknowledgedThemesSource = "CHECK"
+	SimulationRunDebriefReportAcknowledgedThemesSourceREVIEW SimulationRunDebriefReportAcknowledgedThemesSource = "REVIEW"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportAcknowledgedThemesSource enum.
+func (e SimulationRunDebriefReportAcknowledgedThemesSource) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportAcknowledgedThemesSourceCHECK:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesSourceREVIEW:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricKind.
+const (
+	SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricKindADDMETRIC    SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricKind = "ADD_METRIC"
+	SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricKindCREATEMETRIC SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricKind = "CREATE_METRIC"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricKind enum.
+func (e SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricKind) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricKindADDMETRIC:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricKindCREATEMETRIC:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatus.
+const (
+	SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatusAPPLIED   SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatus = "APPLIED"
+	SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatusDISMISSED SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatus = "DISMISSED"
+	SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatusPROPOSED  SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatus = "PROPOSED"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatus enum.
+func (e SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatus) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatusAPPLIED:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatusDISMISSED:
+		return true
+	case SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatusPROPOSED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for SimulationRunDebriefReportQuestionsImpact.
 const (
 	SimulationRunDebriefReportQuestionsImpactCRITICAL SimulationRunDebriefReportQuestionsImpact = "CRITICAL"
@@ -20659,6 +20905,27 @@ func (e SimulationRunDebriefReportThemesImpact) Valid() bool {
 	case SimulationRunDebriefReportThemesImpactLOW:
 		return true
 	case SimulationRunDebriefReportThemesImpactMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunDebriefReportThemesIssueStatus.
+const (
+	SimulationRunDebriefReportThemesIssueStatusACKED    SimulationRunDebriefReportThemesIssueStatus = "ACKED"
+	SimulationRunDebriefReportThemesIssueStatusOPEN     SimulationRunDebriefReportThemesIssueStatus = "OPEN"
+	SimulationRunDebriefReportThemesIssueStatusRESOLVED SimulationRunDebriefReportThemesIssueStatus = "RESOLVED"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunDebriefReportThemesIssueStatus enum.
+func (e SimulationRunDebriefReportThemesIssueStatus) Valid() bool {
+	switch e {
+	case SimulationRunDebriefReportThemesIssueStatusACKED:
+		return true
+	case SimulationRunDebriefReportThemesIssueStatusOPEN:
+		return true
+	case SimulationRunDebriefReportThemesIssueStatusRESOLVED:
 		return true
 	default:
 		return false
@@ -20947,6 +21214,78 @@ func (e SimulationRunGroupReportDocumentAggregatesParticipantRole) Valid() bool 
 	case SimulationRunGroupReportDocumentAggregatesParticipantRoleAGENT:
 		return true
 	case SimulationRunGroupReportDocumentAggregatesParticipantRoleCUSTOMER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel.
+const (
+	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelEXTERNAL    SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "EXTERNAL"
+	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelINFRA       SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "INFRA"
+	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelLLMMODEL    SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "LLM_MODEL"
+	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelPROMPT      SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "PROMPT"
+	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelSPEECHMODEL SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "SPEECH_MODEL"
+	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelSTT         SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "STT"
+	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelVOICECONFIG SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "VOICE_CONFIG"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel enum.
+func (e SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel) Valid() bool {
+	switch e {
+	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelEXTERNAL:
+		return true
+	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelINFRA:
+		return true
+	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelLLMMODEL:
+		return true
+	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelPROMPT:
+		return true
+	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelSPEECHMODEL:
+		return true
+	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelSTT:
+		return true
+	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelVOICECONFIG:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity.
+const (
+	SimulationRunGroupReportDocumentAutopilotNotReproducedSeverityHIGH   SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity = "HIGH"
+	SimulationRunGroupReportDocumentAutopilotNotReproducedSeverityLOW    SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity = "LOW"
+	SimulationRunGroupReportDocumentAutopilotNotReproducedSeverityMEDIUM SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity = "MEDIUM"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity enum.
+func (e SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity) Valid() bool {
+	switch e {
+	case SimulationRunGroupReportDocumentAutopilotNotReproducedSeverityHIGH:
+		return true
+	case SimulationRunGroupReportDocumentAutopilotNotReproducedSeverityLOW:
+		return true
+	case SimulationRunGroupReportDocumentAutopilotNotReproducedSeverityMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationRunGroupReportDocumentAutopilotNotReproducedSource.
+const (
+	SimulationRunGroupReportDocumentAutopilotNotReproducedSourceCHECK  SimulationRunGroupReportDocumentAutopilotNotReproducedSource = "CHECK"
+	SimulationRunGroupReportDocumentAutopilotNotReproducedSourceREVIEW SimulationRunGroupReportDocumentAutopilotNotReproducedSource = "REVIEW"
+)
+
+// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentAutopilotNotReproducedSource enum.
+func (e SimulationRunGroupReportDocumentAutopilotNotReproducedSource) Valid() bool {
+	switch e {
+	case SimulationRunGroupReportDocumentAutopilotNotReproducedSourceCHECK:
+		return true
+	case SimulationRunGroupReportDocumentAutopilotNotReproducedSourceREVIEW:
 		return true
 	default:
 		return false
@@ -29806,6 +30145,24 @@ func (e GetV1IssueParamsSeverity) Valid() bool {
 	case GetV1IssueParamsSeverityLOW:
 		return true
 	case GetV1IssueParamsSeverityMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1IssueParamsScope.
+const (
+	GetV1IssueParamsScopeLIVE      GetV1IssueParamsScope = "LIVE"
+	GetV1IssueParamsScopeSIMULATED GetV1IssueParamsScope = "SIMULATED"
+)
+
+// Valid indicates whether the value is a known member of the GetV1IssueParamsScope enum.
+func (e GetV1IssueParamsScope) Valid() bool {
+	switch e {
+	case GetV1IssueParamsScopeLIVE:
+		return true
+	case GetV1IssueParamsScopeSIMULATED:
 		return true
 	default:
 		return false
@@ -42229,12 +42586,18 @@ type Issue struct {
 	// Agents The agents that handled the calls and chats counted in `callCount`, most calls first. A call two agents handled counts for both.
 	Agents []IssueAgent `json:"agents"`
 
-	// AlertId Only set when source is an alert
-	AlertId        *openapi_types.UUID `json:"alertId"`
+	// AlertId The alert that opened the issue. An issue grouped by cause can hold calls from several alerts: `alerts` lists them all. Kept for compatibility.
+	AlertId *openapi_types.UUID `json:"alertId"`
+
+	// Alerts The alerts that put the issue's calls on it, most calls first. Empty for issues not grouped by cause.
+	Alerts         []IssueAlertCount   `json:"alerts"`
 	AssigneeUserId *openapi_types.UUID `json:"assigneeUserId"`
 
 	// CallCount How many calls and chats count against the issue, among the 500 it saw most recently: for an alert judged over a window, those whose own value pushed it toward firing; for any other issue, all of them.
 	CallCount int `json:"callCount"`
+
+	// Cause For an issue that groups failing calls by why they failed: the cause. Null otherwise.
+	Cause *IssueCause `json:"cause"`
 
 	// Check For an issue opened by a failing check: the check that failed. Otherwise null.
 	Check     *IssueCheck `json:"check"`
@@ -42251,14 +42614,20 @@ type Issue struct {
 	Id          openapi_types.UUID `json:"id"`
 
 	// LastEventAt Timestamp of the most recent occurrence, or null if no events yet.
-	LastEventAt    *string            `json:"lastEventAt"`
-	OpenedAt       string             `json:"openedAt"`
-	OrganizationId openapi_types.UUID `json:"organizationId"`
-	ProjectId      openapi_types.UUID `json:"projectId"`
+	LastEventAt *string `json:"lastEventAt"`
+
+	// MergedIntoIssueId The issue this one was merged into, or null
+	MergedIntoIssueId *openapi_types.UUID `json:"mergedIntoIssueId"`
+	OpenedAt          string              `json:"openedAt"`
+	OrganizationId    openapi_types.UUID  `json:"organizationId"`
+	ProjectId         openapi_types.UUID  `json:"projectId"`
 
 	// Resolution Why the issue resolved. Null while it is active, and on issues resolved before reasons were kept.
 	Resolution *IssueResolution `json:"resolution"`
 	ResolvedAt *string          `json:"resolvedAt"`
+
+	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
+	Scope *IssueScope `json:"scope"`
 
 	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
 	Severity *IssueSeverity `json:"severity"`
@@ -42272,6 +42641,9 @@ type Issue struct {
 	Title     string      `json:"title"`
 	UpdatedAt *string     `json:"updatedAt"`
 }
+
+// IssueScope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
+type IssueScope string
 
 // IssueSeverity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
 type IssueSeverity string
@@ -42288,6 +42660,26 @@ type IssueAgent struct {
 	CallCount int                `json:"callCount"`
 	Id        openapi_types.UUID `json:"id"`
 	Name      string             `json:"name"`
+}
+
+// IssueAlertCount An alert that put calls or chats on an issue
+type IssueAlertCount struct {
+	AlertId openapi_types.UUID `json:"alertId"`
+
+	// ConversationCount How many of the issue's calls and chats failed this alert
+	ConversationCount int `json:"conversationCount"`
+
+	// Name Null once the alert is deleted
+	Name *string `json:"name"`
+}
+
+// IssueCause Why an issue's calls failed
+type IssueCause struct {
+	// Description Why the issue's calls failed, in one or two sentences.
+	Description string `json:"description"`
+
+	// NotAgentFault True when the calls did not fail because of the agent: nobody answered, or a cause that is likely but not certain to be the caller or the check. Calls certain not to be the agent are on no issue.
+	NotAgentFault bool `json:"notAgentFault"`
 }
 
 // IssueCheck The pass/fail check an issue is about
@@ -42322,6 +42714,33 @@ type IssueConversation struct {
 
 	// CallId The call, or null for a chat
 	CallId *openapi_types.UUID `json:"callId"`
+
+	// Cause For an issue grouped by cause: the cause written for this call or chat. Null otherwise, and without transcript:read, since it is written from the transcript.
+	Cause *struct {
+		// AlertIds The alerts this cause explains on the call or chat.
+		AlertIds []openapi_types.UUID `json:"alertIds"`
+
+		// Description The mechanism in one or two sentences.
+		Description string `json:"description"`
+
+		// Detail Where it showed in this call or chat: the topic, question or step. Null for a cause written without a model.
+		Detail *string `json:"detail"`
+
+		// Moment Where the cause shows in the call, for a cause from a simulation run report. Null for causes written without one.
+		Moment *struct {
+			// Note What is wrong there
+			Note *string `json:"note"`
+
+			// OffsetMs Milliseconds into the recording where it shows
+			OffsetMs *int `json:"offsetMs"`
+
+			// Quote The agent's words where it shows
+			Quote *string `json:"quote"`
+		} `json:"moment"`
+
+		// Title Why this call or chat is on the issue
+		Title string `json:"title"`
+	} `json:"cause"`
 
 	// ChatId The chat, or null for a call
 	ChatId *openapi_types.UUID `json:"chatId"`
@@ -42412,12 +42831,18 @@ type IssueDetail struct {
 	// Agents The agents that handled the calls and chats counted in `callCount`, most calls first. A call two agents handled counts for both.
 	Agents []IssueAgent `json:"agents"`
 
-	// AlertId Only set when source is an alert
-	AlertId        *openapi_types.UUID `json:"alertId"`
+	// AlertId The alert that opened the issue. An issue grouped by cause can hold calls from several alerts: `alerts` lists them all. Kept for compatibility.
+	AlertId *openapi_types.UUID `json:"alertId"`
+
+	// Alerts The alerts that put the issue's calls on it, most calls first. Empty for issues not grouped by cause.
+	Alerts         []IssueAlertCount   `json:"alerts"`
 	AssigneeUserId *openapi_types.UUID `json:"assigneeUserId"`
 
 	// CallCount How many calls and chats count against the issue, among the 500 it saw most recently: for an alert judged over a window, those whose own value pushed it toward firing; for any other issue, all of them.
 	CallCount int `json:"callCount"`
+
+	// Cause For an issue that groups failing calls by why they failed: the cause. Null otherwise.
+	Cause *IssueCause `json:"cause"`
 
 	// Check For an issue opened by a failing check: the check that failed. Otherwise null.
 	Check *IssueCheck `json:"check"`
@@ -42437,14 +42862,20 @@ type IssueDetail struct {
 	Id          openapi_types.UUID `json:"id"`
 
 	// LastEventAt Timestamp of the most recent occurrence, or null if no events yet.
-	LastEventAt    *string            `json:"lastEventAt"`
-	OpenedAt       string             `json:"openedAt"`
-	OrganizationId openapi_types.UUID `json:"organizationId"`
-	ProjectId      openapi_types.UUID `json:"projectId"`
+	LastEventAt *string `json:"lastEventAt"`
+
+	// MergedIntoIssueId The issue this one was merged into, or null
+	MergedIntoIssueId *openapi_types.UUID `json:"mergedIntoIssueId"`
+	OpenedAt          string              `json:"openedAt"`
+	OrganizationId    openapi_types.UUID  `json:"organizationId"`
+	ProjectId         openapi_types.UUID  `json:"projectId"`
 
 	// Resolution Why the issue resolved. Null while it is active, and on issues resolved before reasons were kept.
 	Resolution *IssueResolution `json:"resolution"`
 	ResolvedAt *string          `json:"resolvedAt"`
+
+	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
+	Scope *IssueDetailScope `json:"scope"`
 
 	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
 	Severity *IssueDetailSeverity `json:"severity"`
@@ -42458,6 +42889,9 @@ type IssueDetail struct {
 	Title     string            `json:"title"`
 	UpdatedAt *string           `json:"updatedAt"`
 }
+
+// IssueDetailScope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
+type IssueDetailScope string
 
 // IssueDetailSeverity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
 type IssueDetailSeverity string
@@ -43100,6 +43534,7 @@ type LiveReportDocument struct {
 				Status         string  `json:"status"`
 				Title          string  `json:"title"`
 			} `json:"issue"`
+			IssueId     *openapi_types.UUID                        `json:"issueId,omitempty"`
 			Lifecycle   *LiveReportDocumentDocumentThemesLifecycle `json:"lifecycle"`
 			MemberCalls *[]struct {
 				CallId         *string `json:"callId"`
@@ -43890,6 +44325,12 @@ type MeResponse struct {
 
 // MeResponseTokenScope defines model for MeResponse.TokenScope.
 type MeResponseTokenScope string
+
+// MergeIssuesInput defines model for MergeIssuesInput.
+type MergeIssuesInput struct {
+	// IssueIds Issues to merge into this one. Their calls move to it and they resolve as MERGED.
+	IssueIds []openapi_types.UUID `json:"issueIds"`
+}
 
 // MetricCollectionJobCompletedWebhook defines model for MetricCollectionJobCompletedWebhook.
 type MetricCollectionJobCompletedWebhook struct {
@@ -47464,11 +47905,11 @@ type SimulationJobInvalidation struct {
 	// InvalidatedAt When the run was invalidated.
 	InvalidatedAt string `json:"invalidatedAt"`
 
-	// Reason Why the result does not count. `SCRIPT_DIVERGED`: a strict flow went off script at a step whose off-script policy is HANG_UP_INVALIDATE. `REQUIRED_STAGE_INCOMPLETE`: the call ended before it got through a stage its flow requires. `CALLER_NEVER_TOOK_OVER`: the call opened on the persona of a preceding flow, which never handed the phone to the persona under test, so none of that persona's properties were exercised. `AGENT_NEVER_SPOKE`: your agent answered and never said a word (it hung up within seconds, or the line stayed silent until our caller gave up), so there was nothing to grade.
+	// Reason Why the result does not count. `SCRIPT_DIVERGED`: a strict flow went off script at a step whose off-script policy is HANG_UP_INVALIDATE. `REQUIRED_STAGE_INCOMPLETE`: the call ended before it got through a stage its flow requires. `CALLER_NEVER_TOOK_OVER`: the call opened on the persona of a preceding flow, which never handed the phone to the persona under test, so none of that persona's properties were exercised. `AGENT_NEVER_SPOKE`: your agent answered and never said a word (it hung up within seconds, or the line stayed silent until our caller gave up), so there was nothing to grade. `HARNESS_FAULT`: Roark's side of the test failed (our speech pipeline failed, the call reconnected, or our caller did not follow the test), so the call says nothing about your agent; it is re-run when the plan allows one.
 	Reason SimulationJobInvalidationReason `json:"reason"`
 }
 
-// SimulationJobInvalidationReason Why the result does not count. `SCRIPT_DIVERGED`: a strict flow went off script at a step whose off-script policy is HANG_UP_INVALIDATE. `REQUIRED_STAGE_INCOMPLETE`: the call ended before it got through a stage its flow requires. `CALLER_NEVER_TOOK_OVER`: the call opened on the persona of a preceding flow, which never handed the phone to the persona under test, so none of that persona's properties were exercised. `AGENT_NEVER_SPOKE`: your agent answered and never said a word (it hung up within seconds, or the line stayed silent until our caller gave up), so there was nothing to grade.
+// SimulationJobInvalidationReason Why the result does not count. `SCRIPT_DIVERGED`: a strict flow went off script at a step whose off-script policy is HANG_UP_INVALIDATE. `REQUIRED_STAGE_INCOMPLETE`: the call ended before it got through a stage its flow requires. `CALLER_NEVER_TOOK_OVER`: the call opened on the persona of a preceding flow, which never handed the phone to the persona under test, so none of that persona's properties were exercised. `AGENT_NEVER_SPOKE`: your agent answered and never said a word (it hung up within seconds, or the line stayed silent until our caller gave up), so there was nothing to grade. `HARNESS_FAULT`: Roark's side of the test failed (our speech pipeline failed, the call reconnected, or our caller did not follow the test), so the call says nothing about your agent; it is re-run when the plan allows one.
 type SimulationJobInvalidationReason string
 
 // SimulationJobResponse Simulation job with related entities
@@ -48337,6 +48778,62 @@ type SimulationRunDebriefStatus string
 
 // SimulationRunDebriefReport defines model for SimulationRunDebriefReport.
 type SimulationRunDebriefReport struct {
+	// AcknowledgedThemes Themes whose issue was already acknowledged when the report was written. Kept out of `themes`: the report does not raise them again.
+	AcknowledgedThemes []struct {
+		AffectedCallCount int                                                 `json:"affectedCallCount"`
+		Analysis          string                                              `json:"analysis"`
+		CallIds           []string                                            `json:"callIds"`
+		CheckNames        []string                                            `json:"checkNames"`
+		Impact            *SimulationRunDebriefReportAcknowledgedThemesImpact `json:"impact"`
+
+		// Issue The project issue the theme was recorded on, with the issue's status now. Null on reports written before themes were recorded as issues, and on a theme that was set aside.
+		Issue *struct {
+			Id openapi_types.UUID `json:"id"`
+
+			// Status Lifecycle state
+			Status SimulationRunDebriefReportAcknowledgedThemesIssueStatus `json:"status"`
+		} `json:"issue"`
+		Lifecycle *SimulationRunDebriefReportAcknowledgedThemesLifecycle `json:"lifecycle"`
+
+		// MissedByMetrics On a REVIEW theme: the measured metrics that judge this behaviour and did not flag these calls. Empty when none covers it.
+		MissedByMetrics  []string                                                      `json:"missedByMetrics"`
+		Prevalence       *SimulationRunDebriefReportAcknowledgedThemesPrevalence       `json:"prevalence"`
+		RootCauseChannel *SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel `json:"rootCauseChannel"`
+		Severity         SimulationRunDebriefReportAcknowledgedThemesSeverity          `json:"severity"`
+		Slug             string                                                        `json:"slug"`
+
+		// Source CHECK when a check on the run failed. REVIEW when the blindspot review found it and no measured metric did.
+		Source SimulationRunDebriefReportAcknowledgedThemesSource `json:"source"`
+
+		// SuggestedMetric On a REVIEW theme: a metric that would measure this on later runs. Null when none is suggested, and for a short while after the report is ready, while suggestions are worked out.
+		SuggestedMetric *struct {
+			// Description What the metric measures. For CREATE_METRIC this is the rule the agent is held to: use it as the instructions of a new custom metric.
+			Description string `json:"description"`
+
+			// Kind ADD_METRIC: a metric the project already has measures this and was not on the run. CREATE_METRIC: a yes/no metric drafted for it.
+			Kind SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricKind `json:"kind"`
+
+			// MetricDefinitionId The metric to add to the run plan: the existing one for ADD_METRIC, and the created one once a CREATE_METRIC suggestion is APPLIED. Null for a drafted metric that has not been created.
+			MetricDefinitionId *string `json:"metricDefinitionId"`
+
+			// MinPassRate The suggested share of calls that must pass, 0 to 100. Null when the metric is measured without counting towards the result.
+			MinPassRate *float64 `json:"minPassRate"`
+			Name        string   `json:"name"`
+
+			// Status PROPOSED until it is added to the run plan, then APPLIED.
+			Status SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatus `json:"status"`
+
+			// Trial For CREATE_METRIC: how the drafted metric did on this run's calls. It was tried on the calls the theme rests on and on other calls of the run.
+			Trial *struct {
+				FindingCallsFailed int `json:"findingCallsFailed"`
+				FindingCallsTried  int `json:"findingCallsTried"`
+				OtherCallsFailed   int `json:"otherCallsFailed"`
+				OtherCallsTried    int `json:"otherCallsTried"`
+			} `json:"trial"`
+		} `json:"suggestedMetric"`
+		Title          string `json:"title"`
+		TotalCallCount int    `json:"totalCallCount"`
+	} `json:"acknowledgedThemes"`
 	ExecutiveSummary struct {
 		Paragraphs []string `json:"paragraphs"`
 		Sections   []struct {
@@ -48393,12 +48890,20 @@ type SimulationRunDebriefReport struct {
 
 	// Themes Failure themes, clustered across the run’s failing calls.
 	Themes []struct {
-		AffectedCallCount int                                        `json:"affectedCallCount"`
-		Analysis          string                                     `json:"analysis"`
-		CallIds           []string                                   `json:"callIds"`
-		CheckNames        []string                                   `json:"checkNames"`
-		Impact            *SimulationRunDebriefReportThemesImpact    `json:"impact"`
-		Lifecycle         *SimulationRunDebriefReportThemesLifecycle `json:"lifecycle"`
+		AffectedCallCount int                                     `json:"affectedCallCount"`
+		Analysis          string                                  `json:"analysis"`
+		CallIds           []string                                `json:"callIds"`
+		CheckNames        []string                                `json:"checkNames"`
+		Impact            *SimulationRunDebriefReportThemesImpact `json:"impact"`
+
+		// Issue The project issue the theme was recorded on, with the issue's status now. Null on reports written before themes were recorded as issues, and on a theme that was set aside.
+		Issue *struct {
+			Id openapi_types.UUID `json:"id"`
+
+			// Status Lifecycle state
+			Status SimulationRunDebriefReportThemesIssueStatus `json:"status"`
+		} `json:"issue"`
+		Lifecycle *SimulationRunDebriefReportThemesLifecycle `json:"lifecycle"`
 
 		// MissedByMetrics On a REVIEW theme: the measured metrics that judge this behaviour and did not flag these calls. Empty when none covers it.
 		MissedByMetrics  []string                                          `json:"missedByMetrics"`
@@ -48470,6 +48975,33 @@ type SimulationRunDebriefReport struct {
 	} `json:"wentWell"`
 }
 
+// SimulationRunDebriefReportAcknowledgedThemesImpact defines model for SimulationRunDebriefReport.AcknowledgedThemes.Impact.
+type SimulationRunDebriefReportAcknowledgedThemesImpact string
+
+// SimulationRunDebriefReportAcknowledgedThemesIssueStatus Lifecycle state
+type SimulationRunDebriefReportAcknowledgedThemesIssueStatus string
+
+// SimulationRunDebriefReportAcknowledgedThemesLifecycle defines model for SimulationRunDebriefReport.AcknowledgedThemes.Lifecycle.
+type SimulationRunDebriefReportAcknowledgedThemesLifecycle string
+
+// SimulationRunDebriefReportAcknowledgedThemesPrevalence defines model for SimulationRunDebriefReport.AcknowledgedThemes.Prevalence.
+type SimulationRunDebriefReportAcknowledgedThemesPrevalence string
+
+// SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel defines model for SimulationRunDebriefReport.AcknowledgedThemes.RootCauseChannel.
+type SimulationRunDebriefReportAcknowledgedThemesRootCauseChannel string
+
+// SimulationRunDebriefReportAcknowledgedThemesSeverity defines model for SimulationRunDebriefReport.AcknowledgedThemes.Severity.
+type SimulationRunDebriefReportAcknowledgedThemesSeverity string
+
+// SimulationRunDebriefReportAcknowledgedThemesSource CHECK when a check on the run failed. REVIEW when the blindspot review found it and no measured metric did.
+type SimulationRunDebriefReportAcknowledgedThemesSource string
+
+// SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricKind ADD_METRIC: a metric the project already has measures this and was not on the run. CREATE_METRIC: a yes/no metric drafted for it.
+type SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricKind string
+
+// SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatus PROPOSED until it is added to the run plan, then APPLIED.
+type SimulationRunDebriefReportAcknowledgedThemesSuggestedMetricStatus string
+
 // SimulationRunDebriefReportQuestionsImpact defines model for SimulationRunDebriefReport.Questions.Impact.
 type SimulationRunDebriefReportQuestionsImpact string
 
@@ -48481,6 +49013,9 @@ type SimulationRunDebriefReportRecommendationsSeverity string
 
 // SimulationRunDebriefReportThemesImpact defines model for SimulationRunDebriefReport.Themes.Impact.
 type SimulationRunDebriefReportThemesImpact string
+
+// SimulationRunDebriefReportThemesIssueStatus Lifecycle state
+type SimulationRunDebriefReportThemesIssueStatus string
 
 // SimulationRunDebriefReportThemesLifecycle defines model for SimulationRunDebriefReport.Themes.Lifecycle.
 type SimulationRunDebriefReportThemesLifecycle string
@@ -48591,6 +49126,16 @@ type SimulationRunGroupReportStatus string
 
 // SimulationRunGroupReportDocument The group report: the runs it covers, a scorecard summed across them, what went well, and the issues found, each merged from the per-run debriefs with call-level evidence. Every figure is computed from the runs; the prose is AI-written around those facts.
 type SimulationRunGroupReportDocument struct {
+	Acknowledged *[]struct {
+		AffectedCallCount int                `json:"affectedCallCount"`
+		IssueId           openapi_types.UUID `json:"issueId"`
+		SourceThemes      []struct {
+			IssueId                *openapi_types.UUID `json:"issueId,omitempty"`
+			SimulationRunPlanJobId string              `json:"simulationRunPlanJobId"`
+			Slug                   string              `json:"slug"`
+		} `json:"sourceThemes"`
+		Title string `json:"title"`
+	} `json:"acknowledged,omitempty"`
 	Aggregates []struct {
 		AverageLabel       *string                                                    `json:"averageLabel"`
 		EvaluatedCount     int                                                        `json:"evaluatedCount"`
@@ -48602,6 +49147,55 @@ type SimulationRunGroupReportDocument struct {
 		P95Label           *string                                                    `json:"p95Label"`
 		ParticipantRole    *SimulationRunGroupReportDocumentAggregatesParticipantRole `json:"participantRole,omitempty"`
 	} `json:"aggregates"`
+	Autopilot *struct {
+		EndLine       *string `json:"endLine"`
+		MaxRounds     int     `json:"maxRounds"`
+		NotReproduced []struct {
+			AffectedCallCount int    `json:"affectedCallCount"`
+			Body              string `json:"body"`
+			Calls             []struct {
+				CallId                 *string `json:"callId"`
+				ConversationId         string  `json:"conversationId"`
+				CueMs                  *int    `json:"cueMs"`
+				PersonaName            *string `json:"personaName"`
+				SimulationRunPlanJobId string  `json:"simulationRunPlanJobId"`
+			} `json:"calls"`
+			CheckNames []string `json:"checkNames"`
+			Evidence   []struct {
+				CallId                 *string `json:"callId"`
+				ConversationId         string  `json:"conversationId"`
+				CueMs                  *int    `json:"cueMs"`
+				PersonaName            *string `json:"personaName"`
+				SimulationRunPlanJobId string  `json:"simulationRunPlanJobId"`
+				Text                   string  `json:"text"`
+			} `json:"evidence"`
+			MissedByMetrics  *[]string                                                               `json:"missedByMetrics,omitempty"`
+			NotSeenInRound   int                                                                     `json:"notSeenInRound"`
+			Order            int                                                                     `json:"order"`
+			RootCauseChannel *SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel `json:"rootCauseChannel"`
+			RunLabels        []string                                                                `json:"runLabels"`
+			SeenInRounds     []int                                                                   `json:"seenInRounds"`
+			Severity         SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity          `json:"severity"`
+			Source           *SimulationRunGroupReportDocumentAutopilotNotReproducedSource           `json:"source,omitempty"`
+			SourceThemes     []struct {
+				IssueId                *openapi_types.UUID `json:"issueId,omitempty"`
+				SimulationRunPlanJobId string              `json:"simulationRunPlanJobId"`
+				Slug                   string              `json:"slug"`
+			} `json:"sourceThemes"`
+			Title string `json:"title"`
+		} `json:"notReproduced"`
+		Rounds []struct {
+			Aim                     string `json:"aim"`
+			ConversationCount       *int   `json:"conversationCount"`
+			Number                  int    `json:"number"`
+			PassedConversationCount *int   `json:"passedConversationCount"`
+			SimulationRunPlanJobId  string `json:"simulationRunPlanJobId"`
+		} `json:"rounds"`
+		SimulationAutopilotId string `json:"simulationAutopilotId"`
+		SpendCapUsdMicros     int    `json:"spendCapUsdMicros"`
+		SpentUsdMicros        int    `json:"spentUsdMicros"`
+		Stopped               bool   `json:"stopped"`
+	} `json:"autopilot,omitempty"`
 	ExecutiveSummary []struct {
 		Body    string `json:"body"`
 		Heading string `json:"heading"`
@@ -48649,8 +49243,9 @@ type SimulationRunGroupReportDocument struct {
 		Severity         SimulationRunGroupReportDocumentIssuesSeverity          `json:"severity"`
 		Source           *SimulationRunGroupReportDocumentIssuesSource           `json:"source,omitempty"`
 		SourceThemes     []struct {
-			SimulationRunPlanJobId string `json:"simulationRunPlanJobId"`
-			Slug                   string `json:"slug"`
+			IssueId                *openapi_types.UUID `json:"issueId,omitempty"`
+			SimulationRunPlanJobId string              `json:"simulationRunPlanJobId"`
+			Slug                   string              `json:"slug"`
 		} `json:"sourceThemes"`
 		Title string `json:"title"`
 	} `json:"issues"`
@@ -48731,8 +49326,9 @@ type SimulationRunGroupReportDocument struct {
 		Severity         SimulationRunGroupReportDocumentSmallerItemsSeverity          `json:"severity"`
 		Source           *SimulationRunGroupReportDocumentSmallerItemsSource           `json:"source,omitempty"`
 		SourceThemes     []struct {
-			SimulationRunPlanJobId string `json:"simulationRunPlanJobId"`
-			Slug                   string `json:"slug"`
+			IssueId                *openapi_types.UUID `json:"issueId,omitempty"`
+			SimulationRunPlanJobId string              `json:"simulationRunPlanJobId"`
+			Slug                   string              `json:"slug"`
 		} `json:"sourceThemes"`
 		Title string `json:"title"`
 	} `json:"smallerItems"`
@@ -48756,6 +49352,15 @@ type SimulationRunGroupReportDocumentAggregatesIsCore bool
 
 // SimulationRunGroupReportDocumentAggregatesParticipantRole defines model for SimulationRunGroupReportDocument.Aggregates.ParticipantRole.
 type SimulationRunGroupReportDocumentAggregatesParticipantRole string
+
+// SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel defines model for SimulationRunGroupReportDocument.Autopilot.NotReproduced.RootCauseChannel.
+type SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel string
+
+// SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity defines model for SimulationRunGroupReportDocument.Autopilot.NotReproduced.Severity.
+type SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity string
+
+// SimulationRunGroupReportDocumentAutopilotNotReproducedSource defines model for SimulationRunGroupReportDocument.Autopilot.NotReproduced.Source.
+type SimulationRunGroupReportDocumentAutopilotNotReproducedSource string
 
 // SimulationRunGroupReportDocumentHeadlineStatTilesDeltaDirection defines model for SimulationRunGroupReportDocument.Headline.StatTiles.DeltaDirection.
 type SimulationRunGroupReportDocumentHeadlineStatTilesDeltaDirection string
@@ -51210,6 +51815,12 @@ type UpdateHttpRequestDefinitionInput_Body struct {
 
 // UpdateHttpRequestDefinitionInputMethod HTTP method: POST, PUT, PATCH, or GET
 type UpdateHttpRequestDefinitionInputMethod string
+
+// UpdateIssueInput defines model for UpdateIssueInput.
+type UpdateIssueInput struct {
+	// Title The new title
+	Title string `json:"title"`
+}
 
 // UpdateLiveReportInput Omitted fields keep their current value. Reports already written keep what they covered.
 //
@@ -53946,6 +54557,7 @@ type GetV1IssueParams struct {
 	Source   *GetV1IssueParamsSource   `form:"source,omitempty" json:"source,omitempty"`
 	Severity *GetV1IssueParamsSeverity `form:"severity,omitempty" json:"severity,omitempty"`
 	AgentId  *openapi_types.UUID       `form:"agentId,omitempty" json:"agentId,omitempty"`
+	Scope    *GetV1IssueParamsScope    `form:"scope,omitempty" json:"scope,omitempty"`
 	Limit    *int                      `form:"limit,omitempty" json:"limit,omitempty"`
 	Offset   *int                      `form:"offset,omitempty" json:"offset,omitempty"`
 }
@@ -53958,6 +54570,9 @@ type GetV1IssueParamsSource string
 
 // GetV1IssueParamsSeverity defines parameters for GetV1Issue.
 type GetV1IssueParamsSeverity string
+
+// GetV1IssueParamsScope defines parameters for GetV1Issue.
+type GetV1IssueParamsScope string
 
 // GetV1KnowledgeBaseParams defines parameters for GetV1KnowledgeBase.
 type GetV1KnowledgeBaseParams struct {
@@ -54818,6 +55433,12 @@ type PutV1HttpRequestDefinitionByDefinitionIdJSONRequestBody = UpdateHttpRequest
 
 // PostV1IssueJSONRequestBody defines body for PostV1Issue for application/json ContentType.
 type PostV1IssueJSONRequestBody = CreateIssueInput
+
+// PatchV1IssueByIssueIdJSONRequestBody defines body for PatchV1IssueByIssueId for application/json ContentType.
+type PatchV1IssueByIssueIdJSONRequestBody = UpdateIssueInput
+
+// PostV1IssueByIssueIdMergeJSONRequestBody defines body for PostV1IssueByIssueIdMerge for application/json ContentType.
+type PostV1IssueByIssueIdMergeJSONRequestBody = MergeIssuesInput
 
 // PostV1KnowledgeBaseJSONRequestBody defines body for PostV1KnowledgeBase for application/json ContentType.
 type PostV1KnowledgeBaseJSONRequestBody PostV1KnowledgeBaseJSONBody
@@ -70495,7 +71116,7 @@ type ClientInterface interface {
 
 	// GetV1Issue List issues
 	//
-	// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, and agent, with offset pagination.
+	// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, agent and live or simulated scope, with offset pagination.
 	//
 	// Corresponds with GET /v1/issue (the `GetV1Issue` operationId).
 	GetV1Issue(ctx context.Context, params *GetV1IssueParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -70524,6 +71145,42 @@ type ClientInterface interface {
 	//
 	// Corresponds with GET /v1/issue/{issueId} (the `GetV1IssueByIssueId` operationId).
 	GetV1IssueByIssueId(ctx context.Context, issueId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PatchV1IssueByIssueIdWithBody Rename an issue
+	//
+	// Sets the issue title. Any issue in the project can be renamed. Merging other issues into it keeps the title.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with PATCH /v1/issue/{issueId} (the `PatchV1IssueByIssueId` operationId).
+	PatchV1IssueByIssueIdWithBody(ctx context.Context, issueId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PatchV1IssueByIssueId Rename an issue
+	//
+	// Sets the issue title. Any issue in the project can be renamed. Merging other issues into it keeps the title.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with PATCH /v1/issue/{issueId} (the `PatchV1IssueByIssueId` operationId).
+	PatchV1IssueByIssueId(ctx context.Context, issueId string, body PatchV1IssueByIssueIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1IssueByIssueIdMergeWithBody Merge issues
+	//
+	// Merges issues into this one: their calls move to it, it keeps its title, and they resolve with reason MERGED and point at it with mergedIntoIssueId. Only issues grouped by cause can be merged, and live issues never with simulated ones.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/issue/{issueId}/merge (the `PostV1IssueByIssueIdMerge` operationId).
+	PostV1IssueByIssueIdMergeWithBody(ctx context.Context, issueId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1IssueByIssueIdMerge Merge issues
+	//
+	// Merges issues into this one: their calls move to it, it keeps its title, and they resolve with reason MERGED and point at it with mergedIntoIssueId. Only issues grouped by cause can be merged, and live issues never with simulated ones.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/issue/{issueId}/merge (the `PostV1IssueByIssueIdMerge` operationId).
+	PostV1IssueByIssueIdMerge(ctx context.Context, issueId string, body PostV1IssueByIssueIdMergeJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1KnowledgeBase List knowledge bases
 	//
@@ -75737,7 +76394,7 @@ func (c *Client) PutV1HttpRequestDefinitionByDefinitionId(ctx context.Context, d
 
 // GetV1Issue List issues
 //
-// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, and agent, with offset pagination.
+// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, agent and live or simulated scope, with offset pagination.
 //
 // Corresponds with GET /v1/issue (the `GetV1Issue` operationId).
 func (c *Client) GetV1Issue(ctx context.Context, params *GetV1IssueParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -75797,6 +76454,82 @@ func (c *Client) PostV1Issue(ctx context.Context, body PostV1IssueJSONRequestBod
 // Corresponds with GET /v1/issue/{issueId} (the `GetV1IssueByIssueId` operationId).
 func (c *Client) GetV1IssueByIssueId(ctx context.Context, issueId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1IssueByIssueIdRequest(c.Server, issueId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PatchV1IssueByIssueIdWithBody Rename an issue
+//
+// Sets the issue title. Any issue in the project can be renamed. Merging other issues into it keeps the title.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with PATCH /v1/issue/{issueId} (the `PatchV1IssueByIssueId` operationId).
+func (c *Client) PatchV1IssueByIssueIdWithBody(ctx context.Context, issueId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPatchV1IssueByIssueIdRequestWithBody(c.Server, issueId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PatchV1IssueByIssueId Rename an issue
+//
+// Sets the issue title. Any issue in the project can be renamed. Merging other issues into it keeps the title.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with PATCH /v1/issue/{issueId} (the `PatchV1IssueByIssueId` operationId).
+func (c *Client) PatchV1IssueByIssueId(ctx context.Context, issueId string, body PatchV1IssueByIssueIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPatchV1IssueByIssueIdRequest(c.Server, issueId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1IssueByIssueIdMergeWithBody Merge issues
+//
+// Merges issues into this one: their calls move to it, it keeps its title, and they resolve with reason MERGED and point at it with mergedIntoIssueId. Only issues grouped by cause can be merged, and live issues never with simulated ones.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/issue/{issueId}/merge (the `PostV1IssueByIssueIdMerge` operationId).
+func (c *Client) PostV1IssueByIssueIdMergeWithBody(ctx context.Context, issueId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1IssueByIssueIdMergeRequestWithBody(c.Server, issueId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1IssueByIssueIdMerge Merge issues
+//
+// Merges issues into this one: their calls move to it, it keeps its title, and they resolve with reason MERGED and point at it with mergedIntoIssueId. Only issues grouped by cause can be merged, and live issues never with simulated ones.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/issue/{issueId}/merge (the `PostV1IssueByIssueIdMerge` operationId).
+func (c *Client) PostV1IssueByIssueIdMerge(ctx context.Context, issueId string, body PostV1IssueByIssueIdMergeJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1IssueByIssueIdMergeRequest(c.Server, issueId, body)
 	if err != nil {
 		return nil, err
 	}
@@ -85730,6 +86463,18 @@ func NewGetV1IssueRequest(server string, params *GetV1IssueParams) (*http.Reques
 
 		}
 
+		if params.Scope != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "scope", *params.Scope, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
 		if params.Limit != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
@@ -85838,6 +86583,100 @@ func NewGetV1IssueByIssueIdRequest(server string, issueId string) (*http.Request
 	if err != nil {
 		return nil, err
 	}
+
+	return req, nil
+}
+
+// NewPatchV1IssueByIssueIdRequest calls the generic PatchV1IssueByIssueId builder with application/json body
+func NewPatchV1IssueByIssueIdRequest(server string, issueId string, body PatchV1IssueByIssueIdJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPatchV1IssueByIssueIdRequestWithBody(server, issueId, "application/json", bodyReader)
+}
+
+// NewPatchV1IssueByIssueIdRequestWithBody constructs an http.Request for the PatchV1IssueByIssueId method, with any body, and a specified content type
+func NewPatchV1IssueByIssueIdRequestWithBody(server string, issueId string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "issueId", issueId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/issue/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewPostV1IssueByIssueIdMergeRequest calls the generic PostV1IssueByIssueIdMerge builder with application/json body
+func NewPostV1IssueByIssueIdMergeRequest(server string, issueId string, body PostV1IssueByIssueIdMergeJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1IssueByIssueIdMergeRequestWithBody(server, issueId, "application/json", bodyReader)
+}
+
+// NewPostV1IssueByIssueIdMergeRequestWithBody constructs an http.Request for the PostV1IssueByIssueIdMerge method, with any body, and a specified content type
+func NewPostV1IssueByIssueIdMergeRequestWithBody(server string, issueId string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "issueId", issueId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/issue/%s/merge", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
 
 	return req, nil
 }
@@ -93452,7 +94291,7 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1IssueWithResponse List issues
 	//
-	// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, and agent, with offset pagination.
+	// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, agent and live or simulated scope, with offset pagination.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -93485,6 +94324,42 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with GET /v1/issue/{issueId} (the `GetV1IssueByIssueId` operationId).
 	GetV1IssueByIssueIdWithResponse(ctx context.Context, issueId string, reqEditors ...RequestEditorFn) (*GetV1IssueByIssueIdResponse, error)
+
+	// PatchV1IssueByIssueIdWithBodyWithResponse Rename an issue
+	//
+	// Sets the issue title. Any issue in the project can be renamed. Merging other issues into it keeps the title.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PATCH /v1/issue/{issueId} (the `PatchV1IssueByIssueId` operationId).
+	PatchV1IssueByIssueIdWithBodyWithResponse(ctx context.Context, issueId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PatchV1IssueByIssueIdResponse, error)
+
+	// PatchV1IssueByIssueIdWithResponse Rename an issue
+	//
+	// Sets the issue title. Any issue in the project can be renamed. Merging other issues into it keeps the title.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PATCH /v1/issue/{issueId} (the `PatchV1IssueByIssueId` operationId).
+	PatchV1IssueByIssueIdWithResponse(ctx context.Context, issueId string, body PatchV1IssueByIssueIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PatchV1IssueByIssueIdResponse, error)
+
+	// PostV1IssueByIssueIdMergeWithBodyWithResponse Merge issues
+	//
+	// Merges issues into this one: their calls move to it, it keeps its title, and they resolve with reason MERGED and point at it with mergedIntoIssueId. Only issues grouped by cause can be merged, and live issues never with simulated ones.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/issue/{issueId}/merge (the `PostV1IssueByIssueIdMerge` operationId).
+	PostV1IssueByIssueIdMergeWithBodyWithResponse(ctx context.Context, issueId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1IssueByIssueIdMergeResponse, error)
+
+	// PostV1IssueByIssueIdMergeWithResponse Merge issues
+	//
+	// Merges issues into this one: their calls move to it, it keeps its title, and they resolve with reason MERGED and point at it with mergedIntoIssueId. Only issues grouped by cause can be merged, and live issues never with simulated ones.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/issue/{issueId}/merge (the `PostV1IssueByIssueIdMerge` operationId).
+	PostV1IssueByIssueIdMergeWithResponse(ctx context.Context, issueId string, body PostV1IssueByIssueIdMergeJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1IssueByIssueIdMergeResponse, error)
 
 	// GetV1KnowledgeBaseWithResponse List knowledge bases
 	//
@@ -110085,6 +110960,170 @@ func (r GetV1IssueByIssueIdResponse) ContentType() string {
 	return ""
 }
 
+type PatchV1IssueByIssueIdResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data An issue with the calls and chats attached to it
+		Data IssueDetail `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PatchV1IssueByIssueIdResponse) GetJSON200() *struct {
+	// Data An issue with the calls and chats attached to it
+	Data IssueDetail `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PatchV1IssueByIssueIdResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PatchV1IssueByIssueIdResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PatchV1IssueByIssueIdResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PatchV1IssueByIssueIdResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PatchV1IssueByIssueIdResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PatchV1IssueByIssueIdResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PatchV1IssueByIssueIdResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PatchV1IssueByIssueIdResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PatchV1IssueByIssueIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1IssueByIssueIdMergeResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data An issue with the calls and chats attached to it
+		Data IssueDetail `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1IssueByIssueIdMergeResponse) GetJSON200() *struct {
+	// Data An issue with the calls and chats attached to it
+	Data IssueDetail `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1IssueByIssueIdMergeResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1IssueByIssueIdMergeResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1IssueByIssueIdMergeResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1IssueByIssueIdMergeResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1IssueByIssueIdMergeResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1IssueByIssueIdMergeResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1IssueByIssueIdMergeResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1IssueByIssueIdMergeResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1IssueByIssueIdMergeResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type GetV1KnowledgeBaseResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -124538,7 +125577,7 @@ func (c *ClientWithResponses) PutV1HttpRequestDefinitionByDefinitionIdWithRespon
 
 // GetV1IssueWithResponse List issues
 //
-// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, and agent, with offset pagination.
+// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, agent and live or simulated scope, with offset pagination.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -124594,6 +125633,66 @@ func (c *ClientWithResponses) GetV1IssueByIssueIdWithResponse(ctx context.Contex
 		return nil, err
 	}
 	return ParseGetV1IssueByIssueIdResponse(rsp)
+}
+
+// PatchV1IssueByIssueIdWithBodyWithResponse Rename an issue
+//
+// Sets the issue title. Any issue in the project can be renamed. Merging other issues into it keeps the title.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/issue/{issueId} (the `PatchV1IssueByIssueId` operationId).
+func (c *ClientWithResponses) PatchV1IssueByIssueIdWithBodyWithResponse(ctx context.Context, issueId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PatchV1IssueByIssueIdResponse, error) {
+	rsp, err := c.PatchV1IssueByIssueIdWithBody(ctx, issueId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePatchV1IssueByIssueIdResponse(rsp)
+}
+
+// PatchV1IssueByIssueIdWithResponse Rename an issue
+//
+// Sets the issue title. Any issue in the project can be renamed. Merging other issues into it keeps the title.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/issue/{issueId} (the `PatchV1IssueByIssueId` operationId).
+func (c *ClientWithResponses) PatchV1IssueByIssueIdWithResponse(ctx context.Context, issueId string, body PatchV1IssueByIssueIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PatchV1IssueByIssueIdResponse, error) {
+	rsp, err := c.PatchV1IssueByIssueId(ctx, issueId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePatchV1IssueByIssueIdResponse(rsp)
+}
+
+// PostV1IssueByIssueIdMergeWithBodyWithResponse Merge issues
+//
+// Merges issues into this one: their calls move to it, it keeps its title, and they resolve with reason MERGED and point at it with mergedIntoIssueId. Only issues grouped by cause can be merged, and live issues never with simulated ones.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/issue/{issueId}/merge (the `PostV1IssueByIssueIdMerge` operationId).
+func (c *ClientWithResponses) PostV1IssueByIssueIdMergeWithBodyWithResponse(ctx context.Context, issueId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1IssueByIssueIdMergeResponse, error) {
+	rsp, err := c.PostV1IssueByIssueIdMergeWithBody(ctx, issueId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1IssueByIssueIdMergeResponse(rsp)
+}
+
+// PostV1IssueByIssueIdMergeWithResponse Merge issues
+//
+// Merges issues into this one: their calls move to it, it keeps its title, and they resolve with reason MERGED and point at it with mergedIntoIssueId. Only issues grouped by cause can be merged, and live issues never with simulated ones.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/issue/{issueId}/merge (the `PostV1IssueByIssueIdMerge` operationId).
+func (c *ClientWithResponses) PostV1IssueByIssueIdMergeWithResponse(ctx context.Context, issueId string, body PostV1IssueByIssueIdMergeJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1IssueByIssueIdMergeResponse, error) {
+	rsp, err := c.PostV1IssueByIssueIdMerge(ctx, issueId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1IssueByIssueIdMergeResponse(rsp)
 }
 
 // GetV1KnowledgeBaseWithResponse List knowledge bases
@@ -137773,6 +138872,134 @@ func ParseGetV1IssueByIssueIdResponse(rsp *http.Response) (*GetV1IssueByIssueIdR
 			return nil, err
 		}
 		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePatchV1IssueByIssueIdResponse parses an HTTP response from a PatchV1IssueByIssueIdWithResponse call
+func ParsePatchV1IssueByIssueIdResponse(rsp *http.Response) (*PatchV1IssueByIssueIdResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PatchV1IssueByIssueIdResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data An issue with the calls and chats attached to it
+			Data IssueDetail `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1IssueByIssueIdMergeResponse parses an HTTP response from a PostV1IssueByIssueIdMergeWithResponse call
+func ParsePostV1IssueByIssueIdMergeResponse(rsp *http.Response) (*PostV1IssueByIssueIdMergeResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1IssueByIssueIdMergeResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data An issue with the calls and chats attached to it
+			Data IssueDetail `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
 		var dest ErrorResponse

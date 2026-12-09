@@ -2,6 +2,18 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.31.0, 2026-12-09
+
+- Add `PatchV1IssueByIssueId` (with `UpdateIssueInput`, `PatchV1IssueByIssueIdJSONRequestBody`) and `PostV1IssueByIssueIdMerge` (with `MergeIssuesInput`, `PostV1IssueByIssueIdMergeJSONRequestBody`) to `Client` and `ClientWithResponses`, including the `WithBody` and `WithResponse` variants, request builders and response parsers.
+- Add `ClientInterface` and `ClientWithResponsesInterface` methods for the two new issue endpoints. Custom implementations and mocks of these interfaces must add them.
+- Add `GetV1IssueParams.Scope` (`GetV1IssueParamsScope`: `LIVE`, `SIMULATED`), and `Issue.Scope` and `IssueDetail.Scope` with the `IssueScope` and `IssueDetailScope` enums.
+- Add `Issue.Alerts`, `Issue.Cause`, `Issue.MergedIntoIssueId`, `IssueDetail.Alerts`, `IssueDetail.Cause`, `IssueDetail.MergedIntoIssueId` and `IssueConversation.Cause`.
+- Add `IssueResolutionReasonMERGED` and `IssueResolutionReasonGROUPEDBYCAUSE`.
+- Add `SimulationJobInvalidationReasonHARNESSFAULT`.
+- Add `SimulationRunDebriefReport.AcknowledgedThemes`, `SimulationRunGroupReportDocument.Acknowledged` and `SimulationRunGroupReportDocument.Autopilot`, with their enum types.
+- Add an `IssueStatus` field (`OPEN`, `ACKED`, `RESOLVED`) to debrief themes.
+- Change the anonymous struct types of `SimulationRunDebriefReport.Themes`, `SimulationRunGroupReportDocument.Issues`, `SimulationRunGroupReportDocument.SmallerItems` and `LiveReportDocument.Document`. Code that builds or assigns these structs must be updated.
+
 ## v0.30.0, 2026-12-08
 
 - Add `AlertThresholdTrigger.ResolveWhen` with the `AlertThresholdTriggerResolveWhen` enum (`CHECKS_PASS`, `NO_FAILURES_FOR`).

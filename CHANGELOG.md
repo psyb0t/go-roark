@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.32.0, 2026-12-10
+
+- Change `GetV1PhoneNumberAllowance`, `GetV1PhoneNumberAllowanceWithResponse` and `NewGetV1PhoneNumberAllowanceRequest` to take a new `*GetV1PhoneNumberAllowanceParams` argument. The same change applies to `ClientInterface` and `ClientWithResponsesInterface`. Callers and mocks must be updated; pass `nil` for the old behavior.
+- Add `GetV1PhoneNumberAllowanceParams.Country` with the `GetV1PhoneNumberAllowanceParamsCountry` enum (`CA`, `MT`, `US`).
+- Add `GetV1PhoneNumberAllowanceResponse.JSON400` and `GetJSON400`, and `PhoneNumberAllowanceResponse.FreeUsed`.
+- Add Malta (`MT`) support: `CreatePhoneNumberInputCountryMT`, `PhoneNumberAutoPickInputCountryMT` and `GetV1PhoneNumberAvailableParamsCountryMT`.
+- Remove `SimulationJobInvalidationReasonHARNESSFAULT` and add `SimulationJobInvalidationReasonROARKISSUE`.
+- Add `MetricDefinitionId` to the anonymous `SimulationRunGroupReportDocument.Scorecard` struct. Code that builds or assigns this struct must be updated.
+- Update doc comments for retries, invalidation and phone number allowance.
+
 ## v0.31.0, 2026-12-09
 
 - Add `PatchV1IssueByIssueId` (with `UpdateIssueInput`, `PatchV1IssueByIssueIdJSONRequestBody`) and `PostV1IssueByIssueIdMerge` (with `MergeIssuesInput`, `PostV1IssueByIssueIdMergeJSONRequestBody`) to `Client` and `ClientWithResponses`, including the `WithBody` and `WithResponse` variants, request builders and response parsers.

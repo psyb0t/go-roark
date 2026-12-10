@@ -5398,6 +5398,7 @@ func (e CreateOrgProjectInputDataStorageRegion) Valid() bool {
 // Defines values for CreatePhoneNumberInputCountry.
 const (
 	CreatePhoneNumberInputCountryCA CreatePhoneNumberInputCountry = "CA"
+	CreatePhoneNumberInputCountryMT CreatePhoneNumberInputCountry = "MT"
 	CreatePhoneNumberInputCountryUS CreatePhoneNumberInputCountry = "US"
 )
 
@@ -5405,6 +5406,8 @@ const (
 func (e CreatePhoneNumberInputCountry) Valid() bool {
 	switch e {
 	case CreatePhoneNumberInputCountryCA:
+		return true
+	case CreatePhoneNumberInputCountryMT:
 		return true
 	case CreatePhoneNumberInputCountryUS:
 		return true
@@ -17020,6 +17023,7 @@ func (e PhoneNumberAllowanceResponsePlan) Valid() bool {
 // Defines values for PhoneNumberAutoPickInputCountry.
 const (
 	PhoneNumberAutoPickInputCountryCA PhoneNumberAutoPickInputCountry = "CA"
+	PhoneNumberAutoPickInputCountryMT PhoneNumberAutoPickInputCountry = "MT"
 	PhoneNumberAutoPickInputCountryUS PhoneNumberAutoPickInputCountry = "US"
 )
 
@@ -17027,6 +17031,8 @@ const (
 func (e PhoneNumberAutoPickInputCountry) Valid() bool {
 	switch e {
 	case PhoneNumberAutoPickInputCountryCA:
+		return true
+	case PhoneNumberAutoPickInputCountryMT:
 		return true
 	case PhoneNumberAutoPickInputCountryUS:
 		return true
@@ -19154,9 +19160,9 @@ func (e SimulationJobFailedWebhookVersion) Valid() bool {
 const (
 	SimulationJobInvalidationReasonAGENTNEVERSPOKE         SimulationJobInvalidationReason = "AGENT_NEVER_SPOKE"
 	SimulationJobInvalidationReasonCALLERNEVERTOOKOVER     SimulationJobInvalidationReason = "CALLER_NEVER_TOOK_OVER"
-	SimulationJobInvalidationReasonHARNESSFAULT            SimulationJobInvalidationReason = "HARNESS_FAULT"
 	SimulationJobInvalidationReasonREQUIREDSTAGEINCOMPLETE SimulationJobInvalidationReason = "REQUIRED_STAGE_INCOMPLETE"
 	SimulationJobInvalidationReasonREQUIREDSTEPNOTREACHED  SimulationJobInvalidationReason = "REQUIRED_STEP_NOT_REACHED"
+	SimulationJobInvalidationReasonROARKISSUE              SimulationJobInvalidationReason = "ROARK_ISSUE"
 	SimulationJobInvalidationReasonSCRIPTDIVERGED          SimulationJobInvalidationReason = "SCRIPT_DIVERGED"
 )
 
@@ -19167,11 +19173,11 @@ func (e SimulationJobInvalidationReason) Valid() bool {
 		return true
 	case SimulationJobInvalidationReasonCALLERNEVERTOOKOVER:
 		return true
-	case SimulationJobInvalidationReasonHARNESSFAULT:
-		return true
 	case SimulationJobInvalidationReasonREQUIREDSTAGEINCOMPLETE:
 		return true
 	case SimulationJobInvalidationReasonREQUIREDSTEPNOTREACHED:
+		return true
+	case SimulationJobInvalidationReasonROARKISSUE:
 		return true
 	case SimulationJobInvalidationReasonSCRIPTDIVERGED:
 		return true
@@ -33781,9 +33787,31 @@ func (e PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages) Valid
 	}
 }
 
+// Defines values for GetV1PhoneNumberAllowanceParamsCountry.
+const (
+	GetV1PhoneNumberAllowanceParamsCountryCA GetV1PhoneNumberAllowanceParamsCountry = "CA"
+	GetV1PhoneNumberAllowanceParamsCountryMT GetV1PhoneNumberAllowanceParamsCountry = "MT"
+	GetV1PhoneNumberAllowanceParamsCountryUS GetV1PhoneNumberAllowanceParamsCountry = "US"
+)
+
+// Valid indicates whether the value is a known member of the GetV1PhoneNumberAllowanceParamsCountry enum.
+func (e GetV1PhoneNumberAllowanceParamsCountry) Valid() bool {
+	switch e {
+	case GetV1PhoneNumberAllowanceParamsCountryCA:
+		return true
+	case GetV1PhoneNumberAllowanceParamsCountryMT:
+		return true
+	case GetV1PhoneNumberAllowanceParamsCountryUS:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1PhoneNumberAvailableParamsCountry.
 const (
 	GetV1PhoneNumberAvailableParamsCountryCA GetV1PhoneNumberAvailableParamsCountry = "CA"
+	GetV1PhoneNumberAvailableParamsCountryMT GetV1PhoneNumberAvailableParamsCountry = "MT"
 	GetV1PhoneNumberAvailableParamsCountryUS GetV1PhoneNumberAvailableParamsCountry = "US"
 )
 
@@ -33791,6 +33819,8 @@ const (
 func (e GetV1PhoneNumberAvailableParamsCountry) Valid() bool {
 	switch e {
 	case GetV1PhoneNumberAvailableParamsCountryCA:
+		return true
+	case GetV1PhoneNumberAvailableParamsCountryMT:
 		return true
 	case GetV1PhoneNumberAvailableParamsCountryUS:
 		return true
@@ -38177,7 +38207,7 @@ type CreateRunPlanFromConfig struct {
 	// Example: 5
 	MaxConcurrentJobs *int `json:"maxConcurrentJobs,omitempty"`
 
-	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. Failed checks and failures on Roark’s side are never retried.
+	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. This setting retries only attempts your agent never responded on: failed checks are never retried.
 	//
 	// Each retry is a separate attempt, billed like any other, so a plan retrying N times can place up to N + 1 calls per test case.
 	// Every silent attempt stays on the run with its own call; the run settles once each test case has a final attempt, and the
@@ -38383,7 +38413,7 @@ type CreateRunPlanFromTemplate struct {
 	// Example: 5
 	MaxConcurrentJobs *int `json:"maxConcurrentJobs,omitempty"`
 
-	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. Failed checks and failures on Roark’s side are never retried.
+	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. This setting retries only attempts your agent never responded on: failed checks are never retried.
 	//
 	// Each retry is a separate attempt, billed like any other, so a plan retrying N times can place up to N + 1 calls per test case.
 	// Every silent attempt stays on the run with its own call; the run settles once each test case has a final attempt, and the
@@ -40508,8 +40538,8 @@ type FlowHappyPathInputHoldMode string
 // name already in the project is matched ignoring case.
 //
 // A stage with `required: true` is a gate. A run that ends without getting PAST it never reached what was
-// being measured, so it stays in the report, labelled with the stage it never completed and the one it
-// stopped in, and is left out of the run score and the success-criteria verdict: an agent that never clears
+// being measured, so it is invalidated: it stays in the report, labelled with the stage it never completed and
+// the one it stopped in, and is left out of the run score and the success-criteria verdict: an agent that never clears
 // the IVR does not fail every check in a scenario it never started. `required` belongs to the stage rather
 // than to the step, so a read returns it on every step in that stage, and a write that sets it on any one
 // of them marks the whole stage. A flow that requires no stage is scored exactly as before.
@@ -41096,7 +41126,7 @@ type GetSimulationAudioClipsResponse struct {
 //
 // Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
 type GetSimulationPlanJobResponse struct {
-	// AttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the plan retries simulations your agent never spoke on.
+	// AttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the run retried simulations: ones your agent never spoke on, or ones invalidated for an issue on Roark’s side.
 	AttemptSummary SimulationRunPlanJobAttemptSummary `json:"attemptSummary"`
 
 	// CreatedAt When the job was created
@@ -41115,12 +41145,12 @@ type GetSimulationPlanJobResponse struct {
 	// PendingRetries Retries waiting out their backoff, soonest first. While this is not empty the run is waiting, not stuck: it settles only once every test case has a final attempt. Empty when nothing is scheduled.
 	PendingRetries []SimulationRunPlanJobPendingRetry `json:"pendingRetries"`
 
-	// SimulationJobs List of simulation jobs (calls) in this run plan job, every attempt included: a simulation your agent never spoke on stays listed after a retry replaces it.
+	// SimulationJobs List of simulation jobs (calls) in this run plan job, every attempt included: an attempt a retry replaced stays listed.
 	SimulationJobs []struct {
 		// AgentEndpoint Agent endpoint used in a simulation
 		AgentEndpoint AgentEndpointResponse `json:"agentEndpoint"`
 
-		// AttemptNumber This simulation’s place among its test case’s attempts: 1 for the first, 2 for the first retry. Above 1 only when the plan retries simulations your agent never spoke on.
+		// AttemptNumber This simulation’s place among its test case’s attempts: 1 for the first, 2 for the first retry. Above 1 only when an earlier attempt was retried: your agent never spoke on it, or it was invalidated for an issue on Roark’s side.
 		AttemptNumber int `json:"attemptNumber"`
 
 		// BackgroundNoise The background noise the call actually ran with. `persona.backgroundNoise` is only what the persona was set to; a flow’s environment overrides it, and on a background-noise sweep every arm’s persona says NONE while the arms differ here. Filter by arm on this field.
@@ -41138,7 +41168,7 @@ type GetSimulationPlanJobResponse struct {
 		// FlowSequence Where this job sits in a flow sequence. Null for a job outside one.
 		FlowSequence *SimulationJobFlowSequence `json:"flowSequence"`
 
-		// Invalidation Present when the result does not count (a strict flow went off script and its policy invalidated the run); null otherwise.
+		// Invalidation Present when the simulation was invalidated, so its result does not count (`reason` says why); null otherwise.
 		Invalidation *SimulationJobInvalidation `json:"invalidation"`
 		Persona      struct {
 			// Accent Accent of the persona, defined using ISO 3166-1 alpha-2 country codes with optional variants
@@ -41238,7 +41268,7 @@ type GetSimulationPlanJobResponse struct {
 		// ProcessingStatus Processing status. PENDING until the job starts connecting.
 		ProcessingStatus GetSimulationPlanJobResponseSimulationJobsProcessingStatus `json:"processingStatus"`
 
-		// RetryOfSimulationJobId The simulation this one retries, because your agent never spoke on it. Null on a test case’s first attempt.
+		// RetryOfSimulationJobId The simulation this one retries: one your agent never spoke on, or one invalidated for an issue on Roark’s side. Null on a test case’s first attempt.
 		RetryOfSimulationJobId *openapi_types.UUID `json:"retryOfSimulationJobId"`
 
 		// RoarkPhoneNumber Phone number provisioned by Roark for this simulation job in E.164 format. Null if the simulation job is queued and has not been assigned a phone number yet.
@@ -41256,7 +41286,7 @@ type GetSimulationPlanJobResponse struct {
 		// StartedAt When the simulation job started
 		StartedAt *string `json:"startedAt,omitempty"`
 
-		// Status Job status. `RETRY_SCHEDULED` is a retry of a simulation your agent never spoke on, waiting out the plan’s `noResponseRetryBackoffSeconds` before it dials.
+		// Status Job status. `RETRY_SCHEDULED` is a retry waiting to dial: of a simulation your agent never spoke on (after the plan’s `noResponseRetryBackoffSeconds`), or of one invalidated for an issue on Roark’s side.
 		Status GetSimulationPlanJobResponseSimulationJobsStatus `json:"status"`
 	} `json:"simulationJobs"`
 
@@ -41327,7 +41357,7 @@ type GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages string
 // GetSimulationPlanJobResponseSimulationJobsProcessingStatus Processing status. PENDING until the job starts connecting.
 type GetSimulationPlanJobResponseSimulationJobsProcessingStatus string
 
-// GetSimulationPlanJobResponseSimulationJobsStatus Job status. `RETRY_SCHEDULED` is a retry of a simulation your agent never spoke on, waiting out the plan’s `noResponseRetryBackoffSeconds` before it dials.
+// GetSimulationPlanJobResponseSimulationJobsStatus Job status. `RETRY_SCHEDULED` is a retry waiting to dial: of a simulation your agent never spoke on (after the plan’s `noResponseRetryBackoffSeconds`), or of one invalidated for an issue on Roark’s side.
 type GetSimulationPlanJobResponseSimulationJobsStatus string
 
 // GetSimulationPlanJobResponseStatus Job status
@@ -42469,7 +42499,7 @@ type InlineRunPlanConfig struct {
 	// Example: 5
 	MaxConcurrentJobs *int `json:"maxConcurrentJobs,omitempty"`
 
-	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. Failed checks and failures on Roark’s side are never retried.
+	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. This setting retries only attempts your agent never responded on: failed checks are never retried.
 	//
 	// Each retry is a separate attempt, billed like any other, so a plan retrying N times can place up to N + 1 calls per test case.
 	// Every silent attempt stays on the run with its own call; the run settles once each test case has a final attempt, and the
@@ -45015,7 +45045,7 @@ type NewAgentEndpointInputDirection string
 // NewAgentEndpointInputOutboundDialType Outbound dial type: NONE or HTTP_REQUEST (default: NONE)
 type NewAgentEndpointInputOutboundDialType string
 
-// OffScriptPolicy STRICT only. What the simulated customer does when your agent does not say the expected line. Each unmatched agent utterance is an attempt: `reaction` runs per attempt (STAY_SILENT, REPEAT its last scripted line, RESPOND once in character without moving on, or SAY `sayLine`), and `then` runs when attempts reach `maxAttempts` or your agent stays silent for `waitSeconds` (HANG_UP ends the call with ended reason SCRIPT_DIVERGED, HANG_UP_INVALIDATE ends it the same way and invalidates the run so it is scored by nothing and counted nowhere, MOVE_ON advances anyway, ADAPT hands the rest of the call to loose behaviour). Null: stay silent, 3 attempts, hang up. The default for every agent step; an AGENT_TURN step can carry its own.
+// OffScriptPolicy STRICT only. What the simulated customer does when your agent does not say the expected line. Each unmatched agent utterance is an attempt: `reaction` runs per attempt (STAY_SILENT, REPEAT its last scripted line, RESPOND once in character without moving on, or SAY `sayLine`), and `then` runs when attempts reach `maxAttempts` or your agent stays silent for `waitSeconds` (HANG_UP ends the call with ended reason SCRIPT_DIVERGED, HANG_UP_INVALIDATE ends it the same way and invalidates the call so it is scored by nothing and counted nowhere, MOVE_ON advances anyway, ADAPT hands the rest of the call to loose behaviour). Null: stay silent, 3 attempts, hang up. The default for every agent step; an AGENT_TURN step can carry its own.
 type OffScriptPolicy struct {
 	MaxAttempts int                     `json:"maxAttempts"`
 	Reaction    OffScriptPolicyReaction `json:"reaction"`
@@ -45434,13 +45464,16 @@ type PhoneNumberAllowanceResponse struct {
 	// FreeLimit Numbers included at no charge
 	FreeLimit int `json:"freeLimit"`
 
+	// FreeUsed How many free slots those numbers take. Every Maltese number after the first is paid and takes none.
+	FreeUsed int `json:"freeUsed"`
+
 	// IsOverridden True when the free allowance comes from a per-organization override
 	IsOverridden bool `json:"isOverridden"`
 
-	// MonthlyRentMicros What one paid number costs a month, in micro-dollars
+	// MonthlyRentMicros What the next number costs a month when it is not free, in micro-dollars
 	MonthlyRentMicros int `json:"monthlyRentMicros"`
 
-	// NextIsFree Whether the next number would be free
+	// NextIsFree Whether the next number, in the country asked about, would be free
 	NextIsFree bool `json:"nextIsFree"`
 
 	// PaidCount How many of those sit outside the free allowance
@@ -45461,7 +45494,7 @@ type PhoneNumberAllowanceResponsePlan string
 
 // PhoneNumberAutoPickInput What the number Roark picks should look like. Roark buys the first matching number the carrier will sell, preferring the area code and falling back to a nearby one.
 type PhoneNumberAutoPickInput struct {
-	// AreaCode Three-digit area code, or a toll-free prefix such as 800. When it has no numbers, nearby ones are returned instead, flagged bestEffort.
+	// AreaCode Three-digit area code, or a toll-free prefix such as 800. When it has no numbers, nearby ones are returned instead, flagged bestEffort. Not accepted for Malta.
 	//
 	// Example: 415
 	AreaCode *string `json:"areaCode,omitempty"`
@@ -45471,23 +45504,23 @@ type PhoneNumberAutoPickInput struct {
 	// Example: 555
 	Contains *string `json:"contains,omitempty"`
 
-	// Country ISO 3166-1 alpha-2 country of the number: US or CA
+	// Country ISO 3166-1 alpha-2 country of the number: US, CA or MT
 	//
 	// Example: US
 	Country *PhoneNumberAutoPickInputCountry `json:"country,omitempty"`
 
-	// NumberType LOCAL for a number in an area code, TOLL_FREE for one from the shared US and Canada toll-free pool
+	// NumberType LOCAL for a number in an area code (any Maltese number), TOLL_FREE for one from the shared US and Canada toll-free pool
 	//
 	// Example: LOCAL
 	NumberType *PhoneNumberAutoPickInputNumberType `json:"numberType,omitempty"`
 }
 
-// PhoneNumberAutoPickInputCountry ISO 3166-1 alpha-2 country of the number: US or CA
+// PhoneNumberAutoPickInputCountry ISO 3166-1 alpha-2 country of the number: US, CA or MT
 //
 // Example: US
 type PhoneNumberAutoPickInputCountry string
 
-// PhoneNumberAutoPickInputNumberType LOCAL for a number in an area code, TOLL_FREE for one from the shared US and Canada toll-free pool
+// PhoneNumberAutoPickInputNumberType LOCAL for a number in an area code (any Maltese number), TOLL_FREE for one from the shared US and Canada toll-free pool
 //
 // Example: LOCAL
 type PhoneNumberAutoPickInputNumberType string
@@ -46433,7 +46466,7 @@ type RunPlanResponse struct {
 	// MaxConcurrentJobs Maximum number of concurrent simulation jobs
 	MaxConcurrentJobs int `json:"maxConcurrentJobs"`
 
-	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. Failed checks and failures on Roark’s side are never retried.
+	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. This setting retries only attempts your agent never responded on: failed checks are never retried.
 	//
 	// Each retry is a separate attempt, billed like any other, so a plan retrying N times can place up to N + 1 calls per test case.
 	// Every silent attempt stays on the run with its own call; the run settles once each test case has a final attempt, and the
@@ -46923,7 +46956,7 @@ type RunSimulationFromTemplate struct {
 	// Example: 5
 	MaxConcurrentJobs *int `json:"maxConcurrentJobs,omitempty"`
 
-	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. Failed checks and failures on Roark’s side are never retried.
+	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. This setting retries only attempts your agent never responded on: failed checks are never retried.
 	//
 	// Each retry is a separate attempt, billed like any other, so a plan retrying N times can place up to N + 1 calls per test case.
 	// Every silent attempt stays on the run with its own call; the run settles once each test case has a final attempt, and the
@@ -47897,19 +47930,19 @@ type SimulationJobFlowSequence struct {
 	Step    int  `json:"step"`
 }
 
-// SimulationJobInvalidation Present when the run was invalidated: the call ended before a step its flow requires for a valid run, or a strict flow went off script at a step whose policy invalidates the run. It keeps its transcript and recording, but nothing scored it and it is excluded from every run total.
+// SimulationJobInvalidation Present when the simulation was invalidated: its result does not count. `reason` says why. It keeps its transcript and recording, but nothing scores it and it is left out of every run total.
 type SimulationJobInvalidation struct {
 	// Detail One sentence: where the script was left and what your agent did instead.
 	Detail *string `json:"detail,omitempty"`
 
-	// InvalidatedAt When the run was invalidated.
+	// InvalidatedAt When the simulation was invalidated.
 	InvalidatedAt string `json:"invalidatedAt"`
 
-	// Reason Why the result does not count. `SCRIPT_DIVERGED`: a strict flow went off script at a step whose off-script policy is HANG_UP_INVALIDATE. `REQUIRED_STAGE_INCOMPLETE`: the call ended before it got through a stage its flow requires. `CALLER_NEVER_TOOK_OVER`: the call opened on the persona of a preceding flow, which never handed the phone to the persona under test, so none of that persona's properties were exercised. `AGENT_NEVER_SPOKE`: your agent answered and never said a word (it hung up within seconds, or the line stayed silent until our caller gave up), so there was nothing to grade. `HARNESS_FAULT`: Roark's side of the test failed (our speech pipeline failed, the call reconnected, or our caller did not follow the test), so the call says nothing about your agent; it is re-run when the plan allows one.
+	// Reason Why the simulation was invalidated. `SCRIPT_DIVERGED`: a strict flow went off script at a step whose off-script policy is HANG_UP_INVALIDATE. `REQUIRED_STAGE_INCOMPLETE`: the call ended before it got through a stage its flow requires. `AGENT_NEVER_SPOKE`: your agent answered and never said a word (it hung up within seconds, or the line stayed silent until the simulated caller gave up), so there was nothing to grade. `ROARK_ISSUE`: something on Roark’s side (our simulated caller, its speech recognition or our platform) affected the call. Not counted against your agent. Not charged on current billing plans. `CALLER_NEVER_TOOK_OVER`: the flow’s opening persona never handed the phone to the persona under test, an issue on Roark’s side. Not charged on current billing plans.
 	Reason SimulationJobInvalidationReason `json:"reason"`
 }
 
-// SimulationJobInvalidationReason Why the result does not count. `SCRIPT_DIVERGED`: a strict flow went off script at a step whose off-script policy is HANG_UP_INVALIDATE. `REQUIRED_STAGE_INCOMPLETE`: the call ended before it got through a stage its flow requires. `CALLER_NEVER_TOOK_OVER`: the call opened on the persona of a preceding flow, which never handed the phone to the persona under test, so none of that persona's properties were exercised. `AGENT_NEVER_SPOKE`: your agent answered and never said a word (it hung up within seconds, or the line stayed silent until our caller gave up), so there was nothing to grade. `HARNESS_FAULT`: Roark's side of the test failed (our speech pipeline failed, the call reconnected, or our caller did not follow the test), so the call says nothing about your agent; it is re-run when the plan allows one.
+// SimulationJobInvalidationReason Why the simulation was invalidated. `SCRIPT_DIVERGED`: a strict flow went off script at a step whose off-script policy is HANG_UP_INVALIDATE. `REQUIRED_STAGE_INCOMPLETE`: the call ended before it got through a stage its flow requires. `AGENT_NEVER_SPOKE`: your agent answered and never said a word (it hung up within seconds, or the line stayed silent until the simulated caller gave up), so there was nothing to grade. `ROARK_ISSUE`: something on Roark’s side (our simulated caller, its speech recognition or our platform) affected the call. Not counted against your agent. Not charged on current billing plans. `CALLER_NEVER_TOOK_OVER`: the flow’s opening persona never handed the phone to the persona under test, an issue on Roark’s side. Not charged on current billing plans.
 type SimulationJobInvalidationReason string
 
 // SimulationJobResponse Simulation job with related entities
@@ -47919,7 +47952,7 @@ type SimulationJobResponse struct {
 	// AgentEndpoint Agent endpoint used in a simulation
 	AgentEndpoint AgentEndpointResponse `json:"agentEndpoint"`
 
-	// AttemptNumber This simulation’s place among its test case’s attempts: 1 for the first, 2 for the first retry. Above 1 only when the plan retries simulations your agent never spoke on.
+	// AttemptNumber This simulation’s place among its test case’s attempts: 1 for the first, 2 for the first retry. Above 1 only when an earlier attempt was retried: your agent never spoke on it, or it was invalidated for an issue on Roark’s side.
 	AttemptNumber int `json:"attemptNumber"`
 
 	// BackgroundNoise The background noise the call actually ran with. `persona.backgroundNoise` is only what the persona was set to; a flow’s environment overrides it, and on a background-noise sweep every arm’s persona says NONE while the arms differ here. Filter by arm on this field.
@@ -48046,7 +48079,7 @@ type SimulationJobResponse struct {
 	// QueuePosition This simulation's 1-based place in its run's queue, in the order the queue releases simulations. Null unless the status is QUEUED.
 	QueuePosition *int `json:"queuePosition"`
 
-	// RetryOfSimulationJobId The simulation this one retries, because your agent never spoke on it. Null on a test case’s first attempt.
+	// RetryOfSimulationJobId The simulation this one retries: one your agent never spoke on, or one invalidated for an issue on Roark’s side. Null on a test case’s first attempt.
 	RetryOfSimulationJobId *openapi_types.UUID `json:"retryOfSimulationJobId"`
 
 	// RoarkPhoneNumber Phone number provisioned by Roark for this simulation job in E.164 format. Null if the simulation job is queued and has not been assigned a phone number yet.
@@ -48065,7 +48098,7 @@ type SimulationJobResponse struct {
 	// StartedAt When the job started
 	StartedAt *string `json:"startedAt,omitempty"`
 
-	// Status Job status. `RETRY_SCHEDULED` is a retry of a simulation your agent never spoke on, waiting out the plan’s `noResponseRetryBackoffSeconds` before it dials.
+	// Status Job status. `RETRY_SCHEDULED` is a retry waiting to dial: of a simulation your agent never spoke on (after the plan’s `noResponseRetryBackoffSeconds`), or of one invalidated for an issue on Roark’s side.
 	Status string `json:"status"`
 }
 
@@ -48702,7 +48735,7 @@ type SimulationRunCallResult struct {
 	RetryOfSimulationJobId *openapi_types.UUID `json:"retryOfSimulationJobId"`
 	SimulationJobId        openapi_types.UUID  `json:"simulationJobId"`
 
-	// Status QUEUED, CONNECTING, IN_CALL and PROCESSING while the simulation runs. Once settled: COMPLETED, TIMED_OUT (ran to the maximum duration, still graded), ERROR (failed on the agent’s side), NOT_RUN (failed on Roark’s side), CANCELLED, or INVALIDATED (ran, but does not count).
+	// Status QUEUED, CONNECTING, IN_CALL and PROCESSING while the simulation runs. Once settled: COMPLETED, TIMED_OUT (ran to the maximum duration, still graded), ERROR (failed on the agent’s side), NOT_RUN (failed on Roark’s side before producing a result), CANCELLED, or INVALIDATED (ran, but was invalidated, so its result does not count).
 	Status SimulationRunCallResultStatus `json:"status"`
 
 	// Values Call-level values of the run’s other metrics. Empty without the `metric:read` permission. Per-turn values are on GET /v1/call/{callId}/metrics.
@@ -48716,7 +48749,7 @@ type SimulationRunCallResult struct {
 	} `json:"values"`
 }
 
-// SimulationRunCallResultStatus QUEUED, CONNECTING, IN_CALL and PROCESSING while the simulation runs. Once settled: COMPLETED, TIMED_OUT (ran to the maximum duration, still graded), ERROR (failed on the agent’s side), NOT_RUN (failed on Roark’s side), CANCELLED, or INVALIDATED (ran, but does not count).
+// SimulationRunCallResultStatus QUEUED, CONNECTING, IN_CALL and PROCESSING while the simulation runs. Once settled: COMPLETED, TIMED_OUT (ran to the maximum duration, still graded), ERROR (failed on the agent’s side), NOT_RUN (failed on Roark’s side before producing a result), CANCELLED, or INVALIDATED (ran, but was invalidated, so its result does not count).
 type SimulationRunCallResultStatus string
 
 // SimulationRunCallResultValuesOutputType defines model for SimulationRunCallResult.Values.OutputType.
@@ -49292,12 +49325,13 @@ type SimulationRunGroupReportDocument struct {
 		Verdict                *SimulationRunGroupReportDocumentRunsVerdict `json:"verdict"`
 	} `json:"runs"`
 	Scorecard []struct {
-		CheckName      string   `json:"checkName"`
-		EvaluatedCount int      `json:"evaluatedCount"`
-		FailedCount    int      `json:"failedCount"`
-		FailedRunCount int      `json:"failedRunCount"`
-		PassRatePct    *float64 `json:"passRatePct"`
-		RunCount       int      `json:"runCount"`
+		CheckName          string   `json:"checkName"`
+		EvaluatedCount     int      `json:"evaluatedCount"`
+		FailedCount        int      `json:"failedCount"`
+		FailedRunCount     int      `json:"failedRunCount"`
+		MetricDefinitionId *string  `json:"metricDefinitionId,omitempty"`
+		PassRatePct        *float64 `json:"passRatePct"`
+		RunCount           int      `json:"runCount"`
 	} `json:"scorecard"`
 	SimulationRunGroupId string `json:"simulationRunGroupId"`
 	SmallerItems         []struct {
@@ -49526,12 +49560,12 @@ type SimulationRunMetricResult struct {
 // SimulationRunMetricResultOutputType defines model for SimulationRunMetricResult.OutputType.
 type SimulationRunMetricResultOutputType string
 
-// SimulationRunPlanJobAttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the plan retries simulations your agent never spoke on.
+// SimulationRunPlanJobAttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the run retried simulations: ones your agent never spoke on, or ones invalidated for an issue on Roark’s side.
 type SimulationRunPlanJobAttemptSummary struct {
 	// AttemptCount Every simulation placed, retries included. Each is a separate, billed call.
 	AttemptCount int `json:"attemptCount"`
 
-	// RetryCount Simulations placed as a retry of one your agent never spoke on.
+	// RetryCount Simulations placed as a retry of an earlier attempt: one your agent never spoke on, or one invalidated for an issue on Roark’s side.
 	RetryCount int `json:"retryCount"`
 
 	// SilentAttemptCount Simulations your agent never spoke on, including the ones a retry replaced.
@@ -49698,7 +49732,7 @@ type SimulationRunPlanJobFailedWebhookEvent string
 // Example: 1.0
 type SimulationRunPlanJobFailedWebhookVersion string
 
-// SimulationRunPlanJobPendingRetry A retry of a simulation your agent never spoke on, waiting out its backoff before it dials.
+// SimulationRunPlanJobPendingRetry A retry waiting to dial: of a simulation your agent never spoke on, waiting out its backoff, or of one invalidated for an issue on Roark’s side.
 type SimulationRunPlanJobPendingRetry struct {
 	// AttemptNumber Its place among its test case’s attempts, 2 for the first retry.
 	AttemptNumber int `json:"attemptNumber"`
@@ -50070,7 +50104,7 @@ type SimulationRunRescoreMetric struct {
 //
 // Example: {"attemptSummary":{"attemptCount":10,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":10},"breakdowns":{"byAgent":[],"byPersona":[]},"calls":[{"agentName":"Front desk","attemptNumber":1,"callId":"6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7f8a9b","checks":[{"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricName":"Booked appointment","passed":false}],"counted":true,"durationMs":94000,"passed":false,"personaName":"Ana","retryOfSimulationJobId":null,"simulationJobId":"1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d","status":"COMPLETED","values":[]}],"comparison":null,"debrief":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"metrics":[{"check":{"evaluatedCalls":10,"failedCalls":3,"passRate":70,"passedCalls":7},"customerFlows":null,"distribution":[{"count":7,"value":"true"},{"count":3,"value":"false"}],"evaluatedCalls":10,"inScopeCalls":10,"isCheck":true,"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricId":"booked_appointment_check","name":"Booked appointment","numeric":null,"outputType":"BOOLEAN","sampleSize":10,"unitSymbol":null}],"run":{"createdAt":"2026-10-11T14:00:00.000Z","durationMs":278000,"endedAt":"2026-10-11T14:04:41.000Z","runNumber":42,"simulationRunPlanId":"550e8400-e29b-41d4-a716-446655440000","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","simulationRunPlanName":"Appointment booking regression","startedAt":"2026-10-11T14:00:03.000Z","status":"COMPLETED","triggeredBy":"TRIGGERED_FROM_API"},"summary":{"callPassRate":70,"checkPassRate":85,"completedCalls":10,"countedCalls":10,"evaluatedCalls":10,"failedCalls":3,"passedCalls":7,"score":85,"totalCalls":10},"sweepAttribution":null,"verdict":null}
 type SimulationRunResults struct {
-	// AttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the plan retries simulations your agent never spoke on.
+	// AttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the run retried simulations: ones your agent never spoke on, or ones invalidated for an issue on Roark’s side.
 	AttemptSummary SimulationRunPlanJobAttemptSummary `json:"attemptSummary"`
 	Breakdowns     struct {
 		ByAgent   []SimulationRunResultsGroup `json:"byAgent"`
@@ -52248,7 +52282,7 @@ type UpdateRunPlanInput struct {
 	// MaxConcurrentJobs Maximum number of concurrent simulation jobs
 	MaxConcurrentJobs *int `json:"maxConcurrentJobs,omitempty"`
 
-	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. Failed checks and failures on Roark’s side are never retried.
+	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. This setting retries only attempts your agent never responded on: failed checks are never retried.
 	//
 	// Each retry is a separate attempt, billed like any other, so a plan retrying N times can place up to N + 1 calls per test case.
 	// Every silent attempt stays on the run with its own call; the run settles once each test case has a final attempt, and the
@@ -55155,6 +55189,14 @@ type PutV1PersonaByPersonaId200JSONResponseBodyDataUnderstoodLanguages string
 type GetV1PhoneNumberParams struct {
 	AgentId *openapi_types.UUID `form:"agentId,omitempty" json:"agentId,omitempty"`
 }
+
+// GetV1PhoneNumberAllowanceParams defines parameters for GetV1PhoneNumberAllowance.
+type GetV1PhoneNumberAllowanceParams struct {
+	Country *GetV1PhoneNumberAllowanceParamsCountry `form:"country,omitempty" json:"country,omitempty"`
+}
+
+// GetV1PhoneNumberAllowanceParamsCountry defines parameters for GetV1PhoneNumberAllowance.
+type GetV1PhoneNumberAllowanceParamsCountry string
 
 // GetV1PhoneNumberAvailableParams defines parameters for GetV1PhoneNumberAvailable.
 type GetV1PhoneNumberAvailableParams struct {
@@ -71941,7 +71983,7 @@ type ClientInterface interface {
 
 	// PostV1PhoneNumberWithBody Buy a phone number
 	//
-	// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
+	// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). A Maltese number is bought with autoPick { country: MT } only, and its digits are assigned at purchase. Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -71950,7 +71992,7 @@ type ClientInterface interface {
 
 	// PostV1PhoneNumber Buy a phone number
 	//
-	// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
+	// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). A Maltese number is bought with autoPick { country: MT } only, and its digits are assigned at purchase. Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -71959,14 +72001,14 @@ type ClientInterface interface {
 
 	// GetV1PhoneNumberAllowance Get the phone number allowance
 	//
-	// Returns how many numbers the organization gets for free, how many it holds, what a paid number costs a month, and whether a purchase would be admitted right now.
+	// Returns how many numbers the organization gets for free, how many it holds, what the next number in a country costs a month, and whether a purchase would be admitted right now. The first Maltese number can take a free slot; every Maltese number after it is always paid.
 	//
 	// Corresponds with GET /v1/phone-number/allowance (the `GetV1PhoneNumberAllowance` operationId).
-	GetV1PhoneNumberAllowance(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+	GetV1PhoneNumberAllowance(ctx context.Context, params *GetV1PhoneNumberAllowanceParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1PhoneNumberAvailable Search available phone numbers
 	//
-	// Returns US or Canadian numbers the carrier has for sale, local or toll-free, narrowed by area code or by digits the number must contain. When an area code has no numbers, nearby ones are returned flagged bestEffort; an empty list means nothing matched. Buy one with POST /v1/phone-number, or let Roark pick with autoPick.
+	// Returns US or Canadian numbers for sale, narrowed by area code or by digits the number must contain, local or toll-free. When an area code has no numbers, nearby ones are returned flagged bestEffort; an empty list means nothing matched. Buy one with POST /v1/phone-number, or let Roark pick with autoPick. Maltese numbers cannot be searched yet: country=MT returns 400, and one is bought with autoPick { country: MT }, which assigns its digits.
 	//
 	// Corresponds with GET /v1/phone-number/available (the `GetV1PhoneNumberAvailable` operationId).
 	GetV1PhoneNumberAvailable(ctx context.Context, params *GetV1PhoneNumberAvailableParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -78159,7 +78201,7 @@ func (c *Client) GetV1PhoneNumber(ctx context.Context, params *GetV1PhoneNumberP
 
 // PostV1PhoneNumberWithBody Buy a phone number
 //
-// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
+// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). A Maltese number is bought with autoPick { country: MT } only, and its digits are assigned at purchase. Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
 //
 // Takes any type of body and a specified content type.
 //
@@ -78178,7 +78220,7 @@ func (c *Client) PostV1PhoneNumberWithBody(ctx context.Context, contentType stri
 
 // PostV1PhoneNumber Buy a phone number
 //
-// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
+// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). A Maltese number is bought with autoPick { country: MT } only, and its digits are assigned at purchase. Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -78197,11 +78239,11 @@ func (c *Client) PostV1PhoneNumber(ctx context.Context, body PostV1PhoneNumberJS
 
 // GetV1PhoneNumberAllowance Get the phone number allowance
 //
-// Returns how many numbers the organization gets for free, how many it holds, what a paid number costs a month, and whether a purchase would be admitted right now.
+// Returns how many numbers the organization gets for free, how many it holds, what the next number in a country costs a month, and whether a purchase would be admitted right now. The first Maltese number can take a free slot; every Maltese number after it is always paid.
 //
 // Corresponds with GET /v1/phone-number/allowance (the `GetV1PhoneNumberAllowance` operationId).
-func (c *Client) GetV1PhoneNumberAllowance(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetV1PhoneNumberAllowanceRequest(c.Server)
+func (c *Client) GetV1PhoneNumberAllowance(ctx context.Context, params *GetV1PhoneNumberAllowanceParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1PhoneNumberAllowanceRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -78214,7 +78256,7 @@ func (c *Client) GetV1PhoneNumberAllowance(ctx context.Context, reqEditors ...Re
 
 // GetV1PhoneNumberAvailable Search available phone numbers
 //
-// Returns US or Canadian numbers the carrier has for sale, local or toll-free, narrowed by area code or by digits the number must contain. When an area code has no numbers, nearby ones are returned flagged bestEffort; an empty list means nothing matched. Buy one with POST /v1/phone-number, or let Roark pick with autoPick.
+// Returns US or Canadian numbers for sale, narrowed by area code or by digits the number must contain, local or toll-free. When an area code has no numbers, nearby ones are returned flagged bestEffort; an empty list means nothing matched. Buy one with POST /v1/phone-number, or let Roark pick with autoPick. Maltese numbers cannot be searched yet: country=MT returns 400, and one is bought with autoPick { country: MT }, which assigns its digits.
 //
 // Corresponds with GET /v1/phone-number/available (the `GetV1PhoneNumberAvailable` operationId).
 func (c *Client) GetV1PhoneNumberAvailable(ctx context.Context, params *GetV1PhoneNumberAvailableParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -89560,7 +89602,7 @@ func NewPostV1PhoneNumberRequestWithBody(server string, contentType string, body
 }
 
 // NewGetV1PhoneNumberAllowanceRequest constructs an http.Request for the GetV1PhoneNumberAllowance method
-func NewGetV1PhoneNumberAllowanceRequest(server string) (*http.Request, error) {
+func NewGetV1PhoneNumberAllowanceRequest(server string, params *GetV1PhoneNumberAllowanceParams) (*http.Request, error) {
 	var err error
 
 	serverURL, err := url.Parse(server)
@@ -89576,6 +89618,33 @@ func NewGetV1PhoneNumberAllowanceRequest(server string) (*http.Request, error) {
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.Country != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "country", *params.Country, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
 	}
 
 	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
@@ -95196,7 +95265,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1PhoneNumberWithBodyWithResponse Buy a phone number
 	//
-	// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
+	// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). A Maltese number is bought with autoPick { country: MT } only, and its digits are assigned at purchase. Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -95205,7 +95274,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1PhoneNumberWithResponse Buy a phone number
 	//
-	// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
+	// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). A Maltese number is bought with autoPick { country: MT } only, and its digits are assigned at purchase. Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -95214,16 +95283,16 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1PhoneNumberAllowanceWithResponse Get the phone number allowance
 	//
-	// Returns how many numbers the organization gets for free, how many it holds, what a paid number costs a month, and whether a purchase would be admitted right now.
+	// Returns how many numbers the organization gets for free, how many it holds, what the next number in a country costs a month, and whether a purchase would be admitted right now. The first Maltese number can take a free slot; every Maltese number after it is always paid.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/phone-number/allowance (the `GetV1PhoneNumberAllowance` operationId).
-	GetV1PhoneNumberAllowanceWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1PhoneNumberAllowanceResponse, error)
+	GetV1PhoneNumberAllowanceWithResponse(ctx context.Context, params *GetV1PhoneNumberAllowanceParams, reqEditors ...RequestEditorFn) (*GetV1PhoneNumberAllowanceResponse, error)
 
 	// GetV1PhoneNumberAvailableWithResponse Search available phone numbers
 	//
-	// Returns US or Canadian numbers the carrier has for sale, local or toll-free, narrowed by area code or by digits the number must contain. When an area code has no numbers, nearby ones are returned flagged bestEffort; an empty list means nothing matched. Buy one with POST /v1/phone-number, or let Roark pick with autoPick.
+	// Returns US or Canadian numbers for sale, narrowed by area code or by digits the number must contain, local or toll-free. When an area code has no numbers, nearby ones are returned flagged bestEffort; an empty list means nothing matched. Buy one with POST /v1/phone-number, or let Roark pick with autoPick. Maltese numbers cannot be searched yet: country=MT returns 400, and one is bought with autoPick { country: MT }, which assigns its digits.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -101600,7 +101669,7 @@ type GetV1CallByCallIdTranscriptResponse struct {
 
 				// OffScript Only used for simulations: present only on entries of a simulation call that followed a strict scripted flow, never on production calls or chats. Set on the agent entry where your agent went off script (`part: ATTEMPT`) and on the simulated caller’s reaction to it (`part: REACTION`). A moment with no speech (the agent silent, keys pressed without a transcript line, the caller staying silent) gets its own entry with empty `text` and `startOffsetMs` equal to `endOffsetMs`. Absent on every other entry.
 				OffScript *struct {
-					// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the run, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
+					// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the call, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
 					Action *GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction `json:"action"`
 
 					// Attempt Which attempt at the step this was, from 1. Null for silence and on a keypad step that does not repeat.
@@ -101674,7 +101743,7 @@ func (r GetV1CallByCallIdTranscriptResponse) GetJSON200() *struct {
 
 			// OffScript Only used for simulations: present only on entries of a simulation call that followed a strict scripted flow, never on production calls or chats. Set on the agent entry where your agent went off script (`part: ATTEMPT`) and on the simulated caller’s reaction to it (`part: REACTION`). A moment with no speech (the agent silent, keys pressed without a transcript line, the caller staying silent) gets its own entry with empty `text` and `startOffsetMs` equal to `endOffsetMs`. Absent on every other entry.
 			OffScript *struct {
-				// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the run, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
+				// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the call, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
 				Action *GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction `json:"action"`
 
 				// Attempt Which attempt at the step this was, from 1. Null for silence and on a keypad step that does not repeat.
@@ -102770,7 +102839,7 @@ type GetV1ChatByIdTranscriptResponse struct {
 
 				// OffScript Only used for simulations: present only on entries of a simulation call that followed a strict scripted flow, never on production calls or chats. Set on the agent entry where your agent went off script (`part: ATTEMPT`) and on the simulated caller’s reaction to it (`part: REACTION`). A moment with no speech (the agent silent, keys pressed without a transcript line, the caller staying silent) gets its own entry with empty `text` and `startOffsetMs` equal to `endOffsetMs`. Absent on every other entry.
 				OffScript *struct {
-					// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the run, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
+					// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the call, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
 					Action *GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction `json:"action"`
 
 					// Attempt Which attempt at the step this was, from 1. Null for silence and on a keypad step that does not repeat.
@@ -102841,7 +102910,7 @@ func (r GetV1ChatByIdTranscriptResponse) GetJSON200() *struct {
 
 			// OffScript Only used for simulations: present only on entries of a simulation call that followed a strict scripted flow, never on production calls or chats. Set on the agent entry where your agent went off script (`part: ATTEMPT`) and on the simulated caller’s reaction to it (`part: REACTION`). A moment with no speech (the agent silent, keys pressed without a transcript line, the caller staying silent) gets its own entry with empty `text` and `startOffsetMs` equal to `endOffsetMs`. Absent on every other entry.
 			OffScript *struct {
-				// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the run, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
+				// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the call, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
 				Action *GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction `json:"action"`
 
 				// Attempt Which attempt at the step this was, from 1. Null for silence and on a keypad step that does not repeat.
@@ -117283,6 +117352,8 @@ type GetV1PhoneNumberAllowanceResponse struct {
 		// Data How many numbers the organization gets for free and whether it may buy the next one
 		Data PhoneNumberAllowanceResponse `json:"data"`
 	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *ErrorResponse
 	// JSON403 the response for an HTTP 403 `application/json` response
@@ -117297,6 +117368,11 @@ func (r GetV1PhoneNumberAllowanceResponse) GetJSON200() *struct {
 	Data PhoneNumberAllowanceResponse `json:"data"`
 } {
 	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1PhoneNumberAllowanceResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
 }
 
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
@@ -127046,7 +127122,7 @@ func (c *ClientWithResponses) GetV1PhoneNumberWithResponse(ctx context.Context, 
 
 // PostV1PhoneNumberWithBodyWithResponse Buy a phone number
 //
-// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
+// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). A Maltese number is bought with autoPick { country: MT } only, and its digits are assigned at purchase. Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -127061,7 +127137,7 @@ func (c *ClientWithResponses) PostV1PhoneNumberWithBodyWithResponse(ctx context.
 
 // PostV1PhoneNumberWithResponse Buy a phone number
 //
-// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
+// Buys a number from the carrier for this project: the one named by e164, or one Roark picks to match autoPick (trying the next match if the carrier has just sold one). A Maltese number is bought with autoPick { country: MT } only, and its digits are assigned at purchase. Free inside the plan allowance; past it, the first month of rent is charged now and monthly after that.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -127076,13 +127152,13 @@ func (c *ClientWithResponses) PostV1PhoneNumberWithResponse(ctx context.Context,
 
 // GetV1PhoneNumberAllowanceWithResponse Get the phone number allowance
 //
-// Returns how many numbers the organization gets for free, how many it holds, what a paid number costs a month, and whether a purchase would be admitted right now.
+// Returns how many numbers the organization gets for free, how many it holds, what the next number in a country costs a month, and whether a purchase would be admitted right now. The first Maltese number can take a free slot; every Maltese number after it is always paid.
 //
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/phone-number/allowance (the `GetV1PhoneNumberAllowance` operationId).
-func (c *ClientWithResponses) GetV1PhoneNumberAllowanceWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1PhoneNumberAllowanceResponse, error) {
-	rsp, err := c.GetV1PhoneNumberAllowance(ctx, reqEditors...)
+func (c *ClientWithResponses) GetV1PhoneNumberAllowanceWithResponse(ctx context.Context, params *GetV1PhoneNumberAllowanceParams, reqEditors ...RequestEditorFn) (*GetV1PhoneNumberAllowanceResponse, error) {
+	rsp, err := c.GetV1PhoneNumberAllowance(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -127091,7 +127167,7 @@ func (c *ClientWithResponses) GetV1PhoneNumberAllowanceWithResponse(ctx context.
 
 // GetV1PhoneNumberAvailableWithResponse Search available phone numbers
 //
-// Returns US or Canadian numbers the carrier has for sale, local or toll-free, narrowed by area code or by digits the number must contain. When an area code has no numbers, nearby ones are returned flagged bestEffort; an empty list means nothing matched. Buy one with POST /v1/phone-number, or let Roark pick with autoPick.
+// Returns US or Canadian numbers for sale, narrowed by area code or by digits the number must contain, local or toll-free. When an area code has no numbers, nearby ones are returned flagged bestEffort; an empty list means nothing matched. Buy one with POST /v1/phone-number, or let Roark pick with autoPick. Maltese numbers cannot be searched yet: country=MT returns 400, and one is bought with autoPick { country: MT }, which assigns its digits.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -132478,7 +132554,7 @@ func ParseGetV1CallByCallIdTranscriptResponse(rsp *http.Response) (*GetV1CallByC
 
 					// OffScript Only used for simulations: present only on entries of a simulation call that followed a strict scripted flow, never on production calls or chats. Set on the agent entry where your agent went off script (`part: ATTEMPT`) and on the simulated caller’s reaction to it (`part: REACTION`). A moment with no speech (the agent silent, keys pressed without a transcript line, the caller staying silent) gets its own entry with empty `text` and `startOffsetMs` equal to `endOffsetMs`. Absent on every other entry.
 					OffScript *struct {
-						// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the run, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
+						// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the call, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
 						Action *GetV1CallByCallIdTranscript200JSONResponseBodyDataEntriesOffScriptAction `json:"action"`
 
 						// Attempt Which attempt at the step this was, from 1. Null for silence and on a keypad step that does not repeat.
@@ -133171,7 +133247,7 @@ func ParseGetV1ChatByIdTranscriptResponse(rsp *http.Response) (*GetV1ChatByIdTra
 
 					// OffScript Only used for simulations: present only on entries of a simulation call that followed a strict scripted flow, never on production calls or chats. Set on the agent entry where your agent went off script (`part: ATTEMPT`) and on the simulated caller’s reaction to it (`part: REACTION`). A moment with no speech (the agent silent, keys pressed without a transcript line, the caller staying silent) gets its own entry with empty `text` and `startOffsetMs` equal to `endOffsetMs`. Absent on every other entry.
 					OffScript *struct {
-						// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the run, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
+						// Action On the attempt that used up the policy: `HANG_UP` ended the call, `HANG_UP_INVALIDATE` ended it and invalidated the call, `MOVE_ON` went on to the next step, `ADAPT` let the caller improvise from there. Null otherwise, and always null on a `REACTION`.
 						Action *GetV1ChatByIdTranscript200JSONResponseBodyDataEntriesOffScriptAction `json:"action"`
 
 						// Attempt Which attempt at the step this was, from 1. Null for silence and on a keypad step that does not repeat.
@@ -143571,6 +143647,13 @@ func ParseGetV1PhoneNumberAllowanceResponse(rsp *http.Response) (*GetV1PhoneNumb
 			return nil, err
 		}
 		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
 		var dest ErrorResponse

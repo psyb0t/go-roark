@@ -4981,6 +4981,129 @@ func (e CreateCustomerFlowFolderInputColor) Valid() bool {
 	}
 }
 
+// Defines values for CreateEndUserDocumentUploadInputContentType.
+const (
+	CreateEndUserDocumentUploadInputContentTypeApplicationpdf CreateEndUserDocumentUploadInputContentType = "application/pdf"
+	CreateEndUserDocumentUploadInputContentTypeImagejpeg      CreateEndUserDocumentUploadInputContentType = "image/jpeg"
+	CreateEndUserDocumentUploadInputContentTypeImagepng       CreateEndUserDocumentUploadInputContentType = "image/png"
+)
+
+// Valid indicates whether the value is a known member of the CreateEndUserDocumentUploadInputContentType enum.
+func (e CreateEndUserDocumentUploadInputContentType) Valid() bool {
+	switch e {
+	case CreateEndUserDocumentUploadInputContentTypeApplicationpdf:
+		return true
+	case CreateEndUserDocumentUploadInputContentTypeImagejpeg:
+		return true
+	case CreateEndUserDocumentUploadInputContentTypeImagepng:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateEndUserDocumentUploadInputKind.
+const (
+	CreateEndUserDocumentUploadInputKindIDCARD            CreateEndUserDocumentUploadInputKind = "ID_CARD"
+	CreateEndUserDocumentUploadInputKindINCORPORATIONCERT CreateEndUserDocumentUploadInputKind = "INCORPORATION_CERT"
+	CreateEndUserDocumentUploadInputKindPASSPORT          CreateEndUserDocumentUploadInputKind = "PASSPORT"
+	CreateEndUserDocumentUploadInputKindUTILITYBILL       CreateEndUserDocumentUploadInputKind = "UTILITY_BILL"
+)
+
+// Valid indicates whether the value is a known member of the CreateEndUserDocumentUploadInputKind enum.
+func (e CreateEndUserDocumentUploadInputKind) Valid() bool {
+	switch e {
+	case CreateEndUserDocumentUploadInputKindIDCARD:
+		return true
+	case CreateEndUserDocumentUploadInputKindINCORPORATIONCERT:
+		return true
+	case CreateEndUserDocumentUploadInputKindPASSPORT:
+		return true
+	case CreateEndUserDocumentUploadInputKindUTILITYBILL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateEndUserInputCountry.
+const (
+	CreateEndUserInputCountryMT CreateEndUserInputCountry = "MT"
+)
+
+// Valid indicates whether the value is a known member of the CreateEndUserInputCountry enum.
+func (e CreateEndUserInputCountry) Valid() bool {
+	switch e {
+	case CreateEndUserInputCountryMT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateEndUserInputDocumentsContentType.
+const (
+	CreateEndUserInputDocumentsContentTypeApplicationpdf CreateEndUserInputDocumentsContentType = "application/pdf"
+	CreateEndUserInputDocumentsContentTypeImagejpeg      CreateEndUserInputDocumentsContentType = "image/jpeg"
+	CreateEndUserInputDocumentsContentTypeImagepng       CreateEndUserInputDocumentsContentType = "image/png"
+)
+
+// Valid indicates whether the value is a known member of the CreateEndUserInputDocumentsContentType enum.
+func (e CreateEndUserInputDocumentsContentType) Valid() bool {
+	switch e {
+	case CreateEndUserInputDocumentsContentTypeApplicationpdf:
+		return true
+	case CreateEndUserInputDocumentsContentTypeImagejpeg:
+		return true
+	case CreateEndUserInputDocumentsContentTypeImagepng:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateEndUserInputDocumentsKind.
+const (
+	CreateEndUserInputDocumentsKindIDCARD            CreateEndUserInputDocumentsKind = "ID_CARD"
+	CreateEndUserInputDocumentsKindINCORPORATIONCERT CreateEndUserInputDocumentsKind = "INCORPORATION_CERT"
+	CreateEndUserInputDocumentsKindPASSPORT          CreateEndUserInputDocumentsKind = "PASSPORT"
+	CreateEndUserInputDocumentsKindUTILITYBILL       CreateEndUserInputDocumentsKind = "UTILITY_BILL"
+)
+
+// Valid indicates whether the value is a known member of the CreateEndUserInputDocumentsKind enum.
+func (e CreateEndUserInputDocumentsKind) Valid() bool {
+	switch e {
+	case CreateEndUserInputDocumentsKindIDCARD:
+		return true
+	case CreateEndUserInputDocumentsKindINCORPORATIONCERT:
+		return true
+	case CreateEndUserInputDocumentsKindPASSPORT:
+		return true
+	case CreateEndUserInputDocumentsKindUTILITYBILL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateEndUserInputIdentityType.
+const (
+	CreateEndUserInputIdentityTypeBUSINESS CreateEndUserInputIdentityType = "BUSINESS"
+	CreateEndUserInputIdentityTypePERSON   CreateEndUserInputIdentityType = "PERSON"
+)
+
+// Valid indicates whether the value is a known member of the CreateEndUserInputIdentityType enum.
+func (e CreateEndUserInputIdentityType) Valid() bool {
+	switch e {
+	case CreateEndUserInputIdentityTypeBUSINESS:
+		return true
+	case CreateEndUserInputIdentityTypePERSON:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for CreateEnvironmentInputBackgroundNoise.
 const (
 	CreateEnvironmentInputBackgroundNoiseAIRPORT         CreateEnvironmentInputBackgroundNoise = "AIRPORT"
@@ -9664,6 +9787,21 @@ func (e DashboardWidgetInputSize) Valid() bool {
 	}
 }
 
+// Defines values for DeleteAgentEndpointResponseDeleted.
+const (
+	DeleteAgentEndpointResponseDeletedTrue DeleteAgentEndpointResponseDeleted = true
+)
+
+// Valid indicates whether the value is a known member of the DeleteAgentEndpointResponseDeleted enum.
+func (e DeleteAgentEndpointResponseDeleted) Valid() bool {
+	switch e {
+	case DeleteAgentEndpointResponseDeletedTrue:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for DeleteEnvironmentResponseDeleted.
 const (
 	DeleteEnvironmentResponseDeletedTrue DeleteEnvironmentResponseDeleted = true
@@ -9718,6 +9856,63 @@ const (
 func (e DeletePronunciationListResponseDeleted) Valid() bool {
 	switch e {
 	case DeletePronunciationListResponseDeletedTrue:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for EndUserResponseCountry.
+const (
+	EndUserResponseCountryMT EndUserResponseCountry = "MT"
+)
+
+// Valid indicates whether the value is a known member of the EndUserResponseCountry enum.
+func (e EndUserResponseCountry) Valid() bool {
+	switch e {
+	case EndUserResponseCountryMT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for EndUserResponseDocumentsKind.
+const (
+	EndUserResponseDocumentsKindIDCARD            EndUserResponseDocumentsKind = "ID_CARD"
+	EndUserResponseDocumentsKindINCORPORATIONCERT EndUserResponseDocumentsKind = "INCORPORATION_CERT"
+	EndUserResponseDocumentsKindPASSPORT          EndUserResponseDocumentsKind = "PASSPORT"
+	EndUserResponseDocumentsKindUTILITYBILL       EndUserResponseDocumentsKind = "UTILITY_BILL"
+)
+
+// Valid indicates whether the value is a known member of the EndUserResponseDocumentsKind enum.
+func (e EndUserResponseDocumentsKind) Valid() bool {
+	switch e {
+	case EndUserResponseDocumentsKindIDCARD:
+		return true
+	case EndUserResponseDocumentsKindINCORPORATIONCERT:
+		return true
+	case EndUserResponseDocumentsKindPASSPORT:
+		return true
+	case EndUserResponseDocumentsKindUTILITYBILL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for EndUserResponseIdentityType.
+const (
+	EndUserResponseIdentityTypeBUSINESS EndUserResponseIdentityType = "BUSINESS"
+	EndUserResponseIdentityTypePERSON   EndUserResponseIdentityType = "PERSON"
+)
+
+// Valid indicates whether the value is a known member of the EndUserResponseIdentityType enum.
+func (e EndUserResponseIdentityType) Valid() bool {
+	switch e {
+	case EndUserResponseIdentityTypeBUSINESS:
+		return true
+	case EndUserResponseIdentityTypePERSON:
 		return true
 	default:
 		return false
@@ -15781,6 +15976,87 @@ func (e OffScriptPolicyThen) Valid() bool {
 	}
 }
 
+// Defines values for OrgMemberRole.
+const (
+	OrgMemberRoleADMIN  OrgMemberRole = "ADMIN"
+	OrgMemberRoleMEMBER OrgMemberRole = "MEMBER"
+	OrgMemberRoleOWNER  OrgMemberRole = "OWNER"
+)
+
+// Valid indicates whether the value is a known member of the OrgMemberRole enum.
+func (e OrgMemberRole) Valid() bool {
+	switch e {
+	case OrgMemberRoleADMIN:
+		return true
+	case OrgMemberRoleMEMBER:
+		return true
+	case OrgMemberRoleOWNER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for OrgMemberStatus.
+const (
+	OrgMemberStatusACTIVE   OrgMemberStatus = "ACTIVE"
+	OrgMemberStatusINACTIVE OrgMemberStatus = "INACTIVE"
+)
+
+// Valid indicates whether the value is a known member of the OrgMemberStatus enum.
+func (e OrgMemberStatus) Valid() bool {
+	switch e {
+	case OrgMemberStatusACTIVE:
+		return true
+	case OrgMemberStatusINACTIVE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for OrgMemberProjectRole.
+const (
+	OrgMemberProjectRoleADMIN  OrgMemberProjectRole = "ADMIN"
+	OrgMemberProjectRoleMEMBER OrgMemberProjectRole = "MEMBER"
+	OrgMemberProjectRoleOWNER  OrgMemberProjectRole = "OWNER"
+	OrgMemberProjectRoleVIEWER OrgMemberProjectRole = "VIEWER"
+)
+
+// Valid indicates whether the value is a known member of the OrgMemberProjectRole enum.
+func (e OrgMemberProjectRole) Valid() bool {
+	switch e {
+	case OrgMemberProjectRoleADMIN:
+		return true
+	case OrgMemberProjectRoleMEMBER:
+		return true
+	case OrgMemberProjectRoleOWNER:
+		return true
+	case OrgMemberProjectRoleVIEWER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for OrgMemberProjectStatus.
+const (
+	OrgMemberProjectStatusACTIVE  OrgMemberProjectStatus = "ACTIVE"
+	OrgMemberProjectStatusINVITED OrgMemberProjectStatus = "INVITED"
+)
+
+// Valid indicates whether the value is a known member of the OrgMemberProjectStatus enum.
+func (e OrgMemberProjectStatus) Valid() bool {
+	switch e {
+	case OrgMemberProjectStatusACTIVE:
+		return true
+	case OrgMemberProjectStatusINVITED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for OrgProjectCategory.
 const (
 	OrgProjectCategoryAUTOMOTIVE  OrgProjectCategory = "AUTOMOTIVE"
@@ -17053,6 +17329,30 @@ func (e PhoneNumberAutoPickInputNumberType) Valid() bool {
 	case PhoneNumberAutoPickInputNumberTypeLOCAL:
 		return true
 	case PhoneNumberAutoPickInputNumberTypeTOLLFREE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PhoneNumberResponseVerificationStatus.
+const (
+	PhoneNumberResponseVerificationStatusAPPROVED PhoneNumberResponseVerificationStatus = "APPROVED"
+	PhoneNumberResponseVerificationStatusFAILED   PhoneNumberResponseVerificationStatus = "FAILED"
+	PhoneNumberResponseVerificationStatusPENDING  PhoneNumberResponseVerificationStatus = "PENDING"
+	PhoneNumberResponseVerificationStatusREJECTED PhoneNumberResponseVerificationStatus = "REJECTED"
+)
+
+// Valid indicates whether the value is a known member of the PhoneNumberResponseVerificationStatus enum.
+func (e PhoneNumberResponseVerificationStatus) Valid() bool {
+	switch e {
+	case PhoneNumberResponseVerificationStatusAPPROVED:
+		return true
+	case PhoneNumberResponseVerificationStatusFAILED:
+		return true
+	case PhoneNumberResponseVerificationStatusPENDING:
+		return true
+	case PhoneNumberResponseVerificationStatusREJECTED:
 		return true
 	default:
 		return false
@@ -21226,72 +21526,72 @@ func (e SimulationRunGroupReportDocumentAggregatesParticipantRole) Valid() bool 
 	}
 }
 
-// Defines values for SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel.
+// Defines values for SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel.
 const (
-	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelEXTERNAL    SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "EXTERNAL"
-	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelINFRA       SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "INFRA"
-	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelLLMMODEL    SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "LLM_MODEL"
-	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelPROMPT      SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "PROMPT"
-	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelSPEECHMODEL SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "SPEECH_MODEL"
-	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelSTT         SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "STT"
-	SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelVOICECONFIG SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel = "VOICE_CONFIG"
+	SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelEXTERNAL    SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel = "EXTERNAL"
+	SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelINFRA       SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel = "INFRA"
+	SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelLLMMODEL    SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel = "LLM_MODEL"
+	SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelPROMPT      SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel = "PROMPT"
+	SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelSPEECHMODEL SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel = "SPEECH_MODEL"
+	SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelSTT         SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel = "STT"
+	SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelVOICECONFIG SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel = "VOICE_CONFIG"
 )
 
-// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel enum.
-func (e SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel) Valid() bool {
+// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel enum.
+func (e SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel) Valid() bool {
 	switch e {
-	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelEXTERNAL:
+	case SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelEXTERNAL:
 		return true
-	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelINFRA:
+	case SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelINFRA:
 		return true
-	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelLLMMODEL:
+	case SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelLLMMODEL:
 		return true
-	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelPROMPT:
+	case SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelPROMPT:
 		return true
-	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelSPEECHMODEL:
+	case SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelSPEECHMODEL:
 		return true
-	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelSTT:
+	case SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelSTT:
 		return true
-	case SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannelVOICECONFIG:
+	case SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannelVOICECONFIG:
 		return true
 	default:
 		return false
 	}
 }
 
-// Defines values for SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity.
+// Defines values for SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverity.
 const (
-	SimulationRunGroupReportDocumentAutopilotNotReproducedSeverityHIGH   SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity = "HIGH"
-	SimulationRunGroupReportDocumentAutopilotNotReproducedSeverityLOW    SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity = "LOW"
-	SimulationRunGroupReportDocumentAutopilotNotReproducedSeverityMEDIUM SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity = "MEDIUM"
+	SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverityHIGH   SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverity = "HIGH"
+	SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverityLOW    SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverity = "LOW"
+	SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverityMEDIUM SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverity = "MEDIUM"
 )
 
-// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity enum.
-func (e SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity) Valid() bool {
+// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverity enum.
+func (e SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverity) Valid() bool {
 	switch e {
-	case SimulationRunGroupReportDocumentAutopilotNotReproducedSeverityHIGH:
+	case SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverityHIGH:
 		return true
-	case SimulationRunGroupReportDocumentAutopilotNotReproducedSeverityLOW:
+	case SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverityLOW:
 		return true
-	case SimulationRunGroupReportDocumentAutopilotNotReproducedSeverityMEDIUM:
+	case SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverityMEDIUM:
 		return true
 	default:
 		return false
 	}
 }
 
-// Defines values for SimulationRunGroupReportDocumentAutopilotNotReproducedSource.
+// Defines values for SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSource.
 const (
-	SimulationRunGroupReportDocumentAutopilotNotReproducedSourceCHECK  SimulationRunGroupReportDocumentAutopilotNotReproducedSource = "CHECK"
-	SimulationRunGroupReportDocumentAutopilotNotReproducedSourceREVIEW SimulationRunGroupReportDocumentAutopilotNotReproducedSource = "REVIEW"
+	SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSourceCHECK  SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSource = "CHECK"
+	SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSourceREVIEW SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSource = "REVIEW"
 )
 
-// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentAutopilotNotReproducedSource enum.
-func (e SimulationRunGroupReportDocumentAutopilotNotReproducedSource) Valid() bool {
+// Valid indicates whether the value is a known member of the SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSource enum.
+func (e SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSource) Valid() bool {
 	switch e {
-	case SimulationRunGroupReportDocumentAutopilotNotReproducedSourceCHECK:
+	case SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSourceCHECK:
 		return true
-	case SimulationRunGroupReportDocumentAutopilotNotReproducedSourceREVIEW:
+	case SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSourceREVIEW:
 		return true
 	default:
 		return false
@@ -33847,6 +34147,21 @@ func (e GetV1PhoneNumberAvailableParamsNumberType) Valid() bool {
 	}
 }
 
+// Defines values for GetV1PhoneNumberEndUserParamsCountry.
+const (
+	GetV1PhoneNumberEndUserParamsCountryMT GetV1PhoneNumberEndUserParamsCountry = "MT"
+)
+
+// Valid indicates whether the value is a known member of the GetV1PhoneNumberEndUserParamsCountry enum.
+func (e GetV1PhoneNumberEndUserParamsCountry) Valid() bool {
+	switch e {
+	case GetV1PhoneNumberEndUserParamsCountryMT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1SimulationPlanJobsParamsStatus.
 const (
 	GetV1SimulationPlanJobsParamsStatusCANCELLED           GetV1SimulationPlanJobsParamsStatus = "CANCELLED"
@@ -37615,6 +37930,107 @@ type CreateCustomerFlowInput struct {
 	union json.RawMessage
 }
 
+// CreateEndUserDocumentUploadInput One end-user proof document to upload
+type CreateEndUserDocumentUploadInput struct {
+	// ByteSize The file size in bytes, at most 4 MB
+	//
+	// Example: 482113
+	ByteSize int `json:"byteSize"`
+
+	// ContentType application/pdf, image/jpeg or image/png
+	//
+	// Example: application/pdf
+	ContentType CreateEndUserDocumentUploadInputContentType `json:"contentType"`
+
+	// Filename Example: passport.pdf
+	Filename string `json:"filename"`
+
+	// Kind PASSPORT or ID_CARD proves a person, INCORPORATION_CERT a business, and UTILITY_BILL (dated within the last six months) the address
+	//
+	// Example: PASSPORT
+	Kind CreateEndUserDocumentUploadInputKind `json:"kind"`
+}
+
+// CreateEndUserDocumentUploadInputContentType application/pdf, image/jpeg or image/png
+//
+// Example: application/pdf
+type CreateEndUserDocumentUploadInputContentType string
+
+// CreateEndUserDocumentUploadInputKind PASSPORT or ID_CARD proves a person, INCORPORATION_CERT a business, and UTILITY_BILL (dated within the last six months) the address
+//
+// Example: PASSPORT
+type CreateEndUserDocumentUploadInputKind string
+
+// CreateEndUserInput The end user numbers in a country are registered to
+type CreateEndUserInput struct {
+	Address struct {
+		Building *string `json:"building,omitempty"`
+
+		// City Example: Valletta
+		City string `json:"city"`
+
+		// PostalCode Example: VLT 1117
+		PostalCode string `json:"postalCode"`
+		Street     string `json:"street"`
+	} `json:"address"`
+
+	// Country ISO 3166-1 alpha-2 country whose numbers must name an end user. MT only.
+	//
+	// Example: MT
+	Country CreateEndUserInputCountry `json:"country"`
+
+	// Documents A PASSPORT or ID_CARD for a person, or an INCORPORATION_CERT for a business, and one UTILITY_BILL for the address
+	Documents []struct {
+		// ContentType application/pdf, image/jpeg or image/png
+		//
+		// Example: application/pdf
+		ContentType CreateEndUserInputDocumentsContentType `json:"contentType"`
+		Filename    string                                 `json:"filename"`
+
+		// Kind PASSPORT or ID_CARD proves a person, INCORPORATION_CERT a business, and UTILITY_BILL (dated within the last six months) the address
+		//
+		// Example: PASSPORT
+		Kind CreateEndUserInputDocumentsKind `json:"kind"`
+
+		// UploadKey From POST /v1/phone-number/end-user/document-upload
+		UploadKey string `json:"uploadKey"`
+	} `json:"documents"`
+	Identity struct {
+		// CompanyName Required for a business
+		CompanyName *string `json:"companyName,omitempty"`
+
+		// ContactPhone E.164
+		//
+		// Example: +35621234567
+		ContactPhone string `json:"contactPhone"`
+
+		// FirstName The person, or the business contact person
+		FirstName string `json:"firstName"`
+		LastName  string `json:"lastName"`
+
+		// Type PERSON or BUSINESS
+		Type CreateEndUserInputIdentityType `json:"type"`
+	} `json:"identity"`
+}
+
+// CreateEndUserInputCountry ISO 3166-1 alpha-2 country whose numbers must name an end user. MT only.
+//
+// Example: MT
+type CreateEndUserInputCountry string
+
+// CreateEndUserInputDocumentsContentType application/pdf, image/jpeg or image/png
+//
+// Example: application/pdf
+type CreateEndUserInputDocumentsContentType string
+
+// CreateEndUserInputDocumentsKind PASSPORT or ID_CARD proves a person, INCORPORATION_CERT a business, and UTILITY_BILL (dated within the last six months) the address
+//
+// Example: PASSPORT
+type CreateEndUserInputDocumentsKind string
+
+// CreateEndUserInputIdentityType PERSON or BUSINESS
+type CreateEndUserInputIdentityType string
+
 // CreateEnvironmentInput Input for creating an environment
 type CreateEnvironmentInput struct {
 	// BackgroundNoise The noise bed played underneath the simulated caller. NONE plays nothing.
@@ -38207,13 +38623,23 @@ type CreateRunPlanFromConfig struct {
 	// Example: 5
 	MaxConcurrentJobs *int `json:"maxConcurrentJobs,omitempty"`
 
-	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. This setting retries only attempts your agent never responded on: failed checks are never retried.
+	// MaxInvalidatedRetries How many more times to run a test case when an attempt is invalidated (0-3). 0 turns retries off.
+	// An attempt is invalidated when it cannot be scored: your agent never responded, a strict flow went off script at a step that invalidates the call,
+	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
-	// Each retry is a separate attempt, billed like any other, so a plan retrying N times can place up to N + 1 calls per test case.
-	// Every silent attempt stays on the run with its own call; the run settles once each test case has a final attempt, and the
-	// agent never spoke verdict is judged on each test case’s last attempt.
+	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
+	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
+	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
+	// decides a step as soon as its call ends.
+	//
+	// Defaults to 0.
 	//
 	// Example: 2
+	MaxInvalidatedRetries *int `json:"maxInvalidatedRetries,omitempty"`
+
+	// MaxNoResponseRetries Deprecated: use `maxInvalidatedRetries`, which retries every invalidated attempt, not only those your agent never responded on. Still accepted (0-10) and read as `maxInvalidatedRetries`, capped at 3; ignored when `maxInvalidatedRetries` is given.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	MaxNoResponseRetries *int `json:"maxNoResponseRetries,omitempty"`
 
 	// MaxSimulationDurationSeconds Maximum duration in seconds for each simulation
@@ -38234,7 +38660,7 @@ type CreateRunPlanFromConfig struct {
 	// Example: My Run Plan
 	Name string `json:"name"`
 
-	// NoResponseRetryBackoffSeconds Seconds a retry waits before it dials (30-600). Only used when `maxNoResponseRetries` is above 0.
+	// NoResponseRetryBackoffSeconds Seconds the retry of an attempt your agent never responded on waits before it dials (30-600). Any other retry starts straight away. Only used when `maxInvalidatedRetries` is above 0.
 	//
 	// Example: 90
 	NoResponseRetryBackoffSeconds *int `json:"noResponseRetryBackoffSeconds,omitempty"`
@@ -38323,6 +38749,9 @@ type CreateRunPlanFromTemplate struct {
 	// Example: 0.5
 	CallsPerSecond *float64 `json:"callsPerSecond,omitempty"`
 
+	// CodeSwitching For `multilingual`: callers who mix each language with English, in place of native speakers.
+	CodeSwitching *bool `json:"codeSwitching,omitempty"`
+
 	// ComparisonBaseline The sweep's reference value, shown first in the results. Defaults to the template's own
 	// baseline, as returned by GET /v1/simulation/template. Whether a value did significantly worse
 	// does not depend on it: that is decided against every other value combined.
@@ -38408,18 +38837,36 @@ type CreateRunPlanFromTemplate struct {
 	// Example: 6
 	IterationCount *int `json:"iterationCount,omitempty"`
 
+	// KnowledgeBaseDocumentIds For `knowledge-base-grounding`: the knowledge base documents to ground against. Left out, the whole project knowledge base.
+	KnowledgeBaseDocumentIds *[]openapi_types.UUID `json:"knowledgeBaseDocumentIds,omitempty"`
+
+	// Languages For `multilingual`: the languages to test, as persona language codes. Every flow runs once per language, placed by that language’s caller.
+	//
+	// Example: ["es","fr"]
+	Languages *[]string `json:"languages,omitempty"`
+
 	// MaxConcurrentJobs Maximum number of concurrent simulation jobs
 	//
 	// Example: 5
 	MaxConcurrentJobs *int `json:"maxConcurrentJobs,omitempty"`
 
-	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. This setting retries only attempts your agent never responded on: failed checks are never retried.
+	// MaxInvalidatedRetries How many more times to run a test case when an attempt is invalidated (0-3). 0 turns retries off.
+	// An attempt is invalidated when it cannot be scored: your agent never responded, a strict flow went off script at a step that invalidates the call,
+	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
-	// Each retry is a separate attempt, billed like any other, so a plan retrying N times can place up to N + 1 calls per test case.
-	// Every silent attempt stays on the run with its own call; the run settles once each test case has a final attempt, and the
-	// agent never spoke verdict is judged on each test case’s last attempt.
+	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
+	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
+	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
+	// decides a step as soon as its call ends.
+	//
+	// Defaults to 0.
 	//
 	// Example: 2
+	MaxInvalidatedRetries *int `json:"maxInvalidatedRetries,omitempty"`
+
+	// MaxNoResponseRetries Deprecated: use `maxInvalidatedRetries`, which retries every invalidated attempt, not only those your agent never responded on. Still accepted (0-10) and read as `maxInvalidatedRetries`, capped at 3; ignored when `maxInvalidatedRetries` is given.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	MaxNoResponseRetries *int `json:"maxNoResponseRetries,omitempty"`
 
 	// MaxSimulationDurationSeconds Defaults to the template's `defaultMaxSimulationDurationSeconds`, as returned by GET /v1/simulation/template.
@@ -38428,7 +38875,7 @@ type CreateRunPlanFromTemplate struct {
 	// Name Name of the run plan. Defaults to the template's name and the date.
 	Name *string `json:"name,omitempty"`
 
-	// NoResponseRetryBackoffSeconds Seconds a retry waits before it dials (30-600). Only used when `maxNoResponseRetries` is above 0.
+	// NoResponseRetryBackoffSeconds Seconds the retry of an attempt your agent never responded on waits before it dials (30-600). Any other retry starts straight away. Only used when `maxInvalidatedRetries` is above 0.
 	//
 	// Example: 90
 	NoResponseRetryBackoffSeconds *int `json:"noResponseRetryBackoffSeconds,omitempty"`
@@ -38459,6 +38906,9 @@ type CreateRunPlanFromTemplate struct {
 	// Example: 60
 	RampUpSeconds *int `json:"rampUpSeconds,omitempty"`
 
+	// ScreeningExpectedResponses For `call-screening`: what the agent should say when a screener asks who is calling and why.
+	ScreeningExpectedResponses *string `json:"screeningExpectedResponses,omitempty"`
+
 	// SilenceTimeoutSeconds Timeout in seconds for silence detection
 	//
 	// Example: 30
@@ -38468,6 +38918,12 @@ type CreateRunPlanFromTemplate struct {
 	//
 	// Example: health-check
 	Template string `json:"template"`
+
+	// ToolDefinitionIds For `tool-call-accuracy`: the tools to grade, by tool definition id. Left out, every tool the agent has is graded.
+	ToolDefinitionIds *[]openapi_types.UUID `json:"toolDefinitionIds,omitempty"`
+
+	// VoicemailExpectedScript For `voicemail-testing`: the message the agent should leave.
+	VoicemailExpectedScript *string `json:"voicemailExpectedScript,omitempty"`
 }
 
 // CreateRunPlanFromTemplateComparisonValues0 A value of `comparisonProperty`, run as its plain arm.
@@ -40255,6 +40711,18 @@ type DashboardWidgetInputMeasuresType string
 // DashboardWidgetInputSize Grid width. Defaults to MEDIUM.
 type DashboardWidgetInputSize string
 
+// DeleteAgentEndpointResponse The deleted agent endpoint
+type DeleteAgentEndpointResponse struct {
+	// Deleted Always true when the agent endpoint was deleted
+	Deleted DeleteAgentEndpointResponseDeleted `json:"deleted"`
+
+	// Id Unique identifier of the deleted agent endpoint
+	Id openapi_types.UUID `json:"id"`
+}
+
+// DeleteAgentEndpointResponseDeleted Always true when the agent endpoint was deleted
+type DeleteAgentEndpointResponseDeleted bool
+
 // DeleteEnvironmentResponse defines model for DeleteEnvironmentResponse.
 type DeleteEnvironmentResponse struct {
 	// Deleted Always true when the environment was deleted
@@ -40311,6 +40779,92 @@ type DuplicateCustomerFlowInput struct {
 	// Example: Reschedule an appointment (v2)
 	Title *string `json:"title,omitempty"`
 }
+
+// EndUserDocumentUploadResponse defines model for EndUserDocumentUploadResponse.
+type EndUserDocumentUploadResponse struct {
+	// UploadKey Names the uploaded document when the end user is submitted
+	UploadKey string `json:"uploadKey"`
+
+	// UploadUrl PUT the file here, with the same Content-Type, within five minutes
+	UploadUrl string `json:"uploadUrl"`
+}
+
+// EndUserResponse The end user the organization has on file for a country whose numbers must name one. Every number bought there is registered to it, and the carrier verifies each number on its own.
+type EndUserResponse struct {
+	Address struct {
+		Building *string `json:"building"`
+		City     string  `json:"city"`
+
+		// Country ISO 3166-1 alpha-2
+		//
+		// Example: MT
+		Country    string `json:"country"`
+		PostalCode string `json:"postalCode"`
+		Street     string `json:"street"`
+	} `json:"address"`
+
+	// Country ISO 3166-1 alpha-2 country whose numbers must name an end user. MT only.
+	//
+	// Example: MT
+	Country EndUserResponseCountry `json:"country"`
+
+	// CreatedAt ISO 8601
+	CreatedAt string `json:"createdAt"`
+	Documents []struct {
+		ContentType string `json:"contentType"`
+
+		// CreatedAt ISO 8601
+		CreatedAt string             `json:"createdAt"`
+		Filename  string             `json:"filename"`
+		Id        openapi_types.UUID `json:"id"`
+
+		// Kind PASSPORT or ID_CARD proves a person, INCORPORATION_CERT a business, and UTILITY_BILL (dated within the last six months) the address
+		//
+		// Example: PASSPORT
+		Kind EndUserResponseDocumentsKind `json:"kind"`
+	} `json:"documents"`
+
+	// Id End-user record ID
+	Id       openapi_types.UUID `json:"id"`
+	Identity struct {
+		// CompanyName Set for a business
+		CompanyName *string `json:"companyName"`
+
+		// ContactPhone E.164
+		//
+		// Example: +35621234567
+		ContactPhone string `json:"contactPhone"`
+
+		// FirstName The person, or the business contact person
+		FirstName string `json:"firstName"`
+		LastName  string `json:"lastName"`
+
+		// Type PERSON or BUSINESS
+		Type EndUserResponseIdentityType `json:"type"`
+	} `json:"identity"`
+
+	// Ready Whether the carrier holds the details, so numbers in the country can be bought against them
+	Ready bool `json:"ready"`
+
+	// SubmissionError Why the details did not reach the carrier, when they did not. Submit them again.
+	SubmissionError *string `json:"submissionError"`
+
+	// UpdatedAt ISO 8601
+	UpdatedAt string `json:"updatedAt"`
+}
+
+// EndUserResponseCountry ISO 3166-1 alpha-2 country whose numbers must name an end user. MT only.
+//
+// Example: MT
+type EndUserResponseCountry string
+
+// EndUserResponseDocumentsKind PASSPORT or ID_CARD proves a person, INCORPORATION_CERT a business, and UTILITY_BILL (dated within the last six months) the address
+//
+// Example: PASSPORT
+type EndUserResponseDocumentsKind string
+
+// EndUserResponseIdentityType PERSON or BUSINESS
+type EndUserResponseIdentityType string
 
 // EnvironmentResponse A simulation environment: the ambient conditions a customer flow variant runs under. The list includes both your own and the ones Roark curates for every project.
 type EnvironmentResponse struct {
@@ -41126,7 +41680,7 @@ type GetSimulationAudioClipsResponse struct {
 //
 // Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
 type GetSimulationPlanJobResponse struct {
-	// AttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the run retried simulations: ones your agent never spoke on, or ones invalidated for an issue on Roark’s side.
+	// AttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the run retried invalidated simulations.
 	AttemptSummary SimulationRunPlanJobAttemptSummary `json:"attemptSummary"`
 
 	// CreatedAt When the job was created
@@ -41286,7 +41840,7 @@ type GetSimulationPlanJobResponse struct {
 		// StartedAt When the simulation job started
 		StartedAt *string `json:"startedAt,omitempty"`
 
-		// Status Job status. `RETRY_SCHEDULED` is a retry waiting to dial: of a simulation your agent never spoke on (after the plan’s `noResponseRetryBackoffSeconds`), or of one invalidated for an issue on Roark’s side.
+		// Status Job status. `RETRY_SCHEDULED` is the retry of an invalidated simulation, waiting to dial (for the plan’s `noResponseRetryBackoffSeconds` when your agent never spoke on the simulation it retries).
 		Status GetSimulationPlanJobResponseSimulationJobsStatus `json:"status"`
 	} `json:"simulationJobs"`
 
@@ -41357,7 +41911,7 @@ type GetSimulationPlanJobResponseSimulationJobsPersonaUnderstoodLanguages string
 // GetSimulationPlanJobResponseSimulationJobsProcessingStatus Processing status. PENDING until the job starts connecting.
 type GetSimulationPlanJobResponseSimulationJobsProcessingStatus string
 
-// GetSimulationPlanJobResponseSimulationJobsStatus Job status. `RETRY_SCHEDULED` is a retry waiting to dial: of a simulation your agent never spoke on (after the plan’s `noResponseRetryBackoffSeconds`), or of one invalidated for an issue on Roark’s side.
+// GetSimulationPlanJobResponseSimulationJobsStatus Job status. `RETRY_SCHEDULED` is the retry of an invalidated simulation, waiting to dial (for the plan’s `noResponseRetryBackoffSeconds` when your agent never spoke on the simulation it retries).
 type GetSimulationPlanJobResponseSimulationJobsStatus string
 
 // GetSimulationPlanJobResponseStatus Job status
@@ -42499,13 +43053,23 @@ type InlineRunPlanConfig struct {
 	// Example: 5
 	MaxConcurrentJobs *int `json:"maxConcurrentJobs,omitempty"`
 
-	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. This setting retries only attempts your agent never responded on: failed checks are never retried.
+	// MaxInvalidatedRetries How many more times to run a test case when an attempt is invalidated (0-3). 0 turns retries off.
+	// An attempt is invalidated when it cannot be scored: your agent never responded, a strict flow went off script at a step that invalidates the call,
+	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
-	// Each retry is a separate attempt, billed like any other, so a plan retrying N times can place up to N + 1 calls per test case.
-	// Every silent attempt stays on the run with its own call; the run settles once each test case has a final attempt, and the
-	// agent never spoke verdict is judged on each test case’s last attempt.
+	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
+	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
+	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
+	// decides a step as soon as its call ends.
+	//
+	// Defaults to 0.
 	//
 	// Example: 2
+	MaxInvalidatedRetries *int `json:"maxInvalidatedRetries,omitempty"`
+
+	// MaxNoResponseRetries Deprecated: use `maxInvalidatedRetries`, which retries every invalidated attempt, not only those your agent never responded on. Still accepted (0-10) and read as `maxInvalidatedRetries`, capped at 3; ignored when `maxInvalidatedRetries` is given.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	MaxNoResponseRetries *int `json:"maxNoResponseRetries,omitempty"`
 
 	// MaxSimulationDurationSeconds Maximum duration in seconds for each simulation
@@ -42526,7 +43090,7 @@ type InlineRunPlanConfig struct {
 	// Example: Billing regression
 	Name *string `json:"name,omitempty"`
 
-	// NoResponseRetryBackoffSeconds Seconds a retry waits before it dials (30-600). Only used when `maxNoResponseRetries` is above 0.
+	// NoResponseRetryBackoffSeconds Seconds the retry of an attempt your agent never responded on waits before it dials (30-600). Any other retry starts straight away. Only used when `maxInvalidatedRetries` is above 0.
 	//
 	// Example: 90
 	NoResponseRetryBackoffSeconds *int `json:"noResponseRetryBackoffSeconds,omitempty"`
@@ -42598,11 +43162,11 @@ type InviteOrgProjectMemberInput struct {
 	// Example: jane@seek.com
 	Email openapi_types.Email `json:"email"`
 
-	// Role Project role to grant
+	// Role Project role. `ADMIN` manages the project and its members, `MEMBER` works in it, `VIEWER` reads it. `OWNER` is a legacy name with the same access as `ADMIN`.
 	Role InviteOrgProjectMemberInputRole `json:"role"`
 }
 
-// InviteOrgProjectMemberInputRole Project role to grant
+// InviteOrgProjectMemberInputRole Project role. `ADMIN` manages the project and its members, `MEMBER` works in it, `VIEWER` reads it. `OWNER` is a legacy name with the same access as `ADMIN`.
 type InviteOrgProjectMemberInputRole string
 
 // Issue An issue surfaced on the Roark Issues page
@@ -43136,6 +43700,11 @@ type ListMetricDefinitionsResponse struct {
 		Limit      int     `json:"limit"`
 		NextCursor *string `json:"nextCursor"`
 	} `json:"pagination"`
+}
+
+// ListOrgMembersResponse defines model for ListOrgMembersResponse.
+type ListOrgMembersResponse struct {
+	Data []OrgMember `json:"data"`
 }
 
 // ListOrgProjectApiKeysResponse defines model for ListOrgProjectApiKeysResponse.
@@ -45060,6 +45629,51 @@ type OffScriptPolicyReaction string
 // OffScriptPolicyThen defines model for OffScriptPolicy.Then.
 type OffScriptPolicyThen string
 
+// OrgMember defines model for OrgMember.
+type OrgMember struct {
+	Email string `json:"email"`
+
+	// HasAccessToAllProjects True for owners and admins, who have admin access to every project without a project role.
+	HasAccessToAllProjects bool `json:"hasAccessToAllProjects"`
+
+	// Id The organization membership id
+	Id       string  `json:"id"`
+	JoinedAt string  `json:"joinedAt"`
+	Name     *string `json:"name"`
+
+	// Projects Their project roles, accepted and invited.
+	Projects []OrgMemberProject `json:"projects"`
+
+	// Role OWNER, ADMIN or MEMBER. Owners and admins have admin access to every project.
+	Role OrgMemberRole `json:"role"`
+
+	// Status INACTIVE when their identity provider switched them off.
+	Status OrgMemberStatus `json:"status"`
+}
+
+// OrgMemberRole OWNER, ADMIN or MEMBER. Owners and admins have admin access to every project.
+type OrgMemberRole string
+
+// OrgMemberStatus INACTIVE when their identity provider switched them off.
+type OrgMemberStatus string
+
+// OrgMemberProject defines model for OrgMemberProject.
+type OrgMemberProject struct {
+	ProjectId string `json:"projectId"`
+
+	// ProjectMemberId The project member id, for the `/v1/org/project/{projectId}/member` routes.
+	ProjectMemberId string                 `json:"projectMemberId"`
+	ProjectName     string                 `json:"projectName"`
+	Role            OrgMemberProjectRole   `json:"role"`
+	Status          OrgMemberProjectStatus `json:"status"`
+}
+
+// OrgMemberProjectRole defines model for OrgMemberProject.Role.
+type OrgMemberProjectRole string
+
+// OrgMemberProjectStatus defines model for OrgMemberProject.Status.
+type OrgMemberProjectStatus string
+
 // OrgProject defines model for OrgProject.
 type OrgProject struct {
 	Category  *OrgProjectCategory `json:"category"`
@@ -45109,18 +45723,20 @@ type OrgProjectApiKey struct {
 
 // OrgProjectMember defines model for OrgProjectMember.
 type OrgProjectMember struct {
-	ConfigManaged bool                 `json:"configManaged"`
-	CreatedAt     string               `json:"createdAt"`
-	Id            string               `json:"id"`
-	InviteeEmail  *string              `json:"inviteeEmail"`
-	ProjectId     string               `json:"projectId"`
-	Role          OrgProjectMemberRole `json:"role"`
-	Status        string               `json:"status"`
-	UpdatedAt     string               `json:"updatedAt"`
-	UserId        *string              `json:"userId"`
+	ConfigManaged bool    `json:"configManaged"`
+	CreatedAt     string  `json:"createdAt"`
+	Id            string  `json:"id"`
+	InviteeEmail  *string `json:"inviteeEmail"`
+	ProjectId     string  `json:"projectId"`
+
+	// Role Project role. `ADMIN` manages the project and its members, `MEMBER` works in it, `VIEWER` reads it. `OWNER` is a legacy name with the same access as `ADMIN`.
+	Role      OrgProjectMemberRole `json:"role"`
+	Status    string               `json:"status"`
+	UpdatedAt string               `json:"updatedAt"`
+	UserId    *string              `json:"userId"`
 }
 
-// OrgProjectMemberRole defines model for OrgProjectMember.Role.
+// OrgProjectMemberRole Project role. `ADMIN` manages the project and its members, `MEMBER` works in it, `VIEWER` reads it. `OWNER` is a legacy name with the same access as `ADMIN`.
 type OrgProjectMemberRole string
 
 // OrgProjectMemberConfig defines model for OrgProjectMemberConfig.
@@ -45555,7 +46171,20 @@ type PhoneNumberResponse struct {
 
 	// RentNextChargeAt When the next month of rent is due (ISO 8601)
 	RentNextChargeAt string `json:"rentNextChargeAt"`
+
+	// VerificationRejectionReason Why the carrier rejected the verification, when it did
+	VerificationRejectionReason *string `json:"verificationRejectionReason"`
+
+	// VerificationStatus The carrier's verification of the number for the organization's end user, in countries that require one (Malta). The number takes and places calls once APPROVED. FAILED means the carrier never received the request; contact support. Null where no verification applies.
+	//
+	// Example: PENDING
+	VerificationStatus *PhoneNumberResponseVerificationStatus `json:"verificationStatus"`
 }
+
+// PhoneNumberResponseVerificationStatus The carrier's verification of the number for the organization's end user, in countries that require one (Malta). The number takes and places calls once APPROVED. FAILED means the carrier never received the request; contact support. Null where no verification applies.
+//
+// Example: PENDING
+type PhoneNumberResponseVerificationStatus string
 
 // PolicyMetricSettings The metric's per-collector setting. A metric takes at most one field, and which one depends on the metric: verifiedProperties for Property Verification, excludedPhrases for voice consistency, voicemailScript for voicemail, screeningBrief for call screening, toolDefinitionIds for tool invocation, knowledgeBaseDocumentIds for knowledge grounding, pronunciation for pronunciation metrics (required for them). A field the metric doesn't take is rejected with a 400.
 type PolicyMetricSettings struct {
@@ -46015,6 +46644,7 @@ type QaSimulationPlanConfig struct {
 	Kind                          QaSimulationPlanConfigKind           `json:"kind"`
 	MaxConcurrentJobs             *int                                 `json:"maxConcurrentJobs,omitempty"`
 	MaxDurationSeconds            int                                  `json:"maxDurationSeconds"`
+	MaxInvalidatedRetries         *int                                 `json:"maxInvalidatedRetries,omitempty"`
 	MaxNoResponseRetries          *int                                 `json:"maxNoResponseRetries,omitempty"`
 	Metrics                       *[]string                            `json:"metrics,omitempty"`
 	Name                          string                               `json:"name"`
@@ -46466,11 +47096,19 @@ type RunPlanResponse struct {
 	// MaxConcurrentJobs Maximum number of concurrent simulation jobs
 	MaxConcurrentJobs int `json:"maxConcurrentJobs"`
 
-	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. This setting retries only attempts your agent never responded on: failed checks are never retried.
+	// MaxInvalidatedRetries How many more times to run a test case when an attempt is invalidated (0-3). 0 turns retries off.
+	// An attempt is invalidated when it cannot be scored: your agent never responded, a strict flow went off script at a step that invalidates the call,
+	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
-	// Each retry is a separate attempt, billed like any other, so a plan retrying N times can place up to N + 1 calls per test case.
-	// Every silent attempt stays on the run with its own call; the run settles once each test case has a final attempt, and the
-	// agent never spoke verdict is judged on each test case’s last attempt.
+	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
+	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
+	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
+	// decides a step as soon as its call ends.
+	MaxInvalidatedRetries int `json:"maxInvalidatedRetries"`
+
+	// MaxNoResponseRetries Deprecated: the same value as `maxInvalidatedRetries`, which replaced it.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	MaxNoResponseRetries int `json:"maxNoResponseRetries"`
 
 	// MaxSimulationDurationSeconds Maximum duration in seconds for each simulation
@@ -46492,7 +47130,7 @@ type RunPlanResponse struct {
 	// Name Name of the run plan
 	Name string `json:"name"`
 
-	// NoResponseRetryBackoffSeconds Seconds a retry waits before it dials (30-600). Only used when `maxNoResponseRetries` is above 0.
+	// NoResponseRetryBackoffSeconds Seconds the retry of an attempt your agent never responded on waits before it dials (30-600). Any other retry starts straight away. Only used when `maxInvalidatedRetries` is above 0.
 	NoResponseRetryBackoffSeconds int `json:"noResponseRetryBackoffSeconds"`
 
 	// Notifications Where each run's report announces itself once it is ready. Email off and no Slack channels means the plan sends none.
@@ -46866,6 +47504,9 @@ type RunSimulationFromTemplate struct {
 	// Example: 0.5
 	CallsPerSecond *float64 `json:"callsPerSecond,omitempty"`
 
+	// CodeSwitching For `multilingual`: callers who mix each language with English, in place of native speakers.
+	CodeSwitching *bool `json:"codeSwitching,omitempty"`
+
 	// ComparisonBaseline The sweep's reference value, shown first in the results. Defaults to the template's own
 	// baseline, as returned by GET /v1/simulation/template. Whether a value did significantly worse
 	// does not depend on it: that is decided against every other value combined.
@@ -46951,18 +47592,36 @@ type RunSimulationFromTemplate struct {
 	// Example: 6
 	IterationCount *int `json:"iterationCount,omitempty"`
 
+	// KnowledgeBaseDocumentIds For `knowledge-base-grounding`: the knowledge base documents to ground against. Left out, the whole project knowledge base.
+	KnowledgeBaseDocumentIds *[]openapi_types.UUID `json:"knowledgeBaseDocumentIds,omitempty"`
+
+	// Languages For `multilingual`: the languages to test, as persona language codes. Every flow runs once per language, placed by that language’s caller.
+	//
+	// Example: ["es","fr"]
+	Languages *[]string `json:"languages,omitempty"`
+
 	// MaxConcurrentJobs Maximum number of concurrent simulation jobs
 	//
 	// Example: 5
 	MaxConcurrentJobs *int `json:"maxConcurrentJobs,omitempty"`
 
-	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. This setting retries only attempts your agent never responded on: failed checks are never retried.
+	// MaxInvalidatedRetries How many more times to run a test case when an attempt is invalidated (0-3). 0 turns retries off.
+	// An attempt is invalidated when it cannot be scored: your agent never responded, a strict flow went off script at a step that invalidates the call,
+	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
-	// Each retry is a separate attempt, billed like any other, so a plan retrying N times can place up to N + 1 calls per test case.
-	// Every silent attempt stays on the run with its own call; the run settles once each test case has a final attempt, and the
-	// agent never spoke verdict is judged on each test case’s last attempt.
+	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
+	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
+	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
+	// decides a step as soon as its call ends.
+	//
+	// Defaults to 0.
 	//
 	// Example: 2
+	MaxInvalidatedRetries *int `json:"maxInvalidatedRetries,omitempty"`
+
+	// MaxNoResponseRetries Deprecated: use `maxInvalidatedRetries`, which retries every invalidated attempt, not only those your agent never responded on. Still accepted (0-10) and read as `maxInvalidatedRetries`, capped at 3; ignored when `maxInvalidatedRetries` is given.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	MaxNoResponseRetries *int `json:"maxNoResponseRetries,omitempty"`
 
 	// MaxSimulationDurationSeconds Defaults to the template's `defaultMaxSimulationDurationSeconds`, as returned by GET /v1/simulation/template.
@@ -46971,7 +47630,7 @@ type RunSimulationFromTemplate struct {
 	// Name What to call this. Defaults to the template's name and the date, and required with `saveAsPlan`.
 	Name *string `json:"name,omitempty"`
 
-	// NoResponseRetryBackoffSeconds Seconds a retry waits before it dials (30-600). Only used when `maxNoResponseRetries` is above 0.
+	// NoResponseRetryBackoffSeconds Seconds the retry of an attempt your agent never responded on waits before it dials (30-600). Any other retry starts straight away. Only used when `maxInvalidatedRetries` is above 0.
 	//
 	// Example: 90
 	NoResponseRetryBackoffSeconds *int `json:"noResponseRetryBackoffSeconds,omitempty"`
@@ -47000,6 +47659,9 @@ type RunSimulationFromTemplate struct {
 	// SaveAsPlan Keeps the resolved configuration as a run plan, listed by GET /v1/simulation/plan and re-runnable with `planId`. Requires `name`.
 	SaveAsPlan *bool `json:"saveAsPlan,omitempty"`
 
+	// ScreeningExpectedResponses For `call-screening`: what the agent should say when a screener asks who is calling and why.
+	ScreeningExpectedResponses *string `json:"screeningExpectedResponses,omitempty"`
+
 	// SilenceTimeoutSeconds Timeout in seconds for silence detection
 	//
 	// Example: 30
@@ -47010,12 +47672,18 @@ type RunSimulationFromTemplate struct {
 	// Example: health-check
 	Template string `json:"template"`
 
+	// ToolDefinitionIds For `tool-call-accuracy`: the tools to grade, by tool definition id. Left out, every tool the agent has is graded.
+	ToolDefinitionIds *[]openapi_types.UUID `json:"toolDefinitionIds,omitempty"`
+
 	// Variables Values for the {{variables}} the run resolves. An object applies them everywhere; an array
 	// targets a flow, its happy path, or one of its edge cases with `flowId`.
 	//
 	// The scenario-scoped form the other variants accept is not valid here: a template run is
 	// always flow-based, so there would be no scenario for it to reach.
 	Variables *RunSimulationFromTemplate_Variables `json:"variables,omitempty"`
+
+	// VoicemailExpectedScript For `voicemail-testing`: the message the agent should leave.
+	VoicemailExpectedScript *string `json:"voicemailExpectedScript,omitempty"`
 }
 
 // RunSimulationFromTemplateComparisonValues0 A value of `comparisonProperty`, run as its plain arm.
@@ -48098,7 +48766,7 @@ type SimulationJobResponse struct {
 	// StartedAt When the job started
 	StartedAt *string `json:"startedAt,omitempty"`
 
-	// Status Job status. `RETRY_SCHEDULED` is a retry waiting to dial: of a simulation your agent never spoke on (after the plan’s `noResponseRetryBackoffSeconds`), or of one invalidated for an issue on Roark’s side.
+	// Status Job status. `RETRY_SCHEDULED` is the retry of an invalidated simulation, waiting to dial (for the plan’s `noResponseRetryBackoffSeconds` when your agent never spoke on the simulation it retries).
 	Status string `json:"status"`
 }
 
@@ -48248,6 +48916,7 @@ type SimulationPlanConfig struct {
 	Kind                          SimulationPlanConfigKind            `json:"kind"`
 	MaxConcurrentJobs             *int                                `json:"maxConcurrentJobs,omitempty"`
 	MaxDurationSeconds            int                                 `json:"maxDurationSeconds"`
+	MaxInvalidatedRetries         *int                                `json:"maxInvalidatedRetries,omitempty"`
 	MaxNoResponseRetries          *int                                `json:"maxNoResponseRetries,omitempty"`
 	Metrics                       []SimulationPlanConfig_Metrics_Item `json:"metrics"`
 	Name                          string                              `json:"name"`
@@ -49180,7 +49849,7 @@ type SimulationRunGroupReportDocument struct {
 		P95Label           *string                                                    `json:"p95Label"`
 		ParticipantRole    *SimulationRunGroupReportDocumentAggregatesParticipantRole `json:"participantRole,omitempty"`
 	} `json:"aggregates"`
-	Autopilot *struct {
+	AutoOptimization *struct {
 		EndLine       *string `json:"endLine"`
 		MaxRounds     int     `json:"maxRounds"`
 		NotReproduced []struct {
@@ -49202,14 +49871,14 @@ type SimulationRunGroupReportDocument struct {
 				SimulationRunPlanJobId string  `json:"simulationRunPlanJobId"`
 				Text                   string  `json:"text"`
 			} `json:"evidence"`
-			MissedByMetrics  *[]string                                                               `json:"missedByMetrics,omitempty"`
-			NotSeenInRound   int                                                                     `json:"notSeenInRound"`
-			Order            int                                                                     `json:"order"`
-			RootCauseChannel *SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel `json:"rootCauseChannel"`
-			RunLabels        []string                                                                `json:"runLabels"`
-			SeenInRounds     []int                                                                   `json:"seenInRounds"`
-			Severity         SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity          `json:"severity"`
-			Source           *SimulationRunGroupReportDocumentAutopilotNotReproducedSource           `json:"source,omitempty"`
+			MissedByMetrics  *[]string                                                                      `json:"missedByMetrics,omitempty"`
+			NotSeenInRound   int                                                                            `json:"notSeenInRound"`
+			Order            int                                                                            `json:"order"`
+			RootCauseChannel *SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel `json:"rootCauseChannel"`
+			RunLabels        []string                                                                       `json:"runLabels"`
+			SeenInRounds     []int                                                                          `json:"seenInRounds"`
+			Severity         SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverity          `json:"severity"`
+			Source           *SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSource           `json:"source,omitempty"`
 			SourceThemes     []struct {
 				IssueId                *openapi_types.UUID `json:"issueId,omitempty"`
 				SimulationRunPlanJobId string              `json:"simulationRunPlanJobId"`
@@ -49224,11 +49893,11 @@ type SimulationRunGroupReportDocument struct {
 			PassedConversationCount *int   `json:"passedConversationCount"`
 			SimulationRunPlanJobId  string `json:"simulationRunPlanJobId"`
 		} `json:"rounds"`
-		SimulationAutopilotId string `json:"simulationAutopilotId"`
-		SpendCapUsdMicros     int    `json:"spendCapUsdMicros"`
-		SpentUsdMicros        int    `json:"spentUsdMicros"`
-		Stopped               bool   `json:"stopped"`
-	} `json:"autopilot,omitempty"`
+		SimulationAutoOptimizationId string `json:"simulationAutoOptimizationId"`
+		SpendCapUsdMicros            int    `json:"spendCapUsdMicros"`
+		SpentUsdMicros               *int   `json:"spentUsdMicros,omitempty"`
+		Stopped                      bool   `json:"stopped"`
+	} `json:"autoOptimization,omitempty"`
 	ExecutiveSummary []struct {
 		Body    string `json:"body"`
 		Heading string `json:"heading"`
@@ -49387,14 +50056,14 @@ type SimulationRunGroupReportDocumentAggregatesIsCore bool
 // SimulationRunGroupReportDocumentAggregatesParticipantRole defines model for SimulationRunGroupReportDocument.Aggregates.ParticipantRole.
 type SimulationRunGroupReportDocumentAggregatesParticipantRole string
 
-// SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel defines model for SimulationRunGroupReportDocument.Autopilot.NotReproduced.RootCauseChannel.
-type SimulationRunGroupReportDocumentAutopilotNotReproducedRootCauseChannel string
+// SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel defines model for SimulationRunGroupReportDocument.AutoOptimization.NotReproduced.RootCauseChannel.
+type SimulationRunGroupReportDocumentAutoOptimizationNotReproducedRootCauseChannel string
 
-// SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity defines model for SimulationRunGroupReportDocument.Autopilot.NotReproduced.Severity.
-type SimulationRunGroupReportDocumentAutopilotNotReproducedSeverity string
+// SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverity defines model for SimulationRunGroupReportDocument.AutoOptimization.NotReproduced.Severity.
+type SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSeverity string
 
-// SimulationRunGroupReportDocumentAutopilotNotReproducedSource defines model for SimulationRunGroupReportDocument.Autopilot.NotReproduced.Source.
-type SimulationRunGroupReportDocumentAutopilotNotReproducedSource string
+// SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSource defines model for SimulationRunGroupReportDocument.AutoOptimization.NotReproduced.Source.
+type SimulationRunGroupReportDocumentAutoOptimizationNotReproducedSource string
 
 // SimulationRunGroupReportDocumentHeadlineStatTilesDeltaDirection defines model for SimulationRunGroupReportDocument.Headline.StatTiles.DeltaDirection.
 type SimulationRunGroupReportDocumentHeadlineStatTilesDeltaDirection string
@@ -49560,12 +50229,12 @@ type SimulationRunMetricResult struct {
 // SimulationRunMetricResultOutputType defines model for SimulationRunMetricResult.OutputType.
 type SimulationRunMetricResultOutputType string
 
-// SimulationRunPlanJobAttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the run retried simulations: ones your agent never spoke on, or ones invalidated for an issue on Roark’s side.
+// SimulationRunPlanJobAttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the run retried invalidated simulations.
 type SimulationRunPlanJobAttemptSummary struct {
 	// AttemptCount Every simulation placed, retries included. Each is a separate, billed call.
 	AttemptCount int `json:"attemptCount"`
 
-	// RetryCount Simulations placed as a retry of an earlier attempt: one your agent never spoke on, or one invalidated for an issue on Roark’s side.
+	// RetryCount Simulations placed as a retry of an earlier attempt that was invalidated.
 	RetryCount int `json:"retryCount"`
 
 	// SilentAttemptCount Simulations your agent never spoke on, including the ones a retry replaced.
@@ -49732,12 +50401,12 @@ type SimulationRunPlanJobFailedWebhookEvent string
 // Example: 1.0
 type SimulationRunPlanJobFailedWebhookVersion string
 
-// SimulationRunPlanJobPendingRetry A retry waiting to dial: of a simulation your agent never spoke on, waiting out its backoff, or of one invalidated for an issue on Roark’s side.
+// SimulationRunPlanJobPendingRetry A retry of an invalidated simulation, waiting to dial. One whose agent never spoke waits out the plan’s `noResponseRetryBackoffSeconds` first.
 type SimulationRunPlanJobPendingRetry struct {
 	// AttemptNumber Its place among its test case’s attempts, 2 for the first retry.
 	AttemptNumber int `json:"attemptNumber"`
 
-	// MaxAttempts The most attempts a test case can get on this run: the plan’s `maxNoResponseRetries` plus 1.
+	// MaxAttempts The most attempts a test case can get on this run: the plan’s `maxInvalidatedRetries` plus 1.
 	MaxAttempts int `json:"maxAttempts"`
 
 	// ScheduledAt When the retry dials, ISO 8601. It may wait longer behind the run’s concurrency limit.
@@ -49993,7 +50662,7 @@ type SimulationRunPlanJobVerdictFailure2 struct {
 	// NeverSpokeCalls Test cases your agent never spoke on, judged on each test case’s last attempt: a silent simulation a retry later reached your agent on does not count here.
 	NeverSpokeCalls int `json:"neverSpokeCalls"`
 
-	// SilentAttempts Every simulation your agent never spoke on, including the ones a retry replaced. Above `neverSpokeCalls` only when the plan retries silent simulations (`maxNoResponseRetries`).
+	// SilentAttempts Every simulation your agent never spoke on, including the ones a retry replaced. Above `neverSpokeCalls` only when the plan retries invalidated simulations (`maxInvalidatedRetries`).
 	SilentAttempts *int `json:"silentAttempts,omitempty"`
 
 	// TotalCalls Every test case of the run whose last attempt reached your agent.
@@ -50104,7 +50773,7 @@ type SimulationRunRescoreMetric struct {
 //
 // Example: {"attemptSummary":{"attemptCount":10,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":10},"breakdowns":{"byAgent":[],"byPersona":[]},"calls":[{"agentName":"Front desk","attemptNumber":1,"callId":"6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7f8a9b","checks":[{"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricName":"Booked appointment","passed":false}],"counted":true,"durationMs":94000,"passed":false,"personaName":"Ana","retryOfSimulationJobId":null,"simulationJobId":"1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d","status":"COMPLETED","values":[]}],"comparison":null,"debrief":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"metrics":[{"check":{"evaluatedCalls":10,"failedCalls":3,"passRate":70,"passedCalls":7},"customerFlows":null,"distribution":[{"count":7,"value":"true"},{"count":3,"value":"false"}],"evaluatedCalls":10,"inScopeCalls":10,"isCheck":true,"metricDefinitionId":"bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb","metricId":"booked_appointment_check","name":"Booked appointment","numeric":null,"outputType":"BOOLEAN","sampleSize":10,"unitSymbol":null}],"run":{"createdAt":"2026-10-11T14:00:00.000Z","durationMs":278000,"endedAt":"2026-10-11T14:04:41.000Z","runNumber":42,"simulationRunPlanId":"550e8400-e29b-41d4-a716-446655440000","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","simulationRunPlanName":"Appointment booking regression","startedAt":"2026-10-11T14:00:03.000Z","status":"COMPLETED","triggeredBy":"TRIGGERED_FROM_API"},"summary":{"callPassRate":70,"checkPassRate":85,"completedCalls":10,"countedCalls":10,"evaluatedCalls":10,"failedCalls":3,"passedCalls":7,"score":85,"totalCalls":10},"sweepAttribution":null,"verdict":null}
 type SimulationRunResults struct {
-	// AttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the run retried simulations: ones your agent never spoke on, or ones invalidated for an issue on Roark’s side.
+	// AttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the run retried invalidated simulations.
 	AttemptSummary SimulationRunPlanJobAttemptSummary `json:"attemptSummary"`
 	Breakdowns     struct {
 		ByAgent   []SimulationRunResultsGroup `json:"byAgent"`
@@ -51301,6 +51970,9 @@ type UpdateAgentEndpointInput struct {
 
 	// OutboundDialType Outbound dial type: NONE or HTTP_REQUEST
 	OutboundDialType *UpdateAgentEndpointInputOutboundDialType `json:"outboundDialType,omitempty"`
+
+	// Value A new phone number in E.164 format (e.g., +12345678900). Changing the number replaces the endpoint: the response has a new id, saved simulation run plans move to it, and past conversations stay on the old endpoint.
+	Value *string `json:"value,omitempty"`
 }
 
 // UpdateAgentEndpointInputOutboundDialType Outbound dial type: NONE or HTTP_REQUEST
@@ -52176,10 +52848,11 @@ type UpdateOrgProjectInputCategory string
 
 // UpdateOrgProjectMemberInput defines model for UpdateOrgProjectMemberInput.
 type UpdateOrgProjectMemberInput struct {
+	// Role Project role. `ADMIN` manages the project and its members, `MEMBER` works in it, `VIEWER` reads it. `OWNER` is a legacy name with the same access as `ADMIN`.
 	Role UpdateOrgProjectMemberInputRole `json:"role"`
 }
 
-// UpdateOrgProjectMemberInputRole defines model for UpdateOrgProjectMemberInput.Role.
+// UpdateOrgProjectMemberInputRole Project role. `ADMIN` manages the project and its members, `MEMBER` works in it, `VIEWER` reads it. `OWNER` is a legacy name with the same access as `ADMIN`.
 type UpdateOrgProjectMemberInputRole string
 
 // UpdatePhoneNumberInput Input for relabelling or reassigning a phone number
@@ -52282,11 +52955,19 @@ type UpdateRunPlanInput struct {
 	// MaxConcurrentJobs Maximum number of concurrent simulation jobs
 	MaxConcurrentJobs *int `json:"maxConcurrentJobs,omitempty"`
 
-	// MaxNoResponseRetries How many more times to run a test case when the agent under test never responds: it never speaks on a call or never replies in a chat (0-10). 0 turns retries off. This setting retries only attempts your agent never responded on: failed checks are never retried.
+	// MaxInvalidatedRetries How many more times to run a test case when an attempt is invalidated (0-3). 0 turns retries off.
+	// An attempt is invalidated when it cannot be scored: your agent never responded, a strict flow went off script at a step that invalidates the call,
+	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
-	// Each retry is a separate attempt, billed like any other, so a plan retrying N times can place up to N + 1 calls per test case.
-	// Every silent attempt stays on the run with its own call; the run settles once each test case has a final attempt, and the
-	// agent never spoke verdict is judged on each test case’s last attempt.
+	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
+	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
+	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
+	// decides a step as soon as its call ends.
+	MaxInvalidatedRetries *int `json:"maxInvalidatedRetries,omitempty"`
+
+	// MaxNoResponseRetries Deprecated: use `maxInvalidatedRetries`, which retries every invalidated attempt, not only those your agent never responded on. Still accepted (0-10) and read as `maxInvalidatedRetries`, capped at 3; ignored when `maxInvalidatedRetries` is given.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	MaxNoResponseRetries *int `json:"maxNoResponseRetries,omitempty"`
 
 	// MaxSimulationDurationSeconds Maximum duration in seconds for each simulation
@@ -52298,7 +52979,7 @@ type UpdateRunPlanInput struct {
 	// Name Name of the run plan
 	Name *string `json:"name,omitempty"`
 
-	// NoResponseRetryBackoffSeconds Seconds a retry waits before it dials (30-600). Only used when `maxNoResponseRetries` is above 0.
+	// NoResponseRetryBackoffSeconds Seconds the retry of an attempt your agent never responded on waits before it dials (30-600). Any other retry starts straight away. Only used when `maxInvalidatedRetries` is above 0.
 	NoResponseRetryBackoffSeconds *int `json:"noResponseRetryBackoffSeconds,omitempty"`
 
 	// Notifications Replaces where each run's report is sent, as a whole. `null` turns notifications off. Omitted keeps them. A run whose report already went out is not sent again.
@@ -55213,6 +55894,14 @@ type GetV1PhoneNumberAvailableParamsCountry string
 // GetV1PhoneNumberAvailableParamsNumberType defines parameters for GetV1PhoneNumberAvailable.
 type GetV1PhoneNumberAvailableParamsNumberType string
 
+// GetV1PhoneNumberEndUserParams defines parameters for GetV1PhoneNumberEndUser.
+type GetV1PhoneNumberEndUserParams struct {
+	Country GetV1PhoneNumberEndUserParamsCountry `form:"country" json:"country"`
+}
+
+// GetV1PhoneNumberEndUserParamsCountry defines parameters for GetV1PhoneNumberEndUser.
+type GetV1PhoneNumberEndUserParamsCountry string
+
 // GetV1SimulationEnvironmentParams defines parameters for GetV1SimulationEnvironment.
 type GetV1SimulationEnvironmentParams struct {
 	Limit *int    `form:"limit,omitempty" json:"limit,omitempty"`
@@ -55556,6 +56245,12 @@ type PutV1PersonaByPersonaIdJSONRequestBody PutV1PersonaByPersonaIdJSONBody
 
 // PostV1PhoneNumberJSONRequestBody defines body for PostV1PhoneNumber for application/json ContentType.
 type PostV1PhoneNumberJSONRequestBody = CreatePhoneNumberInput
+
+// PostV1PhoneNumberEndUserJSONRequestBody defines body for PostV1PhoneNumberEndUser for application/json ContentType.
+type PostV1PhoneNumberEndUserJSONRequestBody = CreateEndUserInput
+
+// PostV1PhoneNumberEndUserDocumentUploadJSONRequestBody defines body for PostV1PhoneNumberEndUserDocumentUpload for application/json ContentType.
+type PostV1PhoneNumberEndUserDocumentUploadJSONRequestBody = CreateEndUserDocumentUploadInput
 
 // PutV1PhoneNumberByPhoneNumberIdJSONRequestBody defines body for PutV1PhoneNumberByPhoneNumberId for application/json ContentType.
 type PutV1PhoneNumberByPhoneNumberIdJSONRequestBody = UpdatePhoneNumberInput
@@ -69601,7 +70296,7 @@ type ClientInterface interface {
 
 	// PostV1AgentEndpointWithBody Create an agent endpoint
 	//
-	// Creates a new agent endpoint for the authenticated project.
+	// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -69610,12 +70305,19 @@ type ClientInterface interface {
 
 	// PostV1AgentEndpoint Create an agent endpoint
 	//
-	// Creates a new agent endpoint for the authenticated project.
+	// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
 	//
 	// Takes a body of the `application/json` content type.
 	//
 	// Corresponds with POST /v1/agent/endpoint (the `PostV1AgentEndpoint` operationId).
 	PostV1AgentEndpoint(ctx context.Context, body PostV1AgentEndpointJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DeleteV1AgentEndpointByEndpointId Delete an agent endpoint
+	//
+	// Soft-deletes an agent endpoint by its ID. Past conversations keep it, and new ones are no longer matched to it. Fails with 409 while saved simulation run plans use the endpoint; the error names them. Remove the endpoint from those plans first. Fails with 403 when the agent is managed in config as code.
+	//
+	// Corresponds with DELETE /v1/agent/endpoint/{endpointId} (the `DeleteV1AgentEndpointByEndpointId` operationId).
+	DeleteV1AgentEndpointByEndpointId(ctx context.Context, endpointId string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1AgentEndpointByEndpointId Get an agent endpoint
 	//
@@ -69626,7 +70328,7 @@ type ClientInterface interface {
 
 	// PutV1AgentEndpointByEndpointIdWithBody Update an agent endpoint
 	//
-	// Updates an existing agent endpoint by its ID. Only environment and outboundDialType can be modified.
+	// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -69635,7 +70337,7 @@ type ClientInterface interface {
 
 	// PutV1AgentEndpointByEndpointId Update an agent endpoint
 	//
-	// Updates an existing agent endpoint by its ID. Only environment and outboundDialType can be modified.
+	// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -70092,7 +70794,7 @@ type ClientInterface interface {
 
 	// GetV1CallByCallIdCost Get call cost
 	//
-	// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). Requires an API key with the `billing:read` permission.
+	// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: its total is 0 and it has no lines. Requires an API key with the `billing:read` permission.
 	//
 	// Corresponds with GET /v1/call/{callId}/cost (the `GetV1CallByCallIdCost` operationId).
 	GetV1CallByCallIdCost(ctx context.Context, callId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -71778,6 +72480,13 @@ type ClientInterface interface {
 	// Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
 	PutV1MetricPronunciationListsByListIdEntries(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// GetV1OrgMember List organization members
+	//
+	// List everyone in the organization with their organization role and their project roles. Owners and admins have admin access to every project, with or without a project role.
+	//
+	// Corresponds with GET /v1/org/member (the `GetV1OrgMember` operationId).
+	GetV1OrgMember(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// GetV1OrgProject List projects
 	//
 	// List projects in the organization the API key belongs to. Paginated (max 101 per page): pass `page`/`limit` and keep paging until a page returns fewer than `limit` items.
@@ -71894,14 +72603,14 @@ type ClientInterface interface {
 
 	// DeleteV1OrgProjectByProjectIdMemberByMemberId Remove a project member
 	//
-	// Remove a member from the project. The last owner/admin cannot be removed (409).
+	// Remove a member from the project.
 	//
 	// Corresponds with DELETE /v1/org/project/{projectId}/member/{memberId} (the `DeleteV1OrgProjectByProjectIdMemberByMemberId` operationId).
 	DeleteV1OrgProjectByProjectIdMemberByMemberId(ctx context.Context, projectId string, memberId string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PutV1OrgProjectByProjectIdMemberByMemberIdWithBody Update a project member's role
 	//
-	// Change a project member role.
+	// Change a project member role. `OWNER` is a legacy name for `ADMIN`. Organization owners and admins have admin access to every project whatever their project role.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -71910,7 +72619,7 @@ type ClientInterface interface {
 
 	// PutV1OrgProjectByProjectIdMemberByMemberId Update a project member's role
 	//
-	// Change a project member role.
+	// Change a project member role. `OWNER` is a legacy name for `ADMIN`. Organization owners and admins have admin access to every project whatever their project role.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -72013,6 +72722,49 @@ type ClientInterface interface {
 	// Corresponds with GET /v1/phone-number/available (the `GetV1PhoneNumberAvailable` operationId).
 	GetV1PhoneNumberAvailable(ctx context.Context, params *GetV1PhoneNumberAvailableParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// GetV1PhoneNumberEndUser Get the end user on file
+	//
+	// Returns the end user the organization has on file for a country whose numbers must be registered to one (Malta), or null when there is none yet. A Maltese number bought while the end user is ready is registered to it and verified by the carrier.
+	//
+	// Corresponds with GET /v1/phone-number/end-user (the `GetV1PhoneNumberEndUser` operationId).
+	GetV1PhoneNumberEndUser(ctx context.Context, params *GetV1PhoneNumberEndUserParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1PhoneNumberEndUserWithBody Submit the end user
+	//
+	// Puts the end user on file for a country whose numbers must be registered to one (Malta) and hands it to the carrier. Upload each document first. Once the response says ready, Maltese numbers can be bought, and each goes through a short carrier verification before it takes calls. A record whose hand-off failed can be submitted again; one that is ready cannot be replaced here (409).
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/phone-number/end-user (the `PostV1PhoneNumberEndUser` operationId).
+	PostV1PhoneNumberEndUserWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1PhoneNumberEndUser Submit the end user
+	//
+	// Puts the end user on file for a country whose numbers must be registered to one (Malta) and hands it to the carrier. Upload each document first. Once the response says ready, Maltese numbers can be bought, and each goes through a short carrier verification before it takes calls. A record whose hand-off failed can be submitted again; one that is ready cannot be replaced here (409).
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/phone-number/end-user (the `PostV1PhoneNumberEndUser` operationId).
+	PostV1PhoneNumberEndUser(ctx context.Context, body PostV1PhoneNumberEndUserJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1PhoneNumberEndUserDocumentUploadWithBody Upload an end-user document
+	//
+	// Returns a short-lived URL to PUT one proof document to (PDF, JPEG or PNG, at most 4 MB), and the key that names it in POST /v1/phone-number/end-user. Documents are stored privately.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/phone-number/end-user/document-upload (the `PostV1PhoneNumberEndUserDocumentUpload` operationId).
+	PostV1PhoneNumberEndUserDocumentUploadWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1PhoneNumberEndUserDocumentUpload Upload an end-user document
+	//
+	// Returns a short-lived URL to PUT one proof document to (PDF, JPEG or PNG, at most 4 MB), and the key that names it in POST /v1/phone-number/end-user. Documents are stored privately.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/phone-number/end-user/document-upload (the `PostV1PhoneNumberEndUserDocumentUpload` operationId).
+	PostV1PhoneNumberEndUserDocumentUpload(ctx context.Context, body PostV1PhoneNumberEndUserDocumentUploadJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DeleteV1PhoneNumberByPhoneNumberId Release a phone number
 	//
 	// Gives the number back to the carrier. This cannot be undone: rent stops today and nothing is refunded.
@@ -72037,6 +72789,13 @@ type ClientInterface interface {
 	//
 	// Corresponds with PUT /v1/phone-number/{phoneNumberId} (the `PutV1PhoneNumberByPhoneNumberId` operationId).
 	PutV1PhoneNumberByPhoneNumberId(ctx context.Context, phoneNumberId openapi_types.UUID, body PutV1PhoneNumberByPhoneNumberIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1PhoneNumberByPhoneNumberIdRefreshVerification Refresh a phone number's verification
+	//
+	// Asks the carrier where its verification of a number for the organization's end user stands, keeps the answer and returns the number. Only a PENDING verification can change; any other number is returned as it is.
+	//
+	// Corresponds with POST /v1/phone-number/{phoneNumberId}/refresh-verification (the `PostV1PhoneNumberByPhoneNumberIdRefreshVerification` operationId).
+	PostV1PhoneNumberByPhoneNumberIdRefreshVerification(ctx context.Context, phoneNumberId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1Projects List accessible projects
 	//
@@ -72378,7 +73137,7 @@ type ClientInterface interface {
 
 	// GetV1SimulationPlanJobByJobIdCost Get a simulation run's cost
 	//
-	// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). Requires an API key with the `billing:read` permission.
+	// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: it adds nothing to the totals and is not listed. Requires an API key with the `billing:read` permission.
 	//
 	// Corresponds with GET /v1/simulation/plan/job/{jobId}/cost (the `GetV1SimulationPlanJobByJobIdCost` operationId).
 	GetV1SimulationPlanJobByJobIdCost(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -73099,7 +73858,7 @@ func (c *Client) GetV1AgentEndpoint(ctx context.Context, params *GetV1AgentEndpo
 
 // PostV1AgentEndpointWithBody Create an agent endpoint
 //
-// Creates a new agent endpoint for the authenticated project.
+// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
 //
 // Takes any type of body and a specified content type.
 //
@@ -73118,13 +73877,30 @@ func (c *Client) PostV1AgentEndpointWithBody(ctx context.Context, contentType st
 
 // PostV1AgentEndpoint Create an agent endpoint
 //
-// Creates a new agent endpoint for the authenticated project.
+// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
 //
 // Takes a body of the `application/json` content type.
 //
 // Corresponds with POST /v1/agent/endpoint (the `PostV1AgentEndpoint` operationId).
 func (c *Client) PostV1AgentEndpoint(ctx context.Context, body PostV1AgentEndpointJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPostV1AgentEndpointRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// DeleteV1AgentEndpointByEndpointId Delete an agent endpoint
+//
+// Soft-deletes an agent endpoint by its ID. Past conversations keep it, and new ones are no longer matched to it. Fails with 409 while saved simulation run plans use the endpoint; the error names them. Remove the endpoint from those plans first. Fails with 403 when the agent is managed in config as code.
+//
+// Corresponds with DELETE /v1/agent/endpoint/{endpointId} (the `DeleteV1AgentEndpointByEndpointId` operationId).
+func (c *Client) DeleteV1AgentEndpointByEndpointId(ctx context.Context, endpointId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDeleteV1AgentEndpointByEndpointIdRequest(c.Server, endpointId)
 	if err != nil {
 		return nil, err
 	}
@@ -73154,7 +73930,7 @@ func (c *Client) GetV1AgentEndpointByEndpointId(ctx context.Context, endpointId 
 
 // PutV1AgentEndpointByEndpointIdWithBody Update an agent endpoint
 //
-// Updates an existing agent endpoint by its ID. Only environment and outboundDialType can be modified.
+// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
 //
 // Takes any type of body and a specified content type.
 //
@@ -73173,7 +73949,7 @@ func (c *Client) PutV1AgentEndpointByEndpointIdWithBody(ctx context.Context, end
 
 // PutV1AgentEndpointByEndpointId Update an agent endpoint
 //
-// Updates an existing agent endpoint by its ID. Only environment and outboundDialType can be modified.
+// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
 //
 // Takes a body of the `application/json` content type.
 //
@@ -74130,7 +74906,7 @@ func (c *Client) GetV1CallByCallId(ctx context.Context, callId openapi_types.UUI
 
 // GetV1CallByCallIdCost Get call cost
 //
-// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). Requires an API key with the `billing:read` permission.
+// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: its total is 0 and it has no lines. Requires an API key with the `billing:read` permission.
 //
 // Corresponds with GET /v1/call/{callId}/cost (the `GetV1CallByCallIdCost` operationId).
 func (c *Client) GetV1CallByCallIdCost(ctx context.Context, callId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -77746,6 +78522,23 @@ func (c *Client) PutV1MetricPronunciationListsByListIdEntries(ctx context.Contex
 	return c.Client.Do(req)
 }
 
+// GetV1OrgMember List organization members
+//
+// List everyone in the organization with their organization role and their project roles. Owners and admins have admin access to every project, with or without a project role.
+//
+// Corresponds with GET /v1/org/member (the `GetV1OrgMember` operationId).
+func (c *Client) GetV1OrgMember(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1OrgMemberRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // GetV1OrgProject List projects
 //
 // List projects in the organization the API key belongs to. Paginated (max 101 per page): pass `page`/`limit` and keep paging until a page returns fewer than `limit` items.
@@ -78002,7 +78795,7 @@ func (c *Client) PostV1OrgProjectByProjectIdMember(ctx context.Context, projectI
 
 // DeleteV1OrgProjectByProjectIdMemberByMemberId Remove a project member
 //
-// Remove a member from the project. The last owner/admin cannot be removed (409).
+// Remove a member from the project.
 //
 // Corresponds with DELETE /v1/org/project/{projectId}/member/{memberId} (the `DeleteV1OrgProjectByProjectIdMemberByMemberId` operationId).
 func (c *Client) DeleteV1OrgProjectByProjectIdMemberByMemberId(ctx context.Context, projectId string, memberId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -78019,7 +78812,7 @@ func (c *Client) DeleteV1OrgProjectByProjectIdMemberByMemberId(ctx context.Conte
 
 // PutV1OrgProjectByProjectIdMemberByMemberIdWithBody Update a project member's role
 //
-// Change a project member role.
+// Change a project member role. `OWNER` is a legacy name for `ADMIN`. Organization owners and admins have admin access to every project whatever their project role.
 //
 // Takes any type of body and a specified content type.
 //
@@ -78038,7 +78831,7 @@ func (c *Client) PutV1OrgProjectByProjectIdMemberByMemberIdWithBody(ctx context.
 
 // PutV1OrgProjectByProjectIdMemberByMemberId Update a project member's role
 //
-// Change a project member role.
+// Change a project member role. `OWNER` is a legacy name for `ADMIN`. Organization owners and admins have admin access to every project whatever their project role.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -78271,6 +79064,99 @@ func (c *Client) GetV1PhoneNumberAvailable(ctx context.Context, params *GetV1Pho
 	return c.Client.Do(req)
 }
 
+// GetV1PhoneNumberEndUser Get the end user on file
+//
+// Returns the end user the organization has on file for a country whose numbers must be registered to one (Malta), or null when there is none yet. A Maltese number bought while the end user is ready is registered to it and verified by the carrier.
+//
+// Corresponds with GET /v1/phone-number/end-user (the `GetV1PhoneNumberEndUser` operationId).
+func (c *Client) GetV1PhoneNumberEndUser(ctx context.Context, params *GetV1PhoneNumberEndUserParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1PhoneNumberEndUserRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1PhoneNumberEndUserWithBody Submit the end user
+//
+// Puts the end user on file for a country whose numbers must be registered to one (Malta) and hands it to the carrier. Upload each document first. Once the response says ready, Maltese numbers can be bought, and each goes through a short carrier verification before it takes calls. A record whose hand-off failed can be submitted again; one that is ready cannot be replaced here (409).
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/phone-number/end-user (the `PostV1PhoneNumberEndUser` operationId).
+func (c *Client) PostV1PhoneNumberEndUserWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1PhoneNumberEndUserRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1PhoneNumberEndUser Submit the end user
+//
+// Puts the end user on file for a country whose numbers must be registered to one (Malta) and hands it to the carrier. Upload each document first. Once the response says ready, Maltese numbers can be bought, and each goes through a short carrier verification before it takes calls. A record whose hand-off failed can be submitted again; one that is ready cannot be replaced here (409).
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/phone-number/end-user (the `PostV1PhoneNumberEndUser` operationId).
+func (c *Client) PostV1PhoneNumberEndUser(ctx context.Context, body PostV1PhoneNumberEndUserJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1PhoneNumberEndUserRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1PhoneNumberEndUserDocumentUploadWithBody Upload an end-user document
+//
+// Returns a short-lived URL to PUT one proof document to (PDF, JPEG or PNG, at most 4 MB), and the key that names it in POST /v1/phone-number/end-user. Documents are stored privately.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/phone-number/end-user/document-upload (the `PostV1PhoneNumberEndUserDocumentUpload` operationId).
+func (c *Client) PostV1PhoneNumberEndUserDocumentUploadWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1PhoneNumberEndUserDocumentUploadRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1PhoneNumberEndUserDocumentUpload Upload an end-user document
+//
+// Returns a short-lived URL to PUT one proof document to (PDF, JPEG or PNG, at most 4 MB), and the key that names it in POST /v1/phone-number/end-user. Documents are stored privately.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/phone-number/end-user/document-upload (the `PostV1PhoneNumberEndUserDocumentUpload` operationId).
+func (c *Client) PostV1PhoneNumberEndUserDocumentUpload(ctx context.Context, body PostV1PhoneNumberEndUserDocumentUploadJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1PhoneNumberEndUserDocumentUploadRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // DeleteV1PhoneNumberByPhoneNumberId Release a phone number
 //
 // Gives the number back to the carrier. This cannot be undone: rent stops today and nothing is refunded.
@@ -78316,6 +79202,23 @@ func (c *Client) PutV1PhoneNumberByPhoneNumberIdWithBody(ctx context.Context, ph
 // Corresponds with PUT /v1/phone-number/{phoneNumberId} (the `PutV1PhoneNumberByPhoneNumberId` operationId).
 func (c *Client) PutV1PhoneNumberByPhoneNumberId(ctx context.Context, phoneNumberId openapi_types.UUID, body PutV1PhoneNumberByPhoneNumberIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPutV1PhoneNumberByPhoneNumberIdRequest(c.Server, phoneNumberId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1PhoneNumberByPhoneNumberIdRefreshVerification Refresh a phone number's verification
+//
+// Asks the carrier where its verification of a number for the organization's end user stands, keeps the answer and returns the number. Only a PENDING verification can change; any other number is returned as it is.
+//
+// Corresponds with POST /v1/phone-number/{phoneNumberId}/refresh-verification (the `PostV1PhoneNumberByPhoneNumberIdRefreshVerification` operationId).
+func (c *Client) PostV1PhoneNumberByPhoneNumberIdRefreshVerification(ctx context.Context, phoneNumberId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1PhoneNumberByPhoneNumberIdRefreshVerificationRequest(c.Server, phoneNumberId)
 	if err != nil {
 		return nil, err
 	}
@@ -79026,7 +79929,7 @@ func (c *Client) PostV1SimulationPlanJobByJobIdCancel(ctx context.Context, jobId
 
 // GetV1SimulationPlanJobByJobIdCost Get a simulation run's cost
 //
-// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). Requires an API key with the `billing:read` permission.
+// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: it adds nothing to the totals and is not listed. Requires an API key with the `billing:read` permission.
 //
 // Corresponds with GET /v1/simulation/plan/job/{jobId}/cost (the `GetV1SimulationPlanJobByJobIdCost` operationId).
 func (c *Client) GetV1SimulationPlanJobByJobIdCost(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -80427,6 +81330,40 @@ func NewPostV1AgentEndpointRequestWithBody(server string, contentType string, bo
 	}
 
 	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDeleteV1AgentEndpointByEndpointIdRequest constructs an http.Request for the DeleteV1AgentEndpointByEndpointId method
+func NewDeleteV1AgentEndpointByEndpointIdRequest(server string, endpointId string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "endpointId", endpointId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/agent/endpoint/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
 
 	return req, nil
 }
@@ -88755,6 +89692,33 @@ func NewPutV1MetricPronunciationListsByListIdEntriesRequestWithBody(server strin
 	return req, nil
 }
 
+// NewGetV1OrgMemberRequest constructs an http.Request for the GetV1OrgMember method
+func NewGetV1OrgMemberRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/org/member")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewGetV1OrgProjectRequest constructs an http.Request for the GetV1OrgProject method
 func NewGetV1OrgProjectRequest(server string, params *GetV1OrgProjectParams) (*http.Request, error) {
 	var err error
@@ -89757,6 +90721,136 @@ func NewGetV1PhoneNumberAvailableRequest(server string, params *GetV1PhoneNumber
 	return req, nil
 }
 
+// NewGetV1PhoneNumberEndUserRequest constructs an http.Request for the GetV1PhoneNumberEndUser method
+func NewGetV1PhoneNumberEndUserRequest(server string, params *GetV1PhoneNumberEndUserParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/phone-number/end-user")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "country", params.Country, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+			return nil, err
+		} else {
+			for _, qp := range strings.Split(queryFrag, "&") {
+				rawQueryFragments = append(rawQueryFragments, qp)
+			}
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPostV1PhoneNumberEndUserRequest calls the generic PostV1PhoneNumberEndUser builder with application/json body
+func NewPostV1PhoneNumberEndUserRequest(server string, body PostV1PhoneNumberEndUserJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1PhoneNumberEndUserRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewPostV1PhoneNumberEndUserRequestWithBody constructs an http.Request for the PostV1PhoneNumberEndUser method, with any body, and a specified content type
+func NewPostV1PhoneNumberEndUserRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/phone-number/end-user")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewPostV1PhoneNumberEndUserDocumentUploadRequest calls the generic PostV1PhoneNumberEndUserDocumentUpload builder with application/json body
+func NewPostV1PhoneNumberEndUserDocumentUploadRequest(server string, body PostV1PhoneNumberEndUserDocumentUploadJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1PhoneNumberEndUserDocumentUploadRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewPostV1PhoneNumberEndUserDocumentUploadRequestWithBody constructs an http.Request for the PostV1PhoneNumberEndUserDocumentUpload method, with any body, and a specified content type
+func NewPostV1PhoneNumberEndUserDocumentUploadRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/phone-number/end-user/document-upload")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewDeleteV1PhoneNumberByPhoneNumberIdRequest constructs an http.Request for the DeleteV1PhoneNumberByPhoneNumberId method
 func NewDeleteV1PhoneNumberByPhoneNumberIdRequest(server string, phoneNumberId openapi_types.UUID) (*http.Request, error) {
 	var err error
@@ -89834,6 +90928,40 @@ func NewPutV1PhoneNumberByPhoneNumberIdRequestWithBody(server string, phoneNumbe
 	}
 
 	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewPostV1PhoneNumberByPhoneNumberIdRefreshVerificationRequest constructs an http.Request for the PostV1PhoneNumberByPhoneNumberIdRefreshVerification method
+func NewPostV1PhoneNumberByPhoneNumberIdRefreshVerificationRequest(server string, phoneNumberId openapi_types.UUID) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "phoneNumberId", phoneNumberId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/phone-number/%s/refresh-verification", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
 
 	return req, nil
 }
@@ -92655,7 +93783,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentEndpointWithBodyWithResponse Create an agent endpoint
 	//
-	// Creates a new agent endpoint for the authenticated project.
+	// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -92664,12 +93792,21 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentEndpointWithResponse Create an agent endpoint
 	//
-	// Creates a new agent endpoint for the authenticated project.
+	// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with POST /v1/agent/endpoint (the `PostV1AgentEndpoint` operationId).
 	PostV1AgentEndpointWithResponse(ctx context.Context, body PostV1AgentEndpointJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1AgentEndpointResponse, error)
+
+	// DeleteV1AgentEndpointByEndpointIdWithResponse Delete an agent endpoint
+	//
+	// Soft-deletes an agent endpoint by its ID. Past conversations keep it, and new ones are no longer matched to it. Fails with 409 while saved simulation run plans use the endpoint; the error names them. Remove the endpoint from those plans first. Fails with 403 when the agent is managed in config as code.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with DELETE /v1/agent/endpoint/{endpointId} (the `DeleteV1AgentEndpointByEndpointId` operationId).
+	DeleteV1AgentEndpointByEndpointIdWithResponse(ctx context.Context, endpointId string, reqEditors ...RequestEditorFn) (*DeleteV1AgentEndpointByEndpointIdResponse, error)
 
 	// GetV1AgentEndpointByEndpointIdWithResponse Get an agent endpoint
 	//
@@ -92682,7 +93819,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentEndpointByEndpointIdWithBodyWithResponse Update an agent endpoint
 	//
-	// Updates an existing agent endpoint by its ID. Only environment and outboundDialType can be modified.
+	// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -92691,7 +93828,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentEndpointByEndpointIdWithResponse Update an agent endpoint
 	//
-	// Updates an existing agent endpoint by its ID. Only environment and outboundDialType can be modified.
+	// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -93194,7 +94331,7 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1CallByCallIdCostWithResponse Get call cost
 	//
-	// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). Requires an API key with the `billing:read` permission.
+	// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: its total is 0 and it has no lines. Requires an API key with the `billing:read` permission.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -95038,6 +96175,15 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
 	PutV1MetricPronunciationListsByListIdEntriesWithResponse(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1MetricPronunciationListsByListIdEntriesResponse, error)
 
+	// GetV1OrgMemberWithResponse List organization members
+	//
+	// List everyone in the organization with their organization role and their project roles. Owners and admins have admin access to every project, with or without a project role.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/org/member (the `GetV1OrgMember` operationId).
+	GetV1OrgMemberWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1OrgMemberResponse, error)
+
 	// GetV1OrgProjectWithResponse List projects
 	//
 	// List projects in the organization the API key belongs to. Paginated (max 101 per page): pass `page`/`limit` and keep paging until a page returns fewer than `limit` items.
@@ -95166,7 +96312,7 @@ type ClientWithResponsesInterface interface {
 
 	// DeleteV1OrgProjectByProjectIdMemberByMemberIdWithResponse Remove a project member
 	//
-	// Remove a member from the project. The last owner/admin cannot be removed (409).
+	// Remove a member from the project.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -95175,7 +96321,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1OrgProjectByProjectIdMemberByMemberIdWithBodyWithResponse Update a project member's role
 	//
-	// Change a project member role.
+	// Change a project member role. `OWNER` is a legacy name for `ADMIN`. Organization owners and admins have admin access to every project whatever their project role.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -95184,7 +96330,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1OrgProjectByProjectIdMemberByMemberIdWithResponse Update a project member's role
 	//
-	// Change a project member role.
+	// Change a project member role. `OWNER` is a legacy name for `ADMIN`. Organization owners and admins have admin access to every project whatever their project role.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -95299,6 +96445,51 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with GET /v1/phone-number/available (the `GetV1PhoneNumberAvailable` operationId).
 	GetV1PhoneNumberAvailableWithResponse(ctx context.Context, params *GetV1PhoneNumberAvailableParams, reqEditors ...RequestEditorFn) (*GetV1PhoneNumberAvailableResponse, error)
 
+	// GetV1PhoneNumberEndUserWithResponse Get the end user on file
+	//
+	// Returns the end user the organization has on file for a country whose numbers must be registered to one (Malta), or null when there is none yet. A Maltese number bought while the end user is ready is registered to it and verified by the carrier.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/phone-number/end-user (the `GetV1PhoneNumberEndUser` operationId).
+	GetV1PhoneNumberEndUserWithResponse(ctx context.Context, params *GetV1PhoneNumberEndUserParams, reqEditors ...RequestEditorFn) (*GetV1PhoneNumberEndUserResponse, error)
+
+	// PostV1PhoneNumberEndUserWithBodyWithResponse Submit the end user
+	//
+	// Puts the end user on file for a country whose numbers must be registered to one (Malta) and hands it to the carrier. Upload each document first. Once the response says ready, Maltese numbers can be bought, and each goes through a short carrier verification before it takes calls. A record whose hand-off failed can be submitted again; one that is ready cannot be replaced here (409).
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/phone-number/end-user (the `PostV1PhoneNumberEndUser` operationId).
+	PostV1PhoneNumberEndUserWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1PhoneNumberEndUserResponse, error)
+
+	// PostV1PhoneNumberEndUserWithResponse Submit the end user
+	//
+	// Puts the end user on file for a country whose numbers must be registered to one (Malta) and hands it to the carrier. Upload each document first. Once the response says ready, Maltese numbers can be bought, and each goes through a short carrier verification before it takes calls. A record whose hand-off failed can be submitted again; one that is ready cannot be replaced here (409).
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/phone-number/end-user (the `PostV1PhoneNumberEndUser` operationId).
+	PostV1PhoneNumberEndUserWithResponse(ctx context.Context, body PostV1PhoneNumberEndUserJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1PhoneNumberEndUserResponse, error)
+
+	// PostV1PhoneNumberEndUserDocumentUploadWithBodyWithResponse Upload an end-user document
+	//
+	// Returns a short-lived URL to PUT one proof document to (PDF, JPEG or PNG, at most 4 MB), and the key that names it in POST /v1/phone-number/end-user. Documents are stored privately.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/phone-number/end-user/document-upload (the `PostV1PhoneNumberEndUserDocumentUpload` operationId).
+	PostV1PhoneNumberEndUserDocumentUploadWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1PhoneNumberEndUserDocumentUploadResponse, error)
+
+	// PostV1PhoneNumberEndUserDocumentUploadWithResponse Upload an end-user document
+	//
+	// Returns a short-lived URL to PUT one proof document to (PDF, JPEG or PNG, at most 4 MB), and the key that names it in POST /v1/phone-number/end-user. Documents are stored privately.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/phone-number/end-user/document-upload (the `PostV1PhoneNumberEndUserDocumentUpload` operationId).
+	PostV1PhoneNumberEndUserDocumentUploadWithResponse(ctx context.Context, body PostV1PhoneNumberEndUserDocumentUploadJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1PhoneNumberEndUserDocumentUploadResponse, error)
+
 	// DeleteV1PhoneNumberByPhoneNumberIdWithResponse Release a phone number
 	//
 	// Gives the number back to the carrier. This cannot be undone: rent stops today and nothing is refunded.
@@ -95325,6 +96516,15 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with PUT /v1/phone-number/{phoneNumberId} (the `PutV1PhoneNumberByPhoneNumberId` operationId).
 	PutV1PhoneNumberByPhoneNumberIdWithResponse(ctx context.Context, phoneNumberId openapi_types.UUID, body PutV1PhoneNumberByPhoneNumberIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1PhoneNumberByPhoneNumberIdResponse, error)
+
+	// PostV1PhoneNumberByPhoneNumberIdRefreshVerificationWithResponse Refresh a phone number's verification
+	//
+	// Asks the carrier where its verification of a number for the organization's end user stands, keeps the answer and returns the number. Only a PENDING verification can change; any other number is returned as it is.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/phone-number/{phoneNumberId}/refresh-verification (the `PostV1PhoneNumberByPhoneNumberIdRefreshVerification` operationId).
+	PostV1PhoneNumberByPhoneNumberIdRefreshVerificationWithResponse(ctx context.Context, phoneNumberId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse, error)
 
 	// GetV1ProjectsWithResponse List accessible projects
 	//
@@ -95706,7 +96906,7 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1SimulationPlanJobByJobIdCostWithResponse Get a simulation run's cost
 	//
-	// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). Requires an API key with the `billing:read` permission.
+	// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: it adds nothing to the totals and is not listed. Requires an API key with the `billing:read` permission.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -97277,6 +98477,8 @@ type PostV1AgentEndpointResponse struct {
 	JSON400 *ErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
 	JSON404 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -97299,6 +98501,11 @@ func (r PostV1AgentEndpointResponse) GetJSON400() *ErrorResponse {
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
 func (r PostV1AgentEndpointResponse) GetJSON401() *ErrorResponse {
 	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1AgentEndpointResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
 }
 
 // GetJSON404 returns the response for an HTTP 404 `application/json` response
@@ -97334,6 +98541,88 @@ func (r PostV1AgentEndpointResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r PostV1AgentEndpointResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type DeleteV1AgentEndpointByEndpointIdResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data The deleted agent endpoint
+		Data DeleteAgentEndpointResponse `json:"data"`
+	}
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r DeleteV1AgentEndpointByEndpointIdResponse) GetJSON200() *struct {
+	// Data The deleted agent endpoint
+	Data DeleteAgentEndpointResponse `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r DeleteV1AgentEndpointByEndpointIdResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r DeleteV1AgentEndpointByEndpointIdResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r DeleteV1AgentEndpointByEndpointIdResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r DeleteV1AgentEndpointByEndpointIdResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r DeleteV1AgentEndpointByEndpointIdResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r DeleteV1AgentEndpointByEndpointIdResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r DeleteV1AgentEndpointByEndpointIdResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DeleteV1AgentEndpointByEndpointIdResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r DeleteV1AgentEndpointByEndpointIdResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -97420,6 +98709,8 @@ type PutV1AgentEndpointByEndpointIdResponse struct {
 	JSON400 *ErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
 	JSON404 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -97442,6 +98733,11 @@ func (r PutV1AgentEndpointByEndpointIdResponse) GetJSON400() *ErrorResponse {
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
 func (r PutV1AgentEndpointByEndpointIdResponse) GetJSON401() *ErrorResponse {
 	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PutV1AgentEndpointByEndpointIdResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
 }
 
 // GetJSON404 returns the response for an HTTP 404 `application/json` response
@@ -115142,6 +116438,68 @@ func (r PutV1MetricPronunciationListsByListIdEntriesResponse) ContentType() stri
 	return ""
 }
 
+type GetV1OrgMemberResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListOrgMembersResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1OrgMemberResponse) GetJSON200() *ListOrgMembersResponse {
+	return r.JSON200
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1OrgMemberResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1OrgMemberResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1OrgMemberResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1OrgMemberResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1OrgMemberResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1OrgMemberResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1OrgMemberResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type GetV1OrgProjectResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -115901,8 +117259,6 @@ type DeleteV1OrgProjectByProjectIdMemberByMemberIdResponse struct {
 	JSON403 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
 	JSON404 *ErrorResponse
-	// JSON409 the response for an HTTP 409 `application/json` response
-	JSON409 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
 }
@@ -115927,11 +117283,6 @@ func (r DeleteV1OrgProjectByProjectIdMemberByMemberIdResponse) GetJSON403() *Err
 // GetJSON404 returns the response for an HTTP 404 `application/json` response
 func (r DeleteV1OrgProjectByProjectIdMemberByMemberIdResponse) GetJSON404() *ErrorResponse {
 	return r.JSON404
-}
-
-// GetJSON409 returns the response for an HTTP 409 `application/json` response
-func (r DeleteV1OrgProjectByProjectIdMemberByMemberIdResponse) GetJSON409() *ErrorResponse {
-	return r.JSON409
 }
 
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
@@ -115983,8 +117334,6 @@ type PutV1OrgProjectByProjectIdMemberByMemberIdResponse struct {
 	JSON403 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
 	JSON404 *ErrorResponse
-	// JSON409 the response for an HTTP 409 `application/json` response
-	JSON409 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
 }
@@ -116014,11 +117363,6 @@ func (r PutV1OrgProjectByProjectIdMemberByMemberIdResponse) GetJSON403() *ErrorR
 // GetJSON404 returns the response for an HTTP 404 `application/json` response
 func (r PutV1OrgProjectByProjectIdMemberByMemberIdResponse) GetJSON404() *ErrorResponse {
 	return r.JSON404
-}
-
-// GetJSON409 returns the response for an HTTP 409 `application/json` response
-func (r PutV1OrgProjectByProjectIdMemberByMemberIdResponse) GetJSON409() *ErrorResponse {
-	return r.JSON409
 }
 
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
@@ -117492,6 +118836,241 @@ func (r GetV1PhoneNumberAvailableResponse) ContentType() string {
 	return ""
 }
 
+type GetV1PhoneNumberEndUserResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data *EndUserResponse `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1PhoneNumberEndUserResponse) GetJSON200() *struct {
+	Data *EndUserResponse `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1PhoneNumberEndUserResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1PhoneNumberEndUserResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1PhoneNumberEndUserResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1PhoneNumberEndUserResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1PhoneNumberEndUserResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1PhoneNumberEndUserResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1PhoneNumberEndUserResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1PhoneNumberEndUserResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1PhoneNumberEndUserResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *struct {
+		// Data The end user the organization has on file for a country whose numbers must name one. Every number bought there is registered to it, and the carrier verifies each number on its own.
+		Data EndUserResponse `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r PostV1PhoneNumberEndUserResponse) GetJSON201() *struct {
+	// Data The end user the organization has on file for a country whose numbers must name one. Every number bought there is registered to it, and the carrier verifies each number on its own.
+	Data EndUserResponse `json:"data"`
+} {
+	return r.JSON201
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1PhoneNumberEndUserResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1PhoneNumberEndUserResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1PhoneNumberEndUserResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1PhoneNumberEndUserResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1PhoneNumberEndUserResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1PhoneNumberEndUserResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1PhoneNumberEndUserResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1PhoneNumberEndUserResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1PhoneNumberEndUserResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1PhoneNumberEndUserResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1PhoneNumberEndUserDocumentUploadResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *struct {
+		Data EndUserDocumentUploadResponse `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r PostV1PhoneNumberEndUserDocumentUploadResponse) GetJSON201() *struct {
+	Data EndUserDocumentUploadResponse `json:"data"`
+} {
+	return r.JSON201
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1PhoneNumberEndUserDocumentUploadResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1PhoneNumberEndUserDocumentUploadResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1PhoneNumberEndUserDocumentUploadResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1PhoneNumberEndUserDocumentUploadResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1PhoneNumberEndUserDocumentUploadResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1PhoneNumberEndUserDocumentUploadResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1PhoneNumberEndUserDocumentUploadResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1PhoneNumberEndUserDocumentUploadResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type DeleteV1PhoneNumberByPhoneNumberIdResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -117650,6 +119229,81 @@ func (r PutV1PhoneNumberByPhoneNumberIdResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r PutV1PhoneNumberByPhoneNumberIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data A phone number the project owns
+		Data PhoneNumberResponse `json:"data"`
+	}
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse) GetJSON200() *struct {
+	// Data A phone number the project owns
+	Data PhoneNumberResponse `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -122880,7 +124534,7 @@ func (c *ClientWithResponses) GetV1AgentEndpointWithResponse(ctx context.Context
 
 // PostV1AgentEndpointWithBodyWithResponse Create an agent endpoint
 //
-// Creates a new agent endpoint for the authenticated project.
+// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -122895,7 +124549,7 @@ func (c *ClientWithResponses) PostV1AgentEndpointWithBodyWithResponse(ctx contex
 
 // PostV1AgentEndpointWithResponse Create an agent endpoint
 //
-// Creates a new agent endpoint for the authenticated project.
+// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -122906,6 +124560,21 @@ func (c *ClientWithResponses) PostV1AgentEndpointWithResponse(ctx context.Contex
 		return nil, err
 	}
 	return ParsePostV1AgentEndpointResponse(rsp)
+}
+
+// DeleteV1AgentEndpointByEndpointIdWithResponse Delete an agent endpoint
+//
+// Soft-deletes an agent endpoint by its ID. Past conversations keep it, and new ones are no longer matched to it. Fails with 409 while saved simulation run plans use the endpoint; the error names them. Remove the endpoint from those plans first. Fails with 403 when the agent is managed in config as code.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/agent/endpoint/{endpointId} (the `DeleteV1AgentEndpointByEndpointId` operationId).
+func (c *ClientWithResponses) DeleteV1AgentEndpointByEndpointIdWithResponse(ctx context.Context, endpointId string, reqEditors ...RequestEditorFn) (*DeleteV1AgentEndpointByEndpointIdResponse, error) {
+	rsp, err := c.DeleteV1AgentEndpointByEndpointId(ctx, endpointId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDeleteV1AgentEndpointByEndpointIdResponse(rsp)
 }
 
 // GetV1AgentEndpointByEndpointIdWithResponse Get an agent endpoint
@@ -122925,7 +124594,7 @@ func (c *ClientWithResponses) GetV1AgentEndpointByEndpointIdWithResponse(ctx con
 
 // PutV1AgentEndpointByEndpointIdWithBodyWithResponse Update an agent endpoint
 //
-// Updates an existing agent endpoint by its ID. Only environment and outboundDialType can be modified.
+// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -122940,7 +124609,7 @@ func (c *ClientWithResponses) PutV1AgentEndpointByEndpointIdWithBodyWithResponse
 
 // PutV1AgentEndpointByEndpointIdWithResponse Update an agent endpoint
 //
-// Updates an existing agent endpoint by its ID. Only environment and outboundDialType can be modified.
+// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -123743,7 +125412,7 @@ func (c *ClientWithResponses) GetV1CallByCallIdWithResponse(ctx context.Context,
 
 // GetV1CallByCallIdCostWithResponse Get call cost
 //
-// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). Requires an API key with the `billing:read` permission.
+// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: its total is 0 and it has no lines. Requires an API key with the `billing:read` permission.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -126745,6 +128414,21 @@ func (c *ClientWithResponses) PutV1MetricPronunciationListsByListIdEntriesWithRe
 	return ParsePutV1MetricPronunciationListsByListIdEntriesResponse(rsp)
 }
 
+// GetV1OrgMemberWithResponse List organization members
+//
+// List everyone in the organization with their organization role and their project roles. Owners and admins have admin access to every project, with or without a project role.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/org/member (the `GetV1OrgMember` operationId).
+func (c *ClientWithResponses) GetV1OrgMemberWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1OrgMemberResponse, error) {
+	rsp, err := c.GetV1OrgMember(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1OrgMemberResponse(rsp)
+}
+
 // GetV1OrgProjectWithResponse List projects
 //
 // List projects in the organization the API key belongs to. Paginated (max 101 per page): pass `page`/`limit` and keep paging until a page returns fewer than `limit` items.
@@ -126957,7 +128641,7 @@ func (c *ClientWithResponses) PostV1OrgProjectByProjectIdMemberWithResponse(ctx 
 
 // DeleteV1OrgProjectByProjectIdMemberByMemberIdWithResponse Remove a project member
 //
-// Remove a member from the project. The last owner/admin cannot be removed (409).
+// Remove a member from the project.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -126972,7 +128656,7 @@ func (c *ClientWithResponses) DeleteV1OrgProjectByProjectIdMemberByMemberIdWithR
 
 // PutV1OrgProjectByProjectIdMemberByMemberIdWithBodyWithResponse Update a project member's role
 //
-// Change a project member role.
+// Change a project member role. `OWNER` is a legacy name for `ADMIN`. Organization owners and admins have admin access to every project whatever their project role.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -126987,7 +128671,7 @@ func (c *ClientWithResponses) PutV1OrgProjectByProjectIdMemberByMemberIdWithBody
 
 // PutV1OrgProjectByProjectIdMemberByMemberIdWithResponse Update a project member's role
 //
-// Change a project member role.
+// Change a project member role. `OWNER` is a legacy name for `ADMIN`. Organization owners and admins have admin access to every project whatever their project role.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -127180,6 +128864,81 @@ func (c *ClientWithResponses) GetV1PhoneNumberAvailableWithResponse(ctx context.
 	return ParseGetV1PhoneNumberAvailableResponse(rsp)
 }
 
+// GetV1PhoneNumberEndUserWithResponse Get the end user on file
+//
+// Returns the end user the organization has on file for a country whose numbers must be registered to one (Malta), or null when there is none yet. A Maltese number bought while the end user is ready is registered to it and verified by the carrier.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/phone-number/end-user (the `GetV1PhoneNumberEndUser` operationId).
+func (c *ClientWithResponses) GetV1PhoneNumberEndUserWithResponse(ctx context.Context, params *GetV1PhoneNumberEndUserParams, reqEditors ...RequestEditorFn) (*GetV1PhoneNumberEndUserResponse, error) {
+	rsp, err := c.GetV1PhoneNumberEndUser(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1PhoneNumberEndUserResponse(rsp)
+}
+
+// PostV1PhoneNumberEndUserWithBodyWithResponse Submit the end user
+//
+// Puts the end user on file for a country whose numbers must be registered to one (Malta) and hands it to the carrier. Upload each document first. Once the response says ready, Maltese numbers can be bought, and each goes through a short carrier verification before it takes calls. A record whose hand-off failed can be submitted again; one that is ready cannot be replaced here (409).
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/phone-number/end-user (the `PostV1PhoneNumberEndUser` operationId).
+func (c *ClientWithResponses) PostV1PhoneNumberEndUserWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1PhoneNumberEndUserResponse, error) {
+	rsp, err := c.PostV1PhoneNumberEndUserWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1PhoneNumberEndUserResponse(rsp)
+}
+
+// PostV1PhoneNumberEndUserWithResponse Submit the end user
+//
+// Puts the end user on file for a country whose numbers must be registered to one (Malta) and hands it to the carrier. Upload each document first. Once the response says ready, Maltese numbers can be bought, and each goes through a short carrier verification before it takes calls. A record whose hand-off failed can be submitted again; one that is ready cannot be replaced here (409).
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/phone-number/end-user (the `PostV1PhoneNumberEndUser` operationId).
+func (c *ClientWithResponses) PostV1PhoneNumberEndUserWithResponse(ctx context.Context, body PostV1PhoneNumberEndUserJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1PhoneNumberEndUserResponse, error) {
+	rsp, err := c.PostV1PhoneNumberEndUser(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1PhoneNumberEndUserResponse(rsp)
+}
+
+// PostV1PhoneNumberEndUserDocumentUploadWithBodyWithResponse Upload an end-user document
+//
+// Returns a short-lived URL to PUT one proof document to (PDF, JPEG or PNG, at most 4 MB), and the key that names it in POST /v1/phone-number/end-user. Documents are stored privately.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/phone-number/end-user/document-upload (the `PostV1PhoneNumberEndUserDocumentUpload` operationId).
+func (c *ClientWithResponses) PostV1PhoneNumberEndUserDocumentUploadWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1PhoneNumberEndUserDocumentUploadResponse, error) {
+	rsp, err := c.PostV1PhoneNumberEndUserDocumentUploadWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1PhoneNumberEndUserDocumentUploadResponse(rsp)
+}
+
+// PostV1PhoneNumberEndUserDocumentUploadWithResponse Upload an end-user document
+//
+// Returns a short-lived URL to PUT one proof document to (PDF, JPEG or PNG, at most 4 MB), and the key that names it in POST /v1/phone-number/end-user. Documents are stored privately.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/phone-number/end-user/document-upload (the `PostV1PhoneNumberEndUserDocumentUpload` operationId).
+func (c *ClientWithResponses) PostV1PhoneNumberEndUserDocumentUploadWithResponse(ctx context.Context, body PostV1PhoneNumberEndUserDocumentUploadJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1PhoneNumberEndUserDocumentUploadResponse, error) {
+	rsp, err := c.PostV1PhoneNumberEndUserDocumentUpload(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1PhoneNumberEndUserDocumentUploadResponse(rsp)
+}
+
 // DeleteV1PhoneNumberByPhoneNumberIdWithResponse Release a phone number
 //
 // Gives the number back to the carrier. This cannot be undone: rent stops today and nothing is refunded.
@@ -127223,6 +128982,21 @@ func (c *ClientWithResponses) PutV1PhoneNumberByPhoneNumberIdWithResponse(ctx co
 		return nil, err
 	}
 	return ParsePutV1PhoneNumberByPhoneNumberIdResponse(rsp)
+}
+
+// PostV1PhoneNumberByPhoneNumberIdRefreshVerificationWithResponse Refresh a phone number's verification
+//
+// Asks the carrier where its verification of a number for the organization's end user stands, keeps the answer and returns the number. Only a PENDING verification can change; any other number is returned as it is.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/phone-number/{phoneNumberId}/refresh-verification (the `PostV1PhoneNumberByPhoneNumberIdRefreshVerification` operationId).
+func (c *ClientWithResponses) PostV1PhoneNumberByPhoneNumberIdRefreshVerificationWithResponse(ctx context.Context, phoneNumberId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse, error) {
+	rsp, err := c.PostV1PhoneNumberByPhoneNumberIdRefreshVerification(ctx, phoneNumberId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse(rsp)
 }
 
 // GetV1ProjectsWithResponse List accessible projects
@@ -127821,7 +129595,7 @@ func (c *ClientWithResponses) PostV1SimulationPlanJobByJobIdCancelWithResponse(c
 
 // GetV1SimulationPlanJobByJobIdCostWithResponse Get a simulation run's cost
 //
-// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). Requires an API key with the `billing:read` permission.
+// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: it adds nothing to the totals and is not listed. Requires an API key with the `billing:read` permission.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -129374,12 +131148,83 @@ func ParsePostV1AgentEndpointResponse(rsp *http.Response) (*PostV1AgentEndpointR
 		}
 		response.JSON401 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
 		var dest ErrorResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
 		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDeleteV1AgentEndpointByEndpointIdResponse parses an HTTP response from a DeleteV1AgentEndpointByEndpointIdWithResponse call
+func ParseDeleteV1AgentEndpointByEndpointIdResponse(rsp *http.Response) (*DeleteV1AgentEndpointByEndpointIdResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DeleteV1AgentEndpointByEndpointIdResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data The deleted agent endpoint
+			Data DeleteAgentEndpointResponse `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
 		var dest ErrorResponse
@@ -129480,6 +131325,13 @@ func ParsePutV1AgentEndpointByEndpointIdResponse(rsp *http.Response) (*PutV1Agen
 			return nil, err
 		}
 		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
 		var dest ErrorResponse
@@ -142128,6 +143980,53 @@ func ParsePutV1MetricPronunciationListsByListIdEntriesResponse(rsp *http.Respons
 	return response, nil
 }
 
+// ParseGetV1OrgMemberResponse parses an HTTP response from a GetV1OrgMemberWithResponse call
+func ParseGetV1OrgMemberResponse(rsp *http.Response) (*GetV1OrgMemberResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1OrgMemberResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListOrgMembersResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseGetV1OrgProjectResponse parses an HTTP response from a GetV1OrgProjectWithResponse call
 func ParseGetV1OrgProjectResponse(rsp *http.Response) (*GetV1OrgProjectResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -142754,13 +144653,6 @@ func ParseDeleteV1OrgProjectByProjectIdMemberByMemberIdResponse(rsp *http.Respon
 		}
 		response.JSON404 = &dest
 
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
-		var dest ErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON409 = &dest
-
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
 		var dest ErrorResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -142823,13 +144715,6 @@ func ParsePutV1OrgProjectByProjectIdMemberByMemberIdResponse(rsp *http.Response)
 			return nil, err
 		}
 		response.JSON404 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
-		var dest ErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
 		var dest ErrorResponse
@@ -143737,6 +145622,189 @@ func ParseGetV1PhoneNumberAvailableResponse(rsp *http.Response) (*GetV1PhoneNumb
 	return response, nil
 }
 
+// ParseGetV1PhoneNumberEndUserResponse parses an HTTP response from a GetV1PhoneNumberEndUserWithResponse call
+func ParseGetV1PhoneNumberEndUserResponse(rsp *http.Response) (*GetV1PhoneNumberEndUserResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1PhoneNumberEndUserResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data *EndUserResponse `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1PhoneNumberEndUserResponse parses an HTTP response from a PostV1PhoneNumberEndUserWithResponse call
+func ParsePostV1PhoneNumberEndUserResponse(rsp *http.Response) (*PostV1PhoneNumberEndUserResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1PhoneNumberEndUserResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest struct {
+			// Data The end user the organization has on file for a country whose numbers must name one. Every number bought there is registered to it, and the carrier verifies each number on its own.
+			Data EndUserResponse `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1PhoneNumberEndUserDocumentUploadResponse parses an HTTP response from a PostV1PhoneNumberEndUserDocumentUploadWithResponse call
+func ParsePostV1PhoneNumberEndUserDocumentUploadResponse(rsp *http.Response) (*PostV1PhoneNumberEndUserDocumentUploadResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1PhoneNumberEndUserDocumentUploadResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest struct {
+			Data EndUserDocumentUploadResponse `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDeleteV1PhoneNumberByPhoneNumberIdResponse parses an HTTP response from a DeleteV1PhoneNumberByPhoneNumberIdWithResponse call
 func ParseDeleteV1PhoneNumberByPhoneNumberIdResponse(rsp *http.Response) (*DeleteV1PhoneNumberByPhoneNumberIdResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -143831,6 +145899,63 @@ func ParsePutV1PhoneNumberByPhoneNumberIdResponse(rsp *http.Response) (*PutV1Pho
 			return nil, err
 		}
 		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse parses an HTTP response from a PostV1PhoneNumberByPhoneNumberIdRefreshVerificationWithResponse call
+func ParsePostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse(rsp *http.Response) (*PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1PhoneNumberByPhoneNumberIdRefreshVerificationResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data A phone number the project owns
+			Data PhoneNumberResponse `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
 		var dest ErrorResponse

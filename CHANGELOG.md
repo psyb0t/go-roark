@@ -2,6 +2,19 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.33.0, 2026-12-11
+
+- Add end user endpoints: `PostV1PhoneNumberEndUser`, `GetV1PhoneNumberEndUser` and `PostV1PhoneNumberEndUserDocumentUpload`, with `CreateEndUserInput`, `CreateEndUserDocumentUploadInput`, `EndUserResponse` and `EndUserDocumentUploadResponse`. Each has `WithBody` and `WithResponse` variants, request builders and response parsers.
+- Add `PostV1PhoneNumberByPhoneNumberIdRefreshVerification`, `PhoneNumberResponse.VerificationStatus` and `PhoneNumberResponse.VerificationRejectionReason`.
+- Add `DeleteV1AgentEndpointByEndpointId` with `DeleteAgentEndpointResponse`, and `GetV1OrgMember` with `OrgMember` and `ListOrgMembersResponse`.
+- Add `ClientInterface` and `ClientWithResponsesInterface` methods for all the new endpoints. Custom implementations and mocks of these interfaces must add them.
+- Add `GetJSON403` and `JSON403` to `PostV1AgentEndpointResponse` and `PutV1AgentEndpointByEndpointIdResponse`, and `UpdateAgentEndpointInput.Value`.
+- Add `MaxInvalidatedRetries` to `CreateRunPlanFromConfig`, `CreateRunPlanFromTemplate`, `InlineRunPlanConfig`, `QaSimulationPlanConfig`, `RunPlanResponse`, `RunSimulationFromTemplate`, `SimulationPlanConfig` and `UpdateRunPlanInput`.
+- Add `CodeSwitching`, `KnowledgeBaseDocumentIds`, `Languages`, `ScreeningExpectedResponses`, `ToolDefinitionIds` and `VoicemailExpectedScript` to `CreateRunPlanFromTemplate` and `RunSimulationFromTemplate`.
+- Remove `SimulationRunGroupReportDocument.Autopilot` and its `SimulationRunGroupReportDocumentAutopilotNotReproduced*` types. Use the new `SimulationRunGroupReportDocument.AutoOptimization` and its `SimulationRunGroupReportDocumentAutoOptimizationNotReproduced*` types.
+- Remove `JSON409` and `GetJSON409` from `DeleteV1OrgProjectByProjectIdMemberByMemberIdResponse` and `PutV1OrgProjectByProjectIdMemberByMemberIdResponse`.
+- Raise the `go` directive in `go.mod` to 1.26.12, which fixes three Go standard library vulnerabilities reported by `govulncheck`.
+
 ## v0.32.0, 2026-12-10
 
 - Change `GetV1PhoneNumberAllowance`, `GetV1PhoneNumberAllowanceWithResponse` and `NewGetV1PhoneNumberAllowanceRequest` to take a new `*GetV1PhoneNumberAllowanceParams` argument. The same change applies to `ClientInterface` and `ClientWithResponsesInterface`. Callers and mocks must be updated; pass `nil` for the old behavior.

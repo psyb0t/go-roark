@@ -1639,6 +1639,114 @@ func (e AgentSttConfigTurnDetection) Valid() bool {
 	}
 }
 
+// Defines values for AgentTimelineItemKind.
+const (
+	AgentTimelineItemKindAUTOOPTIMIZATION AgentTimelineItemKind = "AUTO_OPTIMIZATION"
+	AgentTimelineItemKindFIX              AgentTimelineItemKind = "FIX"
+	AgentTimelineItemKindFIXSKIPPED       AgentTimelineItemKind = "FIX_SKIPPED"
+	AgentTimelineItemKindISSUE            AgentTimelineItemKind = "ISSUE"
+	AgentTimelineItemKindMETRICS          AgentTimelineItemKind = "METRICS"
+	AgentTimelineItemKindREPORT           AgentTimelineItemKind = "REPORT"
+	AgentTimelineItemKindSIMULATIONRUN    AgentTimelineItemKind = "SIMULATION_RUN"
+	AgentTimelineItemKindTESTSETUP        AgentTimelineItemKind = "TEST_SETUP"
+	AgentTimelineItemKindVERSION          AgentTimelineItemKind = "VERSION"
+)
+
+// Valid indicates whether the value is a known member of the AgentTimelineItemKind enum.
+func (e AgentTimelineItemKind) Valid() bool {
+	switch e {
+	case AgentTimelineItemKindAUTOOPTIMIZATION:
+		return true
+	case AgentTimelineItemKindFIX:
+		return true
+	case AgentTimelineItemKindFIXSKIPPED:
+		return true
+	case AgentTimelineItemKindISSUE:
+		return true
+	case AgentTimelineItemKindMETRICS:
+		return true
+	case AgentTimelineItemKindREPORT:
+		return true
+	case AgentTimelineItemKindSIMULATIONRUN:
+		return true
+	case AgentTimelineItemKindTESTSETUP:
+		return true
+	case AgentTimelineItemKindVERSION:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentTimelineItemScope.
+const (
+	AgentTimelineItemScopeAGENT   AgentTimelineItemScope = "AGENT"
+	AgentTimelineItemScopePROJECT AgentTimelineItemScope = "PROJECT"
+)
+
+// Valid indicates whether the value is a known member of the AgentTimelineItemScope enum.
+func (e AgentTimelineItemScope) Valid() bool {
+	switch e {
+	case AgentTimelineItemScopeAGENT:
+		return true
+	case AgentTimelineItemScopePROJECT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentTimelineItemStartedByType.
+const (
+	AgentTimelineItemStartedByTypeAPI    AgentTimelineItemStartedByType = "API"
+	AgentTimelineItemStartedByTypePERSON AgentTimelineItemStartedByType = "PERSON"
+	AgentTimelineItemStartedByTypeROARKY AgentTimelineItemStartedByType = "ROARKY"
+)
+
+// Valid indicates whether the value is a known member of the AgentTimelineItemStartedByType enum.
+func (e AgentTimelineItemStartedByType) Valid() bool {
+	switch e {
+	case AgentTimelineItemStartedByTypeAPI:
+		return true
+	case AgentTimelineItemStartedByTypePERSON:
+		return true
+	case AgentTimelineItemStartedByTypeROARKY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentTimelineItemState.
+const (
+	AgentTimelineItemStateFAILED    AgentTimelineItemState = "FAILED"
+	AgentTimelineItemStateNEEDSYOU  AgentTimelineItemState = "NEEDS_YOU"
+	AgentTimelineItemStatePLANNED   AgentTimelineItemState = "PLANNED"
+	AgentTimelineItemStateRUNNING   AgentTimelineItemState = "RUNNING"
+	AgentTimelineItemStateSKIPPED   AgentTimelineItemState = "SKIPPED"
+	AgentTimelineItemStateSUCCEEDED AgentTimelineItemState = "SUCCEEDED"
+)
+
+// Valid indicates whether the value is a known member of the AgentTimelineItemState enum.
+func (e AgentTimelineItemState) Valid() bool {
+	switch e {
+	case AgentTimelineItemStateFAILED:
+		return true
+	case AgentTimelineItemStateNEEDSYOU:
+		return true
+	case AgentTimelineItemStatePLANNED:
+		return true
+	case AgentTimelineItemStateRUNNING:
+		return true
+	case AgentTimelineItemStateSKIPPED:
+		return true
+	case AgentTimelineItemStateSUCCEEDED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentTtsConfigProvider.
 const (
 	AgentTtsConfigProviderASSEMBLYAI AgentTtsConfigProvider = "ASSEMBLYAI"
@@ -3414,6 +3522,7 @@ const (
 	AutoimproveJobStagingKindCHANNEL    AutoimproveJobStagingKind = "CHANNEL"
 	AutoimproveJobStagingKindDESIGNATED AutoimproveJobStagingKind = "DESIGNATED"
 	AutoimproveJobStagingKindSHADOW     AutoimproveJobStagingKind = "SHADOW"
+	AutoimproveJobStagingKindVERSION    AutoimproveJobStagingKind = "VERSION"
 )
 
 // Valid indicates whether the value is a known member of the AutoimproveJobStagingKind enum.
@@ -3424,6 +3533,8 @@ func (e AutoimproveJobStagingKind) Valid() bool {
 	case AutoimproveJobStagingKindDESIGNATED:
 		return true
 	case AutoimproveJobStagingKindSHADOW:
+		return true
+	case AutoimproveJobStagingKindVERSION:
 		return true
 	default:
 		return false
@@ -3495,6 +3606,7 @@ const (
 	AutoimproveJobDetailStagingKindCHANNEL    AutoimproveJobDetailStagingKind = "CHANNEL"
 	AutoimproveJobDetailStagingKindDESIGNATED AutoimproveJobDetailStagingKind = "DESIGNATED"
 	AutoimproveJobDetailStagingKindSHADOW     AutoimproveJobDetailStagingKind = "SHADOW"
+	AutoimproveJobDetailStagingKindVERSION    AutoimproveJobDetailStagingKind = "VERSION"
 )
 
 // Valid indicates whether the value is a known member of the AutoimproveJobDetailStagingKind enum.
@@ -3505,6 +3617,8 @@ func (e AutoimproveJobDetailStagingKind) Valid() bool {
 	case AutoimproveJobDetailStagingKindDESIGNATED:
 		return true
 	case AutoimproveJobDetailStagingKindSHADOW:
+		return true
+	case AutoimproveJobDetailStagingKindVERSION:
 		return true
 	default:
 		return false
@@ -14673,16 +14787,856 @@ func (e LiveReportDocumentStatus) Valid() bool {
 
 // Defines values for LiveReportDocumentTrigger.
 const (
-	LiveReportDocumentTriggerMANUAL    LiveReportDocumentTrigger = "MANUAL"
-	LiveReportDocumentTriggerSCHEDULED LiveReportDocumentTrigger = "SCHEDULED"
+	LiveReportDocumentTriggerFIRSTCALLS LiveReportDocumentTrigger = "FIRST_CALLS"
+	LiveReportDocumentTriggerMANUAL     LiveReportDocumentTrigger = "MANUAL"
+	LiveReportDocumentTriggerSCHEDULED  LiveReportDocumentTrigger = "SCHEDULED"
 )
 
 // Valid indicates whether the value is a known member of the LiveReportDocumentTrigger enum.
 func (e LiveReportDocumentTrigger) Valid() bool {
 	switch e {
+	case LiveReportDocumentTriggerFIRSTCALLS:
+		return true
 	case LiveReportDocumentTriggerMANUAL:
 		return true
 	case LiveReportDocumentTriggerSCHEDULED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailCadence.
+const (
+	LiveReportDocumentDetailCadenceDAILY   LiveReportDocumentDetailCadence = "DAILY"
+	LiveReportDocumentDetailCadenceMONTHLY LiveReportDocumentDetailCadence = "MONTHLY"
+	LiveReportDocumentDetailCadenceWEEKLY  LiveReportDocumentDetailCadence = "WEEKLY"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailCadence enum.
+func (e LiveReportDocumentDetailCadence) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailCadenceDAILY:
+		return true
+	case LiveReportDocumentDetailCadenceMONTHLY:
+		return true
+	case LiveReportDocumentDetailCadenceWEEKLY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDefinitionFiltersOperator.
+const (
+	LiveReportDocumentDetailDefinitionFiltersOperatorCONTAINS             LiveReportDocumentDetailDefinitionFiltersOperator = "CONTAINS"
+	LiveReportDocumentDetailDefinitionFiltersOperatorEQUALS               LiveReportDocumentDetailDefinitionFiltersOperator = "EQUALS"
+	LiveReportDocumentDetailDefinitionFiltersOperatorGREATERTHAN          LiveReportDocumentDetailDefinitionFiltersOperator = "GREATER_THAN"
+	LiveReportDocumentDetailDefinitionFiltersOperatorGREATERTHANOREQUALTO LiveReportDocumentDetailDefinitionFiltersOperator = "GREATER_THAN_OR_EQUAL_TO"
+	LiveReportDocumentDetailDefinitionFiltersOperatorISNOTSET             LiveReportDocumentDetailDefinitionFiltersOperator = "IS_NOT_SET"
+	LiveReportDocumentDetailDefinitionFiltersOperatorISSET                LiveReportDocumentDetailDefinitionFiltersOperator = "IS_SET"
+	LiveReportDocumentDetailDefinitionFiltersOperatorLESSTHAN             LiveReportDocumentDetailDefinitionFiltersOperator = "LESS_THAN"
+	LiveReportDocumentDetailDefinitionFiltersOperatorLESSTHANOREQUALTO    LiveReportDocumentDetailDefinitionFiltersOperator = "LESS_THAN_OR_EQUAL_TO"
+	LiveReportDocumentDetailDefinitionFiltersOperatorNOTEQUALS            LiveReportDocumentDetailDefinitionFiltersOperator = "NOT_EQUALS"
+	LiveReportDocumentDetailDefinitionFiltersOperatorSTARTSWITH           LiveReportDocumentDetailDefinitionFiltersOperator = "STARTS_WITH"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDefinitionFiltersOperator enum.
+func (e LiveReportDocumentDetailDefinitionFiltersOperator) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDefinitionFiltersOperatorCONTAINS:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersOperatorEQUALS:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersOperatorGREATERTHAN:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersOperatorGREATERTHANOREQUALTO:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersOperatorISNOTSET:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersOperatorISSET:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersOperatorLESSTHAN:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersOperatorLESSTHANOREQUALTO:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersOperatorNOTEQUALS:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersOperatorSTARTSWITH:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDefinitionFiltersType.
+const (
+	LiveReportDocumentDetailDefinitionFiltersTypeAGENTPROPERTY  LiveReportDocumentDetailDefinitionFiltersType = "AGENT_PROPERTY"
+	LiveReportDocumentDetailDefinitionFiltersTypeCALLID         LiveReportDocumentDetailDefinitionFiltersType = "CALL_ID"
+	LiveReportDocumentDetailDefinitionFiltersTypeCALLPROPERTY   LiveReportDocumentDetailDefinitionFiltersType = "CALL_PROPERTY"
+	LiveReportDocumentDetailDefinitionFiltersTypeDATASET        LiveReportDocumentDetailDefinitionFiltersType = "DATASET"
+	LiveReportDocumentDetailDefinitionFiltersTypeMETRICPROPERTY LiveReportDocumentDetailDefinitionFiltersType = "METRIC_PROPERTY"
+	LiveReportDocumentDetailDefinitionFiltersTypeMETRICVALUE    LiveReportDocumentDetailDefinitionFiltersType = "METRIC_VALUE"
+	LiveReportDocumentDetailDefinitionFiltersTypeMODALITY       LiveReportDocumentDetailDefinitionFiltersType = "MODALITY"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDefinitionFiltersType enum.
+func (e LiveReportDocumentDetailDefinitionFiltersType) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDefinitionFiltersTypeAGENTPROPERTY:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersTypeCALLID:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersTypeCALLPROPERTY:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersTypeDATASET:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersTypeMETRICPROPERTY:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersTypeMETRICVALUE:
+		return true
+	case LiveReportDocumentDetailDefinitionFiltersTypeMODALITY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDefinitionTargetsAggregation.
+const (
+	LiveReportDocumentDetailDefinitionTargetsAggregationAVG        LiveReportDocumentDetailDefinitionTargetsAggregation = "AVG"
+	LiveReportDocumentDetailDefinitionTargetsAggregationMAX        LiveReportDocumentDetailDefinitionTargetsAggregation = "MAX"
+	LiveReportDocumentDetailDefinitionTargetsAggregationMEDIAN     LiveReportDocumentDetailDefinitionTargetsAggregation = "MEDIAN"
+	LiveReportDocumentDetailDefinitionTargetsAggregationMIN        LiveReportDocumentDetailDefinitionTargetsAggregation = "MIN"
+	LiveReportDocumentDetailDefinitionTargetsAggregationPASSRATE   LiveReportDocumentDetailDefinitionTargetsAggregation = "PASS_RATE"
+	LiveReportDocumentDetailDefinitionTargetsAggregationPERCENTILE LiveReportDocumentDetailDefinitionTargetsAggregation = "PERCENTILE"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDefinitionTargetsAggregation enum.
+func (e LiveReportDocumentDetailDefinitionTargetsAggregation) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDefinitionTargetsAggregationAVG:
+		return true
+	case LiveReportDocumentDetailDefinitionTargetsAggregationMAX:
+		return true
+	case LiveReportDocumentDetailDefinitionTargetsAggregationMEDIAN:
+		return true
+	case LiveReportDocumentDetailDefinitionTargetsAggregationMIN:
+		return true
+	case LiveReportDocumentDetailDefinitionTargetsAggregationPASSRATE:
+		return true
+	case LiveReportDocumentDetailDefinitionTargetsAggregationPERCENTILE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDefinitionTargetsComparator.
+const (
+	LiveReportDocumentDetailDefinitionTargetsComparatorATLEAST LiveReportDocumentDetailDefinitionTargetsComparator = "AT_LEAST"
+	LiveReportDocumentDetailDefinitionTargetsComparatorATMOST  LiveReportDocumentDetailDefinitionTargetsComparator = "AT_MOST"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDefinitionTargetsComparator enum.
+func (e LiveReportDocumentDetailDefinitionTargetsComparator) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDefinitionTargetsComparatorATLEAST:
+		return true
+	case LiveReportDocumentDetailDefinitionTargetsComparatorATMOST:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDefinitionTargetsPassOperator.
+const (
+	LiveReportDocumentDetailDefinitionTargetsPassOperatorEQUALS               LiveReportDocumentDetailDefinitionTargetsPassOperator = "EQUALS"
+	LiveReportDocumentDetailDefinitionTargetsPassOperatorGREATERTHAN          LiveReportDocumentDetailDefinitionTargetsPassOperator = "GREATER_THAN"
+	LiveReportDocumentDetailDefinitionTargetsPassOperatorGREATERTHANOREQUALTO LiveReportDocumentDetailDefinitionTargetsPassOperator = "GREATER_THAN_OR_EQUAL_TO"
+	LiveReportDocumentDetailDefinitionTargetsPassOperatorLESSTHAN             LiveReportDocumentDetailDefinitionTargetsPassOperator = "LESS_THAN"
+	LiveReportDocumentDetailDefinitionTargetsPassOperatorLESSTHANOREQUALTO    LiveReportDocumentDetailDefinitionTargetsPassOperator = "LESS_THAN_OR_EQUAL_TO"
+	LiveReportDocumentDetailDefinitionTargetsPassOperatorNOTEQUALS            LiveReportDocumentDetailDefinitionTargetsPassOperator = "NOT_EQUALS"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDefinitionTargetsPassOperator enum.
+func (e LiveReportDocumentDetailDefinitionTargetsPassOperator) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDefinitionTargetsPassOperatorEQUALS:
+		return true
+	case LiveReportDocumentDetailDefinitionTargetsPassOperatorGREATERTHAN:
+		return true
+	case LiveReportDocumentDetailDefinitionTargetsPassOperatorGREATERTHANOREQUALTO:
+		return true
+	case LiveReportDocumentDetailDefinitionTargetsPassOperatorLESSTHAN:
+		return true
+	case LiveReportDocumentDetailDefinitionTargetsPassOperatorLESSTHANOREQUALTO:
+		return true
+	case LiveReportDocumentDetailDefinitionTargetsPassOperatorNOTEQUALS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentAgentsTargetsStatus.
+const (
+	LiveReportDocumentDetailDocumentAgentsTargetsStatusMET    LiveReportDocumentDetailDocumentAgentsTargetsStatus = "MET"
+	LiveReportDocumentDetailDocumentAgentsTargetsStatusMISSED LiveReportDocumentDetailDocumentAgentsTargetsStatus = "MISSED"
+	LiveReportDocumentDetailDocumentAgentsTargetsStatusNODATA LiveReportDocumentDetailDocumentAgentsTargetsStatus = "NO_DATA"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentAgentsTargetsStatus enum.
+func (e LiveReportDocumentDetailDocumentAgentsTargetsStatus) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentAgentsTargetsStatusMET:
+		return true
+	case LiveReportDocumentDetailDocumentAgentsTargetsStatusMISSED:
+		return true
+	case LiveReportDocumentDetailDocumentAgentsTargetsStatusNODATA:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentChartsDisplay.
+const (
+	LiveReportDocumentDetailDocumentChartsDisplayLINE       LiveReportDocumentDetailDocumentChartsDisplay = "LINE"
+	LiveReportDocumentDetailDocumentChartsDisplayNUMBER     LiveReportDocumentDetailDocumentChartsDisplay = "NUMBER"
+	LiveReportDocumentDetailDocumentChartsDisplayRADAR      LiveReportDocumentDetailDocumentChartsDisplay = "RADAR"
+	LiveReportDocumentDetailDocumentChartsDisplaySTACKEDBAR LiveReportDocumentDetailDocumentChartsDisplay = "STACKED_BAR"
+	LiveReportDocumentDetailDocumentChartsDisplayTABLE      LiveReportDocumentDetailDocumentChartsDisplay = "TABLE"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentChartsDisplay enum.
+func (e LiveReportDocumentDetailDocumentChartsDisplay) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentChartsDisplayLINE:
+		return true
+	case LiveReportDocumentDetailDocumentChartsDisplayNUMBER:
+		return true
+	case LiveReportDocumentDetailDocumentChartsDisplayRADAR:
+		return true
+	case LiveReportDocumentDetailDocumentChartsDisplaySTACKEDBAR:
+		return true
+	case LiveReportDocumentDetailDocumentChartsDisplayTABLE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentChartsInterval.
+const (
+	LiveReportDocumentDetailDocumentChartsIntervalDAY   LiveReportDocumentDetailDocumentChartsInterval = "DAY"
+	LiveReportDocumentDetailDocumentChartsIntervalHOUR  LiveReportDocumentDetailDocumentChartsInterval = "HOUR"
+	LiveReportDocumentDetailDocumentChartsIntervalMONTH LiveReportDocumentDetailDocumentChartsInterval = "MONTH"
+	LiveReportDocumentDetailDocumentChartsIntervalWEEK  LiveReportDocumentDetailDocumentChartsInterval = "WEEK"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentChartsInterval enum.
+func (e LiveReportDocumentDetailDocumentChartsInterval) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentChartsIntervalDAY:
+		return true
+	case LiveReportDocumentDetailDocumentChartsIntervalHOUR:
+		return true
+	case LiveReportDocumentDetailDocumentChartsIntervalMONTH:
+		return true
+	case LiveReportDocumentDetailDocumentChartsIntervalWEEK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentChartsSeriesAggregation.
+const (
+	LiveReportDocumentDetailDocumentChartsSeriesAggregationAVG        LiveReportDocumentDetailDocumentChartsSeriesAggregation = "AVG"
+	LiveReportDocumentDetailDocumentChartsSeriesAggregationCOUNT      LiveReportDocumentDetailDocumentChartsSeriesAggregation = "COUNT"
+	LiveReportDocumentDetailDocumentChartsSeriesAggregationMAX        LiveReportDocumentDetailDocumentChartsSeriesAggregation = "MAX"
+	LiveReportDocumentDetailDocumentChartsSeriesAggregationMEDIAN     LiveReportDocumentDetailDocumentChartsSeriesAggregation = "MEDIAN"
+	LiveReportDocumentDetailDocumentChartsSeriesAggregationMIN        LiveReportDocumentDetailDocumentChartsSeriesAggregation = "MIN"
+	LiveReportDocumentDetailDocumentChartsSeriesAggregationPASSRATE   LiveReportDocumentDetailDocumentChartsSeriesAggregation = "PASS_RATE"
+	LiveReportDocumentDetailDocumentChartsSeriesAggregationPERCENTILE LiveReportDocumentDetailDocumentChartsSeriesAggregation = "PERCENTILE"
+	LiveReportDocumentDetailDocumentChartsSeriesAggregationSUM        LiveReportDocumentDetailDocumentChartsSeriesAggregation = "SUM"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentChartsSeriesAggregation enum.
+func (e LiveReportDocumentDetailDocumentChartsSeriesAggregation) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentChartsSeriesAggregationAVG:
+		return true
+	case LiveReportDocumentDetailDocumentChartsSeriesAggregationCOUNT:
+		return true
+	case LiveReportDocumentDetailDocumentChartsSeriesAggregationMAX:
+		return true
+	case LiveReportDocumentDetailDocumentChartsSeriesAggregationMEDIAN:
+		return true
+	case LiveReportDocumentDetailDocumentChartsSeriesAggregationMIN:
+		return true
+	case LiveReportDocumentDetailDocumentChartsSeriesAggregationPASSRATE:
+		return true
+	case LiveReportDocumentDetailDocumentChartsSeriesAggregationPERCENTILE:
+		return true
+	case LiveReportDocumentDetailDocumentChartsSeriesAggregationSUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentChartsSeriesType.
+const (
+	LiveReportDocumentDetailDocumentChartsSeriesTypeCONVERSATION LiveReportDocumentDetailDocumentChartsSeriesType = "CONVERSATION"
+	LiveReportDocumentDetailDocumentChartsSeriesTypeMETRIC       LiveReportDocumentDetailDocumentChartsSeriesType = "METRIC"
+	LiveReportDocumentDetailDocumentChartsSeriesTypeUPTIME       LiveReportDocumentDetailDocumentChartsSeriesType = "UPTIME"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentChartsSeriesType enum.
+func (e LiveReportDocumentDetailDocumentChartsSeriesType) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentChartsSeriesTypeCONVERSATION:
+		return true
+	case LiveReportDocumentDetailDocumentChartsSeriesTypeMETRIC:
+		return true
+	case LiveReportDocumentDetailDocumentChartsSeriesTypeUPTIME:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentHeadlineCadence.
+const (
+	LiveReportDocumentDetailDocumentHeadlineCadenceDAILY   LiveReportDocumentDetailDocumentHeadlineCadence = "DAILY"
+	LiveReportDocumentDetailDocumentHeadlineCadenceMONTHLY LiveReportDocumentDetailDocumentHeadlineCadence = "MONTHLY"
+	LiveReportDocumentDetailDocumentHeadlineCadenceWEEKLY  LiveReportDocumentDetailDocumentHeadlineCadence = "WEEKLY"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentHeadlineCadence enum.
+func (e LiveReportDocumentDetailDocumentHeadlineCadence) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentHeadlineCadenceDAILY:
+		return true
+	case LiveReportDocumentDetailDocumentHeadlineCadenceMONTHLY:
+		return true
+	case LiveReportDocumentDetailDocumentHeadlineCadenceWEEKLY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirection.
+const (
+	LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirectionNEGATIVE LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirection = "NEGATIVE"
+	LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirectionNEUTRAL  LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirection = "NEUTRAL"
+	LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirectionPOSITIVE LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirection = "POSITIVE"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirection enum.
+func (e LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirection) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirectionNEGATIVE:
+		return true
+	case LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirectionNEUTRAL:
+		return true
+	case LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirectionPOSITIVE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentHeadlineVerdict.
+const (
+	LiveReportDocumentDetailDocumentHeadlineVerdictNODATA    LiveReportDocumentDetailDocumentHeadlineVerdict = "NO_DATA"
+	LiveReportDocumentDetailDocumentHeadlineVerdictNOTARGETS LiveReportDocumentDetailDocumentHeadlineVerdict = "NO_TARGETS"
+	LiveReportDocumentDetailDocumentHeadlineVerdictOFFTARGET LiveReportDocumentDetailDocumentHeadlineVerdict = "OFF_TARGET"
+	LiveReportDocumentDetailDocumentHeadlineVerdictONTARGET  LiveReportDocumentDetailDocumentHeadlineVerdict = "ON_TARGET"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentHeadlineVerdict enum.
+func (e LiveReportDocumentDetailDocumentHeadlineVerdict) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentHeadlineVerdictNODATA:
+		return true
+	case LiveReportDocumentDetailDocumentHeadlineVerdictNOTARGETS:
+		return true
+	case LiveReportDocumentDetailDocumentHeadlineVerdictOFFTARGET:
+		return true
+	case LiveReportDocumentDetailDocumentHeadlineVerdictONTARGET:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentRecommendationsChannel.
+const (
+	LiveReportDocumentDetailDocumentRecommendationsChannelEXTERNAL    LiveReportDocumentDetailDocumentRecommendationsChannel = "EXTERNAL"
+	LiveReportDocumentDetailDocumentRecommendationsChannelINFRA       LiveReportDocumentDetailDocumentRecommendationsChannel = "INFRA"
+	LiveReportDocumentDetailDocumentRecommendationsChannelLLMMODEL    LiveReportDocumentDetailDocumentRecommendationsChannel = "LLM_MODEL"
+	LiveReportDocumentDetailDocumentRecommendationsChannelPROMPT      LiveReportDocumentDetailDocumentRecommendationsChannel = "PROMPT"
+	LiveReportDocumentDetailDocumentRecommendationsChannelSPEECHMODEL LiveReportDocumentDetailDocumentRecommendationsChannel = "SPEECH_MODEL"
+	LiveReportDocumentDetailDocumentRecommendationsChannelSTT         LiveReportDocumentDetailDocumentRecommendationsChannel = "STT"
+	LiveReportDocumentDetailDocumentRecommendationsChannelVOICECONFIG LiveReportDocumentDetailDocumentRecommendationsChannel = "VOICE_CONFIG"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentRecommendationsChannel enum.
+func (e LiveReportDocumentDetailDocumentRecommendationsChannel) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentRecommendationsChannelEXTERNAL:
+		return true
+	case LiveReportDocumentDetailDocumentRecommendationsChannelINFRA:
+		return true
+	case LiveReportDocumentDetailDocumentRecommendationsChannelLLMMODEL:
+		return true
+	case LiveReportDocumentDetailDocumentRecommendationsChannelPROMPT:
+		return true
+	case LiveReportDocumentDetailDocumentRecommendationsChannelSPEECHMODEL:
+		return true
+	case LiveReportDocumentDetailDocumentRecommendationsChannelSTT:
+		return true
+	case LiveReportDocumentDetailDocumentRecommendationsChannelVOICECONFIG:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentRecommendationsSeverity.
+const (
+	LiveReportDocumentDetailDocumentRecommendationsSeverityHIGH   LiveReportDocumentDetailDocumentRecommendationsSeverity = "HIGH"
+	LiveReportDocumentDetailDocumentRecommendationsSeverityLOW    LiveReportDocumentDetailDocumentRecommendationsSeverity = "LOW"
+	LiveReportDocumentDetailDocumentRecommendationsSeverityMEDIUM LiveReportDocumentDetailDocumentRecommendationsSeverity = "MEDIUM"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentRecommendationsSeverity enum.
+func (e LiveReportDocumentDetailDocumentRecommendationsSeverity) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentRecommendationsSeverityHIGH:
+		return true
+	case LiveReportDocumentDetailDocumentRecommendationsSeverityLOW:
+		return true
+	case LiveReportDocumentDetailDocumentRecommendationsSeverityMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentRecommendationsSource.
+const (
+	LiveReportDocumentDetailDocumentRecommendationsSourceDEBRIEF         LiveReportDocumentDetailDocumentRecommendationsSource = "DEBRIEF"
+	LiveReportDocumentDetailDocumentRecommendationsSourcePROMPTOPTIMIZER LiveReportDocumentDetailDocumentRecommendationsSource = "PROMPT_OPTIMIZER"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentRecommendationsSource enum.
+func (e LiveReportDocumentDetailDocumentRecommendationsSource) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentRecommendationsSourceDEBRIEF:
+		return true
+	case LiveReportDocumentDetailDocumentRecommendationsSourcePROMPTOPTIMIZER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentTargetsAggregation.
+const (
+	LiveReportDocumentDetailDocumentTargetsAggregationAVG        LiveReportDocumentDetailDocumentTargetsAggregation = "AVG"
+	LiveReportDocumentDetailDocumentTargetsAggregationMAX        LiveReportDocumentDetailDocumentTargetsAggregation = "MAX"
+	LiveReportDocumentDetailDocumentTargetsAggregationMEDIAN     LiveReportDocumentDetailDocumentTargetsAggregation = "MEDIAN"
+	LiveReportDocumentDetailDocumentTargetsAggregationMIN        LiveReportDocumentDetailDocumentTargetsAggregation = "MIN"
+	LiveReportDocumentDetailDocumentTargetsAggregationPASSRATE   LiveReportDocumentDetailDocumentTargetsAggregation = "PASS_RATE"
+	LiveReportDocumentDetailDocumentTargetsAggregationPERCENTILE LiveReportDocumentDetailDocumentTargetsAggregation = "PERCENTILE"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentTargetsAggregation enum.
+func (e LiveReportDocumentDetailDocumentTargetsAggregation) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentTargetsAggregationAVG:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsAggregationMAX:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsAggregationMEDIAN:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsAggregationMIN:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsAggregationPASSRATE:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsAggregationPERCENTILE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentTargetsComparator.
+const (
+	LiveReportDocumentDetailDocumentTargetsComparatorATLEAST LiveReportDocumentDetailDocumentTargetsComparator = "AT_LEAST"
+	LiveReportDocumentDetailDocumentTargetsComparatorATMOST  LiveReportDocumentDetailDocumentTargetsComparator = "AT_MOST"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentTargetsComparator enum.
+func (e LiveReportDocumentDetailDocumentTargetsComparator) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentTargetsComparatorATLEAST:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsComparatorATMOST:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentTargetsDeltaDirection.
+const (
+	LiveReportDocumentDetailDocumentTargetsDeltaDirectionNEGATIVE LiveReportDocumentDetailDocumentTargetsDeltaDirection = "NEGATIVE"
+	LiveReportDocumentDetailDocumentTargetsDeltaDirectionNEUTRAL  LiveReportDocumentDetailDocumentTargetsDeltaDirection = "NEUTRAL"
+	LiveReportDocumentDetailDocumentTargetsDeltaDirectionPOSITIVE LiveReportDocumentDetailDocumentTargetsDeltaDirection = "POSITIVE"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentTargetsDeltaDirection enum.
+func (e LiveReportDocumentDetailDocumentTargetsDeltaDirection) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentTargetsDeltaDirectionNEGATIVE:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsDeltaDirectionNEUTRAL:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsDeltaDirectionPOSITIVE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentTargetsLifecycle.
+const (
+	LiveReportDocumentDetailDocumentTargetsLifecycleHOLDING     LiveReportDocumentDetailDocumentTargetsLifecycle = "HOLDING"
+	LiveReportDocumentDetailDocumentTargetsLifecycleNEWMISS     LiveReportDocumentDetailDocumentTargetsLifecycle = "NEW_MISS"
+	LiveReportDocumentDetailDocumentTargetsLifecycleRECOVERED   LiveReportDocumentDetailDocumentTargetsLifecycle = "RECOVERED"
+	LiveReportDocumentDetailDocumentTargetsLifecycleSTILLMISSED LiveReportDocumentDetailDocumentTargetsLifecycle = "STILL_MISSED"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentTargetsLifecycle enum.
+func (e LiveReportDocumentDetailDocumentTargetsLifecycle) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentTargetsLifecycleHOLDING:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsLifecycleNEWMISS:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsLifecycleRECOVERED:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsLifecycleSTILLMISSED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentTargetsStatus.
+const (
+	LiveReportDocumentDetailDocumentTargetsStatusMET    LiveReportDocumentDetailDocumentTargetsStatus = "MET"
+	LiveReportDocumentDetailDocumentTargetsStatusMISSED LiveReportDocumentDetailDocumentTargetsStatus = "MISSED"
+	LiveReportDocumentDetailDocumentTargetsStatusNODATA LiveReportDocumentDetailDocumentTargetsStatus = "NO_DATA"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentTargetsStatus enum.
+func (e LiveReportDocumentDetailDocumentTargetsStatus) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentTargetsStatusMET:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsStatusMISSED:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsStatusNODATA:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentTargetsUnit.
+const (
+	LiveReportDocumentDetailDocumentTargetsUnitPERCENT LiveReportDocumentDetailDocumentTargetsUnit = "PERCENT"
+	LiveReportDocumentDetailDocumentTargetsUnitVALUE   LiveReportDocumentDetailDocumentTargetsUnit = "VALUE"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentTargetsUnit enum.
+func (e LiveReportDocumentDetailDocumentTargetsUnit) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentTargetsUnitPERCENT:
+		return true
+	case LiveReportDocumentDetailDocumentTargetsUnitVALUE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentThemesExcerptsTurnsRole.
+const (
+	LiveReportDocumentDetailDocumentThemesExcerptsTurnsRoleAGENT             LiveReportDocumentDetailDocumentThemesExcerptsTurnsRole = "AGENT"
+	LiveReportDocumentDetailDocumentThemesExcerptsTurnsRoleBACKGROUNDSPEAKER LiveReportDocumentDetailDocumentThemesExcerptsTurnsRole = "BACKGROUND_SPEAKER"
+	LiveReportDocumentDetailDocumentThemesExcerptsTurnsRoleCUSTOMER          LiveReportDocumentDetailDocumentThemesExcerptsTurnsRole = "CUSTOMER"
+	LiveReportDocumentDetailDocumentThemesExcerptsTurnsRoleSIMULATEDCUSTOMER LiveReportDocumentDetailDocumentThemesExcerptsTurnsRole = "SIMULATED_CUSTOMER"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentThemesExcerptsTurnsRole enum.
+func (e LiveReportDocumentDetailDocumentThemesExcerptsTurnsRole) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentThemesExcerptsTurnsRoleAGENT:
+		return true
+	case LiveReportDocumentDetailDocumentThemesExcerptsTurnsRoleBACKGROUNDSPEAKER:
+		return true
+	case LiveReportDocumentDetailDocumentThemesExcerptsTurnsRoleCUSTOMER:
+		return true
+	case LiveReportDocumentDetailDocumentThemesExcerptsTurnsRoleSIMULATEDCUSTOMER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentThemesImpact.
+const (
+	LiveReportDocumentDetailDocumentThemesImpactCRITICAL LiveReportDocumentDetailDocumentThemesImpact = "CRITICAL"
+	LiveReportDocumentDetailDocumentThemesImpactHIGH     LiveReportDocumentDetailDocumentThemesImpact = "HIGH"
+	LiveReportDocumentDetailDocumentThemesImpactLOW      LiveReportDocumentDetailDocumentThemesImpact = "LOW"
+	LiveReportDocumentDetailDocumentThemesImpactMEDIUM   LiveReportDocumentDetailDocumentThemesImpact = "MEDIUM"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentThemesImpact enum.
+func (e LiveReportDocumentDetailDocumentThemesImpact) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentThemesImpactCRITICAL:
+		return true
+	case LiveReportDocumentDetailDocumentThemesImpactHIGH:
+		return true
+	case LiveReportDocumentDetailDocumentThemesImpactLOW:
+		return true
+	case LiveReportDocumentDetailDocumentThemesImpactMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentThemesLifecycle.
+const (
+	LiveReportDocumentDetailDocumentThemesLifecycleFIXED      LiveReportDocumentDetailDocumentThemesLifecycle = "FIXED"
+	LiveReportDocumentDetailDocumentThemesLifecycleIMPROVING  LiveReportDocumentDetailDocumentThemesLifecycle = "IMPROVING"
+	LiveReportDocumentDetailDocumentThemesLifecycleNEW        LiveReportDocumentDetailDocumentThemesLifecycle = "NEW"
+	LiveReportDocumentDetailDocumentThemesLifecyclePERSISTENT LiveReportDocumentDetailDocumentThemesLifecycle = "PERSISTENT"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentThemesLifecycle enum.
+func (e LiveReportDocumentDetailDocumentThemesLifecycle) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentThemesLifecycleFIXED:
+		return true
+	case LiveReportDocumentDetailDocumentThemesLifecycleIMPROVING:
+		return true
+	case LiveReportDocumentDetailDocumentThemesLifecycleNEW:
+		return true
+	case LiveReportDocumentDetailDocumentThemesLifecyclePERSISTENT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentThemesPrevalence.
+const (
+	LiveReportDocumentDetailDocumentThemesPrevalenceISOLATED   LiveReportDocumentDetailDocumentThemesPrevalence = "ISOLATED"
+	LiveReportDocumentDetailDocumentThemesPrevalenceRECURRING  LiveReportDocumentDetailDocumentThemesPrevalence = "RECURRING"
+	LiveReportDocumentDetailDocumentThemesPrevalenceWIDESPREAD LiveReportDocumentDetailDocumentThemesPrevalence = "WIDESPREAD"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentThemesPrevalence enum.
+func (e LiveReportDocumentDetailDocumentThemesPrevalence) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentThemesPrevalenceISOLATED:
+		return true
+	case LiveReportDocumentDetailDocumentThemesPrevalenceRECURRING:
+		return true
+	case LiveReportDocumentDetailDocumentThemesPrevalenceWIDESPREAD:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentThemesRootCauseChannel.
+const (
+	LiveReportDocumentDetailDocumentThemesRootCauseChannelEXTERNAL    LiveReportDocumentDetailDocumentThemesRootCauseChannel = "EXTERNAL"
+	LiveReportDocumentDetailDocumentThemesRootCauseChannelINFRA       LiveReportDocumentDetailDocumentThemesRootCauseChannel = "INFRA"
+	LiveReportDocumentDetailDocumentThemesRootCauseChannelLLMMODEL    LiveReportDocumentDetailDocumentThemesRootCauseChannel = "LLM_MODEL"
+	LiveReportDocumentDetailDocumentThemesRootCauseChannelPROMPT      LiveReportDocumentDetailDocumentThemesRootCauseChannel = "PROMPT"
+	LiveReportDocumentDetailDocumentThemesRootCauseChannelSPEECHMODEL LiveReportDocumentDetailDocumentThemesRootCauseChannel = "SPEECH_MODEL"
+	LiveReportDocumentDetailDocumentThemesRootCauseChannelSTT         LiveReportDocumentDetailDocumentThemesRootCauseChannel = "STT"
+	LiveReportDocumentDetailDocumentThemesRootCauseChannelVOICECONFIG LiveReportDocumentDetailDocumentThemesRootCauseChannel = "VOICE_CONFIG"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentThemesRootCauseChannel enum.
+func (e LiveReportDocumentDetailDocumentThemesRootCauseChannel) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentThemesRootCauseChannelEXTERNAL:
+		return true
+	case LiveReportDocumentDetailDocumentThemesRootCauseChannelINFRA:
+		return true
+	case LiveReportDocumentDetailDocumentThemesRootCauseChannelLLMMODEL:
+		return true
+	case LiveReportDocumentDetailDocumentThemesRootCauseChannelPROMPT:
+		return true
+	case LiveReportDocumentDetailDocumentThemesRootCauseChannelSPEECHMODEL:
+		return true
+	case LiveReportDocumentDetailDocumentThemesRootCauseChannelSTT:
+		return true
+	case LiveReportDocumentDetailDocumentThemesRootCauseChannelVOICECONFIG:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentThemesSeverity.
+const (
+	LiveReportDocumentDetailDocumentThemesSeverityHIGH   LiveReportDocumentDetailDocumentThemesSeverity = "HIGH"
+	LiveReportDocumentDetailDocumentThemesSeverityLOW    LiveReportDocumentDetailDocumentThemesSeverity = "LOW"
+	LiveReportDocumentDetailDocumentThemesSeverityMEDIUM LiveReportDocumentDetailDocumentThemesSeverity = "MEDIUM"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentThemesSeverity enum.
+func (e LiveReportDocumentDetailDocumentThemesSeverity) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentThemesSeverityHIGH:
+		return true
+	case LiveReportDocumentDetailDocumentThemesSeverityLOW:
+		return true
+	case LiveReportDocumentDetailDocumentThemesSeverityMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentThemesSource.
+const (
+	LiveReportDocumentDetailDocumentThemesSourceCHECK  LiveReportDocumentDetailDocumentThemesSource = "CHECK"
+	LiveReportDocumentDetailDocumentThemesSourceREVIEW LiveReportDocumentDetailDocumentThemesSource = "REVIEW"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentThemesSource enum.
+func (e LiveReportDocumentDetailDocumentThemesSource) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentThemesSourceCHECK:
+		return true
+	case LiveReportDocumentDetailDocumentThemesSourceREVIEW:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentVersion.
+const (
+	LiveReportDocumentDetailDocumentVersionN1 LiveReportDocumentDetailDocumentVersion = 1
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentVersion enum.
+func (e LiveReportDocumentDetailDocumentVersion) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentVersionN1:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailStatus.
+const (
+	LiveReportDocumentDetailStatusFAILED     LiveReportDocumentDetailStatus = "FAILED"
+	LiveReportDocumentDetailStatusGENERATING LiveReportDocumentDetailStatus = "GENERATING"
+	LiveReportDocumentDetailStatusPENDING    LiveReportDocumentDetailStatus = "PENDING"
+	LiveReportDocumentDetailStatusREADY      LiveReportDocumentDetailStatus = "READY"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailStatus enum.
+func (e LiveReportDocumentDetailStatus) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailStatusFAILED:
+		return true
+	case LiveReportDocumentDetailStatusGENERATING:
+		return true
+	case LiveReportDocumentDetailStatusPENDING:
+		return true
+	case LiveReportDocumentDetailStatusREADY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailSuggestedMetricsKind.
+const (
+	LiveReportDocumentDetailSuggestedMetricsKindADDMETRIC    LiveReportDocumentDetailSuggestedMetricsKind = "ADD_METRIC"
+	LiveReportDocumentDetailSuggestedMetricsKindCREATEMETRIC LiveReportDocumentDetailSuggestedMetricsKind = "CREATE_METRIC"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailSuggestedMetricsKind enum.
+func (e LiveReportDocumentDetailSuggestedMetricsKind) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailSuggestedMetricsKindADDMETRIC:
+		return true
+	case LiveReportDocumentDetailSuggestedMetricsKindCREATEMETRIC:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailSuggestedMetricsStatus.
+const (
+	LiveReportDocumentDetailSuggestedMetricsStatusAPPLIED   LiveReportDocumentDetailSuggestedMetricsStatus = "APPLIED"
+	LiveReportDocumentDetailSuggestedMetricsStatusDISMISSED LiveReportDocumentDetailSuggestedMetricsStatus = "DISMISSED"
+	LiveReportDocumentDetailSuggestedMetricsStatusPROPOSED  LiveReportDocumentDetailSuggestedMetricsStatus = "PROPOSED"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailSuggestedMetricsStatus enum.
+func (e LiveReportDocumentDetailSuggestedMetricsStatus) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailSuggestedMetricsStatusAPPLIED:
+		return true
+	case LiveReportDocumentDetailSuggestedMetricsStatusDISMISSED:
+		return true
+	case LiveReportDocumentDetailSuggestedMetricsStatusPROPOSED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailTrigger.
+const (
+	LiveReportDocumentDetailTriggerFIRSTCALLS LiveReportDocumentDetailTrigger = "FIRST_CALLS"
+	LiveReportDocumentDetailTriggerMANUAL     LiveReportDocumentDetailTrigger = "MANUAL"
+	LiveReportDocumentDetailTriggerSCHEDULED  LiveReportDocumentDetailTrigger = "SCHEDULED"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailTrigger enum.
+func (e LiveReportDocumentDetailTrigger) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailTriggerFIRSTCALLS:
+		return true
+	case LiveReportDocumentDetailTriggerMANUAL:
+		return true
+	case LiveReportDocumentDetailTriggerSCHEDULED:
 		return true
 	default:
 		return false
@@ -35596,6 +36550,69 @@ type AgentSttConfigProvider string
 // AgentSttConfigTurnDetection defines model for AgentSttConfig.TurnDetection.
 type AgentSttConfigTurnDetection string
 
+// AgentTimeline defines model for AgentTimeline.
+type AgentTimeline struct {
+	// NowAndNext Everything open: what waits on a person, then what is running, then what is planned.
+	NowAndNext []AgentTimelineItem `json:"nowAndNext"`
+	Recent     struct {
+		// Items What has finished, newest first.
+		Items []AgentTimelineItem `json:"items"`
+
+		// NextCursor Pass as `after` for the next page. Null on the last one.
+		NextCursor *string `json:"nextCursor"`
+	} `json:"recent"`
+}
+
+// AgentTimelineItem defines model for AgentTimelineItem.
+type AgentTimelineItem struct {
+	// At When it happened or last changed.
+	At time.Time `json:"at"`
+
+	// Detail How far along it is, or why it ended as it did.
+	Detail *string `json:"detail"`
+
+	// Id Stays the same as the item moves from running to finished.
+	//
+	// Example: SIMULATION_RUN:86d07ecf-7567-4775-8d81-ebad3f75e535
+	Id string `json:"id"`
+
+	// Kind What the item is about.
+	Kind AgentTimelineItemKind `json:"kind"`
+
+	// PlannedFor When a planned item is due. Null when it waits on something other than a time.
+	PlannedFor *time.Time `json:"plannedFor"`
+
+	// Scope PROJECT: the item covers every agent in the project, this one included.
+	Scope AgentTimelineItemScope `json:"scope"`
+
+	// StartedBy Null when nothing on record says.
+	StartedBy *struct {
+		// Name The person's name. Null for ROARKY and API.
+		Name *string `json:"name"`
+
+		// Type ROARKY: Roark started it by itself, on a schedule included.
+		Type AgentTimelineItemStartedByType `json:"type"`
+	} `json:"startedBy"`
+
+	// State PLANNED, RUNNING and NEEDS_YOU (it waits on a person) are open. SUCCEEDED, FAILED and SKIPPED (it ended without doing what it set out to) are finished.
+	State AgentTimelineItemState `json:"state"`
+
+	// Title Example: Running "Quick test"
+	Title string `json:"title"`
+}
+
+// AgentTimelineItemKind What the item is about.
+type AgentTimelineItemKind string
+
+// AgentTimelineItemScope PROJECT: the item covers every agent in the project, this one included.
+type AgentTimelineItemScope string
+
+// AgentTimelineItemStartedByType ROARKY: Roark started it by itself, on a schedule included.
+type AgentTimelineItemStartedByType string
+
+// AgentTimelineItemState PLANNED, RUNNING and NEEDS_YOU (it waits on a person) are open. SUCCEEDED, FAILED and SKIPPED (it ended without doing what it set out to) are finished.
+type AgentTimelineItemState string
+
 // AgentTtsConfig A voice. Null settings use the default.
 type AgentTtsConfig struct {
 	// Model Any voice model id the provider accepts.
@@ -36445,7 +37462,7 @@ type AppendToolInvocationsResponse struct {
 	Skipped int `json:"skipped"`
 }
 
-// AutoimproveJob One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes the staging agent (a shadow clone by default); production changes exactly once, when verified changes are promoted.
+// AutoimproveJob One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
 type AutoimproveJob struct {
 	AgentId       openapi_types.UUID `json:"agentId"`
 	BaselineValue *float64           `json:"baselineValue"`
@@ -36454,27 +37471,38 @@ type AutoimproveJob struct {
 	ConcludedAt *string `json:"concludedAt"`
 
 	// CreatedAt When the job was created (ISO 8601).
-	CreatedAt                   string                    `json:"createdAt"`
-	CurrentValue                *float64                  `json:"currentValue"`
-	CustomerIntegrationId       *openapi_types.UUID       `json:"customerIntegrationId"`
-	FinalReport                 *string                   `json:"finalReport"`
-	Id                          openapi_types.UUID        `json:"id"`
-	InitiatedByUserId           *openapi_types.UUID       `json:"initiatedByUserId"`
-	IssueId                     *openapi_types.UUID       `json:"issueId"`
-	IterationCount              int                       `json:"iterationCount"`
-	MaxIterations               int                       `json:"maxIterations"`
-	MaxSimCalls                 int                       `json:"maxSimCalls"`
-	ObjectiveId                 *openapi_types.UUID       `json:"objectiveId"`
-	ObjectiveLabel              string                    `json:"objectiveLabel"`
-	ObjectiveMetricDefinitionId openapi_types.UUID        `json:"objectiveMetricDefinitionId"`
-	OrganizationId              openapi_types.UUID        `json:"organizationId"`
-	ProjectId                   openapi_types.UUID        `json:"projectId"`
-	SimCallsUsed                int                       `json:"simCallsUsed"`
-	StagingAgentId              openapi_types.UUID        `json:"stagingAgentId"`
-	StagingKind                 AutoimproveJobStagingKind `json:"stagingKind"`
-	Status                      AutoimproveJobStatus      `json:"status"`
-	TargetValue                 float64                   `json:"targetValue"`
-	Trigger                     AutoimproveJobTrigger     `json:"trigger"`
+	CreatedAt             string              `json:"createdAt"`
+	CurrentValue          *float64            `json:"currentValue"`
+	CustomerIntegrationId *openapi_types.UUID `json:"customerIntegrationId"`
+	FinalReport           *string             `json:"finalReport"`
+	Id                    openapi_types.UUID  `json:"id"`
+	InitiatedByUserId     *openapi_types.UUID `json:"initiatedByUserId"`
+	IssueId               *openapi_types.UUID `json:"issueId"`
+	IterationCount        int                 `json:"iterationCount"`
+	MaxIterations         int                 `json:"maxIterations"`
+	MaxSimCalls           int                 `json:"maxSimCalls"`
+	ObjectiveId           *openapi_types.UUID `json:"objectiveId"`
+	ObjectiveLabel        string              `json:"objectiveLabel"`
+
+	// ObjectiveMetricDefinitionId The metric the job moves. Null while the job has yet to create one, for an objective no metric measures.
+	ObjectiveMetricDefinitionId *openapi_types.UUID `json:"objectiveMetricDefinitionId"`
+	OrganizationId              openapi_types.UUID  `json:"organizationId"`
+	ProjectId                   openapi_types.UUID  `json:"projectId"`
+
+	// PromotedVersionId For an agent hosted on Roark: the version that promoting the job published. Null until then.
+	PromotedVersionId *openapi_types.UUID `json:"promotedVersionId"`
+
+	// RolledBackAt When the promoted changes were rolled back (ISO 8601). Null otherwise.
+	RolledBackAt   *string            `json:"rolledBackAt"`
+	SimCallsUsed   int                `json:"simCallsUsed"`
+	StagingAgentId openapi_types.UUID `json:"stagingAgentId"`
+
+	// StagingBaseVersionId For an agent hosted on Roark: the version that was live when the job copied its settings. Rolling back returns to it. Null for every other agent.
+	StagingBaseVersionId *openapi_types.UUID       `json:"stagingBaseVersionId"`
+	StagingKind          AutoimproveJobStagingKind `json:"stagingKind"`
+	Status               AutoimproveJobStatus      `json:"status"`
+	TargetValue          float64                   `json:"targetValue"`
+	Trigger              AutoimproveJobTrigger     `json:"trigger"`
 
 	// UpdatedAt When the job last changed (ISO 8601).
 	UpdatedAt           string              `json:"updatedAt"`
@@ -36510,20 +37538,31 @@ type AutoimproveJobDetail struct {
 	IterationCount        int                 `json:"iterationCount"`
 
 	// LogEntries The full worklog, oldest first.
-	LogEntries                  []AutoimproveLogEntry           `json:"logEntries"`
-	MaxIterations               int                             `json:"maxIterations"`
-	MaxSimCalls                 int                             `json:"maxSimCalls"`
-	ObjectiveId                 *openapi_types.UUID             `json:"objectiveId"`
-	ObjectiveLabel              string                          `json:"objectiveLabel"`
-	ObjectiveMetricDefinitionId openapi_types.UUID              `json:"objectiveMetricDefinitionId"`
-	OrganizationId              openapi_types.UUID              `json:"organizationId"`
-	ProjectId                   openapi_types.UUID              `json:"projectId"`
-	SimCallsUsed                int                             `json:"simCallsUsed"`
-	StagingAgentId              openapi_types.UUID              `json:"stagingAgentId"`
-	StagingKind                 AutoimproveJobDetailStagingKind `json:"stagingKind"`
-	Status                      AutoimproveJobDetailStatus      `json:"status"`
-	TargetValue                 float64                         `json:"targetValue"`
-	Trigger                     AutoimproveJobDetailTrigger     `json:"trigger"`
+	LogEntries     []AutoimproveLogEntry `json:"logEntries"`
+	MaxIterations  int                   `json:"maxIterations"`
+	MaxSimCalls    int                   `json:"maxSimCalls"`
+	ObjectiveId    *openapi_types.UUID   `json:"objectiveId"`
+	ObjectiveLabel string                `json:"objectiveLabel"`
+
+	// ObjectiveMetricDefinitionId The metric the job moves. Null while the job has yet to create one, for an objective no metric measures.
+	ObjectiveMetricDefinitionId *openapi_types.UUID `json:"objectiveMetricDefinitionId"`
+	OrganizationId              openapi_types.UUID  `json:"organizationId"`
+	ProjectId                   openapi_types.UUID  `json:"projectId"`
+
+	// PromotedVersionId For an agent hosted on Roark: the version that promoting the job published. Null until then.
+	PromotedVersionId *openapi_types.UUID `json:"promotedVersionId"`
+
+	// RolledBackAt When the promoted changes were rolled back (ISO 8601). Null otherwise.
+	RolledBackAt   *string            `json:"rolledBackAt"`
+	SimCallsUsed   int                `json:"simCallsUsed"`
+	StagingAgentId openapi_types.UUID `json:"stagingAgentId"`
+
+	// StagingBaseVersionId For an agent hosted on Roark: the version that was live when the job copied its settings. Rolling back returns to it. Null for every other agent.
+	StagingBaseVersionId *openapi_types.UUID             `json:"stagingBaseVersionId"`
+	StagingKind          AutoimproveJobDetailStagingKind `json:"stagingKind"`
+	Status               AutoimproveJobDetailStatus      `json:"status"`
+	TargetValue          float64                         `json:"targetValue"`
+	Trigger              AutoimproveJobDetailTrigger     `json:"trigger"`
 
 	// UpdatedAt When the job last changed (ISO 8601).
 	UpdatedAt           string              `json:"updatedAt"`
@@ -37876,7 +38915,7 @@ type CreateAutoimproveJobInput struct {
 	// Example: b3b0c8e2-4c1d-4f6a-9e2b-1a2b3c4d5e6f
 	AgentId openapi_types.UUID `json:"agentId"`
 
-	// CustomerIntegrationId The provider integration whose credentials Roark uses. Omit to use the project's active integration for the agent's provider. The integration must have agent config writes enabled.
+	// CustomerIntegrationId The provider integration whose credentials Roark uses. Omit to use the project's active integration for the agent's provider. The integration must have agent config writes enabled. Not needed for an agent hosted on Roark.
 	CustomerIntegrationId *openapi_types.UUID `json:"customerIntegrationId,omitempty"`
 
 	// MaxIterations Cap on decision turns. Defaults to 50.
@@ -37895,7 +38934,7 @@ type CreateAutoimproveJobInput struct {
 	// Example: f2f0c8e2-4c1d-4f6a-9e2b-1a2b3c4d5e6f
 	ObjectiveMetricDefinitionId openapi_types.UUID `json:"objectiveMetricDefinitionId"`
 
-	// StagingAgentId An existing agent to stage changes on instead of the default shadow clone. Must be a different agent from agentId, on the same provider.
+	// StagingAgentId An existing agent to stage changes on instead of the default shadow clone. Must be a different agent from agentId, on the same provider. Does not apply to an agent hosted on Roark.
 	StagingAgentId *openapi_types.UUID `json:"stagingAgentId,omitempty"`
 
 	// TargetValue The pass-rate percentage that counts as fixed. Defaults to 90.
@@ -44147,6 +45186,7 @@ type LiveReportDocument struct {
 			Prevalence             *LiveReportDocumentDocumentThemesPrevalence       `json:"prevalence"`
 			ReviewFindingId        *string                                           `json:"reviewFindingId,omitempty"`
 			RootCauseChannel       *LiveReportDocumentDocumentThemesRootCauseChannel `json:"rootCauseChannel"`
+			SeenOnce               *bool                                             `json:"seenOnce,omitempty"`
 			Severity               LiveReportDocumentDocumentThemesSeverity          `json:"severity"`
 			Slug                   string                                            `json:"slug"`
 			Source                 *LiveReportDocumentDocumentThemesSource           `json:"source,omitempty"`
@@ -44309,6 +45349,450 @@ type LiveReportDocumentStatus string
 
 // LiveReportDocumentTrigger defines model for LiveReportDocument.Trigger.
 type LiveReportDocumentTrigger string
+
+// LiveReportDocumentDetail One written report, with the metrics suggested from it.
+type LiveReportDocumentDetail struct {
+	AnnouncedAt *string                          `json:"announcedAt"`
+	Cadence     *LiveReportDocumentDetailCadence `json:"cadence"`
+	CompletedAt *string                          `json:"completedAt"`
+	CreatedAt   string                           `json:"createdAt"`
+	Definition  struct {
+		AgentId     *openapi_types.UUID `json:"agentId"`
+		AgentName   *string             `json:"agentName"`
+		DashboardId *openapi_types.UUID `json:"dashboardId"`
+		Description *string             `json:"description"`
+		Filters     []struct {
+			// Operator Defaults to EQUALS. IS_SET / IS_NOT_SET (CALL_PROPERTY only) keep conversations where the property is set, whatever the value, or missing (never sent, sent as null, or removed); they take no value.
+			Operator *LiveReportDocumentDetailDefinitionFiltersOperator `json:"operator,omitempty"`
+
+			// Property The property to compare. Required for CALL_PROPERTY and METRIC_PROPERTY; may be omitted for AGENT_PROPERTY, DATASET, MODALITY and CALL_ID.
+			Property *string `json:"property,omitempty"`
+
+			// Type What the filter narrows on. GET /v1/analytics/schema lists each type.
+			Type LiveReportDocumentDetailDefinitionFiltersType `json:"type"`
+
+			// Value The value to compare against (an agent id, "call" / "chat", a property value). Required except with IS_SET / IS_NOT_SET.
+			Value *LiveReportDocumentDetail_Definition_Filters_Value `json:"value,omitempty"`
+		} `json:"filters"`
+		IncludeTranscriptExcerpts bool   `json:"includeTranscriptExcerpts"`
+		Name                      string `json:"name"`
+		Targets                   []struct {
+			// Aggregation Defaults to PASS_RATE for thresholds and booleans, AVG for anything numeric.
+			Aggregation *LiveReportDocumentDetailDefinitionTargetsAggregation `json:"aggregation,omitempty"`
+
+			// Comparator AT_LEAST (default for PASS_RATE) or AT_MOST (default for every other aggregation).
+			Comparator *LiveReportDocumentDetailDefinitionTargetsComparator `json:"comparator,omitempty"`
+
+			// Label Shown instead of the metric's name.
+			Label *string `json:"label,omitempty"`
+
+			// Metric The metric's slug (e.g. `task_completion`) or id.
+			Metric string `json:"metric"`
+
+			// PassOperator PASS_RATE on a metric that isn't a threshold: the per-call condition a call passes on.
+			PassOperator *LiveReportDocumentDetailDefinitionTargetsPassOperator `json:"passOperator,omitempty"`
+			PassValue    *LiveReportDocumentDetail_Definition_Targets_PassValue `json:"passValue,omitempty"`
+
+			// Percentile Required with PERCENTILE, e.g. 95.
+			Percentile *int `json:"percentile,omitempty"`
+
+			// Value The bar, in display units. A PASS_RATE bar is a percentage, 0-100.
+			Value float64 `json:"value"`
+		} `json:"targets"`
+	} `json:"definition"`
+	Document *struct {
+		Agents []struct {
+			AgentId           string  `json:"agentId"`
+			AgentName         string  `json:"agentName"`
+			ConversationCount int     `json:"conversationCount"`
+			SharePct          float64 `json:"sharePct"`
+			Targets           []struct {
+				Actual      *float64                                            `json:"actual"`
+				ActualLabel *string                                             `json:"actualLabel"`
+				Key         string                                              `json:"key"`
+				Status      LiveReportDocumentDetailDocumentAgentsTargetsStatus `json:"status"`
+			} `json:"targets"`
+		} `json:"agents"`
+		Appendix struct {
+			Methodology string   `json:"methodology"`
+			Notes       []string `json:"notes"`
+		} `json:"appendix"`
+		Charts []struct {
+			Blocked       bool                                           `json:"blocked"`
+			Description   *string                                        `json:"description"`
+			Display       LiveReportDocumentDetailDocumentChartsDisplay  `json:"display"`
+			Error         *string                                        `json:"error"`
+			Interval      LiveReportDocumentDetailDocumentChartsInterval `json:"interval"`
+			Name          string                                         `json:"name"`
+			OmittedSeries int                                            `json:"omittedSeries"`
+			Series        []struct {
+				Aggregation    LiveReportDocumentDetailDocumentChartsSeriesAggregation `json:"aggregation"`
+				BreakdownValue *string                                                 `json:"breakdownValue"`
+				Buckets        []struct {
+					ComparisonDate       *string  `json:"comparisonDate,omitempty"`
+					ComparisonValue      *float64 `json:"comparisonValue,omitempty"`
+					Date                 string   `json:"date"`
+					Passed               *float64 `json:"passed,omitempty"`
+					PercentageOfBaseline *float64 `json:"percentageOfBaseline,omitempty"`
+					SampleSize           *float64 `json:"sampleSize,omitempty"`
+					Value                float64  `json:"value"`
+				} `json:"buckets"`
+				ComparisonGroup      *string                                          `json:"comparisonGroup"`
+				ComparisonValue      *float64                                         `json:"comparisonValue"`
+				MeasureIndex         int                                              `json:"measureIndex"`
+				Metric               *string                                          `json:"metric"`
+				PercentageOfBaseline *float64                                         `json:"percentageOfBaseline"`
+				SampleSize           *float64                                         `json:"sampleSize"`
+				Type                 LiveReportDocumentDetailDocumentChartsSeriesType `json:"type"`
+				Value                float64                                          `json:"value"`
+			} `json:"series"`
+		} `json:"charts"`
+		Checks []struct {
+			CheckName           string   `json:"checkName"`
+			Comparable          bool     `json:"comparable"`
+			DeltaPts            *float64 `json:"deltaPts"`
+			EvaluatedCount      int      `json:"evaluatedCount"`
+			FailedCount         int      `json:"failedCount"`
+			IsTarget            bool     `json:"isTarget"`
+			MetricDefinitionId  string   `json:"metricDefinitionId"`
+			MetricSlug          string   `json:"metricSlug"`
+			PassRatePct         *float64 `json:"passRatePct"`
+			PreviousPassRatePct *float64 `json:"previousPassRatePct"`
+		} `json:"checks"`
+		Evidence struct {
+			FailingConversationCount int  `json:"failingConversationCount"`
+			FailingCountIsLowerBound bool `json:"failingCountIsLowerBound"`
+			ReadConversationCount    int  `json:"readConversationCount"`
+			Sampled                  bool `json:"sampled"`
+		} `json:"evidence"`
+		ExecutiveSummary struct {
+			KeyFindings []struct {
+				Body  string `json:"body"`
+				Calls *[]struct {
+					CallId         *string `json:"callId"`
+					ConversationId string  `json:"conversationId"`
+					CueMs          *int    `json:"cueMs"`
+					PersonaName    *string `json:"personaName"`
+				} `json:"calls,omitempty"`
+				MetricDefinitionIds *[]string `json:"metricDefinitionIds,omitempty"`
+				ThemeSlugs          *[]string `json:"themeSlugs,omitempty"`
+				Title               string    `json:"title"`
+			} `json:"keyFindings"`
+			Paragraphs []string `json:"paragraphs"`
+			Sections   *[]struct {
+				Body                string    `json:"body"`
+				Heading             *string   `json:"heading"`
+				MetricDefinitionIds *[]string `json:"metricDefinitionIds,omitempty"`
+				ThemeSlugs          *[]string `json:"themeSlugs,omitempty"`
+			} `json:"sections,omitempty"`
+		} `json:"executiveSummary"`
+		GeneratedAtIso string `json:"generatedAtIso"`
+		Headline       struct {
+			AgentName      *string                                          `json:"agentName"`
+			Cadence        *LiveReportDocumentDetailDocumentHeadlineCadence `json:"cadence"`
+			PeriodEndIso   string                                           `json:"periodEndIso"`
+			PeriodLabel    string                                           `json:"periodLabel"`
+			PeriodStartIso string                                           `json:"periodStartIso"`
+			ReportName     string                                           `json:"reportName"`
+			StatTiles      []struct {
+				DeltaDirection *LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirection `json:"deltaDirection"`
+				Label          string                                                           `json:"label"`
+				Sub            *string                                                          `json:"sub"`
+				Value          string                                                           `json:"value"`
+			} `json:"statTiles"`
+			Timezone     string                                          `json:"timezone"`
+			Verdict      LiveReportDocumentDetailDocumentHeadlineVerdict `json:"verdict"`
+			VerdictProse string                                          `json:"verdictProse"`
+		} `json:"headline"`
+		LiveReportId    *string `json:"liveReportId"`
+		Model           string  `json:"model"`
+		Recommendations []struct {
+			AfterText                   *string                                                  `json:"afterText"`
+			BeforeText                  *string                                                  `json:"beforeText"`
+			Body                        string                                                   `json:"body"`
+			Channel                     *LiveReportDocumentDetailDocumentRecommendationsChannel  `json:"channel"`
+			Order                       int                                                      `json:"order"`
+			PromptOptimizationFindingId *string                                                  `json:"promptOptimizationFindingId"`
+			Severity                    *LiveReportDocumentDetailDocumentRecommendationsSeverity `json:"severity"`
+			Source                      LiveReportDocumentDetailDocumentRecommendationsSource    `json:"source"`
+			ThemeSlugs                  []string                                                 `json:"themeSlugs"`
+			Title                       string                                                   `json:"title"`
+		} `json:"recommendations"`
+		Targets []struct {
+			Actual                   *float64                                               `json:"actual"`
+			ActualLabel              *string                                                `json:"actualLabel"`
+			Aggregation              LiveReportDocumentDetailDocumentTargetsAggregation     `json:"aggregation"`
+			Comparator               LiveReportDocumentDetailDocumentTargetsComparator      `json:"comparator"`
+			DeltaDirection           *LiveReportDocumentDetailDocumentTargetsDeltaDirection `json:"deltaDirection"`
+			DeltaLabel               *string                                                `json:"deltaLabel"`
+			Error                    *string                                                `json:"error"`
+			FailingConversationCount *int                                                   `json:"failingConversationCount"`
+			Key                      string                                                 `json:"key"`
+			Label                    string                                                 `json:"label"`
+			Lifecycle                *LiveReportDocumentDetailDocumentTargetsLifecycle      `json:"lifecycle"`
+			MetricDefinitionId       *string                                                `json:"metricDefinitionId"`
+			MetricName               string                                                 `json:"metricName"`
+			MetricSlug               string                                                 `json:"metricSlug"`
+			Percentile               *int                                                   `json:"percentile"`
+			Previous                 *float64                                               `json:"previous"`
+			PreviousLabel            *string                                                `json:"previousLabel"`
+			SampleSize               int                                                    `json:"sampleSize"`
+			Series                   []struct {
+				Date       string   `json:"date"`
+				SampleSize *int     `json:"sampleSize"`
+				Value      *float64 `json:"value"`
+			} `json:"series"`
+			Status      LiveReportDocumentDetailDocumentTargetsStatus `json:"status"`
+			TargetLabel string                                        `json:"targetLabel"`
+			TargetValue float64                                       `json:"targetValue"`
+			Unit        LiveReportDocumentDetailDocumentTargetsUnit   `json:"unit"`
+		} `json:"targets"`
+		Themes []struct {
+			AffectedConversationCount int      `json:"affectedConversationCount"`
+			Analysis                  string   `json:"analysis"`
+			CheckNames                []string `json:"checkNames"`
+			Checks                    *[]struct {
+				CheckName          string   `json:"checkName"`
+				ConversationIds    []string `json:"conversationIds"`
+				MetricDefinitionId string   `json:"metricDefinitionId"`
+			} `json:"checks,omitempty"`
+			CollectorQuote *struct {
+				ConversationId string `json:"conversationId"`
+				MetricName     string `json:"metricName"`
+				Quote          string `json:"quote"`
+			} `json:"collectorQuote"`
+			EstimatedAffectedConversationCount *int `json:"estimatedAffectedConversationCount"`
+			Excerpts                           []struct {
+				CallId         *string `json:"callId"`
+				Caption        *string `json:"caption"`
+				ConversationId string  `json:"conversationId"`
+				PersonaName    *string `json:"personaName"`
+				ScenarioName   *string `json:"scenarioName"`
+				Turns          []struct {
+					FlagNote *string                                                 `json:"flagNote"`
+					Flagged  bool                                                    `json:"flagged"`
+					OffsetMs *int                                                    `json:"offsetMs"`
+					Role     LiveReportDocumentDetailDocumentThemesExcerptsTurnsRole `json:"role"`
+					Text     string                                                  `json:"text"`
+				} `json:"turns"`
+			} `json:"excerpts"`
+			FlaggedForImpact bool                                          `json:"flaggedForImpact"`
+			Impact           *LiveReportDocumentDetailDocumentThemesImpact `json:"impact"`
+			ImpactReason     *string                                       `json:"impactReason"`
+			Issue            *struct {
+				FirstSeenAtIso *string `json:"firstSeenAtIso"`
+				Id             string  `json:"id"`
+				Status         string  `json:"status"`
+				Title          string  `json:"title"`
+			} `json:"issue"`
+			IssueId     *openapi_types.UUID                              `json:"issueId,omitempty"`
+			Lifecycle   *LiveReportDocumentDetailDocumentThemesLifecycle `json:"lifecycle"`
+			MemberCalls *[]struct {
+				CallId         *string `json:"callId"`
+				ConversationId string  `json:"conversationId"`
+				CueMs          *int    `json:"cueMs"`
+				PersonaName    *string `json:"personaName"`
+			} `json:"memberCalls,omitempty"`
+			MemberConversationIds  []string                                                `json:"memberConversationIds"`
+			MetricDefinitionIds    []string                                                `json:"metricDefinitionIds"`
+			MissedByMetrics        *[]string                                               `json:"missedByMetrics,omitempty"`
+			Prevalence             *LiveReportDocumentDetailDocumentThemesPrevalence       `json:"prevalence"`
+			ReviewFindingId        *string                                                 `json:"reviewFindingId,omitempty"`
+			RootCauseChannel       *LiveReportDocumentDetailDocumentThemesRootCauseChannel `json:"rootCauseChannel"`
+			SeenOnce               *bool                                                   `json:"seenOnce,omitempty"`
+			Severity               LiveReportDocumentDetailDocumentThemesSeverity          `json:"severity"`
+			Slug                   string                                                  `json:"slug"`
+			Source                 *LiveReportDocumentDetailDocumentThemesSource           `json:"source,omitempty"`
+			SupportedByTranscript  *bool                                                   `json:"supportedByTranscript,omitempty"`
+			Title                  string                                                  `json:"title"`
+			TotalConversationCount int                                                     `json:"totalConversationCount"`
+		} `json:"themes"`
+		Version LiveReportDocumentDetailDocumentVersion `json:"version"`
+		Volume  struct {
+			ConversationCount int      `json:"conversationCount"`
+			DeltaPct          *float64 `json:"deltaPct"`
+			Endings           []struct {
+				Count    int     `json:"count"`
+				Label    string  `json:"label"`
+				SharePct float64 `json:"sharePct"`
+				Value    string  `json:"value"`
+			} `json:"endings"`
+			PreviousConversationCount *int `json:"previousConversationCount"`
+			Series                    []struct {
+				Date       string   `json:"date"`
+				SampleSize *int     `json:"sampleSize"`
+				Value      *float64 `json:"value"`
+			} `json:"series"`
+		} `json:"volume"`
+	} `json:"document"`
+	ErrorMessage *string                        `json:"errorMessage"`
+	Id           openapi_types.UUID             `json:"id"`
+	LiveReportId *openapi_types.UUID            `json:"liveReportId"`
+	PeriodEnd    string                         `json:"periodEnd"`
+	PeriodStart  string                         `json:"periodStart"`
+	ProjectId    openapi_types.UUID             `json:"projectId"`
+	Status       LiveReportDocumentDetailStatus `json:"status"`
+
+	// SuggestedMetrics Metrics that would catch this report's themes on later calls. Suggested on daily reports only. Dismissed ones are left out.
+	SuggestedMetrics []struct {
+		// Description What the metric measures. For CREATE_METRIC this is the rule the agent is held to: use it as the instructions of a new custom metric.
+		Description string `json:"description"`
+
+		// Kind ADD_METRIC: a metric the project already has measures this and does not score these calls. CREATE_METRIC: a yes/no metric drafted for it.
+		Kind LiveReportDocumentDetailSuggestedMetricsKind `json:"kind"`
+
+		// MetricDefinitionId The metric to add to a metric policy. Null for a drafted metric that has not been created.
+		MetricDefinitionId *openapi_types.UUID `json:"metricDefinitionId"`
+
+		// MetricPolicyId The metric policy it was added to once APPLIED, else null.
+		MetricPolicyId *openapi_types.UUID `json:"metricPolicyId"`
+		Name           string              `json:"name"`
+
+		// ReviewFindingId The theme it is for: the `reviewFindingId` of one of `document.themes`.
+		ReviewFindingId openapi_types.UUID `json:"reviewFindingId"`
+
+		// Status PROPOSED until it is added to a metric policy, then APPLIED. Nothing is scored or billed before that.
+		Status LiveReportDocumentDetailSuggestedMetricsStatus `json:"status"`
+	} `json:"suggestedMetrics"`
+
+	// SuggestedMetricsPending True while `suggestedMetrics` are still being worked out, which goes on for a few minutes after the report is ready.
+	SuggestedMetricsPending bool                            `json:"suggestedMetricsPending"`
+	Timezone                string                          `json:"timezone"`
+	Trigger                 LiveReportDocumentDetailTrigger `json:"trigger"`
+}
+
+// LiveReportDocumentDetailCadence defines model for LiveReportDocumentDetail.Cadence.
+type LiveReportDocumentDetailCadence string
+
+// LiveReportDocumentDetailDefinitionFiltersOperator Defaults to EQUALS. IS_SET / IS_NOT_SET (CALL_PROPERTY only) keep conversations where the property is set, whatever the value, or missing (never sent, sent as null, or removed); they take no value.
+type LiveReportDocumentDetailDefinitionFiltersOperator string
+
+// LiveReportDocumentDetailDefinitionFiltersType What the filter narrows on. GET /v1/analytics/schema lists each type.
+type LiveReportDocumentDetailDefinitionFiltersType string
+
+// LiveReportDocumentDetailDefinitionFiltersValue0 defines model for LiveReportDocumentDetail.Definition.Filters.Value.0.
+type LiveReportDocumentDetailDefinitionFiltersValue0 = string
+
+// LiveReportDocumentDetailDefinitionFiltersValue1 defines model for LiveReportDocumentDetail.Definition.Filters.Value.1.
+type LiveReportDocumentDetailDefinitionFiltersValue1 = float64
+
+// LiveReportDocumentDetailDefinitionFiltersValue2 defines model for LiveReportDocumentDetail.Definition.Filters.Value.2.
+type LiveReportDocumentDetailDefinitionFiltersValue2 = bool
+
+// LiveReportDocumentDetail_Definition_Filters_Value The value to compare against (an agent id, "call" / "chat", a property value). Required except with IS_SET / IS_NOT_SET.
+type LiveReportDocumentDetail_Definition_Filters_Value struct {
+	union json.RawMessage
+}
+
+// LiveReportDocumentDetailDefinitionTargetsAggregation Defaults to PASS_RATE for thresholds and booleans, AVG for anything numeric.
+type LiveReportDocumentDetailDefinitionTargetsAggregation string
+
+// LiveReportDocumentDetailDefinitionTargetsComparator AT_LEAST (default for PASS_RATE) or AT_MOST (default for every other aggregation).
+type LiveReportDocumentDetailDefinitionTargetsComparator string
+
+// LiveReportDocumentDetailDefinitionTargetsPassOperator PASS_RATE on a metric that isn't a threshold: the per-call condition a call passes on.
+type LiveReportDocumentDetailDefinitionTargetsPassOperator string
+
+// LiveReportDocumentDetailDefinitionTargetsPassValue0 defines model for LiveReportDocumentDetail.Definition.Targets.PassValue.0.
+type LiveReportDocumentDetailDefinitionTargetsPassValue0 = string
+
+// LiveReportDocumentDetailDefinitionTargetsPassValue1 defines model for LiveReportDocumentDetail.Definition.Targets.PassValue.1.
+type LiveReportDocumentDetailDefinitionTargetsPassValue1 = float64
+
+// LiveReportDocumentDetailDefinitionTargetsPassValue2 defines model for LiveReportDocumentDetail.Definition.Targets.PassValue.2.
+type LiveReportDocumentDetailDefinitionTargetsPassValue2 = bool
+
+// LiveReportDocumentDetail_Definition_Targets_PassValue defines model for LiveReportDocumentDetail.Definition.Targets.PassValue.
+type LiveReportDocumentDetail_Definition_Targets_PassValue struct {
+	union json.RawMessage
+}
+
+// LiveReportDocumentDetailDocumentAgentsTargetsStatus defines model for LiveReportDocumentDetail.Document.Agents.Targets.Status.
+type LiveReportDocumentDetailDocumentAgentsTargetsStatus string
+
+// LiveReportDocumentDetailDocumentChartsDisplay defines model for LiveReportDocumentDetail.Document.Charts.Display.
+type LiveReportDocumentDetailDocumentChartsDisplay string
+
+// LiveReportDocumentDetailDocumentChartsInterval defines model for LiveReportDocumentDetail.Document.Charts.Interval.
+type LiveReportDocumentDetailDocumentChartsInterval string
+
+// LiveReportDocumentDetailDocumentChartsSeriesAggregation defines model for LiveReportDocumentDetail.Document.Charts.Series.Aggregation.
+type LiveReportDocumentDetailDocumentChartsSeriesAggregation string
+
+// LiveReportDocumentDetailDocumentChartsSeriesType defines model for LiveReportDocumentDetail.Document.Charts.Series.Type.
+type LiveReportDocumentDetailDocumentChartsSeriesType string
+
+// LiveReportDocumentDetailDocumentHeadlineCadence defines model for LiveReportDocumentDetail.Document.Headline.Cadence.
+type LiveReportDocumentDetailDocumentHeadlineCadence string
+
+// LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirection defines model for LiveReportDocumentDetail.Document.Headline.StatTiles.DeltaDirection.
+type LiveReportDocumentDetailDocumentHeadlineStatTilesDeltaDirection string
+
+// LiveReportDocumentDetailDocumentHeadlineVerdict defines model for LiveReportDocumentDetail.Document.Headline.Verdict.
+type LiveReportDocumentDetailDocumentHeadlineVerdict string
+
+// LiveReportDocumentDetailDocumentRecommendationsChannel defines model for LiveReportDocumentDetail.Document.Recommendations.Channel.
+type LiveReportDocumentDetailDocumentRecommendationsChannel string
+
+// LiveReportDocumentDetailDocumentRecommendationsSeverity defines model for LiveReportDocumentDetail.Document.Recommendations.Severity.
+type LiveReportDocumentDetailDocumentRecommendationsSeverity string
+
+// LiveReportDocumentDetailDocumentRecommendationsSource defines model for LiveReportDocumentDetail.Document.Recommendations.Source.
+type LiveReportDocumentDetailDocumentRecommendationsSource string
+
+// LiveReportDocumentDetailDocumentTargetsAggregation defines model for LiveReportDocumentDetail.Document.Targets.Aggregation.
+type LiveReportDocumentDetailDocumentTargetsAggregation string
+
+// LiveReportDocumentDetailDocumentTargetsComparator defines model for LiveReportDocumentDetail.Document.Targets.Comparator.
+type LiveReportDocumentDetailDocumentTargetsComparator string
+
+// LiveReportDocumentDetailDocumentTargetsDeltaDirection defines model for LiveReportDocumentDetail.Document.Targets.DeltaDirection.
+type LiveReportDocumentDetailDocumentTargetsDeltaDirection string
+
+// LiveReportDocumentDetailDocumentTargetsLifecycle defines model for LiveReportDocumentDetail.Document.Targets.Lifecycle.
+type LiveReportDocumentDetailDocumentTargetsLifecycle string
+
+// LiveReportDocumentDetailDocumentTargetsStatus defines model for LiveReportDocumentDetail.Document.Targets.Status.
+type LiveReportDocumentDetailDocumentTargetsStatus string
+
+// LiveReportDocumentDetailDocumentTargetsUnit defines model for LiveReportDocumentDetail.Document.Targets.Unit.
+type LiveReportDocumentDetailDocumentTargetsUnit string
+
+// LiveReportDocumentDetailDocumentThemesExcerptsTurnsRole defines model for LiveReportDocumentDetail.Document.Themes.Excerpts.Turns.Role.
+type LiveReportDocumentDetailDocumentThemesExcerptsTurnsRole string
+
+// LiveReportDocumentDetailDocumentThemesImpact defines model for LiveReportDocumentDetail.Document.Themes.Impact.
+type LiveReportDocumentDetailDocumentThemesImpact string
+
+// LiveReportDocumentDetailDocumentThemesLifecycle defines model for LiveReportDocumentDetail.Document.Themes.Lifecycle.
+type LiveReportDocumentDetailDocumentThemesLifecycle string
+
+// LiveReportDocumentDetailDocumentThemesPrevalence defines model for LiveReportDocumentDetail.Document.Themes.Prevalence.
+type LiveReportDocumentDetailDocumentThemesPrevalence string
+
+// LiveReportDocumentDetailDocumentThemesRootCauseChannel defines model for LiveReportDocumentDetail.Document.Themes.RootCauseChannel.
+type LiveReportDocumentDetailDocumentThemesRootCauseChannel string
+
+// LiveReportDocumentDetailDocumentThemesSeverity defines model for LiveReportDocumentDetail.Document.Themes.Severity.
+type LiveReportDocumentDetailDocumentThemesSeverity string
+
+// LiveReportDocumentDetailDocumentThemesSource defines model for LiveReportDocumentDetail.Document.Themes.Source.
+type LiveReportDocumentDetailDocumentThemesSource string
+
+// LiveReportDocumentDetailDocumentVersion defines model for LiveReportDocumentDetail.Document.Version.
+type LiveReportDocumentDetailDocumentVersion float64
+
+// LiveReportDocumentDetailStatus defines model for LiveReportDocumentDetail.Status.
+type LiveReportDocumentDetailStatus string
+
+// LiveReportDocumentDetailSuggestedMetricsKind ADD_METRIC: a metric the project already has measures this and does not score these calls. CREATE_METRIC: a yes/no metric drafted for it.
+type LiveReportDocumentDetailSuggestedMetricsKind string
+
+// LiveReportDocumentDetailSuggestedMetricsStatus PROPOSED until it is added to a metric policy, then APPLIED. Nothing is scored or billed before that.
+type LiveReportDocumentDetailSuggestedMetricsStatus string
+
+// LiveReportDocumentDetailTrigger defines model for LiveReportDocumentDetail.Trigger.
+type LiveReportDocumentDetailTrigger string
 
 // LiveReportFilterConfig defines model for LiveReportFilterConfig.
 type LiveReportFilterConfig struct {
@@ -46813,13 +48297,16 @@ type RunPlanFlowOverrideProperty string
 // RunPlanFlowSelection One customer flow attached to a run plan, and which of its ways of running you cover.
 //
 // Attaching the same flow more than once with different overrides is how you fan it out across
-// personas or values.
+// personas, environments or values.
 //
 // Example: {"edgeCases":[{"id":"7c9e6679-7425-40de-944b-e07fc1f90ae7","variables":{"tier":"premium"}}],"happyPath":true,"id":"550e8400-e29b-41d4-a716-446655440000"}
 type RunPlanFlowSelection struct {
 	// EdgeCases `"ALL"` runs every edge case the flow has when the run starts, so one added later is covered.
 	// An array runs only the ones you name, each able to carry its own persona override and values.
 	EdgeCases *RunPlanFlowSelection_EdgeCases `json:"edgeCases,omitempty"`
+
+	// EnvironmentOverrideId Runs everything this attachment resolves in that environment instead of its own: one of this project's environments or a Roark preset. Omitted or `null` runs each one in its own. Attach the same flow twice with different values to run it in both.
+	EnvironmentOverrideId *openapi_types.UUID `json:"environmentOverrideId,omitempty"`
 
 	// HappyPath Run the flow's happy path. Resolved when the run starts, so it follows the flow.
 	HappyPath *bool `json:"happyPath,omitempty"`
@@ -48950,11 +50437,12 @@ type SimulationPlanConfigTemplate string
 
 // SimulationPlanFlowConfig defines model for SimulationPlanFlowConfig.
 type SimulationPlanFlowConfig struct {
-	EdgeCases       *[]string `json:"edgeCases,omitempty"`
-	Flow            *string   `json:"flow,omitempty"`
-	HappyPath       *bool     `json:"happyPath,omitempty"`
-	PersonaOverride *string   `json:"personaOverride,omitempty"`
-	System          *string   `json:"system,omitempty"`
+	EdgeCases           *[]string `json:"edgeCases,omitempty"`
+	EnvironmentOverride *string   `json:"environmentOverride,omitempty"`
+	Flow                *string   `json:"flow,omitempty"`
+	HappyPath           *bool     `json:"happyPath,omitempty"`
+	PersonaOverride     *string   `json:"personaOverride,omitempty"`
+	System              *string   `json:"system,omitempty"`
 }
 
 // SimulationPlanFlowSequenceConfig defines model for SimulationPlanFlowSequenceConfig.
@@ -53549,6 +55037,9 @@ type PostV1AgentBuildJSONBody struct {
 	// Name Name of the agent
 	Name string `json:"name"`
 
+	// SkipTestSetup Leave the agent without generated tests. By default Roark sets them up as soon as the agent is live: it places up to 5 practice calls of up to 3 minutes to the agent, then runs its quick test once. Both are billed as simulations, provider costs included. Set it to true when you create agents in bulk. Setup needs the 'simulation:create' and 'metric:create' permissions and is left out for keys without them; the calls also need 'simulation:run'.
+	SkipTestSetup *bool `json:"skipTestSetup,omitempty"`
+
 	// Stt Optional transcriber the hosted agent hears with. Roark's default when omitted
 	Stt *struct {
 		// Model The provider's model id, for example nova-3
@@ -53647,6 +55138,12 @@ type PutV1AgentByAgentId200JSONResponseBodyDataCapabilities string
 
 // PutV1AgentByAgentId200JSONResponseBodyDataIndustry defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentId200JSONResponseBodyDataIndustry string
+
+// GetV1AgentByAgentIdTimelineParams defines parameters for GetV1AgentByAgentIdTimeline.
+type GetV1AgentByAgentIdTimelineParams struct {
+	Limit *int    `form:"limit,omitempty" json:"limit,omitempty"`
+	After *string `form:"after,omitempty" json:"after,omitempty"`
+}
 
 // GetV1AgentByAgentIdVersionsParams defines parameters for GetV1AgentByAgentIdVersions.
 type GetV1AgentByAgentIdVersionsParams struct {
@@ -64052,6 +65549,182 @@ func (t *LiveReportDocument_Definition_Targets_PassValue) UnmarshalJSON(b []byte
 	return err
 }
 
+// AsLiveReportDocumentDetailDefinitionFiltersValue0 returns the union data inside the LiveReportDocumentDetail_Definition_Filters_Value as a LiveReportDocumentDetailDefinitionFiltersValue0
+func (t LiveReportDocumentDetail_Definition_Filters_Value) AsLiveReportDocumentDetailDefinitionFiltersValue0() (LiveReportDocumentDetailDefinitionFiltersValue0, error) {
+	var body LiveReportDocumentDetailDefinitionFiltersValue0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromLiveReportDocumentDetailDefinitionFiltersValue0 overwrites any union data inside the LiveReportDocumentDetail_Definition_Filters_Value as the provided LiveReportDocumentDetailDefinitionFiltersValue0
+func (t *LiveReportDocumentDetail_Definition_Filters_Value) FromLiveReportDocumentDetailDefinitionFiltersValue0(v LiveReportDocumentDetailDefinitionFiltersValue0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeLiveReportDocumentDetailDefinitionFiltersValue0 performs a merge with any union data inside the LiveReportDocumentDetail_Definition_Filters_Value, using the provided LiveReportDocumentDetailDefinitionFiltersValue0
+func (t *LiveReportDocumentDetail_Definition_Filters_Value) MergeLiveReportDocumentDetailDefinitionFiltersValue0(v LiveReportDocumentDetailDefinitionFiltersValue0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsLiveReportDocumentDetailDefinitionFiltersValue1 returns the union data inside the LiveReportDocumentDetail_Definition_Filters_Value as a LiveReportDocumentDetailDefinitionFiltersValue1
+func (t LiveReportDocumentDetail_Definition_Filters_Value) AsLiveReportDocumentDetailDefinitionFiltersValue1() (LiveReportDocumentDetailDefinitionFiltersValue1, error) {
+	var body LiveReportDocumentDetailDefinitionFiltersValue1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromLiveReportDocumentDetailDefinitionFiltersValue1 overwrites any union data inside the LiveReportDocumentDetail_Definition_Filters_Value as the provided LiveReportDocumentDetailDefinitionFiltersValue1
+func (t *LiveReportDocumentDetail_Definition_Filters_Value) FromLiveReportDocumentDetailDefinitionFiltersValue1(v LiveReportDocumentDetailDefinitionFiltersValue1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeLiveReportDocumentDetailDefinitionFiltersValue1 performs a merge with any union data inside the LiveReportDocumentDetail_Definition_Filters_Value, using the provided LiveReportDocumentDetailDefinitionFiltersValue1
+func (t *LiveReportDocumentDetail_Definition_Filters_Value) MergeLiveReportDocumentDetailDefinitionFiltersValue1(v LiveReportDocumentDetailDefinitionFiltersValue1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsLiveReportDocumentDetailDefinitionFiltersValue2 returns the union data inside the LiveReportDocumentDetail_Definition_Filters_Value as a LiveReportDocumentDetailDefinitionFiltersValue2
+func (t LiveReportDocumentDetail_Definition_Filters_Value) AsLiveReportDocumentDetailDefinitionFiltersValue2() (LiveReportDocumentDetailDefinitionFiltersValue2, error) {
+	var body LiveReportDocumentDetailDefinitionFiltersValue2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromLiveReportDocumentDetailDefinitionFiltersValue2 overwrites any union data inside the LiveReportDocumentDetail_Definition_Filters_Value as the provided LiveReportDocumentDetailDefinitionFiltersValue2
+func (t *LiveReportDocumentDetail_Definition_Filters_Value) FromLiveReportDocumentDetailDefinitionFiltersValue2(v LiveReportDocumentDetailDefinitionFiltersValue2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeLiveReportDocumentDetailDefinitionFiltersValue2 performs a merge with any union data inside the LiveReportDocumentDetail_Definition_Filters_Value, using the provided LiveReportDocumentDetailDefinitionFiltersValue2
+func (t *LiveReportDocumentDetail_Definition_Filters_Value) MergeLiveReportDocumentDetailDefinitionFiltersValue2(v LiveReportDocumentDetailDefinitionFiltersValue2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t LiveReportDocumentDetail_Definition_Filters_Value) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *LiveReportDocumentDetail_Definition_Filters_Value) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsLiveReportDocumentDetailDefinitionTargetsPassValue0 returns the union data inside the LiveReportDocumentDetail_Definition_Targets_PassValue as a LiveReportDocumentDetailDefinitionTargetsPassValue0
+func (t LiveReportDocumentDetail_Definition_Targets_PassValue) AsLiveReportDocumentDetailDefinitionTargetsPassValue0() (LiveReportDocumentDetailDefinitionTargetsPassValue0, error) {
+	var body LiveReportDocumentDetailDefinitionTargetsPassValue0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromLiveReportDocumentDetailDefinitionTargetsPassValue0 overwrites any union data inside the LiveReportDocumentDetail_Definition_Targets_PassValue as the provided LiveReportDocumentDetailDefinitionTargetsPassValue0
+func (t *LiveReportDocumentDetail_Definition_Targets_PassValue) FromLiveReportDocumentDetailDefinitionTargetsPassValue0(v LiveReportDocumentDetailDefinitionTargetsPassValue0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeLiveReportDocumentDetailDefinitionTargetsPassValue0 performs a merge with any union data inside the LiveReportDocumentDetail_Definition_Targets_PassValue, using the provided LiveReportDocumentDetailDefinitionTargetsPassValue0
+func (t *LiveReportDocumentDetail_Definition_Targets_PassValue) MergeLiveReportDocumentDetailDefinitionTargetsPassValue0(v LiveReportDocumentDetailDefinitionTargetsPassValue0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsLiveReportDocumentDetailDefinitionTargetsPassValue1 returns the union data inside the LiveReportDocumentDetail_Definition_Targets_PassValue as a LiveReportDocumentDetailDefinitionTargetsPassValue1
+func (t LiveReportDocumentDetail_Definition_Targets_PassValue) AsLiveReportDocumentDetailDefinitionTargetsPassValue1() (LiveReportDocumentDetailDefinitionTargetsPassValue1, error) {
+	var body LiveReportDocumentDetailDefinitionTargetsPassValue1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromLiveReportDocumentDetailDefinitionTargetsPassValue1 overwrites any union data inside the LiveReportDocumentDetail_Definition_Targets_PassValue as the provided LiveReportDocumentDetailDefinitionTargetsPassValue1
+func (t *LiveReportDocumentDetail_Definition_Targets_PassValue) FromLiveReportDocumentDetailDefinitionTargetsPassValue1(v LiveReportDocumentDetailDefinitionTargetsPassValue1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeLiveReportDocumentDetailDefinitionTargetsPassValue1 performs a merge with any union data inside the LiveReportDocumentDetail_Definition_Targets_PassValue, using the provided LiveReportDocumentDetailDefinitionTargetsPassValue1
+func (t *LiveReportDocumentDetail_Definition_Targets_PassValue) MergeLiveReportDocumentDetailDefinitionTargetsPassValue1(v LiveReportDocumentDetailDefinitionTargetsPassValue1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsLiveReportDocumentDetailDefinitionTargetsPassValue2 returns the union data inside the LiveReportDocumentDetail_Definition_Targets_PassValue as a LiveReportDocumentDetailDefinitionTargetsPassValue2
+func (t LiveReportDocumentDetail_Definition_Targets_PassValue) AsLiveReportDocumentDetailDefinitionTargetsPassValue2() (LiveReportDocumentDetailDefinitionTargetsPassValue2, error) {
+	var body LiveReportDocumentDetailDefinitionTargetsPassValue2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromLiveReportDocumentDetailDefinitionTargetsPassValue2 overwrites any union data inside the LiveReportDocumentDetail_Definition_Targets_PassValue as the provided LiveReportDocumentDetailDefinitionTargetsPassValue2
+func (t *LiveReportDocumentDetail_Definition_Targets_PassValue) FromLiveReportDocumentDetailDefinitionTargetsPassValue2(v LiveReportDocumentDetailDefinitionTargetsPassValue2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeLiveReportDocumentDetailDefinitionTargetsPassValue2 performs a merge with any union data inside the LiveReportDocumentDetail_Definition_Targets_PassValue, using the provided LiveReportDocumentDetailDefinitionTargetsPassValue2
+func (t *LiveReportDocumentDetail_Definition_Targets_PassValue) MergeLiveReportDocumentDetailDefinitionTargetsPassValue2(v LiveReportDocumentDetailDefinitionTargetsPassValue2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t LiveReportDocumentDetail_Definition_Targets_PassValue) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *LiveReportDocumentDetail_Definition_Targets_PassValue) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsLiveReportFilterConfigValue0 returns the union data inside the LiveReportFilterConfig_Value as a LiveReportFilterConfigValue0
 func (t LiveReportFilterConfig_Value) AsLiveReportFilterConfigValue0() (LiveReportFilterConfigValue0, error) {
 	var body LiveReportFilterConfigValue0
@@ -70271,7 +71944,7 @@ type ClientInterface interface {
 
 	// PostV1AgentBuildWithBody Build a Roark-hosted agent
 	//
-	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation.
+	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -70280,7 +71953,7 @@ type ClientInterface interface {
 
 	// PostV1AgentBuild Build a Roark-hosted agent
 	//
-	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation.
+	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -70502,6 +72175,13 @@ type ClientInterface interface {
 	// Corresponds with GET /v1/agent/{agentId}/prompts/{promptId}/versions (the `GetV1AgentByAgentIdPromptsByPromptIdVersions` operationId).
 	GetV1AgentByAgentIdPromptsByPromptIdVersions(ctx context.Context, agentId openapi_types.UUID, promptId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// GetV1AgentByAgentIdTimeline Get an agent's timeline
+	//
+	// What is running on an agent, what is planned and what has finished: test setups, fixes, simulation runs, reports, issues, published versions and metric policies. `limit` and `after` page through `recent`; `nowAndNext` is returned whole. Needs the `agent:read`, `issue:read`, `metric:read` and `simulation:read` permissions.
+	//
+	// Corresponds with GET /v1/agent/{agentId}/timeline (the `GetV1AgentByAgentIdTimeline` operationId).
+	GetV1AgentByAgentIdTimeline(ctx context.Context, agentId string, params *GetV1AgentByAgentIdTimelineParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// GetV1AgentByAgentIdVersions List an agent's versions
 	//
 	// The open draft first, if there is one, then published versions newest first. Paginated: pass `pagination.nextCursor` as `after` for the next page.
@@ -70603,9 +72283,9 @@ type ClientInterface interface {
 
 	// PostV1AutoimproveJobWithBody Start an Autoimprove job
 	//
-	// Commission Roark on an objective. It clones the agent into a staging shadow (or uses your designated staging agent), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
+	// Commission Roark on an objective. It sets up a staging copy (a shadow clone of the agent, your designated staging agent, or a copy of the settings for an agent hosted on Roark), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
 	//
-	// Requires an active provider integration (Vapi, Retell, or ElevenLabs) with agent config writes enabled. One live job per agent: starting a second returns a conflict.
+	// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 	//
 	// The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 	//
@@ -70616,9 +72296,9 @@ type ClientInterface interface {
 
 	// PostV1AutoimproveJob Start an Autoimprove job
 	//
-	// Commission Roark on an objective. It clones the agent into a staging shadow (or uses your designated staging agent), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
+	// Commission Roark on an objective. It sets up a staging copy (a shadow clone of the agent, your designated staging agent, or a copy of the settings for an agent hosted on Roark), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
 	//
-	// Requires an active provider integration (Vapi, Retell, or ElevenLabs) with agent config writes enabled. One live job per agent: starting a second returns a conflict.
+	// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 	//
 	// The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 	//
@@ -70688,10 +72368,21 @@ type ClientInterface interface {
 	//
 	// Apply the verified staging changes to the PRODUCTION agent. Only a job in AWAITING_PROMOTE can be promoted.
 	//
-	// A snapshot of the production configuration is taken immediately before the write, so the promote is fully rollbackable. After the promote the staging shadow and its phone number are cleaned up.
+	// For an agent hosted on Roark, promoting publishes the changes as a new version, which you can undo with the rollback endpoint. It returns a conflict while the agent has an open draft, or once another version went live after the job started.
+	//
+	// For any other agent, a snapshot of the production configuration is taken immediately before the write, so the promote is fully rollbackable. After the promote the staging shadow and its phone number are cleaned up.
 	//
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/promote (the `PostV1AutoimproveJobByJobIdPromote` operationId).
 	PostV1AutoimproveJobByJobIdPromote(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1AutoimproveJobByJobIdRollback Roll back a promoted Autoimprove job
+	//
+	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
+	//
+	// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+	//
+	// Corresponds with POST /v1/autoimprove/job/{jobId}/rollback (the `PostV1AutoimproveJobByJobIdRollback` operationId).
+	PostV1AutoimproveJobByJobIdRollback(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1BenchmarkLeaderboard Get the benchmark leaderboard
 	//
@@ -73803,7 +75494,7 @@ func (c *Client) DeleteV1AgentConfigByKeyStaging(ctx context.Context, key string
 
 // PostV1AgentBuildWithBody Build a Roark-hosted agent
 //
-// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation.
+// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 //
 // Takes any type of body and a specified content type.
 //
@@ -73822,7 +75513,7 @@ func (c *Client) PostV1AgentBuildWithBody(ctx context.Context, contentType strin
 
 // PostV1AgentBuild Build a Roark-hosted agent
 //
-// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation.
+// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -74304,6 +75995,23 @@ func (c *Client) GetV1AgentByAgentIdPromptsByPromptIdVersions(ctx context.Contex
 	return c.Client.Do(req)
 }
 
+// GetV1AgentByAgentIdTimeline Get an agent's timeline
+//
+// What is running on an agent, what is planned and what has finished: test setups, fixes, simulation runs, reports, issues, published versions and metric policies. `limit` and `after` page through `recent`; `nowAndNext` is returned whole. Needs the `agent:read`, `issue:read`, `metric:read` and `simulation:read` permissions.
+//
+// Corresponds with GET /v1/agent/{agentId}/timeline (the `GetV1AgentByAgentIdTimeline` operationId).
+func (c *Client) GetV1AgentByAgentIdTimeline(ctx context.Context, agentId string, params *GetV1AgentByAgentIdTimelineParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1AgentByAgentIdTimelineRequest(c.Server, agentId, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // GetV1AgentByAgentIdVersions List an agent's versions
 //
 // The open draft first, if there is one, then published versions newest first. Paginated: pass `pagination.nextCursor` as `after` for the next page.
@@ -74485,9 +76193,9 @@ func (c *Client) GetV1AutoimproveJob(ctx context.Context, reqEditors ...RequestE
 
 // PostV1AutoimproveJobWithBody Start an Autoimprove job
 //
-// Commission Roark on an objective. It clones the agent into a staging shadow (or uses your designated staging agent), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
+// Commission Roark on an objective. It sets up a staging copy (a shadow clone of the agent, your designated staging agent, or a copy of the settings for an agent hosted on Roark), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
 //
-// Requires an active provider integration (Vapi, Retell, or ElevenLabs) with agent config writes enabled. One live job per agent: starting a second returns a conflict.
+// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 //
 // The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 //
@@ -74508,9 +76216,9 @@ func (c *Client) PostV1AutoimproveJobWithBody(ctx context.Context, contentType s
 
 // PostV1AutoimproveJob Start an Autoimprove job
 //
-// Commission Roark on an objective. It clones the agent into a staging shadow (or uses your designated staging agent), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
+// Commission Roark on an objective. It sets up a staging copy (a shadow clone of the agent, your designated staging agent, or a copy of the settings for an agent hosted on Roark), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
 //
-// Requires an active provider integration (Vapi, Retell, or ElevenLabs) with agent config writes enabled. One live job per agent: starting a second returns a conflict.
+// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 //
 // The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 //
@@ -74660,11 +76368,32 @@ func (c *Client) PostV1AutoimproveJobByJobIdGuidance(ctx context.Context, jobId 
 //
 // Apply the verified staging changes to the PRODUCTION agent. Only a job in AWAITING_PROMOTE can be promoted.
 //
-// A snapshot of the production configuration is taken immediately before the write, so the promote is fully rollbackable. After the promote the staging shadow and its phone number are cleaned up.
+// For an agent hosted on Roark, promoting publishes the changes as a new version, which you can undo with the rollback endpoint. It returns a conflict while the agent has an open draft, or once another version went live after the job started.
+//
+// For any other agent, a snapshot of the production configuration is taken immediately before the write, so the promote is fully rollbackable. After the promote the staging shadow and its phone number are cleaned up.
 //
 // Corresponds with POST /v1/autoimprove/job/{jobId}/promote (the `PostV1AutoimproveJobByJobIdPromote` operationId).
 func (c *Client) PostV1AutoimproveJobByJobIdPromote(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPostV1AutoimproveJobByJobIdPromoteRequest(c.Server, jobId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1AutoimproveJobByJobIdRollback Roll back a promoted Autoimprove job
+//
+// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
+//
+// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+//
+// Corresponds with POST /v1/autoimprove/job/{jobId}/rollback (the `PostV1AutoimproveJobByJobIdRollback` operationId).
+func (c *Client) PostV1AutoimproveJobByJobIdRollback(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1AutoimproveJobByJobIdRollbackRequest(c.Server, jobId)
 	if err != nil {
 		return nil, err
 	}
@@ -81942,6 +83671,79 @@ func NewGetV1AgentByAgentIdPromptsByPromptIdVersionsRequest(server string, agent
 	return req, nil
 }
 
+// NewGetV1AgentByAgentIdTimelineRequest constructs an http.Request for the GetV1AgentByAgentIdTimeline method
+func NewGetV1AgentByAgentIdTimelineRequest(server string, agentId string, params *GetV1AgentByAgentIdTimelineParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "agentId", agentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/agent/%s/timeline", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.Limit != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.After != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "after", *params.After, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewGetV1AgentByAgentIdVersionsRequest constructs an http.Request for the GetV1AgentByAgentIdVersions method
 func NewGetV1AgentByAgentIdVersionsRequest(server string, agentId string, params *GetV1AgentByAgentIdVersionsParams) (*http.Request, error) {
 	var err error
@@ -82457,6 +84259,40 @@ func NewPostV1AutoimproveJobByJobIdPromoteRequest(server string, jobId openapi_t
 	}
 
 	operationPath := fmt.Sprintf("/v1/autoimprove/job/%s/promote", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPostV1AutoimproveJobByJobIdRollbackRequest constructs an http.Request for the PostV1AutoimproveJobByJobIdRollback method
+func NewPostV1AutoimproveJobByJobIdRollbackRequest(server string, jobId openapi_types.UUID) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "jobId", jobId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/autoimprove/job/%s/rollback", pathParam0)
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -93756,7 +95592,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentBuildWithBodyWithResponse Build a Roark-hosted agent
 	//
-	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation.
+	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -93765,7 +95601,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentBuildWithResponse Build a Roark-hosted agent
 	//
-	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation.
+	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -94005,6 +95841,15 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with GET /v1/agent/{agentId}/prompts/{promptId}/versions (the `GetV1AgentByAgentIdPromptsByPromptIdVersions` operationId).
 	GetV1AgentByAgentIdPromptsByPromptIdVersionsWithResponse(ctx context.Context, agentId openapi_types.UUID, promptId openapi_types.UUID, reqEditors ...RequestEditorFn) (*GetV1AgentByAgentIdPromptsByPromptIdVersionsResponse, error)
 
+	// GetV1AgentByAgentIdTimelineWithResponse Get an agent's timeline
+	//
+	// What is running on an agent, what is planned and what has finished: test setups, fixes, simulation runs, reports, issues, published versions and metric policies. `limit` and `after` page through `recent`; `nowAndNext` is returned whole. Needs the `agent:read`, `issue:read`, `metric:read` and `simulation:read` permissions.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/agent/{agentId}/timeline (the `GetV1AgentByAgentIdTimeline` operationId).
+	GetV1AgentByAgentIdTimelineWithResponse(ctx context.Context, agentId string, params *GetV1AgentByAgentIdTimelineParams, reqEditors ...RequestEditorFn) (*GetV1AgentByAgentIdTimelineResponse, error)
+
 	// GetV1AgentByAgentIdVersionsWithResponse List an agent's versions
 	//
 	// The open draft first, if there is one, then published versions newest first. Paginated: pass `pagination.nextCursor` as `after` for the next page.
@@ -94114,9 +95959,9 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AutoimproveJobWithBodyWithResponse Start an Autoimprove job
 	//
-	// Commission Roark on an objective. It clones the agent into a staging shadow (or uses your designated staging agent), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
+	// Commission Roark on an objective. It sets up a staging copy (a shadow clone of the agent, your designated staging agent, or a copy of the settings for an agent hosted on Roark), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
 	//
-	// Requires an active provider integration (Vapi, Retell, or ElevenLabs) with agent config writes enabled. One live job per agent: starting a second returns a conflict.
+	// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 	//
 	// The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 	//
@@ -94127,9 +95972,9 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AutoimproveJobWithResponse Start an Autoimprove job
 	//
-	// Commission Roark on an objective. It clones the agent into a staging shadow (or uses your designated staging agent), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
+	// Commission Roark on an objective. It sets up a staging copy (a shadow clone of the agent, your designated staging agent, or a copy of the settings for an agent hosted on Roark), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
 	//
-	// Requires an active provider integration (Vapi, Retell, or ElevenLabs) with agent config writes enabled. One live job per agent: starting a second returns a conflict.
+	// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 	//
 	// The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 	//
@@ -94205,12 +96050,25 @@ type ClientWithResponsesInterface interface {
 	//
 	// Apply the verified staging changes to the PRODUCTION agent. Only a job in AWAITING_PROMOTE can be promoted.
 	//
-	// A snapshot of the production configuration is taken immediately before the write, so the promote is fully rollbackable. After the promote the staging shadow and its phone number are cleaned up.
+	// For an agent hosted on Roark, promoting publishes the changes as a new version, which you can undo with the rollback endpoint. It returns a conflict while the agent has an open draft, or once another version went live after the job started.
+	//
+	// For any other agent, a snapshot of the production configuration is taken immediately before the write, so the promote is fully rollbackable. After the promote the staging shadow and its phone number are cleaned up.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/promote (the `PostV1AutoimproveJobByJobIdPromote` operationId).
 	PostV1AutoimproveJobByJobIdPromoteWithResponse(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdPromoteResponse, error)
+
+	// PostV1AutoimproveJobByJobIdRollbackWithResponse Roll back a promoted Autoimprove job
+	//
+	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
+	//
+	// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/autoimprove/job/{jobId}/rollback (the `PostV1AutoimproveJobByJobIdRollback` operationId).
+	PostV1AutoimproveJobByJobIdRollbackWithResponse(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdRollbackResponse, error)
 
 	// GetV1BenchmarkLeaderboardWithResponse Get the benchmark leaderboard
 	//
@@ -99824,6 +101682,86 @@ func (r GetV1AgentByAgentIdPromptsByPromptIdVersionsResponse) ContentType() stri
 	return ""
 }
 
+type GetV1AgentByAgentIdTimelineResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data AgentTimeline `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1AgentByAgentIdTimelineResponse) GetJSON200() *struct {
+	Data AgentTimeline `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1AgentByAgentIdTimelineResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1AgentByAgentIdTimelineResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1AgentByAgentIdTimelineResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r GetV1AgentByAgentIdTimelineResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1AgentByAgentIdTimelineResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1AgentByAgentIdTimelineResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1AgentByAgentIdTimelineResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1AgentByAgentIdTimelineResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1AgentByAgentIdTimelineResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type GetV1AgentByAgentIdVersionsResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -100299,7 +102237,7 @@ type PostV1AutoimproveJobResponse struct {
 	HTTPResponse *http.Response
 	// JSON201 the response for an HTTP 201 `application/json` response
 	JSON201 *struct {
-		// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes the staging agent (a shadow clone by default); production changes exactly once, when verified changes are promoted.
+		// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
 		Data AutoimproveJob `json:"data"`
 	}
 	// JSON400 the response for an HTTP 400 `application/json` response
@@ -100320,7 +102258,7 @@ type PostV1AutoimproveJobResponse struct {
 
 // GetJSON201 returns the response for an HTTP 201 `application/json` response
 func (r PostV1AutoimproveJobResponse) GetJSON201() *struct {
-	// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes the staging agent (a shadow clone by default); production changes exactly once, when verified changes are promoted.
+	// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
 	Data AutoimproveJob `json:"data"`
 } {
 	return r.JSON201
@@ -100678,7 +102616,7 @@ type PostV1AutoimproveJobByJobIdDismissResponse struct {
 	HTTPResponse *http.Response
 	// JSON200 the response for an HTTP 200 `application/json` response
 	JSON200 *struct {
-		// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes the staging agent (a shadow clone by default); production changes exactly once, when verified changes are promoted.
+		// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
 		Data AutoimproveJob `json:"data"`
 	}
 	// JSON400 the response for an HTTP 400 `application/json` response
@@ -100699,7 +102637,7 @@ type PostV1AutoimproveJobByJobIdDismissResponse struct {
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
 func (r PostV1AutoimproveJobByJobIdDismissResponse) GetJSON200() *struct {
-	// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes the staging agent (a shadow clone by default); production changes exactly once, when verified changes are promoted.
+	// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
 	Data AutoimproveJob `json:"data"`
 } {
 	return r.JSON200
@@ -100872,7 +102810,7 @@ type PostV1AutoimproveJobByJobIdPromoteResponse struct {
 	HTTPResponse *http.Response
 	// JSON200 the response for an HTTP 200 `application/json` response
 	JSON200 *struct {
-		// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes the staging agent (a shadow clone by default); production changes exactly once, when verified changes are promoted.
+		// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
 		Data AutoimproveJob `json:"data"`
 	}
 	// JSON400 the response for an HTTP 400 `application/json` response
@@ -100893,7 +102831,7 @@ type PostV1AutoimproveJobByJobIdPromoteResponse struct {
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
 func (r PostV1AutoimproveJobByJobIdPromoteResponse) GetJSON200() *struct {
-	// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes the staging agent (a shadow clone by default); production changes exactly once, when verified changes are promoted.
+	// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
 	Data AutoimproveJob `json:"data"`
 } {
 	return r.JSON200
@@ -100957,6 +102895,102 @@ func (r PostV1AutoimproveJobByJobIdPromoteResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r PostV1AutoimproveJobByJobIdPromoteResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1AutoimproveJobByJobIdRollbackResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
+		Data AutoimproveJob `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1AutoimproveJobByJobIdRollbackResponse) GetJSON200() *struct {
+	// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
+	Data AutoimproveJob `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1AutoimproveJobByJobIdRollbackResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1AutoimproveJobByJobIdRollbackResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1AutoimproveJobByJobIdRollbackResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1AutoimproveJobByJobIdRollbackResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1AutoimproveJobByJobIdRollbackResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1AutoimproveJobByJobIdRollbackResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1AutoimproveJobByJobIdRollbackResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1AutoimproveJobByJobIdRollbackResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1AutoimproveJobByJobIdRollbackResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1AutoimproveJobByJobIdRollbackResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1AutoimproveJobByJobIdRollbackResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -113483,8 +115517,8 @@ type GetV1LiveReportByReportIdDocumentByDocumentIdResponse struct {
 	HTTPResponse *http.Response
 	// JSON200 the response for an HTTP 200 `application/json` response
 	JSON200 *struct {
-		// Data One written report over one period. `document` is null until `status` is READY; every number in it comes from the analytics engine (the same reads `GET /v1/dashboard/{dashboardId}/data` makes over the same window and filters).
-		Data LiveReportDocument `json:"data"`
+		// Data One written report, with the metrics suggested from it.
+		Data LiveReportDocumentDetail `json:"data"`
 	}
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *ErrorResponse
@@ -113500,8 +115534,8 @@ type GetV1LiveReportByReportIdDocumentByDocumentIdResponse struct {
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
 func (r GetV1LiveReportByReportIdDocumentByDocumentIdResponse) GetJSON200() *struct {
-	// Data One written report over one period. `document` is null until `status` is READY; every number in it comes from the analytics engine (the same reads `GET /v1/dashboard/{dashboardId}/data` makes over the same window and filters).
-	Data LiveReportDocument `json:"data"`
+	// Data One written report, with the metrics suggested from it.
+	Data LiveReportDocumentDetail `json:"data"`
 } {
 	return r.JSON200
 }
@@ -124489,7 +126523,7 @@ func (c *ClientWithResponses) DeleteV1AgentConfigByKeyStagingWithResponse(ctx co
 
 // PostV1AgentBuildWithBodyWithResponse Build a Roark-hosted agent
 //
-// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation.
+// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -124504,7 +126538,7 @@ func (c *ClientWithResponses) PostV1AgentBuildWithBodyWithResponse(ctx context.C
 
 // PostV1AgentBuildWithResponse Build a Roark-hosted agent
 //
-// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation.
+// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -124900,6 +126934,21 @@ func (c *ClientWithResponses) GetV1AgentByAgentIdPromptsByPromptIdVersionsWithRe
 	return ParseGetV1AgentByAgentIdPromptsByPromptIdVersionsResponse(rsp)
 }
 
+// GetV1AgentByAgentIdTimelineWithResponse Get an agent's timeline
+//
+// What is running on an agent, what is planned and what has finished: test setups, fixes, simulation runs, reports, issues, published versions and metric policies. `limit` and `after` page through `recent`; `nowAndNext` is returned whole. Needs the `agent:read`, `issue:read`, `metric:read` and `simulation:read` permissions.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/agent/{agentId}/timeline (the `GetV1AgentByAgentIdTimeline` operationId).
+func (c *ClientWithResponses) GetV1AgentByAgentIdTimelineWithResponse(ctx context.Context, agentId string, params *GetV1AgentByAgentIdTimelineParams, reqEditors ...RequestEditorFn) (*GetV1AgentByAgentIdTimelineResponse, error) {
+	rsp, err := c.GetV1AgentByAgentIdTimeline(ctx, agentId, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1AgentByAgentIdTimelineResponse(rsp)
+}
+
 // GetV1AgentByAgentIdVersionsWithResponse List an agent's versions
 //
 // The open draft first, if there is one, then published versions newest first. Paginated: pass `pagination.nextCursor` as `after` for the next page.
@@ -125057,9 +127106,9 @@ func (c *ClientWithResponses) GetV1AutoimproveJobWithResponse(ctx context.Contex
 
 // PostV1AutoimproveJobWithBodyWithResponse Start an Autoimprove job
 //
-// Commission Roark on an objective. It clones the agent into a staging shadow (or uses your designated staging agent), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
+// Commission Roark on an objective. It sets up a staging copy (a shadow clone of the agent, your designated staging agent, or a copy of the settings for an agent hosted on Roark), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
 //
-// Requires an active provider integration (Vapi, Retell, or ElevenLabs) with agent config writes enabled. One live job per agent: starting a second returns a conflict.
+// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 //
 // The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 //
@@ -125076,9 +127125,9 @@ func (c *ClientWithResponses) PostV1AutoimproveJobWithBodyWithResponse(ctx conte
 
 // PostV1AutoimproveJobWithResponse Start an Autoimprove job
 //
-// Commission Roark on an objective. It clones the agent into a staging shadow (or uses your designated staging agent), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
+// Commission Roark on an objective. It sets up a staging copy (a shadow clone of the agent, your designated staging agent, or a copy of the settings for an agent hosted on Roark), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
 //
-// Requires an active provider integration (Vapi, Retell, or ElevenLabs) with agent config writes enabled. One live job per agent: starting a second returns a conflict.
+// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 //
 // The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 //
@@ -125202,7 +127251,9 @@ func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdGuidanceWithResponse(ct
 //
 // Apply the verified staging changes to the PRODUCTION agent. Only a job in AWAITING_PROMOTE can be promoted.
 //
-// A snapshot of the production configuration is taken immediately before the write, so the promote is fully rollbackable. After the promote the staging shadow and its phone number are cleaned up.
+// For an agent hosted on Roark, promoting publishes the changes as a new version, which you can undo with the rollback endpoint. It returns a conflict while the agent has an open draft, or once another version went live after the job started.
+//
+// For any other agent, a snapshot of the production configuration is taken immediately before the write, so the promote is fully rollbackable. After the promote the staging shadow and its phone number are cleaned up.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -125213,6 +127264,23 @@ func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdPromoteWithResponse(ctx
 		return nil, err
 	}
 	return ParsePostV1AutoimproveJobByJobIdPromoteResponse(rsp)
+}
+
+// PostV1AutoimproveJobByJobIdRollbackWithResponse Roll back a promoted Autoimprove job
+//
+// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
+//
+// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/autoimprove/job/{jobId}/rollback (the `PostV1AutoimproveJobByJobIdRollback` operationId).
+func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdRollbackWithResponse(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdRollbackResponse, error) {
+	rsp, err := c.PostV1AutoimproveJobByJobIdRollback(ctx, jobId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1AutoimproveJobByJobIdRollbackResponse(rsp)
 }
 
 // GetV1BenchmarkLeaderboardWithResponse Get the benchmark leaderboard
@@ -132126,6 +134194,69 @@ func ParseGetV1AgentByAgentIdPromptsByPromptIdVersionsResponse(rsp *http.Respons
 	return response, nil
 }
 
+// ParseGetV1AgentByAgentIdTimelineResponse parses an HTTP response from a GetV1AgentByAgentIdTimelineWithResponse call
+func ParseGetV1AgentByAgentIdTimelineResponse(rsp *http.Response) (*GetV1AgentByAgentIdTimelineResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1AgentByAgentIdTimelineResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data AgentTimeline `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseGetV1AgentByAgentIdVersionsResponse parses an HTTP response from a GetV1AgentByAgentIdVersionsWithResponse call
 func ParseGetV1AgentByAgentIdVersionsResponse(rsp *http.Response) (*GetV1AgentByAgentIdVersionsResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -132508,7 +134639,7 @@ func ParsePostV1AutoimproveJobResponse(rsp *http.Response) (*PostV1AutoimproveJo
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
 		var dest struct {
-			// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes the staging agent (a shadow clone by default); production changes exactly once, when verified changes are promoted.
+			// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
 			Data AutoimproveJob `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -132814,7 +134945,7 @@ func ParsePostV1AutoimproveJobByJobIdDismissResponse(rsp *http.Response) (*PostV
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest struct {
-			// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes the staging agent (a shadow clone by default); production changes exactly once, when verified changes are promoted.
+			// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
 			Data AutoimproveJob `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -132971,7 +135102,85 @@ func ParsePostV1AutoimproveJobByJobIdPromoteResponse(rsp *http.Response) (*PostV
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest struct {
-			// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes the staging agent (a shadow clone by default); production changes exactly once, when verified changes are promoted.
+			// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
+			Data AutoimproveJob `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1AutoimproveJobByJobIdRollbackResponse parses an HTTP response from a PostV1AutoimproveJobByJobIdRollbackWithResponse call
+func ParsePostV1AutoimproveJobByJobIdRollbackResponse(rsp *http.Response) (*PostV1AutoimproveJobByJobIdRollbackResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1AutoimproveJobByJobIdRollbackResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
 			Data AutoimproveJob `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -141662,8 +143871,8 @@ func ParseGetV1LiveReportByReportIdDocumentByDocumentIdResponse(rsp *http.Respon
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest struct {
-			// Data One written report over one period. `document` is null until `status` is READY; every number in it comes from the analytics engine (the same reads `GET /v1/dashboard/{dashboardId}/data` makes over the same window and filters).
-			Data LiveReportDocument `json:"data"`
+			// Data One written report, with the metrics suggested from it.
+			Data LiveReportDocumentDetail `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err

@@ -2,6 +2,18 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.34.0, 2026-12-15
+
+- Add `GetV1AgentByAgentIdTimeline` with `GetV1AgentByAgentIdTimelineParams`, `GetV1AgentByAgentIdTimelineResponse`, `AgentTimeline` and `AgentTimelineItem`, including the `AgentTimelineItemKind`, `AgentTimelineItemScope`, `AgentTimelineItemStartedByType` and `AgentTimelineItemState` enums. It has `WithResponse` variants, a request builder and a response parser.
+- Add `PostV1AutoimproveJobByJobIdRollback` with `WithResponse` variants, a request builder and a response parser.
+- Add `ClientInterface` and `ClientWithResponsesInterface` methods for both new endpoints. Custom implementations and mocks must add them.
+- Add `PromotedVersionId`, `RolledBackAt` and `StagingBaseVersionId` to `AutoimproveJob` and `AutoimproveJobDetail`, and the `VERSION` staging kind constants.
+- Change `AutoimproveJob.ObjectiveMetricDefinitionId` and `AutoimproveJobDetail.ObjectiveMetricDefinitionId` from `uuid.UUID` to `*types.UUID`. Callers must handle a pointer.
+- Add `LiveReportDocumentDetail` and change `GetV1LiveReportByReportIdDocumentByDocumentIdResponse.JSON200` and `GetJSON200` to return it instead of `LiveReportDocument`. The inline `LiveReportDocument.Document` type also changed.
+- Add `LiveReportDocumentTriggerFIRSTCALLS`.
+- Add `SkipTestSetup` to `PostV1AgentBuildJSONBody` and `PostV1AgentBuildJSONRequestBody`.
+- Add `RunPlanFlowSelection.EnvironmentOverrideId` and `SimulationPlanFlowConfig.EnvironmentOverride`.
+
 ## v0.33.0, 2026-12-11
 
 - Add end user endpoints: `PostV1PhoneNumberEndUser`, `GetV1PhoneNumberEndUser` and `PostV1PhoneNumberEndUserDocumentUpload`, with `CreateEndUserInput`, `CreateEndUserDocumentUploadInput`, `EndUserResponse` and `EndUserDocumentUploadResponse`. Each has `WithBody` and `WithResponse` variants, request builders and response parsers.

@@ -2,6 +2,15 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.35.0, 2026-12-16
+
+- Add `IssueSensitivity` to `CreateOrgProjectInput`, `UpdateOrgProjectInput`, `OrgProject` and `ProjectConfig`, with the `CreateOrgProjectInputIssueSensitivity`, `UpdateOrgProjectInputIssueSensitivity`, `OrgProjectIssueSensitivity` and `ProjectConfigIssueSensitivity` enums. Each has `HIGH`, `LOW` and `NORMAL` constants.
+- Add `SimulationPlanJobAgentVersion` and `SimulationPlanJobAgentVersionSource`, with the `DRAFT`, `LIVEATSTART` and `RECORDED` constants.
+- Add `GetSimulationPlanJobResponse.AgentVersions`.
+- Add `AgentVersions` to the inline element type of `GetSimulationPlanJobsResponse.Data`. Code that names this anonymous struct type must change.
+- Add `MetricPolicyResponse.ForAgentId`.
+- Add `ExcludedAgentIds` to the inline element type of `MetricPolicyResponse.Metrics`. Code that names this anonymous struct type must change.
+
 ## v0.34.0, 2026-12-15
 
 - Add `GetV1AgentByAgentIdTimeline` with `GetV1AgentByAgentIdTimelineParams`, `GetV1AgentByAgentIdTimelineResponse`, `AgentTimeline` and `AgentTimelineItem`, including the `AgentTimelineItemKind`, `AgentTimelineItemScope`, `AgentTimelineItemStartedByType` and `AgentTimelineItemState` enums. It has `WithResponse` variants, a request builder and a response parser.

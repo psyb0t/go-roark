@@ -5632,6 +5632,27 @@ func (e CreateOrgProjectInputDataStorageRegion) Valid() bool {
 	}
 }
 
+// Defines values for CreateOrgProjectInputIssueSensitivity.
+const (
+	CreateOrgProjectInputIssueSensitivityHIGH   CreateOrgProjectInputIssueSensitivity = "HIGH"
+	CreateOrgProjectInputIssueSensitivityLOW    CreateOrgProjectInputIssueSensitivity = "LOW"
+	CreateOrgProjectInputIssueSensitivityNORMAL CreateOrgProjectInputIssueSensitivity = "NORMAL"
+)
+
+// Valid indicates whether the value is a known member of the CreateOrgProjectInputIssueSensitivity enum.
+func (e CreateOrgProjectInputIssueSensitivity) Valid() bool {
+	switch e {
+	case CreateOrgProjectInputIssueSensitivityHIGH:
+		return true
+	case CreateOrgProjectInputIssueSensitivityLOW:
+		return true
+	case CreateOrgProjectInputIssueSensitivityNORMAL:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for CreatePhoneNumberInputCountry.
 const (
 	CreatePhoneNumberInputCountryCA CreatePhoneNumberInputCountry = "CA"
@@ -17068,6 +17089,27 @@ func (e OrgProjectDataStorageRegion) Valid() bool {
 	}
 }
 
+// Defines values for OrgProjectIssueSensitivity.
+const (
+	OrgProjectIssueSensitivityHIGH   OrgProjectIssueSensitivity = "HIGH"
+	OrgProjectIssueSensitivityLOW    OrgProjectIssueSensitivity = "LOW"
+	OrgProjectIssueSensitivityNORMAL OrgProjectIssueSensitivity = "NORMAL"
+)
+
+// Valid indicates whether the value is a known member of the OrgProjectIssueSensitivity enum.
+func (e OrgProjectIssueSensitivity) Valid() bool {
+	switch e {
+	case OrgProjectIssueSensitivityHIGH:
+		return true
+	case OrgProjectIssueSensitivityLOW:
+		return true
+	case OrgProjectIssueSensitivityNORMAL:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for OrgProjectRetentionMode.
 const (
 	OrgProjectRetentionModeHARDDELETE OrgProjectRetentionMode = "HARD_DELETE"
@@ -18364,6 +18406,27 @@ func (e ProjectConfigDataStorageRegion) Valid() bool {
 	case ProjectConfigDataStorageRegionEUWEST1:
 		return true
 	case ProjectConfigDataStorageRegionUSEAST1:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ProjectConfigIssueSensitivity.
+const (
+	ProjectConfigIssueSensitivityHIGH   ProjectConfigIssueSensitivity = "HIGH"
+	ProjectConfigIssueSensitivityLOW    ProjectConfigIssueSensitivity = "LOW"
+	ProjectConfigIssueSensitivityNORMAL ProjectConfigIssueSensitivity = "NORMAL"
+)
+
+// Valid indicates whether the value is a known member of the ProjectConfigIssueSensitivity enum.
+func (e ProjectConfigIssueSensitivity) Valid() bool {
+	switch e {
+	case ProjectConfigIssueSensitivityHIGH:
+		return true
+	case ProjectConfigIssueSensitivityLOW:
+		return true
+	case ProjectConfigIssueSensitivityNORMAL:
 		return true
 	default:
 		return false
@@ -21136,6 +21199,27 @@ func (e SimulationPlanFlowSequenceConfigOnStepFailure) Valid() bool {
 	case SimulationPlanFlowSequenceConfigOnStepFailureContinue:
 		return true
 	case SimulationPlanFlowSequenceConfigOnStepFailureStop:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SimulationPlanJobAgentVersionSource.
+const (
+	SimulationPlanJobAgentVersionSourceDRAFT       SimulationPlanJobAgentVersionSource = "DRAFT"
+	SimulationPlanJobAgentVersionSourceLIVEATSTART SimulationPlanJobAgentVersionSource = "LIVE_AT_START"
+	SimulationPlanJobAgentVersionSourceRECORDED    SimulationPlanJobAgentVersionSource = "RECORDED"
+)
+
+// Valid indicates whether the value is a known member of the SimulationPlanJobAgentVersionSource enum.
+func (e SimulationPlanJobAgentVersionSource) Valid() bool {
+	switch e {
+	case SimulationPlanJobAgentVersionSourceDRAFT:
+		return true
+	case SimulationPlanJobAgentVersionSourceLIVEATSTART:
+		return true
+	case SimulationPlanJobAgentVersionSourceRECORDED:
 		return true
 	default:
 		return false
@@ -26092,6 +26176,27 @@ func (e UpdateOrgProjectInputCategory) Valid() bool {
 	case UpdateOrgProjectInputCategoryREALESTATE:
 		return true
 	case UpdateOrgProjectInputCategoryRETAIL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateOrgProjectInputIssueSensitivity.
+const (
+	UpdateOrgProjectInputIssueSensitivityHIGH   UpdateOrgProjectInputIssueSensitivity = "HIGH"
+	UpdateOrgProjectInputIssueSensitivityLOW    UpdateOrgProjectInputIssueSensitivity = "LOW"
+	UpdateOrgProjectInputIssueSensitivityNORMAL UpdateOrgProjectInputIssueSensitivity = "NORMAL"
+)
+
+// Valid indicates whether the value is a known member of the UpdateOrgProjectInputIssueSensitivity enum.
+func (e UpdateOrgProjectInputIssueSensitivity) Valid() bool {
+	switch e {
+	case UpdateOrgProjectInputIssueSensitivityHIGH:
+		return true
+	case UpdateOrgProjectInputIssueSensitivityLOW:
+		return true
+	case UpdateOrgProjectInputIssueSensitivityNORMAL:
 		return true
 	default:
 		return false
@@ -39437,6 +39542,9 @@ type CreateOrgProjectInput struct {
 	DataStorageRegion *CreateOrgProjectInputDataStorageRegion `json:"dataStorageRegion,omitempty"`
 	Description       *string                                 `json:"description,omitempty"`
 
+	// IssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed high or critical problem opens an issue from one call at any setting. Defaults to NORMAL.
+	IssueSensitivity *CreateOrgProjectInputIssueSensitivity `json:"issueSensitivity,omitempty"`
+
 	// Name Human-readable project name
 	//
 	// Example: Voice VA - prod
@@ -39448,6 +39556,9 @@ type CreateOrgProjectInputCategory string
 
 // CreateOrgProjectInputDataStorageRegion Defaults to US_EAST_1
 type CreateOrgProjectInputDataStorageRegion string
+
+// CreateOrgProjectInputIssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed high or critical problem opens an issue from one call at any setting. Defaults to NORMAL.
+type CreateOrgProjectInputIssueSensitivity string
 
 // CreatePhoneNumberInput Input for buying a phone number
 type CreatePhoneNumberInput struct {
@@ -42717,8 +42828,11 @@ type GetSimulationAudioClipsResponse struct {
 
 // GetSimulationPlanJobResponse Simulation run plan job with all associated simulation jobs
 //
-// Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
+// Example: {"agentVersions":[{"agentId":"5d4c3b2a-1908-7f6e-5d4c-3b2a19087f6e","agentVersionId":"6e5d4c3b-2a19-087f-6e5d-4c3b2a19087f","source":"RECORDED","versionNumber":6}],"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
 type GetSimulationPlanJobResponse struct {
+	// AgentVersions The version of each Roark-hosted agent the run tested, one entry per agent. Empty for agents hosted elsewhere, which Roark does not version.
+	AgentVersions []SimulationPlanJobAgentVersion `json:"agentVersions"`
+
 	// AttemptSummary The run’s simulations against its test cases. Differs from a plain job count only when the run retried invalidated simulations.
 	AttemptSummary SimulationRunPlanJobAttemptSummary `json:"attemptSummary"`
 
@@ -42959,6 +43073,9 @@ type GetSimulationPlanJobResponseStatus string
 // GetSimulationPlanJobsResponse Paginated list of simulation run plan jobs
 type GetSimulationPlanJobsResponse struct {
 	Data []struct {
+		// AgentVersions The version of each Roark-hosted agent the run tested, one entry per agent. Empty for agents hosted elsewhere, which Roark does not version.
+		AgentVersions []SimulationPlanJobAgentVersion `json:"agentVersions"`
+
 		// CreatedAt When the job was created
 		CreatedAt string `json:"createdAt"`
 
@@ -47008,12 +47125,17 @@ type MetricPolicyResponse struct {
 	// CreatedAt When the policy was created
 	CreatedAt string `json:"createdAt"`
 
+	// ForAgentId The agent this policy was made for on the agent's page, where turning a metric on adds it. Null for every other policy.
+	ForAgentId *openapi_types.UUID `json:"forAgentId"`
+
 	// Id Unique identifier of the metric policy
 	Id openapi_types.UUID `json:"id"`
 
 	// Metrics Metric definitions associated with this policy
 	Metrics []struct {
-		Id openapi_types.UUID `json:"id"`
+		// ExcludedAgentIds Agents this policy does not collect the metric on, though its conditions match them. Set when the metric is turned off for one agent on its page. An update that does not change the policy's metrics keeps them.
+		ExcludedAgentIds []openapi_types.UUID `json:"excludedAgentIds"`
+		Id               openapi_types.UUID   `json:"id"`
 
 		// Settings The metric's per-collector setting, or null when it runs with its default
 		Settings *PolicyMetricSettings `json:"settings"`
@@ -47169,11 +47291,14 @@ type OrgProject struct {
 	Description       *string                     `json:"description"`
 
 	// Id Project id
-	Id             string                  `json:"id"`
-	Name           string                  `json:"name"`
-	OrganizationId string                  `json:"organizationId"`
-	RetentionDays  *int                    `json:"retentionDays"`
-	RetentionMode  OrgProjectRetentionMode `json:"retentionMode"`
+	Id string `json:"id"`
+
+	// IssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed high or critical problem opens an issue from one call at any setting.
+	IssueSensitivity OrgProjectIssueSensitivity `json:"issueSensitivity"`
+	Name             string                     `json:"name"`
+	OrganizationId   string                     `json:"organizationId"`
+	RetentionDays    *int                       `json:"retentionDays"`
+	RetentionMode    OrgProjectRetentionMode    `json:"retentionMode"`
 
 	// Slug URL-safe slug, generated from the name at create time
 	Slug string `json:"slug"`
@@ -47187,6 +47312,9 @@ type OrgProjectCategory string
 
 // OrgProjectDataStorageRegion defines model for OrgProject.DataStorageRegion.
 type OrgProjectDataStorageRegion string
+
+// OrgProjectIssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed high or critical problem opens an issue from one call at any setting.
+type OrgProjectIssueSensitivity string
 
 // OrgProjectRetentionMode defines model for OrgProject.RetentionMode.
 type OrgProjectRetentionMode string
@@ -47698,6 +47826,7 @@ type ProjectConfig struct {
 	DataStorageRegion *ProjectConfigDataStorageRegion `json:"dataStorageRegion,omitempty"`
 	Description       *string                         `json:"description,omitempty"`
 	DisplayName       *string                         `json:"displayName,omitempty"`
+	IssueSensitivity  *ProjectConfigIssueSensitivity  `json:"issueSensitivity,omitempty"`
 	Kind              ProjectConfigKind               `json:"kind"`
 	Members           *[]OrgProjectMemberConfig       `json:"members,omitempty"`
 	Name              string                          `json:"name"`
@@ -47709,6 +47838,9 @@ type ProjectConfigCategory string
 
 // ProjectConfigDataStorageRegion defines model for ProjectConfig.DataStorageRegion.
 type ProjectConfigDataStorageRegion string
+
+// ProjectConfigIssueSensitivity defines model for ProjectConfig.IssueSensitivity.
+type ProjectConfigIssueSensitivity string
 
 // ProjectConfigKind defines model for ProjectConfig.Kind.
 type ProjectConfigKind string
@@ -50472,6 +50604,24 @@ type SimulationPlanFlowSequenceStepConfig struct {
 	System    *string            `json:"system,omitempty"`
 	Variables *map[string]string `json:"variables,omitempty"`
 }
+
+// SimulationPlanJobAgentVersion The version of a Roark-hosted agent a run tested
+type SimulationPlanJobAgentVersion struct {
+	// AgentId ID of the agent the run tested
+	AgentId openapi_types.UUID `json:"agentId"`
+
+	// AgentVersionId ID of the agent version. Null when the run tested draft settings.
+	AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
+
+	// Source Where the version comes from. `RECORDED`: the version most of the run's conversations ran on. `LIVE_AT_START`: the version that was live when the run started, used when the conversations recorded none. `DRAFT`: the run tested draft settings, not a published version.
+	Source SimulationPlanJobAgentVersionSource `json:"source"`
+
+	// VersionNumber Version number, as shown in the app ("v6"). Null when the run tested draft settings.
+	VersionNumber *int `json:"versionNumber,omitempty"`
+}
+
+// SimulationPlanJobAgentVersionSource Where the version comes from. `RECORDED`: the version most of the run's conversations ran on. `LIVE_AT_START`: the version that was live when the run started, used when the conversations recorded none. `DRAFT`: the run tested draft settings, not a published version.
+type SimulationPlanJobAgentVersionSource string
 
 // SimulationPlanMetricConfig defines model for SimulationPlanMetricConfig.
 type SimulationPlanMetricConfig struct {
@@ -54328,11 +54478,17 @@ type UpdateMetricVariantInput struct {
 type UpdateOrgProjectInput struct {
 	Category    *UpdateOrgProjectInputCategory `json:"category,omitempty"`
 	Description *string                        `json:"description,omitempty"`
-	Name        *string                        `json:"name,omitempty"`
+
+	// IssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed high or critical problem opens an issue from one call at any setting.
+	IssueSensitivity *UpdateOrgProjectInputIssueSensitivity `json:"issueSensitivity,omitempty"`
+	Name             *string                                `json:"name,omitempty"`
 }
 
 // UpdateOrgProjectInputCategory defines model for UpdateOrgProjectInput.Category.
 type UpdateOrgProjectInputCategory string
+
+// UpdateOrgProjectInputIssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed high or critical problem opens an issue from one call at any setting.
+type UpdateOrgProjectInputIssueSensitivity string
 
 // UpdateOrgProjectMemberInput defines model for UpdateOrgProjectMemberInput.
 type UpdateOrgProjectMemberInput struct {
@@ -74219,7 +74375,7 @@ type ClientInterface interface {
 
 	// PutV1OrgProjectByProjectIdWithBody Update a project
 	//
-	// Update a project name, description, or category.
+	// Update a project name, description, category, or issue sensitivity.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -74228,7 +74384,7 @@ type ClientInterface interface {
 
 	// PutV1OrgProjectByProjectId Update a project
 	//
-	// Update a project name, description, or category.
+	// Update a project name, description, category, or issue sensitivity.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -80359,7 +80515,7 @@ func (c *Client) GetV1OrgProjectByProjectId(ctx context.Context, projectId strin
 
 // PutV1OrgProjectByProjectIdWithBody Update a project
 //
-// Update a project name, description, or category.
+// Update a project name, description, category, or issue sensitivity.
 //
 // Takes any type of body and a specified content type.
 //
@@ -80378,7 +80534,7 @@ func (c *Client) PutV1OrgProjectByProjectIdWithBody(ctx context.Context, project
 
 // PutV1OrgProjectByProjectId Update a project
 //
-// Update a project name, description, or category.
+// Update a project name, description, category, or issue sensitivity.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -98089,7 +98245,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1OrgProjectByProjectIdWithBodyWithResponse Update a project
 	//
-	// Update a project name, description, or category.
+	// Update a project name, description, category, or issue sensitivity.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -98098,7 +98254,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1OrgProjectByProjectIdWithResponse Update a project
 	//
-	// Update a project name, description, or category.
+	// Update a project name, description, category, or issue sensitivity.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -123530,7 +123686,7 @@ type GetV1SimulationPlanJobByJobIdResponse struct {
 	JSON200 *struct {
 		// Data Simulation run plan job with all associated simulation jobs
 		//
-		// Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
+		// Example: {"agentVersions":[{"agentId":"5d4c3b2a-1908-7f6e-5d4c-3b2a19087f6e","agentVersionId":"6e5d4c3b-2a19-087f-6e5d-4c3b2a19087f","source":"RECORDED","versionNumber":6}],"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
 		Data GetSimulationPlanJobResponse `json:"data"`
 	}
 	// JSON400 the response for an HTTP 400 `application/json` response
@@ -123551,7 +123707,7 @@ type GetV1SimulationPlanJobByJobIdResponse struct {
 func (r GetV1SimulationPlanJobByJobIdResponse) GetJSON200() *struct {
 	// Data Simulation run plan job with all associated simulation jobs
 	//
-	// Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
+	// Example: {"agentVersions":[{"agentId":"5d4c3b2a-1908-7f6e-5d4c-3b2a19087f6e","agentVersionId":"6e5d4c3b-2a19-087f-6e5d-4c3b2a19087f","source":"RECORDED","versionNumber":6}],"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
 	Data GetSimulationPlanJobResponse `json:"data"`
 } {
 	return r.JSON200
@@ -130574,7 +130730,7 @@ func (c *ClientWithResponses) GetV1OrgProjectByProjectIdWithResponse(ctx context
 
 // PutV1OrgProjectByProjectIdWithBodyWithResponse Update a project
 //
-// Update a project name, description, or category.
+// Update a project name, description, category, or issue sensitivity.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -130589,7 +130745,7 @@ func (c *ClientWithResponses) PutV1OrgProjectByProjectIdWithBodyWithResponse(ctx
 
 // PutV1OrgProjectByProjectIdWithResponse Update a project
 //
-// Update a project name, description, or category.
+// Update a project name, description, category, or issue sensitivity.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -149936,7 +150092,7 @@ func ParseGetV1SimulationPlanJobByJobIdResponse(rsp *http.Response) (*GetV1Simul
 		var dest struct {
 			// Data Simulation run plan job with all associated simulation jobs
 			//
-			// Example: {"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
+			// Example: {"agentVersions":[{"agentId":"5d4c3b2a-1908-7f6e-5d4c-3b2a19087f6e","agentVersionId":"6e5d4c3b-2a19-087f-6e5d-4c3b2a19087f","source":"RECORDED","versionNumber":6}],"attemptSummary":{"attemptCount":1,"retryCount":0,"silentAttemptCount":0,"stillSilentTestCaseCount":0,"testCaseCount":1},"createdAt":"2024-01-15T10:30:00Z","dialRate":null,"endedAt":null,"flowSequenceRuns":[],"flowSequenceSummary":{"cancelled":0,"completed":0,"pending":0,"running":0,"skippedSteps":0,"stopped":0,"total":0},"pendingRetries":[],"simulationJobs":[{"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"b2c3d4e5-f6a7-8901-bcde-f23456789012","completedAt":"2024-01-15T10:32:45Z","createdAt":"2024-01-15T10:30:20Z","flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"COMPLETED","retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","scenario":{"description":"Patient calling to schedule an urgent dental appointment","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","startedAt":"2024-01-15T10:30:25Z","status":"COMPLETED"}],"simulationRunPlanId":"9a8b7c6d-5e4f-3210-abcd-ef9876543210","simulationRunPlanJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2024-01-15T10:30:15Z","status":"RUNNING_SIMULATIONS"}
 			Data GetSimulationPlanJobResponse `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {

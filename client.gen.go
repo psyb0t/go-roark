@@ -3517,6 +3517,57 @@ func (e AppendToolInvocationsRequestToolInvocationsParameters0Type) Valid() bool
 	}
 }
 
+// Defines values for AutoimproveJobDismissReason.
+const (
+	AutoimproveJobDismissReasonFIXISWRONG      AutoimproveJobDismissReason = "FIX_IS_WRONG"
+	AutoimproveJobDismissReasonNOTAREALPROBLEM AutoimproveJobDismissReason = "NOT_A_REAL_PROBLEM"
+	AutoimproveJobDismissReasonOTHER           AutoimproveJobDismissReason = "OTHER"
+	AutoimproveJobDismissReasonWANTEDBEHAVIOUR AutoimproveJobDismissReason = "WANTED_BEHAVIOUR"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveJobDismissReason enum.
+func (e AutoimproveJobDismissReason) Valid() bool {
+	switch e {
+	case AutoimproveJobDismissReasonFIXISWRONG:
+		return true
+	case AutoimproveJobDismissReasonNOTAREALPROBLEM:
+		return true
+	case AutoimproveJobDismissReasonOTHER:
+		return true
+	case AutoimproveJobDismissReasonWANTEDBEHAVIOUR:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoimproveJobSavedTestsResult.
+const (
+	AutoimproveJobSavedTestsResultBUDGETUSED   AutoimproveJobSavedTestsResult = "BUDGET_USED"
+	AutoimproveJobSavedTestsResultNOSAVEDTESTS AutoimproveJobSavedTestsResult = "NO_SAVED_TESTS"
+	AutoimproveJobSavedTestsResultNOVERDICT    AutoimproveJobSavedTestsResult = "NO_VERDICT"
+	AutoimproveJobSavedTestsResultPASSED       AutoimproveJobSavedTestsResult = "PASSED"
+	AutoimproveJobSavedTestsResultREGRESSED    AutoimproveJobSavedTestsResult = "REGRESSED"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveJobSavedTestsResult enum.
+func (e AutoimproveJobSavedTestsResult) Valid() bool {
+	switch e {
+	case AutoimproveJobSavedTestsResultBUDGETUSED:
+		return true
+	case AutoimproveJobSavedTestsResultNOSAVEDTESTS:
+		return true
+	case AutoimproveJobSavedTestsResultNOVERDICT:
+		return true
+	case AutoimproveJobSavedTestsResultPASSED:
+		return true
+	case AutoimproveJobSavedTestsResultREGRESSED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AutoimproveJobStagingKind.
 const (
 	AutoimproveJobStagingKindCHANNEL    AutoimproveJobStagingKind = "CHANNEL"
@@ -3545,9 +3596,11 @@ func (e AutoimproveJobStagingKind) Valid() bool {
 const (
 	AutoimproveJobStatusAWAITINGPROMOTE AutoimproveJobStatus = "AWAITING_PROMOTE"
 	AutoimproveJobStatusCANCELLED       AutoimproveJobStatus = "CANCELLED"
+	AutoimproveJobStatusDISMISSED       AutoimproveJobStatus = "DISMISSED"
 	AutoimproveJobStatusFAILED          AutoimproveJobStatus = "FAILED"
 	AutoimproveJobStatusNEEDSINPUT      AutoimproveJobStatus = "NEEDS_INPUT"
 	AutoimproveJobStatusNOFIX           AutoimproveJobStatus = "NO_FIX"
+	AutoimproveJobStatusNOTREPRODUCED   AutoimproveJobStatus = "NOT_REPRODUCED"
 	AutoimproveJobStatusPAUSED          AutoimproveJobStatus = "PAUSED"
 	AutoimproveJobStatusPROMOTED        AutoimproveJobStatus = "PROMOTED"
 	AutoimproveJobStatusRUNNING         AutoimproveJobStatus = "RUNNING"
@@ -3560,11 +3613,15 @@ func (e AutoimproveJobStatus) Valid() bool {
 		return true
 	case AutoimproveJobStatusCANCELLED:
 		return true
+	case AutoimproveJobStatusDISMISSED:
+		return true
 	case AutoimproveJobStatusFAILED:
 		return true
 	case AutoimproveJobStatusNEEDSINPUT:
 		return true
 	case AutoimproveJobStatusNOFIX:
+		return true
+	case AutoimproveJobStatusNOTREPRODUCED:
 		return true
 	case AutoimproveJobStatusPAUSED:
 		return true
@@ -3601,6 +3658,57 @@ func (e AutoimproveJobTrigger) Valid() bool {
 	}
 }
 
+// Defines values for AutoimproveJobDetailDismissReason.
+const (
+	AutoimproveJobDetailDismissReasonFIXISWRONG      AutoimproveJobDetailDismissReason = "FIX_IS_WRONG"
+	AutoimproveJobDetailDismissReasonNOTAREALPROBLEM AutoimproveJobDetailDismissReason = "NOT_A_REAL_PROBLEM"
+	AutoimproveJobDetailDismissReasonOTHER           AutoimproveJobDetailDismissReason = "OTHER"
+	AutoimproveJobDetailDismissReasonWANTEDBEHAVIOUR AutoimproveJobDetailDismissReason = "WANTED_BEHAVIOUR"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveJobDetailDismissReason enum.
+func (e AutoimproveJobDetailDismissReason) Valid() bool {
+	switch e {
+	case AutoimproveJobDetailDismissReasonFIXISWRONG:
+		return true
+	case AutoimproveJobDetailDismissReasonNOTAREALPROBLEM:
+		return true
+	case AutoimproveJobDetailDismissReasonOTHER:
+		return true
+	case AutoimproveJobDetailDismissReasonWANTEDBEHAVIOUR:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoimproveJobDetailSavedTestsResult.
+const (
+	AutoimproveJobDetailSavedTestsResultBUDGETUSED   AutoimproveJobDetailSavedTestsResult = "BUDGET_USED"
+	AutoimproveJobDetailSavedTestsResultNOSAVEDTESTS AutoimproveJobDetailSavedTestsResult = "NO_SAVED_TESTS"
+	AutoimproveJobDetailSavedTestsResultNOVERDICT    AutoimproveJobDetailSavedTestsResult = "NO_VERDICT"
+	AutoimproveJobDetailSavedTestsResultPASSED       AutoimproveJobDetailSavedTestsResult = "PASSED"
+	AutoimproveJobDetailSavedTestsResultREGRESSED    AutoimproveJobDetailSavedTestsResult = "REGRESSED"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveJobDetailSavedTestsResult enum.
+func (e AutoimproveJobDetailSavedTestsResult) Valid() bool {
+	switch e {
+	case AutoimproveJobDetailSavedTestsResultBUDGETUSED:
+		return true
+	case AutoimproveJobDetailSavedTestsResultNOSAVEDTESTS:
+		return true
+	case AutoimproveJobDetailSavedTestsResultNOVERDICT:
+		return true
+	case AutoimproveJobDetailSavedTestsResultPASSED:
+		return true
+	case AutoimproveJobDetailSavedTestsResultREGRESSED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AutoimproveJobDetailStagingKind.
 const (
 	AutoimproveJobDetailStagingKindCHANNEL    AutoimproveJobDetailStagingKind = "CHANNEL"
@@ -3629,9 +3737,11 @@ func (e AutoimproveJobDetailStagingKind) Valid() bool {
 const (
 	AutoimproveJobDetailStatusAWAITINGPROMOTE AutoimproveJobDetailStatus = "AWAITING_PROMOTE"
 	AutoimproveJobDetailStatusCANCELLED       AutoimproveJobDetailStatus = "CANCELLED"
+	AutoimproveJobDetailStatusDISMISSED       AutoimproveJobDetailStatus = "DISMISSED"
 	AutoimproveJobDetailStatusFAILED          AutoimproveJobDetailStatus = "FAILED"
 	AutoimproveJobDetailStatusNEEDSINPUT      AutoimproveJobDetailStatus = "NEEDS_INPUT"
 	AutoimproveJobDetailStatusNOFIX           AutoimproveJobDetailStatus = "NO_FIX"
+	AutoimproveJobDetailStatusNOTREPRODUCED   AutoimproveJobDetailStatus = "NOT_REPRODUCED"
 	AutoimproveJobDetailStatusPAUSED          AutoimproveJobDetailStatus = "PAUSED"
 	AutoimproveJobDetailStatusPROMOTED        AutoimproveJobDetailStatus = "PROMOTED"
 	AutoimproveJobDetailStatusRUNNING         AutoimproveJobDetailStatus = "RUNNING"
@@ -3644,11 +3754,15 @@ func (e AutoimproveJobDetailStatus) Valid() bool {
 		return true
 	case AutoimproveJobDetailStatusCANCELLED:
 		return true
+	case AutoimproveJobDetailStatusDISMISSED:
+		return true
 	case AutoimproveJobDetailStatusFAILED:
 		return true
 	case AutoimproveJobDetailStatusNEEDSINPUT:
 		return true
 	case AutoimproveJobDetailStatusNOFIX:
+		return true
+	case AutoimproveJobDetailStatusNOTREPRODUCED:
 		return true
 	case AutoimproveJobDetailStatusPAUSED:
 		return true
@@ -3679,6 +3793,30 @@ func (e AutoimproveJobDetailTrigger) Valid() bool {
 	case AutoimproveJobDetailTriggerRUNTHRESHOLDFAILED:
 		return true
 	case AutoimproveJobDetailTriggerUSER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoimproveJobEffectState.
+const (
+	AutoimproveJobEffectStateCAMEBACK     AutoimproveJobEffectState = "CAME_BACK"
+	AutoimproveJobEffectStateHELD         AutoimproveJobEffectState = "HELD"
+	AutoimproveJobEffectStateHELDFEWCALLS AutoimproveJobEffectState = "HELD_FEW_CALLS"
+	AutoimproveJobEffectStateWATCHING     AutoimproveJobEffectState = "WATCHING"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveJobEffectState enum.
+func (e AutoimproveJobEffectState) Valid() bool {
+	switch e {
+	case AutoimproveJobEffectStateCAMEBACK:
+		return true
+	case AutoimproveJobEffectStateHELD:
+		return true
+	case AutoimproveJobEffectStateHELDFEWCALLS:
+		return true
+	case AutoimproveJobEffectStateWATCHING:
 		return true
 	default:
 		return false
@@ -3971,6 +4109,7 @@ const (
 	CallCostLineSourceINTERNALLLM          CallCostLineSource = "INTERNAL_LLM"
 	CallCostLineSourceINTERNALSTT          CallCostLineSource = "INTERNAL_STT"
 	CallCostLineSourceMETRIC               CallCostLineSource = "METRIC"
+	CallCostLineSourceMODELMIGRATION       CallCostLineSource = "MODEL_MIGRATION"
 	CallCostLineSourcePHONENUMBER          CallCostLineSource = "PHONE_NUMBER"
 	CallCostLineSourceSIMLLM               CallCostLineSource = "SIM_LLM"
 	CallCostLineSourceSIMPLATFORMFEE       CallCostLineSource = "SIM_PLATFORM_FEE"
@@ -3998,6 +4137,8 @@ func (e CallCostLineSource) Valid() bool {
 	case CallCostLineSourceINTERNALSTT:
 		return true
 	case CallCostLineSourceMETRIC:
+		return true
+	case CallCostLineSourceMODELMIGRATION:
 		return true
 	case CallCostLineSourcePHONENUMBER:
 		return true
@@ -4907,6 +5048,7 @@ const (
 	CostBreakdownItemSourceINTERNALLLM          CostBreakdownItemSource = "INTERNAL_LLM"
 	CostBreakdownItemSourceINTERNALSTT          CostBreakdownItemSource = "INTERNAL_STT"
 	CostBreakdownItemSourceMETRIC               CostBreakdownItemSource = "METRIC"
+	CostBreakdownItemSourceMODELMIGRATION       CostBreakdownItemSource = "MODEL_MIGRATION"
 	CostBreakdownItemSourcePHONENUMBER          CostBreakdownItemSource = "PHONE_NUMBER"
 	CostBreakdownItemSourceSIMLLM               CostBreakdownItemSource = "SIM_LLM"
 	CostBreakdownItemSourceSIMPLATFORMFEE       CostBreakdownItemSource = "SIM_PLATFORM_FEE"
@@ -4934,6 +5076,8 @@ func (e CostBreakdownItemSource) Valid() bool {
 	case CostBreakdownItemSourceINTERNALSTT:
 		return true
 	case CostBreakdownItemSourceMETRIC:
+		return true
+	case CostBreakdownItemSourceMODELMIGRATION:
 		return true
 	case CostBreakdownItemSourcePHONENUMBER:
 		return true
@@ -9997,6 +10141,30 @@ func (e DeletePronunciationListResponseDeleted) Valid() bool {
 	}
 }
 
+// Defines values for DismissAutoimproveJobInputReason.
+const (
+	DismissAutoimproveJobInputReasonFIXISWRONG      DismissAutoimproveJobInputReason = "FIX_IS_WRONG"
+	DismissAutoimproveJobInputReasonNOTAREALPROBLEM DismissAutoimproveJobInputReason = "NOT_A_REAL_PROBLEM"
+	DismissAutoimproveJobInputReasonOTHER           DismissAutoimproveJobInputReason = "OTHER"
+	DismissAutoimproveJobInputReasonWANTEDBEHAVIOUR DismissAutoimproveJobInputReason = "WANTED_BEHAVIOUR"
+)
+
+// Valid indicates whether the value is a known member of the DismissAutoimproveJobInputReason enum.
+func (e DismissAutoimproveJobInputReason) Valid() bool {
+	switch e {
+	case DismissAutoimproveJobInputReasonFIXISWRONG:
+		return true
+	case DismissAutoimproveJobInputReasonNOTAREALPROBLEM:
+		return true
+	case DismissAutoimproveJobInputReasonOTHER:
+		return true
+	case DismissAutoimproveJobInputReasonWANTEDBEHAVIOUR:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for EndUserResponseCountry.
 const (
 	EndUserResponseCountryMT EndUserResponseCountry = "MT"
@@ -13683,6 +13851,7 @@ const (
 	IssueResolutionReasonALERTCHANGED   IssueResolutionReason = "ALERT_CHANGED"
 	IssueResolutionReasonCALLSPASSED    IssueResolutionReason = "CALLS_PASSED"
 	IssueResolutionReasonCHECKSPASSED   IssueResolutionReason = "CHECKS_PASSED"
+	IssueResolutionReasonFIXHELD        IssueResolutionReason = "FIX_HELD"
 	IssueResolutionReasonGROUPEDBYCAUSE IssueResolutionReason = "GROUPED_BY_CAUSE"
 	IssueResolutionReasonMANUAL         IssueResolutionReason = "MANUAL"
 	IssueResolutionReasonMERGED         IssueResolutionReason = "MERGED"
@@ -13699,6 +13868,8 @@ func (e IssueResolutionReason) Valid() bool {
 	case IssueResolutionReasonCALLSPASSED:
 		return true
 	case IssueResolutionReasonCHECKSPASSED:
+		return true
+	case IssueResolutionReasonFIXHELD:
 		return true
 	case IssueResolutionReasonGROUPEDBYCAUSE:
 		return true
@@ -26333,6 +26504,7 @@ const (
 	UsageCostTypeSourceINTERNALLLM          UsageCostTypeSource = "INTERNAL_LLM"
 	UsageCostTypeSourceINTERNALSTT          UsageCostTypeSource = "INTERNAL_STT"
 	UsageCostTypeSourceMETRIC               UsageCostTypeSource = "METRIC"
+	UsageCostTypeSourceMODELMIGRATION       UsageCostTypeSource = "MODEL_MIGRATION"
 	UsageCostTypeSourcePHONENUMBER          UsageCostTypeSource = "PHONE_NUMBER"
 	UsageCostTypeSourceSIMLLM               UsageCostTypeSource = "SIM_LLM"
 	UsageCostTypeSourceSIMPLATFORMFEE       UsageCostTypeSource = "SIM_PLATFORM_FEE"
@@ -26360,6 +26532,8 @@ func (e UsageCostTypeSource) Valid() bool {
 	case UsageCostTypeSourceINTERNALSTT:
 		return true
 	case UsageCostTypeSourceMETRIC:
+		return true
+	case UsageCostTypeSourceMODELMIGRATION:
 		return true
 	case UsageCostTypeSourcePHONENUMBER:
 		return true
@@ -37579,28 +37753,67 @@ type AutoimproveJob struct {
 	CreatedAt             string              `json:"createdAt"`
 	CurrentValue          *float64            `json:"currentValue"`
 	CustomerIntegrationId *openapi_types.UUID `json:"customerIntegrationId"`
-	FinalReport           *string             `json:"finalReport"`
-	Id                    openapi_types.UUID  `json:"id"`
-	InitiatedByUserId     *openapi_types.UUID `json:"initiatedByUserId"`
-	IssueId               *openapi_types.UUID `json:"issueId"`
-	IterationCount        int                 `json:"iterationCount"`
-	MaxIterations         int                 `json:"maxIterations"`
-	MaxSimCalls           int                 `json:"maxSimCalls"`
-	ObjectiveId           *openapi_types.UUID `json:"objectiveId"`
-	ObjectiveLabel        string              `json:"objectiveLabel"`
+
+	// DismissNote What the person who dismissed the job wrote about why. Null when they wrote nothing.
+	DismissNote *string `json:"dismissNote"`
+
+	// DismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER. Null unless it was dismissed with a reason.
+	DismissReason *AutoimproveJobDismissReason `json:"dismissReason"`
+
+	// DismissedAt When a person dismissed the job (ISO 8601). Null unless it was.
+	DismissedAt *string `json:"dismissedAt"`
+
+	// DismissedByUserId Who dismissed the job. Null unless a person did.
+	DismissedByUserId *openapi_types.UUID `json:"dismissedByUserId"`
+
+	// Effect For a promoted job: how its issue went on live calls and chats since the fix went live. Null until it is promoted, and for a job with no issue to watch.
+	Effect            *AutoimproveJobEffect `json:"effect"`
+	FinalReport       *string               `json:"finalReport"`
+	Id                openapi_types.UUID    `json:"id"`
+	InitiatedByUserId *openapi_types.UUID   `json:"initiatedByUserId"`
+	IssueId           *openapi_types.UUID   `json:"issueId"`
+	IterationCount    int                   `json:"iterationCount"`
+	MaxIterations     int                   `json:"maxIterations"`
+	MaxSimCalls       int                   `json:"maxSimCalls"`
+	ObjectiveId       *openapi_types.UUID   `json:"objectiveId"`
+	ObjectiveLabel    string                `json:"objectiveLabel"`
 
 	// ObjectiveMetricDefinitionId The metric the job moves. Null while the job has yet to create one, for an objective no metric measures.
 	ObjectiveMetricDefinitionId *openapi_types.UUID `json:"objectiveMetricDefinitionId"`
 	OrganizationId              openapi_types.UUID  `json:"organizationId"`
 	ProjectId                   openapi_types.UUID  `json:"projectId"`
 
+	// PromotedAt When the job was promoted (ISO 8601). Null until it is.
+	PromotedAt *string `json:"promotedAt"`
+
+	// PromotedByUserId Who promoted the job. Null when it is not promoted, or when Roark promoted it on its own.
+	PromotedByUserId *openapi_types.UUID `json:"promotedByUserId"`
+
 	// PromotedVersionId For an agent hosted on Roark: the version that promoting the job published. Null until then.
 	PromotedVersionId *openapi_types.UUID `json:"promotedVersionId"`
 
 	// RolledBackAt When the promoted changes were rolled back (ISO 8601). Null otherwise.
-	RolledBackAt   *string            `json:"rolledBackAt"`
-	SimCallsUsed   int                `json:"simCallsUsed"`
-	StagingAgentId openapi_types.UUID `json:"stagingAgentId"`
+	RolledBackAt *string `json:"rolledBackAt"`
+
+	// RolledBackByUserId Who rolled the promoted version back. Null until a person does.
+	RolledBackByUserId *openapi_types.UUID `json:"rolledBackByUserId"`
+
+	// SavedTestsCheckedAt When the agent's saved tests were last checked on the job's changes (ISO 8601). Null until they were.
+	SavedTestsCheckedAt *string `json:"savedTestsCheckedAt"`
+
+	// SavedTestsCopyRunPlanJobId The run of the agent's saved tests on the job's changes. Null when none ran.
+	SavedTestsCopyRunPlanJobId *openapi_types.UUID `json:"savedTestsCopyRunPlanJobId"`
+
+	// SavedTestsLiveRunPlanJobId The run of the saved tests on the live agent that the changes were compared with. Null when none ran.
+	SavedTestsLiveRunPlanJobId *openapi_types.UUID `json:"savedTestsLiveRunPlanJobId"`
+
+	// SavedTestsRegressedMetricDefinitionIds The saved checks that passed on the live agent and failed on the changes. Null unless REGRESSED.
+	SavedTestsRegressedMetricDefinitionIds *[]openapi_types.UUID `json:"savedTestsRegressedMetricDefinitionIds"`
+
+	// SavedTestsResult How the agent's saved tests did on the job's changes before it was offered: PASSED, REGRESSED (a saved check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS, BUDGET_USED (the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
+	SavedTestsResult *AutoimproveJobSavedTestsResult `json:"savedTestsResult"`
+	SimCallsUsed     int                             `json:"simCallsUsed"`
+	StagingAgentId   openapi_types.UUID              `json:"stagingAgentId"`
 
 	// StagingBaseVersionId For an agent hosted on Roark: the version that was live when the job copied its settings. Rolling back returns to it. Null for every other agent.
 	StagingBaseVersionId *openapi_types.UUID       `json:"stagingBaseVersionId"`
@@ -37614,6 +37827,12 @@ type AutoimproveJob struct {
 	ValidationRunPlanId *openapi_types.UUID `json:"validationRunPlanId"`
 	WorkingMemory       *string             `json:"workingMemory"`
 }
+
+// AutoimproveJobDismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER. Null unless it was dismissed with a reason.
+type AutoimproveJobDismissReason string
+
+// AutoimproveJobSavedTestsResult How the agent's saved tests did on the job's changes before it was offered: PASSED, REGRESSED (a saved check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS, BUDGET_USED (the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
+type AutoimproveJobSavedTestsResult string
 
 // AutoimproveJobStagingKind defines model for AutoimproveJob.StagingKind.
 type AutoimproveJobStagingKind string
@@ -37636,11 +37855,26 @@ type AutoimproveJobDetail struct {
 	CreatedAt             string              `json:"createdAt"`
 	CurrentValue          *float64            `json:"currentValue"`
 	CustomerIntegrationId *openapi_types.UUID `json:"customerIntegrationId"`
-	FinalReport           *string             `json:"finalReport"`
-	Id                    openapi_types.UUID  `json:"id"`
-	InitiatedByUserId     *openapi_types.UUID `json:"initiatedByUserId"`
-	IssueId               *openapi_types.UUID `json:"issueId"`
-	IterationCount        int                 `json:"iterationCount"`
+
+	// DismissNote What the person who dismissed the job wrote about why. Null when they wrote nothing.
+	DismissNote *string `json:"dismissNote"`
+
+	// DismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER. Null unless it was dismissed with a reason.
+	DismissReason *AutoimproveJobDetailDismissReason `json:"dismissReason"`
+
+	// DismissedAt When a person dismissed the job (ISO 8601). Null unless it was.
+	DismissedAt *string `json:"dismissedAt"`
+
+	// DismissedByUserId Who dismissed the job. Null unless a person did.
+	DismissedByUserId *openapi_types.UUID `json:"dismissedByUserId"`
+
+	// Effect For a promoted job: how its issue went on live calls and chats since the fix went live. Null until it is promoted, and for a job with no issue to watch.
+	Effect            *AutoimproveJobEffect `json:"effect"`
+	FinalReport       *string               `json:"finalReport"`
+	Id                openapi_types.UUID    `json:"id"`
+	InitiatedByUserId *openapi_types.UUID   `json:"initiatedByUserId"`
+	IssueId           *openapi_types.UUID   `json:"issueId"`
+	IterationCount    int                   `json:"iterationCount"`
 
 	// LogEntries The full worklog, oldest first.
 	LogEntries     []AutoimproveLogEntry `json:"logEntries"`
@@ -37654,13 +37888,37 @@ type AutoimproveJobDetail struct {
 	OrganizationId              openapi_types.UUID  `json:"organizationId"`
 	ProjectId                   openapi_types.UUID  `json:"projectId"`
 
+	// PromotedAt When the job was promoted (ISO 8601). Null until it is.
+	PromotedAt *string `json:"promotedAt"`
+
+	// PromotedByUserId Who promoted the job. Null when it is not promoted, or when Roark promoted it on its own.
+	PromotedByUserId *openapi_types.UUID `json:"promotedByUserId"`
+
 	// PromotedVersionId For an agent hosted on Roark: the version that promoting the job published. Null until then.
 	PromotedVersionId *openapi_types.UUID `json:"promotedVersionId"`
 
 	// RolledBackAt When the promoted changes were rolled back (ISO 8601). Null otherwise.
-	RolledBackAt   *string            `json:"rolledBackAt"`
-	SimCallsUsed   int                `json:"simCallsUsed"`
-	StagingAgentId openapi_types.UUID `json:"stagingAgentId"`
+	RolledBackAt *string `json:"rolledBackAt"`
+
+	// RolledBackByUserId Who rolled the promoted version back. Null until a person does.
+	RolledBackByUserId *openapi_types.UUID `json:"rolledBackByUserId"`
+
+	// SavedTestsCheckedAt When the agent's saved tests were last checked on the job's changes (ISO 8601). Null until they were.
+	SavedTestsCheckedAt *string `json:"savedTestsCheckedAt"`
+
+	// SavedTestsCopyRunPlanJobId The run of the agent's saved tests on the job's changes. Null when none ran.
+	SavedTestsCopyRunPlanJobId *openapi_types.UUID `json:"savedTestsCopyRunPlanJobId"`
+
+	// SavedTestsLiveRunPlanJobId The run of the saved tests on the live agent that the changes were compared with. Null when none ran.
+	SavedTestsLiveRunPlanJobId *openapi_types.UUID `json:"savedTestsLiveRunPlanJobId"`
+
+	// SavedTestsRegressedMetricDefinitionIds The saved checks that passed on the live agent and failed on the changes. Null unless REGRESSED.
+	SavedTestsRegressedMetricDefinitionIds *[]openapi_types.UUID `json:"savedTestsRegressedMetricDefinitionIds"`
+
+	// SavedTestsResult How the agent's saved tests did on the job's changes before it was offered: PASSED, REGRESSED (a saved check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS, BUDGET_USED (the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
+	SavedTestsResult *AutoimproveJobDetailSavedTestsResult `json:"savedTestsResult"`
+	SimCallsUsed     int                                   `json:"simCallsUsed"`
+	StagingAgentId   openapi_types.UUID                    `json:"stagingAgentId"`
 
 	// StagingBaseVersionId For an agent hosted on Roark: the version that was live when the job copied its settings. Rolling back returns to it. Null for every other agent.
 	StagingBaseVersionId *openapi_types.UUID             `json:"stagingBaseVersionId"`
@@ -37675,6 +37933,12 @@ type AutoimproveJobDetail struct {
 	WorkingMemory       *string             `json:"workingMemory"`
 }
 
+// AutoimproveJobDetailDismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER. Null unless it was dismissed with a reason.
+type AutoimproveJobDetailDismissReason string
+
+// AutoimproveJobDetailSavedTestsResult How the agent's saved tests did on the job's changes before it was offered: PASSED, REGRESSED (a saved check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS, BUDGET_USED (the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
+type AutoimproveJobDetailSavedTestsResult string
+
 // AutoimproveJobDetailStagingKind defines model for AutoimproveJobDetail.StagingKind.
 type AutoimproveJobDetailStagingKind string
 
@@ -37684,17 +37948,57 @@ type AutoimproveJobDetailStatus string
 // AutoimproveJobDetailTrigger defines model for AutoimproveJobDetail.Trigger.
 type AutoimproveJobDetailTrigger string
 
+// AutoimproveJobEffect What a promoted job's fix did on the agent's live calls and chats since it went live.
+type AutoimproveJobEffect struct {
+	// BeforeFailed Live calls and chats with the issue in the 30 days before the fix. Null when they cannot be read.
+	BeforeFailed *int `json:"beforeFailed"`
+
+	// BeforeGraded Live calls and chats checked in the same 30 days. Null when they cannot be read.
+	BeforeGraded *int `json:"beforeGraded"`
+
+	// CheckedAt When Roark last checked (ISO 8601).
+	CheckedAt *string `json:"checkedAt"`
+
+	// SettledAt When the watch reached HELD, HELD_FEW_CALLS or CAME_BACK (ISO 8601).
+	SettledAt *string `json:"settledAt"`
+
+	// SinceFailed Live calls and chats with the issue since the fix.
+	SinceFailed int `json:"sinceFailed"`
+
+	// SinceGraded Live calls and chats checked since the fix.
+	SinceGraded int `json:"sinceGraded"`
+
+	// StartedAt When the watch started: when the fix went live (ISO 8601).
+	StartedAt string `json:"startedAt"`
+
+	// State WATCHING: still checking live calls and chats. HELD: the issue stopped where at least 5 repeats were expected, or fell by 90 percent, after at least 24 hours live; the issue was resolved. HELD_FEW_CALLS: too few calls to tell after 30 days, but nothing repeated and the saved test passes; the issue was resolved. CAME_BACK: the issue repeated within 30 days; the issue was reopened.
+	State AutoimproveJobEffectState `json:"state"`
+}
+
+// AutoimproveJobEffectState WATCHING: still checking live calls and chats. HELD: the issue stopped where at least 5 repeats were expected, or fell by 90 percent, after at least 24 hours live; the issue was resolved. HELD_FEW_CALLS: too few calls to tell after 30 days, but nothing repeated and the saved test passes; the issue was resolved. CAME_BACK: the issue repeated within 30 days; the issue was reopened.
+type AutoimproveJobEffectState string
+
 // AutoimproveLogEntry One entry in the job's worklog: what Roark did or observed at that step. VALIDATION entries carry the batch's trial count and pass-rate movement; QUESTION entries carry the quick-reply options Roark is waiting on.
 type AutoimproveLogEntry struct {
 	ConfigPushId *openapi_types.UUID `json:"configPushId"`
 
 	// CreatedAt When the entry was written (ISO 8601).
-	CreatedAt              string                      `json:"createdAt"`
-	Id                     openapi_types.UUID          `json:"id"`
-	Kind                   AutoimproveLogEntryKind     `json:"kind"`
-	OrderIndex             int                         `json:"orderIndex"`
-	PassRateAfter          *float64                    `json:"passRateAfter"`
-	PassRateBefore         *float64                    `json:"passRateBefore"`
+	CreatedAt      string                  `json:"createdAt"`
+	Id             openapi_types.UUID      `json:"id"`
+	Kind           AutoimproveLogEntryKind `json:"kind"`
+	OrderIndex     int                     `json:"orderIndex"`
+	PassRateAfter  *float64                `json:"passRateAfter"`
+	PassRateBefore *float64                `json:"passRateBefore"`
+
+	// QuestionAnswerBy QUESTION entries: when the job goes ahead with its default if nobody has answered (ISO 8601).
+	//
+	// Example: 2026-12-16T09:30:00.000Z
+	QuestionAnswerBy *string `json:"questionAnswerBy"`
+
+	// QuestionDefault QUESTION entries: the option the job goes ahead with if nobody answers.
+	//
+	// Example: Keep the greeting
+	QuestionDefault        *string                     `json:"questionDefault"`
 	QuestionOptions        *[]string                   `json:"questionOptions"`
 	SentById               *openapi_types.UUID         `json:"sentById"`
 	SentVia                *AutoimproveLogEntrySentVia `json:"sentVia"`
@@ -39022,6 +39326,11 @@ type CreateAutoimproveJobInput struct {
 
 	// CustomerIntegrationId The provider integration whose credentials Roark uses. Omit to use the project's active integration for the agent's provider. The integration must have agent config writes enabled. Not needed for an agent hosted on Roark.
 	CustomerIntegrationId *openapi_types.UUID `json:"customerIntegrationId,omitempty"`
+
+	// IssueId The issue this job fixes. It must be in this project, and its conversations must be with agentId. The job then counts as the issue's fix: Roark starts no automatic fix for it, and the issue links to the job.
+	//
+	// Example: a1f0c8e2-4c1d-4f6a-9e2b-1a2b3c4d5e6f
+	IssueId *openapi_types.UUID `json:"issueId,omitempty"`
 
 	// MaxIterations Cap on decision turns. Defaults to 50.
 	MaxIterations *int `json:"maxIterations,omitempty"`
@@ -41919,6 +42228,18 @@ type DeleteSimulationPlanJobResponse struct {
 	SimulationRunPlanJobId openapi_types.UUID `json:"simulationRunPlanJobId"`
 }
 
+// DismissAutoimproveJobInput defines model for DismissAutoimproveJobInput.
+type DismissAutoimproveJobInput struct {
+	// Note Why, in your own words. Up to 2000 characters.
+	Note *string `json:"note,omitempty"`
+
+	// Reason Why you are turning the job down: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER.
+	Reason *DismissAutoimproveJobInputReason `json:"reason,omitempty"`
+}
+
+// DismissAutoimproveJobInputReason Why you are turning the job down: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER.
+type DismissAutoimproveJobInputReason string
+
 // DuplicateCustomerFlowInput Options for duplicating a customer flow. Every field is optional.
 type DuplicateCustomerFlowInput struct {
 	// AgentIds Agents to link on the copy. Omit to carry the source flow's agents over. Required when the source is a Roark-managed flow with no agents of its own.
@@ -43631,6 +43952,9 @@ type ImprovCustomerFlow struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
+		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
 
@@ -44376,6 +44700,9 @@ type Issue struct {
 	Resolution *IssueResolution `json:"resolution"`
 	ResolvedAt *string          `json:"resolvedAt"`
 
+	// ResolvedByFixId The autoimprove job whose promoted fix closed the issue once it held on live calls and chats. Null otherwise, and again if the issue comes back.
+	ResolvedByFixId *openapi_types.UUID `json:"resolvedByFixId"`
+
 	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
 	Scope *IssueScope `json:"scope"`
 
@@ -44624,6 +44951,9 @@ type IssueDetail struct {
 	Resolution *IssueResolution `json:"resolution"`
 	ResolvedAt *string          `json:"resolvedAt"`
 
+	// ResolvedByFixId The autoimprove job whose promoted fix closed the issue once it held on live calls and chats. Null otherwise, and again if the issue comes back.
+	ResolvedByFixId *openapi_types.UUID `json:"resolvedByFixId"`
+
 	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
 	Scope *IssueDetailScope `json:"scope"`
 
@@ -44730,13 +45060,13 @@ type IssueOpenedWebhookVersion string
 
 // IssueResolution Why an issue resolved
 type IssueResolution struct {
-	// Count CHECKS_PASSED: checks that passed in a row. NO_FAILURES: checks in a row without a failure. CALLS_PASSED: calls that passed in a row. Otherwise null.
+	// Count CHECKS_PASSED: checks that passed in a row. NO_FAILURES: checks in a row without a failure. CALLS_PASSED: calls that passed in a row. FIX_HELD: calls and chats checked since the fix went live. Otherwise null.
 	Count *int `json:"count"`
 
-	// Minutes NO_FAILURES: minutes since the last failing check. QUIET: minutes since the last occurrence. Otherwise null.
+	// Minutes NO_FAILURES: minutes since the last failing check. QUIET: minutes since the last occurrence. FIX_HELD: minutes since the fix went live. Otherwise null.
 	Minutes *int `json:"minutes"`
 
-	// Reason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while.
+	// Reason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while. FIX_HELD: a promoted fix held on live calls and chats.
 	Reason IssueResolutionReason `json:"reason"`
 
 	// Summary The reason in one sentence
@@ -44745,7 +45075,7 @@ type IssueResolution struct {
 	Summary string `json:"summary"`
 }
 
-// IssueResolutionReason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while.
+// IssueResolutionReason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while. FIX_HELD: a promoted fix held on live calls and chats.
 type IssueResolutionReason string
 
 // IssueResolvedWebhook defines model for IssueResolvedWebhook.
@@ -49533,6 +49863,9 @@ type ScriptedCustomerFlow struct {
 
 		// Name Name of the agent
 		Name string `json:"name"`
+
+		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
@@ -54834,6 +55167,9 @@ type VoicemailCustomerFlow struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
+		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
 
@@ -57694,6 +58030,9 @@ type PostV1AutoimproveJobJSONRequestBody = CreateAutoimproveJobInput
 
 // PostV1AutoimproveJobByJobIdAnswerJSONRequestBody defines body for PostV1AutoimproveJobByJobIdAnswer for application/json ContentType.
 type PostV1AutoimproveJobByJobIdAnswerJSONRequestBody = AutoimproveTextInput
+
+// PostV1AutoimproveJobByJobIdDismissJSONRequestBody defines body for PostV1AutoimproveJobByJobIdDismiss for application/json ContentType.
+type PostV1AutoimproveJobByJobIdDismissJSONRequestBody = DismissAutoimproveJobInput
 
 // PostV1AutoimproveJobByJobIdGuidanceJSONRequestBody defines body for PostV1AutoimproveJobByJobIdGuidance for application/json ContentType.
 type PostV1AutoimproveJobByJobIdGuidanceJSONRequestBody = AutoimproveTextInput
@@ -72443,6 +72782,8 @@ type ClientInterface interface {
 	//
 	// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 	//
+	// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
+	//
 	// The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 	//
 	// Takes any type of body and a specified content type.
@@ -72455,6 +72796,8 @@ type ClientInterface interface {
 	// Commission Roark on an objective. It sets up a staging copy (a shadow clone of the agent, your designated staging agent, or a copy of the settings for an agent hosted on Roark), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
 	//
 	// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
+	//
+	// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
 	//
 	// The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 	//
@@ -72495,12 +72838,27 @@ type ClientInterface interface {
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/cancel (the `PostV1AutoimproveJobByJobIdCancel` operationId).
 	PostV1AutoimproveJobByJobIdCancel(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// PostV1AutoimproveJobByJobIdDismissWithBody Dismiss an Autoimprove job
+	//
+	// Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
+	//
+	// The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/autoimprove/job/{jobId}/dismiss (the `PostV1AutoimproveJobByJobIdDismiss` operationId).
+	PostV1AutoimproveJobByJobIdDismissWithBody(ctx context.Context, jobId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// PostV1AutoimproveJobByJobIdDismiss Dismiss an Autoimprove job
 	//
 	// Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
 	//
+	// The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
+	//
+	// Takes a body of the `application/json` content type.
+	//
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/dismiss (the `PostV1AutoimproveJobByJobIdDismiss` operationId).
-	PostV1AutoimproveJobByJobIdDismiss(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
+	PostV1AutoimproveJobByJobIdDismiss(ctx context.Context, jobId openapi_types.UUID, body PostV1AutoimproveJobByJobIdDismissJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PostV1AutoimproveJobByJobIdGuidanceWithBody Guide a running Autoimprove job
 	//
@@ -76353,6 +76711,8 @@ func (c *Client) GetV1AutoimproveJob(ctx context.Context, reqEditors ...RequestE
 //
 // An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 //
+// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
+//
 // The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 //
 // Takes any type of body and a specified content type.
@@ -76375,6 +76735,8 @@ func (c *Client) PostV1AutoimproveJobWithBody(ctx context.Context, contentType s
 // Commission Roark on an objective. It sets up a staging copy (a shadow clone of the agent, your designated staging agent, or a copy of the settings for an agent hosted on Roark), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
 //
 // An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
+//
+// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
 //
 // The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 //
@@ -76465,13 +76827,38 @@ func (c *Client) PostV1AutoimproveJobByJobIdCancel(ctx context.Context, jobId op
 	return c.Client.Do(req)
 }
 
+// PostV1AutoimproveJobByJobIdDismissWithBody Dismiss an Autoimprove job
+//
+// Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
+//
+// The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/autoimprove/job/{jobId}/dismiss (the `PostV1AutoimproveJobByJobIdDismiss` operationId).
+func (c *Client) PostV1AutoimproveJobByJobIdDismissWithBody(ctx context.Context, jobId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1AutoimproveJobByJobIdDismissRequestWithBody(c.Server, jobId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // PostV1AutoimproveJobByJobIdDismiss Dismiss an Autoimprove job
 //
 // Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
 //
+// The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
+//
+// Takes a body of the `application/json` content type.
+//
 // Corresponds with POST /v1/autoimprove/job/{jobId}/dismiss (the `PostV1AutoimproveJobByJobIdDismiss` operationId).
-func (c *Client) PostV1AutoimproveJobByJobIdDismiss(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewPostV1AutoimproveJobByJobIdDismissRequest(c.Server, jobId)
+func (c *Client) PostV1AutoimproveJobByJobIdDismiss(ctx context.Context, jobId openapi_types.UUID, body PostV1AutoimproveJobByJobIdDismissJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1AutoimproveJobByJobIdDismissRequest(c.Server, jobId, body)
 	if err != nil {
 		return nil, err
 	}
@@ -84317,8 +84704,19 @@ func NewPostV1AutoimproveJobByJobIdCancelRequest(server string, jobId openapi_ty
 	return req, nil
 }
 
-// NewPostV1AutoimproveJobByJobIdDismissRequest constructs an http.Request for the PostV1AutoimproveJobByJobIdDismiss method
-func NewPostV1AutoimproveJobByJobIdDismissRequest(server string, jobId openapi_types.UUID) (*http.Request, error) {
+// NewPostV1AutoimproveJobByJobIdDismissRequest calls the generic PostV1AutoimproveJobByJobIdDismiss builder with application/json body
+func NewPostV1AutoimproveJobByJobIdDismissRequest(server string, jobId openapi_types.UUID, body PostV1AutoimproveJobByJobIdDismissJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1AutoimproveJobByJobIdDismissRequestWithBody(server, jobId, "application/json", bodyReader)
+}
+
+// NewPostV1AutoimproveJobByJobIdDismissRequestWithBody constructs an http.Request for the PostV1AutoimproveJobByJobIdDismiss method, with any body, and a specified content type
+func NewPostV1AutoimproveJobByJobIdDismissRequestWithBody(server string, jobId openapi_types.UUID, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
@@ -84343,10 +84741,12 @@ func NewPostV1AutoimproveJobByJobIdDismissRequest(server string, jobId openapi_t
 		return nil, err
 	}
 
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
 	if err != nil {
 		return nil, err
 	}
+
+	req.Header.Add("Content-Type", contentType)
 
 	return req, nil
 }
@@ -96119,6 +96519,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 	//
+	// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
+	//
 	// The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
@@ -96131,6 +96533,8 @@ type ClientWithResponsesInterface interface {
 	// Commission Roark on an objective. It sets up a staging copy (a shadow clone of the agent, your designated staging agent, or a copy of the settings for an agent hosted on Roark), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
 	//
 	// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
+	//
+	// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
 	//
 	// The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 	//
@@ -96175,14 +96579,27 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/cancel (the `PostV1AutoimproveJobByJobIdCancel` operationId).
 	PostV1AutoimproveJobByJobIdCancelWithResponse(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdCancelResponse, error)
 
+	// PostV1AutoimproveJobByJobIdDismissWithBodyWithResponse Dismiss an Autoimprove job
+	//
+	// Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
+	//
+	// The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/autoimprove/job/{jobId}/dismiss (the `PostV1AutoimproveJobByJobIdDismiss` operationId).
+	PostV1AutoimproveJobByJobIdDismissWithBodyWithResponse(ctx context.Context, jobId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdDismissResponse, error)
+
 	// PostV1AutoimproveJobByJobIdDismissWithResponse Dismiss an Autoimprove job
 	//
 	// Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
 	//
-	// Returns a wrapper object for the known response body format(s).
+	// The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/dismiss (the `PostV1AutoimproveJobByJobIdDismiss` operationId).
-	PostV1AutoimproveJobByJobIdDismissWithResponse(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdDismissResponse, error)
+	PostV1AutoimproveJobByJobIdDismissWithResponse(ctx context.Context, jobId openapi_types.UUID, body PostV1AutoimproveJobByJobIdDismissJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdDismissResponse, error)
 
 	// PostV1AutoimproveJobByJobIdGuidanceWithBodyWithResponse Guide a running Autoimprove job
 	//
@@ -99497,6 +99914,9 @@ type GetV1AgentResponse struct {
 			// Name Name of the agent
 			Name string `json:"name"`
 
+			// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
 			// UpdatedAt Last update timestamp in ISO 8601 format
 			UpdatedAt string `json:"updatedAt"`
 
@@ -99546,6 +99966,9 @@ func (r GetV1AgentResponse) GetJSON200() *struct {
 
 		// Name Name of the agent
 		Name string `json:"name"`
+
+		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
@@ -99636,6 +100059,9 @@ type PostV1AgentResponse struct {
 			// Name Name of the agent
 			Name string `json:"name"`
 
+			// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
 			// UpdatedAt Last update timestamp in ISO 8601 format
 			UpdatedAt string `json:"updatedAt"`
 
@@ -99681,6 +100107,9 @@ func (r PostV1AgentResponse) GetJSON201() *struct {
 
 		// Name Name of the agent
 		Name string `json:"name"`
+
+		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
@@ -100297,6 +100726,9 @@ type PostV1AgentBuildResponse struct {
 			// Name Name of the agent
 			Name string `json:"name"`
 
+			// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
 			// UpdatedAt Last update timestamp in ISO 8601 format
 			UpdatedAt string `json:"updatedAt"`
 
@@ -100340,6 +100772,9 @@ func (r PostV1AgentBuildResponse) GetJSON201() *struct {
 
 		// Name Name of the agent
 		Name string `json:"name"`
+
+		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
@@ -100908,6 +101343,9 @@ type GetV1AgentByAgentIdResponse struct {
 			// Name Name of the agent
 			Name string `json:"name"`
 
+			// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
 			// UpdatedAt Last update timestamp in ISO 8601 format
 			UpdatedAt string `json:"updatedAt"`
 
@@ -100949,6 +101387,9 @@ func (r GetV1AgentByAgentIdResponse) GetJSON200() *struct {
 
 		// Name Name of the agent
 		Name string `json:"name"`
+
+		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
@@ -101034,6 +101475,9 @@ type PutV1AgentByAgentIdResponse struct {
 			// Name Name of the agent
 			Name string `json:"name"`
 
+			// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
 			// UpdatedAt Last update timestamp in ISO 8601 format
 			UpdatedAt string `json:"updatedAt"`
 
@@ -101077,6 +101521,9 @@ func (r PutV1AgentByAgentIdResponse) GetJSON200() *struct {
 
 		// Name Name of the agent
 		Name string `json:"name"`
+
+		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
@@ -127266,6 +127713,8 @@ func (c *ClientWithResponses) GetV1AutoimproveJobWithResponse(ctx context.Contex
 //
 // An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 //
+// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
+//
 // The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
@@ -127284,6 +127733,8 @@ func (c *ClientWithResponses) PostV1AutoimproveJobWithBodyWithResponse(ctx conte
 // Commission Roark on an objective. It sets up a staging copy (a shadow clone of the agent, your designated staging agent, or a copy of the settings for an agent hosted on Roark), authors a validation suite of simulated callers, measures a baseline, changes the staging configuration, and re-tests until the objective metric passes its target. Production is never touched by the loop; verified changes wait for promotion.
 //
 // An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
+//
+// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
 //
 // The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 //
@@ -127358,15 +127809,34 @@ func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdCancelWithResponse(ctx 
 	return ParsePostV1AutoimproveJobByJobIdCancelResponse(rsp)
 }
 
+// PostV1AutoimproveJobByJobIdDismissWithBodyWithResponse Dismiss an Autoimprove job
+//
+// Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
+//
+// The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/autoimprove/job/{jobId}/dismiss (the `PostV1AutoimproveJobByJobIdDismiss` operationId).
+func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdDismissWithBodyWithResponse(ctx context.Context, jobId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdDismissResponse, error) {
+	rsp, err := c.PostV1AutoimproveJobByJobIdDismissWithBody(ctx, jobId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1AutoimproveJobByJobIdDismissResponse(rsp)
+}
+
 // PostV1AutoimproveJobByJobIdDismissWithResponse Dismiss an Autoimprove job
 //
 // Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
 //
-// Returns a wrapper object for the known response body format(s).
+// The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
 // Corresponds with POST /v1/autoimprove/job/{jobId}/dismiss (the `PostV1AutoimproveJobByJobIdDismiss` operationId).
-func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdDismissWithResponse(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdDismissResponse, error) {
-	rsp, err := c.PostV1AutoimproveJobByJobIdDismiss(ctx, jobId, reqEditors...)
+func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdDismissWithResponse(ctx context.Context, jobId openapi_types.UUID, body PostV1AutoimproveJobByJobIdDismissJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdDismissResponse, error) {
+	rsp, err := c.PostV1AutoimproveJobByJobIdDismiss(ctx, jobId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -132646,6 +133116,9 @@ func ParseGetV1AgentResponse(rsp *http.Response) (*GetV1AgentResponse, error) {
 				// Name Name of the agent
 				Name string `json:"name"`
 
+				// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
 				// UpdatedAt Last update timestamp in ISO 8601 format
 				UpdatedAt string `json:"updatedAt"`
 
@@ -132727,6 +133200,9 @@ func ParsePostV1AgentResponse(rsp *http.Response) (*PostV1AgentResponse, error) 
 
 				// Name Name of the agent
 				Name string `json:"name"`
+
+				// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 				// UpdatedAt Last update timestamp in ISO 8601 format
 				UpdatedAt string `json:"updatedAt"`
@@ -133237,6 +133713,9 @@ func ParsePostV1AgentBuildResponse(rsp *http.Response) (*PostV1AgentBuildRespons
 				// Name Name of the agent
 				Name string `json:"name"`
 
+				// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
 				// UpdatedAt Last update timestamp in ISO 8601 format
 				UpdatedAt string `json:"updatedAt"`
 
@@ -133679,6 +134158,9 @@ func ParseGetV1AgentByAgentIdResponse(rsp *http.Response) (*GetV1AgentByAgentIdR
 				// Name Name of the agent
 				Name string `json:"name"`
 
+				// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
 				// UpdatedAt Last update timestamp in ISO 8601 format
 				UpdatedAt string `json:"updatedAt"`
 
@@ -133757,6 +134239,9 @@ func ParsePutV1AgentByAgentIdResponse(rsp *http.Response) (*PutV1AgentByAgentIdR
 
 				// Name Name of the agent
 				Name string `json:"name"`
+
+				// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 				// UpdatedAt Last update timestamp in ISO 8601 format
 				UpdatedAt string `json:"updatedAt"`

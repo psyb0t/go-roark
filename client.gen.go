@@ -1641,6 +1641,7 @@ func (e AgentSttConfigTurnDetection) Valid() bool {
 
 // Defines values for AgentTimelineItemKind.
 const (
+	AgentTimelineItemKindAUTOIMPROVESUITE AgentTimelineItemKind = "AUTOIMPROVE_SUITE"
 	AgentTimelineItemKindAUTOOPTIMIZATION AgentTimelineItemKind = "AUTO_OPTIMIZATION"
 	AgentTimelineItemKindFIX              AgentTimelineItemKind = "FIX"
 	AgentTimelineItemKindFIXSKIPPED       AgentTimelineItemKind = "FIX_SKIPPED"
@@ -1655,6 +1656,8 @@ const (
 // Valid indicates whether the value is a known member of the AgentTimelineItemKind enum.
 func (e AgentTimelineItemKind) Valid() bool {
 	switch e {
+	case AgentTimelineItemKindAUTOIMPROVESUITE:
+		return true
 	case AgentTimelineItemKindAUTOOPTIMIZATION:
 		return true
 	case AgentTimelineItemKindFIX:
@@ -13851,6 +13854,7 @@ const (
 	IssueResolutionReasonALERTCHANGED   IssueResolutionReason = "ALERT_CHANGED"
 	IssueResolutionReasonCALLSPASSED    IssueResolutionReason = "CALLS_PASSED"
 	IssueResolutionReasonCHECKSPASSED   IssueResolutionReason = "CHECKS_PASSED"
+	IssueResolutionReasonFIXAPPLIED     IssueResolutionReason = "FIX_APPLIED"
 	IssueResolutionReasonFIXHELD        IssueResolutionReason = "FIX_HELD"
 	IssueResolutionReasonGROUPEDBYCAUSE IssueResolutionReason = "GROUPED_BY_CAUSE"
 	IssueResolutionReasonMANUAL         IssueResolutionReason = "MANUAL"
@@ -13868,6 +13872,8 @@ func (e IssueResolutionReason) Valid() bool {
 	case IssueResolutionReasonCALLSPASSED:
 		return true
 	case IssueResolutionReasonCHECKSPASSED:
+		return true
+	case IssueResolutionReasonFIXAPPLIED:
 		return true
 	case IssueResolutionReasonFIXHELD:
 		return true
@@ -17029,6 +17035,1650 @@ func (e MetricPolicyResponseType) Valid() bool {
 	case MetricPolicyResponseTypeSYSTEM:
 		return true
 	case MetricPolicyResponseTypeUSER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationEvidence.
+const (
+	ModelMigrationEvidenceRECORDEDREQUESTSANDSIMULATION ModelMigrationEvidence = "RECORDED_REQUESTS_AND_SIMULATION"
+	ModelMigrationEvidenceRECORDEDREQUESTSONLY          ModelMigrationEvidence = "RECORDED_REQUESTS_ONLY"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEvidence enum.
+func (e ModelMigrationEvidence) Valid() bool {
+	switch e {
+	case ModelMigrationEvidenceRECORDEDREQUESTSANDSIMULATION:
+		return true
+	case ModelMigrationEvidenceRECORDEDREQUESTSONLY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationSource.
+const (
+	ModelMigrationSourceIMPORTED ModelMigrationSource = "IMPORTED"
+	ModelMigrationSourceROARK    ModelMigrationSource = "ROARK"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationSource enum.
+func (e ModelMigrationSource) Valid() bool {
+	switch e {
+	case ModelMigrationSourceIMPORTED:
+		return true
+	case ModelMigrationSourceROARK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationStatus.
+const (
+	ModelMigrationStatusCANCELLED          ModelMigrationStatus = "CANCELLED"
+	ModelMigrationStatusCOMPLETED          ModelMigrationStatus = "COMPLETED"
+	ModelMigrationStatusFAILED             ModelMigrationStatus = "FAILED"
+	ModelMigrationStatusPENDING            ModelMigrationStatus = "PENDING"
+	ModelMigrationStatusRUNNING            ModelMigrationStatus = "RUNNING"
+	ModelMigrationStatusSTOPPEDATSPENDCAP  ModelMigrationStatus = "STOPPED_AT_SPEND_CAP"
+	ModelMigrationStatusSTOPPEDATTIMELIMIT ModelMigrationStatus = "STOPPED_AT_TIME_LIMIT"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationStatus enum.
+func (e ModelMigrationStatus) Valid() bool {
+	switch e {
+	case ModelMigrationStatusCANCELLED:
+		return true
+	case ModelMigrationStatusCOMPLETED:
+		return true
+	case ModelMigrationStatusFAILED:
+		return true
+	case ModelMigrationStatusPENDING:
+		return true
+	case ModelMigrationStatusRUNNING:
+		return true
+	case ModelMigrationStatusSTOPPEDATSPENDCAP:
+		return true
+	case ModelMigrationStatusSTOPPEDATTIMELIMIT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationVerdict.
+const (
+	ModelMigrationVerdictNEEDSCHANGES    ModelMigrationVerdict = "NEEDS_CHANGES"
+	ModelMigrationVerdictNEEDSDECISION   ModelMigrationVerdict = "NEEDS_DECISION"
+	ModelMigrationVerdictNOTSAFE         ModelMigrationVerdict = "NOT_SAFE"
+	ModelMigrationVerdictSAFE            ModelMigrationVerdict = "SAFE"
+	ModelMigrationVerdictSAFEWITHCHANGES ModelMigrationVerdict = "SAFE_WITH_CHANGES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationVerdict enum.
+func (e ModelMigrationVerdict) Valid() bool {
+	switch e {
+	case ModelMigrationVerdictNEEDSCHANGES:
+		return true
+	case ModelMigrationVerdictNEEDSDECISION:
+		return true
+	case ModelMigrationVerdictNOTSAFE:
+		return true
+	case ModelMigrationVerdictSAFE:
+		return true
+	case ModelMigrationVerdictSAFEWITHCHANGES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationVerdictBasis.
+const (
+	ModelMigrationVerdictBasisANSWERS        ModelMigrationVerdictBasis = "ANSWERS"
+	ModelMigrationVerdictBasisRESULT         ModelMigrationVerdictBasis = "RESULT"
+	ModelMigrationVerdictBasisWAITINGONRERUN ModelMigrationVerdictBasis = "WAITING_ON_RERUN"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationVerdictBasis enum.
+func (e ModelMigrationVerdictBasis) Valid() bool {
+	switch e {
+	case ModelMigrationVerdictBasisANSWERS:
+		return true
+	case ModelMigrationVerdictBasisRESULT:
+		return true
+	case ModelMigrationVerdictBasisWAITINGONRERUN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDetailEvidence.
+const (
+	ModelMigrationDetailEvidenceRECORDEDREQUESTSANDSIMULATION ModelMigrationDetailEvidence = "RECORDED_REQUESTS_AND_SIMULATION"
+	ModelMigrationDetailEvidenceRECORDEDREQUESTSONLY          ModelMigrationDetailEvidence = "RECORDED_REQUESTS_ONLY"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDetailEvidence enum.
+func (e ModelMigrationDetailEvidence) Valid() bool {
+	switch e {
+	case ModelMigrationDetailEvidenceRECORDEDREQUESTSANDSIMULATION:
+		return true
+	case ModelMigrationDetailEvidenceRECORDEDREQUESTSONLY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDetailSource.
+const (
+	ModelMigrationDetailSourceIMPORTED ModelMigrationDetailSource = "IMPORTED"
+	ModelMigrationDetailSourceROARK    ModelMigrationDetailSource = "ROARK"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDetailSource enum.
+func (e ModelMigrationDetailSource) Valid() bool {
+	switch e {
+	case ModelMigrationDetailSourceIMPORTED:
+		return true
+	case ModelMigrationDetailSourceROARK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDetailStatus.
+const (
+	ModelMigrationDetailStatusCANCELLED          ModelMigrationDetailStatus = "CANCELLED"
+	ModelMigrationDetailStatusCOMPLETED          ModelMigrationDetailStatus = "COMPLETED"
+	ModelMigrationDetailStatusFAILED             ModelMigrationDetailStatus = "FAILED"
+	ModelMigrationDetailStatusPENDING            ModelMigrationDetailStatus = "PENDING"
+	ModelMigrationDetailStatusRUNNING            ModelMigrationDetailStatus = "RUNNING"
+	ModelMigrationDetailStatusSTOPPEDATSPENDCAP  ModelMigrationDetailStatus = "STOPPED_AT_SPEND_CAP"
+	ModelMigrationDetailStatusSTOPPEDATTIMELIMIT ModelMigrationDetailStatus = "STOPPED_AT_TIME_LIMIT"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDetailStatus enum.
+func (e ModelMigrationDetailStatus) Valid() bool {
+	switch e {
+	case ModelMigrationDetailStatusCANCELLED:
+		return true
+	case ModelMigrationDetailStatusCOMPLETED:
+		return true
+	case ModelMigrationDetailStatusFAILED:
+		return true
+	case ModelMigrationDetailStatusPENDING:
+		return true
+	case ModelMigrationDetailStatusRUNNING:
+		return true
+	case ModelMigrationDetailStatusSTOPPEDATSPENDCAP:
+		return true
+	case ModelMigrationDetailStatusSTOPPEDATTIMELIMIT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDetailVerdict.
+const (
+	ModelMigrationDetailVerdictNEEDSCHANGES    ModelMigrationDetailVerdict = "NEEDS_CHANGES"
+	ModelMigrationDetailVerdictNEEDSDECISION   ModelMigrationDetailVerdict = "NEEDS_DECISION"
+	ModelMigrationDetailVerdictNOTSAFE         ModelMigrationDetailVerdict = "NOT_SAFE"
+	ModelMigrationDetailVerdictSAFE            ModelMigrationDetailVerdict = "SAFE"
+	ModelMigrationDetailVerdictSAFEWITHCHANGES ModelMigrationDetailVerdict = "SAFE_WITH_CHANGES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDetailVerdict enum.
+func (e ModelMigrationDetailVerdict) Valid() bool {
+	switch e {
+	case ModelMigrationDetailVerdictNEEDSCHANGES:
+		return true
+	case ModelMigrationDetailVerdictNEEDSDECISION:
+		return true
+	case ModelMigrationDetailVerdictNOTSAFE:
+		return true
+	case ModelMigrationDetailVerdictSAFE:
+		return true
+	case ModelMigrationDetailVerdictSAFEWITHCHANGES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDetailVerdictBasis.
+const (
+	ModelMigrationDetailVerdictBasisANSWERS        ModelMigrationDetailVerdictBasis = "ANSWERS"
+	ModelMigrationDetailVerdictBasisRESULT         ModelMigrationDetailVerdictBasis = "RESULT"
+	ModelMigrationDetailVerdictBasisWAITINGONRERUN ModelMigrationDetailVerdictBasis = "WAITING_ON_RERUN"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDetailVerdictBasis enum.
+func (e ModelMigrationDetailVerdictBasis) Valid() bool {
+	switch e {
+	case ModelMigrationDetailVerdictBasisANSWERS:
+		return true
+	case ModelMigrationDetailVerdictBasisRESULT:
+		return true
+	case ModelMigrationDetailVerdictBasisWAITINGONRERUN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationEstimateModelInUseNotRunReason.
+const (
+	ModelMigrationEstimateModelInUseNotRunReasonINPUTNOTCOUNTED    ModelMigrationEstimateModelInUseNotRunReason = "INPUT_NOT_COUNTED"
+	ModelMigrationEstimateModelInUseNotRunReasonNEEDSOTHERAPI      ModelMigrationEstimateModelInUseNotRunReason = "NEEDS_OTHER_API"
+	ModelMigrationEstimateModelInUseNotRunReasonTIERNOTPRICED      ModelMigrationEstimateModelInUseNotRunReason = "TIER_NOT_PRICED"
+	ModelMigrationEstimateModelInUseNotRunReasonTOOLONGTOPRICE     ModelMigrationEstimateModelInUseNotRunReason = "TOO_LONG_TO_PRICE"
+	ModelMigrationEstimateModelInUseNotRunReasonUNSUPPORTEDCONTENT ModelMigrationEstimateModelInUseNotRunReason = "UNSUPPORTED_CONTENT"
+	ModelMigrationEstimateModelInUseNotRunReasonUNSUPPORTEDITEM    ModelMigrationEstimateModelInUseNotRunReason = "UNSUPPORTED_ITEM"
+	ModelMigrationEstimateModelInUseNotRunReasonUNSUPPORTEDTOOL    ModelMigrationEstimateModelInUseNotRunReason = "UNSUPPORTED_TOOL"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEstimateModelInUseNotRunReason enum.
+func (e ModelMigrationEstimateModelInUseNotRunReason) Valid() bool {
+	switch e {
+	case ModelMigrationEstimateModelInUseNotRunReasonINPUTNOTCOUNTED:
+		return true
+	case ModelMigrationEstimateModelInUseNotRunReasonNEEDSOTHERAPI:
+		return true
+	case ModelMigrationEstimateModelInUseNotRunReasonTIERNOTPRICED:
+		return true
+	case ModelMigrationEstimateModelInUseNotRunReasonTOOLONGTOPRICE:
+		return true
+	case ModelMigrationEstimateModelInUseNotRunReasonUNSUPPORTEDCONTENT:
+		return true
+	case ModelMigrationEstimateModelInUseNotRunReasonUNSUPPORTEDITEM:
+		return true
+	case ModelMigrationEstimateModelInUseNotRunReasonUNSUPPORTEDTOOL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationEstimateNotSimulatedReason.
+const (
+	ModelMigrationEstimateNotSimulatedReasonAGENTSNOTHANDEDOVER ModelMigrationEstimateNotSimulatedReason = "AGENTS_NOT_HANDED_OVER"
+	ModelMigrationEstimateNotSimulatedReasonHELPERPROMPT        ModelMigrationEstimateNotSimulatedReason = "HELPER_PROMPT"
+	ModelMigrationEstimateNotSimulatedReasonPROMPTNOTCOMPARED   ModelMigrationEstimateNotSimulatedReason = "PROMPT_NOT_COMPARED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEstimateNotSimulatedReason enum.
+func (e ModelMigrationEstimateNotSimulatedReason) Valid() bool {
+	switch e {
+	case ModelMigrationEstimateNotSimulatedReasonAGENTSNOTHANDEDOVER:
+		return true
+	case ModelMigrationEstimateNotSimulatedReasonHELPERPROMPT:
+		return true
+	case ModelMigrationEstimateNotSimulatedReasonPROMPTNOTCOMPARED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationEstimateProblems.
+const (
+	ModelMigrationEstimateProblemsCURRENTMODELNOTINSET   ModelMigrationEstimateProblems = "CURRENT_MODEL_NOT_IN_SET"
+	ModelMigrationEstimateProblemsCURRENTMODELNOTOFFERED ModelMigrationEstimateProblems = "CURRENT_MODEL_NOT_OFFERED"
+	ModelMigrationEstimateProblemsMODELNOTPRICED         ModelMigrationEstimateProblems = "MODEL_NOT_PRICED"
+	ModelMigrationEstimateProblemsNOSETTINGCANRUN        ModelMigrationEstimateProblems = "NO_SETTING_CAN_RUN"
+	ModelMigrationEstimateProblemsREPLAYSETNEEDSNEWCHECK ModelMigrationEstimateProblems = "REPLAY_SET_NEEDS_NEW_CHECK"
+	ModelMigrationEstimateProblemsSETTINGNOTOFFERED      ModelMigrationEstimateProblems = "SETTING_NOT_OFFERED"
+	ModelMigrationEstimateProblemsTOOMANYPROMPTS         ModelMigrationEstimateProblems = "TOO_MANY_PROMPTS"
+	ModelMigrationEstimateProblemsTOOMANYSETTINGS        ModelMigrationEstimateProblems = "TOO_MANY_SETTINGS"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEstimateProblems enum.
+func (e ModelMigrationEstimateProblems) Valid() bool {
+	switch e {
+	case ModelMigrationEstimateProblemsCURRENTMODELNOTINSET:
+		return true
+	case ModelMigrationEstimateProblemsCURRENTMODELNOTOFFERED:
+		return true
+	case ModelMigrationEstimateProblemsMODELNOTPRICED:
+		return true
+	case ModelMigrationEstimateProblemsNOSETTINGCANRUN:
+		return true
+	case ModelMigrationEstimateProblemsREPLAYSETNEEDSNEWCHECK:
+		return true
+	case ModelMigrationEstimateProblemsSETTINGNOTOFFERED:
+		return true
+	case ModelMigrationEstimateProblemsTOOMANYPROMPTS:
+		return true
+	case ModelMigrationEstimateProblemsTOOMANYSETTINGS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationEstimatePromptsOnOtherModelProblem.
+const (
+	ModelMigrationEstimatePromptsOnOtherModelProblemNOACCESS         ModelMigrationEstimatePromptsOnOtherModelProblem = "NO_ACCESS"
+	ModelMigrationEstimatePromptsOnOtherModelProblemNOPRICE          ModelMigrationEstimatePromptsOnOtherModelProblem = "NO_PRICE"
+	ModelMigrationEstimatePromptsOnOtherModelProblemNOUSABLEREQUESTS ModelMigrationEstimatePromptsOnOtherModelProblem = "NO_USABLE_REQUESTS"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEstimatePromptsOnOtherModelProblem enum.
+func (e ModelMigrationEstimatePromptsOnOtherModelProblem) Valid() bool {
+	switch e {
+	case ModelMigrationEstimatePromptsOnOtherModelProblemNOACCESS:
+		return true
+	case ModelMigrationEstimatePromptsOnOtherModelProblemNOPRICE:
+		return true
+	case ModelMigrationEstimatePromptsOnOtherModelProblemNOUSABLEREQUESTS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationEstimateSettingsApiFamily.
+const (
+	ModelMigrationEstimateSettingsApiFamilyCHATCOMPLETIONS ModelMigrationEstimateSettingsApiFamily = "CHAT_COMPLETIONS"
+	ModelMigrationEstimateSettingsApiFamilyRESPONSES       ModelMigrationEstimateSettingsApiFamily = "RESPONSES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEstimateSettingsApiFamily enum.
+func (e ModelMigrationEstimateSettingsApiFamily) Valid() bool {
+	switch e {
+	case ModelMigrationEstimateSettingsApiFamilyCHATCOMPLETIONS:
+		return true
+	case ModelMigrationEstimateSettingsApiFamilyRESPONSES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationEstimateSettingsNotRunReason.
+const (
+	ModelMigrationEstimateSettingsNotRunReasonINPUTNOTCOUNTED    ModelMigrationEstimateSettingsNotRunReason = "INPUT_NOT_COUNTED"
+	ModelMigrationEstimateSettingsNotRunReasonNEEDSOTHERAPI      ModelMigrationEstimateSettingsNotRunReason = "NEEDS_OTHER_API"
+	ModelMigrationEstimateSettingsNotRunReasonTIERNOTPRICED      ModelMigrationEstimateSettingsNotRunReason = "TIER_NOT_PRICED"
+	ModelMigrationEstimateSettingsNotRunReasonTOOLONGTOPRICE     ModelMigrationEstimateSettingsNotRunReason = "TOO_LONG_TO_PRICE"
+	ModelMigrationEstimateSettingsNotRunReasonUNSUPPORTEDCONTENT ModelMigrationEstimateSettingsNotRunReason = "UNSUPPORTED_CONTENT"
+	ModelMigrationEstimateSettingsNotRunReasonUNSUPPORTEDITEM    ModelMigrationEstimateSettingsNotRunReason = "UNSUPPORTED_ITEM"
+	ModelMigrationEstimateSettingsNotRunReasonUNSUPPORTEDTOOL    ModelMigrationEstimateSettingsNotRunReason = "UNSUPPORTED_TOOL"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEstimateSettingsNotRunReason enum.
+func (e ModelMigrationEstimateSettingsNotRunReason) Valid() bool {
+	switch e {
+	case ModelMigrationEstimateSettingsNotRunReasonINPUTNOTCOUNTED:
+		return true
+	case ModelMigrationEstimateSettingsNotRunReasonNEEDSOTHERAPI:
+		return true
+	case ModelMigrationEstimateSettingsNotRunReasonTIERNOTPRICED:
+		return true
+	case ModelMigrationEstimateSettingsNotRunReasonTOOLONGTOPRICE:
+		return true
+	case ModelMigrationEstimateSettingsNotRunReasonUNSUPPORTEDCONTENT:
+		return true
+	case ModelMigrationEstimateSettingsNotRunReasonUNSUPPORTEDITEM:
+		return true
+	case ModelMigrationEstimateSettingsNotRunReasonUNSUPPORTEDTOOL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationEstimateSettingsProblem.
+const (
+	ModelMigrationEstimateSettingsProblemNEEDSOTHERAPI ModelMigrationEstimateSettingsProblem = "NEEDS_OTHER_API"
+	ModelMigrationEstimateSettingsProblemNOACCESS      ModelMigrationEstimateSettingsProblem = "NO_ACCESS"
+	ModelMigrationEstimateSettingsProblemNOPRICE       ModelMigrationEstimateSettingsProblem = "NO_PRICE"
+	ModelMigrationEstimateSettingsProblemNOTOFFERED    ModelMigrationEstimateSettingsProblem = "NOT_OFFERED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEstimateSettingsProblem enum.
+func (e ModelMigrationEstimateSettingsProblem) Valid() bool {
+	switch e {
+	case ModelMigrationEstimateSettingsProblemNEEDSOTHERAPI:
+		return true
+	case ModelMigrationEstimateSettingsProblemNOACCESS:
+		return true
+	case ModelMigrationEstimateSettingsProblemNOPRICE:
+		return true
+	case ModelMigrationEstimateSettingsProblemNOTOFFERED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationEstimateStagesStage.
+const (
+	ModelMigrationEstimateStagesStageACCESSCHECK        ModelMigrationEstimateStagesStage = "ACCESS_CHECK"
+	ModelMigrationEstimateStagesStageCONTROL            ModelMigrationEstimateStagesStage = "CONTROL"
+	ModelMigrationEstimateStagesStageJUDGE              ModelMigrationEstimateStagesStage = "JUDGE"
+	ModelMigrationEstimateStagesStageSCENARIOGENERATION ModelMigrationEstimateStagesStage = "SCENARIO_GENERATION"
+	ModelMigrationEstimateStagesStageSIMULATION         ModelMigrationEstimateStagesStage = "SIMULATION"
+	ModelMigrationEstimateStagesStageSIMULATIONGRADING  ModelMigrationEstimateStagesStage = "SIMULATION_GRADING"
+	ModelMigrationEstimateStagesStageSPEEDCOLD          ModelMigrationEstimateStagesStage = "SPEED_COLD"
+	ModelMigrationEstimateStagesStageSPEEDWARM          ModelMigrationEstimateStagesStage = "SPEED_WARM"
+	ModelMigrationEstimateStagesStageSWEEP              ModelMigrationEstimateStagesStage = "SWEEP"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEstimateStagesStage enum.
+func (e ModelMigrationEstimateStagesStage) Valid() bool {
+	switch e {
+	case ModelMigrationEstimateStagesStageACCESSCHECK:
+		return true
+	case ModelMigrationEstimateStagesStageCONTROL:
+		return true
+	case ModelMigrationEstimateStagesStageJUDGE:
+		return true
+	case ModelMigrationEstimateStagesStageSCENARIOGENERATION:
+		return true
+	case ModelMigrationEstimateStagesStageSIMULATION:
+		return true
+	case ModelMigrationEstimateStagesStageSIMULATIONGRADING:
+		return true
+	case ModelMigrationEstimateStagesStageSPEEDCOLD:
+		return true
+	case ModelMigrationEstimateStagesStageSPEEDWARM:
+		return true
+	case ModelMigrationEstimateStagesStageSWEEP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationModelOptionsModelsApiFamilies.
+const (
+	ModelMigrationModelOptionsModelsApiFamiliesCHATCOMPLETIONS ModelMigrationModelOptionsModelsApiFamilies = "CHAT_COMPLETIONS"
+	ModelMigrationModelOptionsModelsApiFamiliesRESPONSES       ModelMigrationModelOptionsModelsApiFamilies = "RESPONSES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationModelOptionsModelsApiFamilies enum.
+func (e ModelMigrationModelOptionsModelsApiFamilies) Valid() bool {
+	switch e {
+	case ModelMigrationModelOptionsModelsApiFamiliesCHATCOMPLETIONS:
+		return true
+	case ModelMigrationModelOptionsModelsApiFamiliesRESPONSES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationModelOptionsModelsBlockedReason.
+const (
+	ModelMigrationModelOptionsModelsBlockedReasonNOACCESS ModelMigrationModelOptionsModelsBlockedReason = "NO_ACCESS"
+	ModelMigrationModelOptionsModelsBlockedReasonNOPRICE  ModelMigrationModelOptionsModelsBlockedReason = "NO_PRICE"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationModelOptionsModelsBlockedReason enum.
+func (e ModelMigrationModelOptionsModelsBlockedReason) Valid() bool {
+	switch e {
+	case ModelMigrationModelOptionsModelsBlockedReasonNOACCESS:
+		return true
+	case ModelMigrationModelOptionsModelsBlockedReasonNOPRICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationModelOptionsModelsChatCompletionsTools.
+const (
+	ModelMigrationModelOptionsModelsChatCompletionsToolsANY                  ModelMigrationModelOptionsModelsChatCompletionsTools = "ANY"
+	ModelMigrationModelOptionsModelsChatCompletionsToolsNONE                 ModelMigrationModelOptionsModelsChatCompletionsTools = "NONE"
+	ModelMigrationModelOptionsModelsChatCompletionsToolsONLYWITHOUTREASONING ModelMigrationModelOptionsModelsChatCompletionsTools = "ONLY_WITHOUT_REASONING"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationModelOptionsModelsChatCompletionsTools enum.
+func (e ModelMigrationModelOptionsModelsChatCompletionsTools) Valid() bool {
+	switch e {
+	case ModelMigrationModelOptionsModelsChatCompletionsToolsANY:
+		return true
+	case ModelMigrationModelOptionsModelsChatCompletionsToolsNONE:
+		return true
+	case ModelMigrationModelOptionsModelsChatCompletionsToolsONLYWITHOUTREASONING:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationPlatformAnswersInputApiFamilyMayChange.
+const (
+	ModelMigrationPlatformAnswersInputApiFamilyMayChangeNO       ModelMigrationPlatformAnswersInputApiFamilyMayChange = "NO"
+	ModelMigrationPlatformAnswersInputApiFamilyMayChangeNOTKNOWN ModelMigrationPlatformAnswersInputApiFamilyMayChange = "NOT_KNOWN"
+	ModelMigrationPlatformAnswersInputApiFamilyMayChangeYES      ModelMigrationPlatformAnswersInputApiFamilyMayChange = "YES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationPlatformAnswersInputApiFamilyMayChange enum.
+func (e ModelMigrationPlatformAnswersInputApiFamilyMayChange) Valid() bool {
+	switch e {
+	case ModelMigrationPlatformAnswersInputApiFamilyMayChangeNO:
+		return true
+	case ModelMigrationPlatformAnswersInputApiFamilyMayChangeNOTKNOWN:
+		return true
+	case ModelMigrationPlatformAnswersInputApiFamilyMayChangeYES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt.
+const (
+	ModelMigrationPlatformAnswersInputReasoningEffortPerPromptNO       ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt = "NO"
+	ModelMigrationPlatformAnswersInputReasoningEffortPerPromptNOTKNOWN ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt = "NOT_KNOWN"
+	ModelMigrationPlatformAnswersInputReasoningEffortPerPromptYES      ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt = "YES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt enum.
+func (e ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt) Valid() bool {
+	switch e {
+	case ModelMigrationPlatformAnswersInputReasoningEffortPerPromptNO:
+		return true
+	case ModelMigrationPlatformAnswersInputReasoningEffortPerPromptNOTKNOWN:
+		return true
+	case ModelMigrationPlatformAnswersInputReasoningEffortPerPromptYES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationReplaySetFilesOutcome.
+const (
+	ModelMigrationReplaySetFilesOutcomeDAMAGED                ModelMigrationReplaySetFilesOutcome = "DAMAGED"
+	ModelMigrationReplaySetFilesOutcomeENCRYPTED              ModelMigrationReplaySetFilesOutcome = "ENCRYPTED"
+	ModelMigrationReplaySetFilesOutcomeNESTEDZIP              ModelMigrationReplaySetFilesOutcome = "NESTED_ZIP"
+	ModelMigrationReplaySetFilesOutcomeNOREQUESTS             ModelMigrationReplaySetFilesOutcome = "NO_REQUESTS"
+	ModelMigrationReplaySetFilesOutcomeNOTJSON                ModelMigrationReplaySetFilesOutcome = "NOT_JSON"
+	ModelMigrationReplaySetFilesOutcomeNOTREAD                ModelMigrationReplaySetFilesOutcome = "NOT_READ"
+	ModelMigrationReplaySetFilesOutcomeOVERLIMIT              ModelMigrationReplaySetFilesOutcome = "OVER_LIMIT"
+	ModelMigrationReplaySetFilesOutcomeREAD                   ModelMigrationReplaySetFilesOutcome = "READ"
+	ModelMigrationReplaySetFilesOutcomeTOOLARGE               ModelMigrationReplaySetFilesOutcome = "TOO_LARGE"
+	ModelMigrationReplaySetFilesOutcomeUNSAFENAME             ModelMigrationReplaySetFilesOutcome = "UNSAFE_NAME"
+	ModelMigrationReplaySetFilesOutcomeUNSUPPORTEDCOMPRESSION ModelMigrationReplaySetFilesOutcome = "UNSUPPORTED_COMPRESSION"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetFilesOutcome enum.
+func (e ModelMigrationReplaySetFilesOutcome) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetFilesOutcomeDAMAGED:
+		return true
+	case ModelMigrationReplaySetFilesOutcomeENCRYPTED:
+		return true
+	case ModelMigrationReplaySetFilesOutcomeNESTEDZIP:
+		return true
+	case ModelMigrationReplaySetFilesOutcomeNOREQUESTS:
+		return true
+	case ModelMigrationReplaySetFilesOutcomeNOTJSON:
+		return true
+	case ModelMigrationReplaySetFilesOutcomeNOTREAD:
+		return true
+	case ModelMigrationReplaySetFilesOutcomeOVERLIMIT:
+		return true
+	case ModelMigrationReplaySetFilesOutcomeREAD:
+		return true
+	case ModelMigrationReplaySetFilesOutcomeTOOLARGE:
+		return true
+	case ModelMigrationReplaySetFilesOutcomeUNSAFENAME:
+		return true
+	case ModelMigrationReplaySetFilesOutcomeUNSUPPORTEDCOMPRESSION:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationReplaySetFormat.
+const (
+	ModelMigrationReplaySetFormatJSON      ModelMigrationReplaySetFormat = "JSON"
+	ModelMigrationReplaySetFormatJSONLINES ModelMigrationReplaySetFormat = "JSON_LINES"
+	ModelMigrationReplaySetFormatZIP       ModelMigrationReplaySetFormat = "ZIP"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetFormat enum.
+func (e ModelMigrationReplaySetFormat) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetFormatJSON:
+		return true
+	case ModelMigrationReplaySetFormatJSONLINES:
+		return true
+	case ModelMigrationReplaySetFormatZIP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationReplaySetPromptsApiFamily.
+const (
+	ModelMigrationReplaySetPromptsApiFamilyCHATCOMPLETIONS ModelMigrationReplaySetPromptsApiFamily = "CHAT_COMPLETIONS"
+	ModelMigrationReplaySetPromptsApiFamilyRESPONSES       ModelMigrationReplaySetPromptsApiFamily = "RESPONSES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetPromptsApiFamily enum.
+func (e ModelMigrationReplaySetPromptsApiFamily) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetPromptsApiFamilyCHATCOMPLETIONS:
+		return true
+	case ModelMigrationReplaySetPromptsApiFamilyRESPONSES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationReplaySetPromptsKind.
+const (
+	ModelMigrationReplaySetPromptsKindAGENTTURN ModelMigrationReplaySetPromptsKind = "AGENT_TURN"
+	ModelMigrationReplaySetPromptsKindFILLER    ModelMigrationReplaySetPromptsKind = "FILLER"
+	ModelMigrationReplaySetPromptsKindGUARD     ModelMigrationReplaySetPromptsKind = "GUARD"
+	ModelMigrationReplaySetPromptsKindOTHER     ModelMigrationReplaySetPromptsKind = "OTHER"
+	ModelMigrationReplaySetPromptsKindROUTER    ModelMigrationReplaySetPromptsKind = "ROUTER"
+	ModelMigrationReplaySetPromptsKindSIGNAL    ModelMigrationReplaySetPromptsKind = "SIGNAL"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetPromptsKind enum.
+func (e ModelMigrationReplaySetPromptsKind) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetPromptsKindAGENTTURN:
+		return true
+	case ModelMigrationReplaySetPromptsKindFILLER:
+		return true
+	case ModelMigrationReplaySetPromptsKindGUARD:
+		return true
+	case ModelMigrationReplaySetPromptsKindOTHER:
+		return true
+	case ModelMigrationReplaySetPromptsKindROUTER:
+		return true
+	case ModelMigrationReplaySetPromptsKindSIGNAL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationReplaySetRefusedReason.
+const (
+	ModelMigrationReplaySetRefusedReasonCHECKFAILED     ModelMigrationReplaySetRefusedReason = "CHECK_FAILED"
+	ModelMigrationReplaySetRefusedReasonEMPTY           ModelMigrationReplaySetRefusedReason = "EMPTY"
+	ModelMigrationReplaySetRefusedReasonINVALIDLINES    ModelMigrationReplaySetRefusedReason = "INVALID_LINES"
+	ModelMigrationReplaySetRefusedReasonNOFILE          ModelMigrationReplaySetRefusedReason = "NO_FILE"
+	ModelMigrationReplaySetRefusedReasonNOTHINGUSABLE   ModelMigrationReplaySetRefusedReason = "NOTHING_USABLE"
+	ModelMigrationReplaySetRefusedReasonTOOMANYPROMPTS  ModelMigrationReplaySetRefusedReason = "TOO_MANY_PROMPTS"
+	ModelMigrationReplaySetRefusedReasonTOOMANYRECORDS  ModelMigrationReplaySetRefusedReason = "TOO_MANY_RECORDS"
+	ModelMigrationReplaySetRefusedReasonTOOMANYREQUESTS ModelMigrationReplaySetRefusedReason = "TOO_MANY_REQUESTS"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetRefusedReason enum.
+func (e ModelMigrationReplaySetRefusedReason) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetRefusedReasonCHECKFAILED:
+		return true
+	case ModelMigrationReplaySetRefusedReasonEMPTY:
+		return true
+	case ModelMigrationReplaySetRefusedReasonINVALIDLINES:
+		return true
+	case ModelMigrationReplaySetRefusedReasonNOFILE:
+		return true
+	case ModelMigrationReplaySetRefusedReasonNOTHINGUSABLE:
+		return true
+	case ModelMigrationReplaySetRefusedReasonTOOMANYPROMPTS:
+		return true
+	case ModelMigrationReplaySetRefusedReasonTOOMANYRECORDS:
+		return true
+	case ModelMigrationReplaySetRefusedReasonTOOMANYREQUESTS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationReplaySetSkippedReason.
+const (
+	ModelMigrationReplaySetSkippedReasonDUPLICATEREQUESTID ModelMigrationReplaySetSkippedReason = "DUPLICATE_REQUEST_ID"
+	ModelMigrationReplaySetSkippedReasonNOTAREQUEST        ModelMigrationReplaySetSkippedReason = "NOT_A_REQUEST"
+	ModelMigrationReplaySetSkippedReasonNOTJSON            ModelMigrationReplaySetSkippedReason = "NOT_JSON"
+	ModelMigrationReplaySetSkippedReasonNOTUTF8            ModelMigrationReplaySetSkippedReason = "NOT_UTF_8"
+	ModelMigrationReplaySetSkippedReasonTOOLONG            ModelMigrationReplaySetSkippedReason = "TOO_LONG"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetSkippedReason enum.
+func (e ModelMigrationReplaySetSkippedReason) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetSkippedReasonDUPLICATEREQUESTID:
+		return true
+	case ModelMigrationReplaySetSkippedReasonNOTAREQUEST:
+		return true
+	case ModelMigrationReplaySetSkippedReasonNOTJSON:
+		return true
+	case ModelMigrationReplaySetSkippedReasonNOTUTF8:
+		return true
+	case ModelMigrationReplaySetSkippedReasonTOOLONG:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationReplaySetStatus.
+const (
+	ModelMigrationReplaySetStatusAWAITINGUPLOAD ModelMigrationReplaySetStatus = "AWAITING_UPLOAD"
+	ModelMigrationReplaySetStatusCHECKING       ModelMigrationReplaySetStatus = "CHECKING"
+	ModelMigrationReplaySetStatusREADY          ModelMigrationReplaySetStatus = "READY"
+	ModelMigrationReplaySetStatusREFUSED        ModelMigrationReplaySetStatus = "REFUSED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetStatus enum.
+func (e ModelMigrationReplaySetStatus) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetStatusAWAITINGUPLOAD:
+		return true
+	case ModelMigrationReplaySetStatusCHECKING:
+		return true
+	case ModelMigrationReplaySetStatusREADY:
+		return true
+	case ModelMigrationReplaySetStatusREFUSED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationReplaySetTokenCheckUncheckedReason.
+const (
+	ModelMigrationReplaySetTokenCheckUncheckedReasonMODELNOTKNOWN ModelMigrationReplaySetTokenCheckUncheckedReason = "MODEL_NOT_KNOWN"
+	ModelMigrationReplaySetTokenCheckUncheckedReasonNOTTEXT       ModelMigrationReplaySetTokenCheckUncheckedReason = "NOT_TEXT"
+	ModelMigrationReplaySetTokenCheckUncheckedReasonNOUSAGE       ModelMigrationReplaySetTokenCheckUncheckedReason = "NO_USAGE"
+	ModelMigrationReplaySetTokenCheckUncheckedReasonOUTOFTIME     ModelMigrationReplaySetTokenCheckUncheckedReason = "OUT_OF_TIME"
+	ModelMigrationReplaySetTokenCheckUncheckedReasonTOOFEW        ModelMigrationReplaySetTokenCheckUncheckedReason = "TOO_FEW"
+	ModelMigrationReplaySetTokenCheckUncheckedReasonTOOLONG       ModelMigrationReplaySetTokenCheckUncheckedReason = "TOO_LONG"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetTokenCheckUncheckedReason enum.
+func (e ModelMigrationReplaySetTokenCheckUncheckedReason) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetTokenCheckUncheckedReasonMODELNOTKNOWN:
+		return true
+	case ModelMigrationReplaySetTokenCheckUncheckedReasonNOTTEXT:
+		return true
+	case ModelMigrationReplaySetTokenCheckUncheckedReasonNOUSAGE:
+		return true
+	case ModelMigrationReplaySetTokenCheckUncheckedReasonOUTOFTIME:
+		return true
+	case ModelMigrationReplaySetTokenCheckUncheckedReasonTOOFEW:
+		return true
+	case ModelMigrationReplaySetTokenCheckUncheckedReasonTOOLONG:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationReplaySetUnusableReason.
+const (
+	ModelMigrationReplaySetUnusableReasonBUILTINTOOL           ModelMigrationReplaySetUnusableReason = "BUILT_IN_TOOL"
+	ModelMigrationReplaySetUnusableReasonCANCELLED             ModelMigrationReplaySetUnusableReason = "CANCELLED"
+	ModelMigrationReplaySetUnusableReasonNOINPUT               ModelMigrationReplaySetUnusableReason = "NO_INPUT"
+	ModelMigrationReplaySetUnusableReasonNORESPONSE            ModelMigrationReplaySetUnusableReason = "NO_RESPONSE"
+	ModelMigrationReplaySetUnusableReasonPREVIOUSRESPONSE      ModelMigrationReplaySetUnusableReason = "PREVIOUS_RESPONSE"
+	ModelMigrationReplaySetUnusableReasonPROVIDERSIDEREFERENCE ModelMigrationReplaySetUnusableReason = "PROVIDER_SIDE_REFERENCE"
+	ModelMigrationReplaySetUnusableReasonSEVERALANSWERS        ModelMigrationReplaySetUnusableReason = "SEVERAL_ANSWERS"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetUnusableReason enum.
+func (e ModelMigrationReplaySetUnusableReason) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetUnusableReasonBUILTINTOOL:
+		return true
+	case ModelMigrationReplaySetUnusableReasonCANCELLED:
+		return true
+	case ModelMigrationReplaySetUnusableReasonNOINPUT:
+		return true
+	case ModelMigrationReplaySetUnusableReasonNORESPONSE:
+		return true
+	case ModelMigrationReplaySetUnusableReasonPREVIOUSRESPONSE:
+		return true
+	case ModelMigrationReplaySetUnusableReasonPROVIDERSIDEREFERENCE:
+		return true
+	case ModelMigrationReplaySetUnusableReasonSEVERALANSWERS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationReplaySetWarningsKind.
+const (
+	ModelMigrationReplaySetWarningsKindFEWREQUESTS              ModelMigrationReplaySetWarningsKind = "FEW_REQUESTS"
+	ModelMigrationReplaySetWarningsKindFINETUNEDMODEL           ModelMigrationReplaySetWarningsKind = "FINE_TUNED_MODEL"
+	ModelMigrationReplaySetWarningsKindGROUPEDBYPROMPTTEXT      ModelMigrationReplaySetWarningsKind = "GROUPED_BY_PROMPT_TEXT"
+	ModelMigrationReplaySetWarningsKindKINDNOTSTATED            ModelMigrationReplaySetWarningsKind = "KIND_NOT_STATED"
+	ModelMigrationReplaySetWarningsKindMIXEDMODELS              ModelMigrationReplaySetWarningsKind = "MIXED_MODELS"
+	ModelMigrationReplaySetWarningsKindNOTIMINGS                ModelMigrationReplaySetWarningsKind = "NO_TIMINGS"
+	ModelMigrationReplaySetWarningsKindNOTURNS                  ModelMigrationReplaySetWarningsKind = "NO_TURNS"
+	ModelMigrationReplaySetWarningsKindNOUSAGE                  ModelMigrationReplaySetWarningsKind = "NO_USAGE"
+	ModelMigrationReplaySetWarningsKindRECORDEDREASONINGLEFTOUT ModelMigrationReplaySetWarningsKind = "RECORDED_REASONING_LEFT_OUT"
+	ModelMigrationReplaySetWarningsKindROUTERANSWERSNOTGIVEN    ModelMigrationReplaySetWarningsKind = "ROUTER_ANSWERS_NOT_GIVEN"
+	ModelMigrationReplaySetWarningsKindTOKENCOUNTDIFFERS        ModelMigrationReplaySetWarningsKind = "TOKEN_COUNT_DIFFERS"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetWarningsKind enum.
+func (e ModelMigrationReplaySetWarningsKind) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetWarningsKindFEWREQUESTS:
+		return true
+	case ModelMigrationReplaySetWarningsKindFINETUNEDMODEL:
+		return true
+	case ModelMigrationReplaySetWarningsKindGROUPEDBYPROMPTTEXT:
+		return true
+	case ModelMigrationReplaySetWarningsKindKINDNOTSTATED:
+		return true
+	case ModelMigrationReplaySetWarningsKindMIXEDMODELS:
+		return true
+	case ModelMigrationReplaySetWarningsKindNOTIMINGS:
+		return true
+	case ModelMigrationReplaySetWarningsKindNOTURNS:
+		return true
+	case ModelMigrationReplaySetWarningsKindNOUSAGE:
+		return true
+	case ModelMigrationReplaySetWarningsKindRECORDEDREASONINGLEFTOUT:
+		return true
+	case ModelMigrationReplaySetWarningsKindROUTERANSWERSNOTGIVEN:
+		return true
+	case ModelMigrationReplaySetWarningsKindTOKENCOUNTDIFFERS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationReplaySetUploadHeadersContentType.
+const (
+	ModelMigrationReplaySetUploadHeadersContentTypeApplicationxNdjson ModelMigrationReplaySetUploadHeadersContentType = "application/x-ndjson"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetUploadHeadersContentType enum.
+func (e ModelMigrationReplaySetUploadHeadersContentType) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetUploadHeadersContentTypeApplicationxNdjson:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationReplaySetUploadMethod.
+const (
+	ModelMigrationReplaySetUploadMethodPUT ModelMigrationReplaySetUploadMethod = "PUT"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetUploadMethod enum.
+func (e ModelMigrationReplaySetUploadMethod) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetUploadMethodPUT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultCandidatesOutcome.
+const (
+	ModelMigrationResultCandidatesOutcomeCOULDNOTBECALLED ModelMigrationResultCandidatesOutcome = "COULD_NOT_BE_CALLED"
+	ModelMigrationResultCandidatesOutcomeNEEDSCHANGES     ModelMigrationResultCandidatesOutcome = "NEEDS_CHANGES"
+	ModelMigrationResultCandidatesOutcomeNEEDSDECISION    ModelMigrationResultCandidatesOutcome = "NEEDS_DECISION"
+	ModelMigrationResultCandidatesOutcomeNOTFINISHED      ModelMigrationResultCandidatesOutcome = "NOT_FINISHED"
+	ModelMigrationResultCandidatesOutcomeNOTSAFE          ModelMigrationResultCandidatesOutcome = "NOT_SAFE"
+	ModelMigrationResultCandidatesOutcomeSAFE             ModelMigrationResultCandidatesOutcome = "SAFE"
+	ModelMigrationResultCandidatesOutcomeSAFEWITHCHANGES  ModelMigrationResultCandidatesOutcome = "SAFE_WITH_CHANGES"
+	ModelMigrationResultCandidatesOutcomeTOOSLOW          ModelMigrationResultCandidatesOutcome = "TOO_SLOW"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultCandidatesOutcome enum.
+func (e ModelMigrationResultCandidatesOutcome) Valid() bool {
+	switch e {
+	case ModelMigrationResultCandidatesOutcomeCOULDNOTBECALLED:
+		return true
+	case ModelMigrationResultCandidatesOutcomeNEEDSCHANGES:
+		return true
+	case ModelMigrationResultCandidatesOutcomeNEEDSDECISION:
+		return true
+	case ModelMigrationResultCandidatesOutcomeNOTFINISHED:
+		return true
+	case ModelMigrationResultCandidatesOutcomeNOTSAFE:
+		return true
+	case ModelMigrationResultCandidatesOutcomeSAFE:
+		return true
+	case ModelMigrationResultCandidatesOutcomeSAFEWITHCHANGES:
+		return true
+	case ModelMigrationResultCandidatesOutcomeTOOSLOW:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultCandidatesRole.
+const (
+	ModelMigrationResultCandidatesRoleOTHER       ModelMigrationResultCandidatesRole = "OTHER"
+	ModelMigrationResultCandidatesRoleRECOMMENDED ModelMigrationResultCandidatesRole = "RECOMMENDED"
+	ModelMigrationResultCandidatesRoleRUNNERUP    ModelMigrationResultCandidatesRole = "RUNNER_UP"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultCandidatesRole enum.
+func (e ModelMigrationResultCandidatesRole) Valid() bool {
+	switch e {
+	case ModelMigrationResultCandidatesRoleOTHER:
+		return true
+	case ModelMigrationResultCandidatesRoleRECOMMENDED:
+		return true
+	case ModelMigrationResultCandidatesRoleRUNNERUP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultComparisonPromptsSettingsLevel.
+const (
+	ModelMigrationResultComparisonPromptsSettingsLevelBAD ModelMigrationResultComparisonPromptsSettingsLevel = "BAD"
+	ModelMigrationResultComparisonPromptsSettingsLevelLOW ModelMigrationResultComparisonPromptsSettingsLevel = "LOW"
+	ModelMigrationResultComparisonPromptsSettingsLevelOK  ModelMigrationResultComparisonPromptsSettingsLevel = "OK"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultComparisonPromptsSettingsLevel enum.
+func (e ModelMigrationResultComparisonPromptsSettingsLevel) Valid() bool {
+	switch e {
+	case ModelMigrationResultComparisonPromptsSettingsLevelBAD:
+		return true
+	case ModelMigrationResultComparisonPromptsSettingsLevelLOW:
+		return true
+	case ModelMigrationResultComparisonPromptsSettingsLevelOK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultComparisonSettingsLevel.
+const (
+	ModelMigrationResultComparisonSettingsLevelBAD ModelMigrationResultComparisonSettingsLevel = "BAD"
+	ModelMigrationResultComparisonSettingsLevelLOW ModelMigrationResultComparisonSettingsLevel = "LOW"
+	ModelMigrationResultComparisonSettingsLevelOK  ModelMigrationResultComparisonSettingsLevel = "OK"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultComparisonSettingsLevel enum.
+func (e ModelMigrationResultComparisonSettingsLevel) Valid() bool {
+	switch e {
+	case ModelMigrationResultComparisonSettingsLevelBAD:
+		return true
+	case ModelMigrationResultComparisonSettingsLevelLOW:
+		return true
+	case ModelMigrationResultComparisonSettingsLevelOK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultComparisonSettingsWorstPromptLevel.
+const (
+	ModelMigrationResultComparisonSettingsWorstPromptLevelBAD ModelMigrationResultComparisonSettingsWorstPromptLevel = "BAD"
+	ModelMigrationResultComparisonSettingsWorstPromptLevelLOW ModelMigrationResultComparisonSettingsWorstPromptLevel = "LOW"
+	ModelMigrationResultComparisonSettingsWorstPromptLevelOK  ModelMigrationResultComparisonSettingsWorstPromptLevel = "OK"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultComparisonSettingsWorstPromptLevel enum.
+func (e ModelMigrationResultComparisonSettingsWorstPromptLevel) Valid() bool {
+	switch e {
+	case ModelMigrationResultComparisonSettingsWorstPromptLevelBAD:
+		return true
+	case ModelMigrationResultComparisonSettingsWorstPromptLevelLOW:
+		return true
+	case ModelMigrationResultComparisonSettingsWorstPromptLevelOK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultEvidence.
+const (
+	ModelMigrationResultEvidenceRECORDEDREQUESTSANDSIMULATION ModelMigrationResultEvidence = "RECORDED_REQUESTS_AND_SIMULATION"
+	ModelMigrationResultEvidenceRECORDEDREQUESTSONLY          ModelMigrationResultEvidence = "RECORDED_REQUESTS_ONLY"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultEvidence enum.
+func (e ModelMigrationResultEvidence) Valid() bool {
+	switch e {
+	case ModelMigrationResultEvidenceRECORDEDREQUESTSANDSIMULATION:
+		return true
+	case ModelMigrationResultEvidenceRECORDEDREQUESTSONLY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultOpenQuestionsAnswersBasis.
+const (
+	ModelMigrationResultOpenQuestionsAnswersBasisMEASURED  ModelMigrationResultOpenQuestionsAnswersBasis = "MEASURED"
+	ModelMigrationResultOpenQuestionsAnswersBasisNEEDSRUN  ModelMigrationResultOpenQuestionsAnswersBasis = "NEEDS_RUN"
+	ModelMigrationResultOpenQuestionsAnswersBasisRECOUNTED ModelMigrationResultOpenQuestionsAnswersBasis = "RECOUNTED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultOpenQuestionsAnswersBasis enum.
+func (e ModelMigrationResultOpenQuestionsAnswersBasis) Valid() bool {
+	switch e {
+	case ModelMigrationResultOpenQuestionsAnswersBasisMEASURED:
+		return true
+	case ModelMigrationResultOpenQuestionsAnswersBasisNEEDSRUN:
+		return true
+	case ModelMigrationResultOpenQuestionsAnswersBasisRECOUNTED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultOpenQuestionsKind.
+const (
+	ModelMigrationResultOpenQuestionsKindAGAINSTPROMPT ModelMigrationResultOpenQuestionsKind = "AGAINST_PROMPT"
+	ModelMigrationResultOpenQuestionsKindPLATFORM      ModelMigrationResultOpenQuestionsKind = "PLATFORM"
+	ModelMigrationResultOpenQuestionsKindVARIES        ModelMigrationResultOpenQuestionsKind = "VARIES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultOpenQuestionsKind enum.
+func (e ModelMigrationResultOpenQuestionsKind) Valid() bool {
+	switch e {
+	case ModelMigrationResultOpenQuestionsKindAGAINSTPROMPT:
+		return true
+	case ModelMigrationResultOpenQuestionsKindPLATFORM:
+		return true
+	case ModelMigrationResultOpenQuestionsKindVARIES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultPartsBasis.
+const (
+	ModelMigrationResultPartsBasisRECORDED  ModelMigrationResultPartsBasis = "RECORDED"
+	ModelMigrationResultPartsBasisSYNTHETIC ModelMigrationResultPartsBasis = "SYNTHETIC"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultPartsBasis enum.
+func (e ModelMigrationResultPartsBasis) Valid() bool {
+	switch e {
+	case ModelMigrationResultPartsBasisRECORDED:
+		return true
+	case ModelMigrationResultPartsBasisSYNTHETIC:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultPartsChecksScoresLevel.
+const (
+	ModelMigrationResultPartsChecksScoresLevelBAD ModelMigrationResultPartsChecksScoresLevel = "BAD"
+	ModelMigrationResultPartsChecksScoresLevelLOW ModelMigrationResultPartsChecksScoresLevel = "LOW"
+	ModelMigrationResultPartsChecksScoresLevelOK  ModelMigrationResultPartsChecksScoresLevel = "OK"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultPartsChecksScoresLevel enum.
+func (e ModelMigrationResultPartsChecksScoresLevel) Valid() bool {
+	switch e {
+	case ModelMigrationResultPartsChecksScoresLevelBAD:
+		return true
+	case ModelMigrationResultPartsChecksScoresLevelLOW:
+		return true
+	case ModelMigrationResultPartsChecksScoresLevelOK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultPartsChecksScoresVariant.
+const (
+	ModelMigrationResultPartsChecksScoresVariantUNCHANGED   ModelMigrationResultPartsChecksScoresVariant = "UNCHANGED"
+	ModelMigrationResultPartsChecksScoresVariantWITHCHANGES ModelMigrationResultPartsChecksScoresVariant = "WITH_CHANGES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultPartsChecksScoresVariant enum.
+func (e ModelMigrationResultPartsChecksScoresVariant) Valid() bool {
+	switch e {
+	case ModelMigrationResultPartsChecksScoresVariantUNCHANGED:
+		return true
+	case ModelMigrationResultPartsChecksScoresVariantWITHCHANGES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultPartsVerdictOutcome.
+const (
+	ModelMigrationResultPartsVerdictOutcomeNEEDSCHANGES    ModelMigrationResultPartsVerdictOutcome = "NEEDS_CHANGES"
+	ModelMigrationResultPartsVerdictOutcomeNEEDSDECISION   ModelMigrationResultPartsVerdictOutcome = "NEEDS_DECISION"
+	ModelMigrationResultPartsVerdictOutcomeNOTCHECKED      ModelMigrationResultPartsVerdictOutcome = "NOT_CHECKED"
+	ModelMigrationResultPartsVerdictOutcomeNOTFINISHED     ModelMigrationResultPartsVerdictOutcome = "NOT_FINISHED"
+	ModelMigrationResultPartsVerdictOutcomeNOTSAFE         ModelMigrationResultPartsVerdictOutcome = "NOT_SAFE"
+	ModelMigrationResultPartsVerdictOutcomeSAFE            ModelMigrationResultPartsVerdictOutcome = "SAFE"
+	ModelMigrationResultPartsVerdictOutcomeSAFEWITHCHANGES ModelMigrationResultPartsVerdictOutcome = "SAFE_WITH_CHANGES"
+	ModelMigrationResultPartsVerdictOutcomeTOOFEW          ModelMigrationResultPartsVerdictOutcome = "TOO_FEW"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultPartsVerdictOutcome enum.
+func (e ModelMigrationResultPartsVerdictOutcome) Valid() bool {
+	switch e {
+	case ModelMigrationResultPartsVerdictOutcomeNEEDSCHANGES:
+		return true
+	case ModelMigrationResultPartsVerdictOutcomeNEEDSDECISION:
+		return true
+	case ModelMigrationResultPartsVerdictOutcomeNOTCHECKED:
+		return true
+	case ModelMigrationResultPartsVerdictOutcomeNOTFINISHED:
+		return true
+	case ModelMigrationResultPartsVerdictOutcomeNOTSAFE:
+		return true
+	case ModelMigrationResultPartsVerdictOutcomeSAFE:
+		return true
+	case ModelMigrationResultPartsVerdictOutcomeSAFEWITHCHANGES:
+		return true
+	case ModelMigrationResultPartsVerdictOutcomeTOOFEW:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultVerdictOutcome.
+const (
+	ModelMigrationResultVerdictOutcomeNEEDSCHANGES    ModelMigrationResultVerdictOutcome = "NEEDS_CHANGES"
+	ModelMigrationResultVerdictOutcomeNEEDSDECISION   ModelMigrationResultVerdictOutcome = "NEEDS_DECISION"
+	ModelMigrationResultVerdictOutcomeNOTSAFE         ModelMigrationResultVerdictOutcome = "NOT_SAFE"
+	ModelMigrationResultVerdictOutcomeSAFE            ModelMigrationResultVerdictOutcome = "SAFE"
+	ModelMigrationResultVerdictOutcomeSAFEWITHCHANGES ModelMigrationResultVerdictOutcome = "SAFE_WITH_CHANGES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultVerdictOutcome enum.
+func (e ModelMigrationResultVerdictOutcome) Valid() bool {
+	switch e {
+	case ModelMigrationResultVerdictOutcomeNEEDSCHANGES:
+		return true
+	case ModelMigrationResultVerdictOutcomeNEEDSDECISION:
+		return true
+	case ModelMigrationResultVerdictOutcomeNOTSAFE:
+		return true
+	case ModelMigrationResultVerdictOutcomeSAFE:
+		return true
+	case ModelMigrationResultVerdictOutcomeSAFEWITHCHANGES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunCandidatesApiFamily.
+const (
+	ModelMigrationRunCandidatesApiFamilyCHATCOMPLETIONS ModelMigrationRunCandidatesApiFamily = "CHAT_COMPLETIONS"
+	ModelMigrationRunCandidatesApiFamilyRESPONSES       ModelMigrationRunCandidatesApiFamily = "RESPONSES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunCandidatesApiFamily enum.
+func (e ModelMigrationRunCandidatesApiFamily) Valid() bool {
+	switch e {
+	case ModelMigrationRunCandidatesApiFamilyCHATCOMPLETIONS:
+		return true
+	case ModelMigrationRunCandidatesApiFamilyRESPONSES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunCandidatesNotRunReason.
+const (
+	ModelMigrationRunCandidatesNotRunReasonNEEDSOTHERAPI ModelMigrationRunCandidatesNotRunReason = "NEEDS_OTHER_API"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunCandidatesNotRunReason enum.
+func (e ModelMigrationRunCandidatesNotRunReason) Valid() bool {
+	switch e {
+	case ModelMigrationRunCandidatesNotRunReasonNEEDSOTHERAPI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunCannotFinishReason.
+const (
+	ModelMigrationRunCannotFinishReasonCONTROLNOTCOMPLETE ModelMigrationRunCannotFinishReason = "CONTROL_NOT_COMPLETE"
+	ModelMigrationRunCannotFinishReasonNOSETTINGCOMPLETE  ModelMigrationRunCannotFinishReason = "NO_SETTING_COMPLETE"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunCannotFinishReason enum.
+func (e ModelMigrationRunCannotFinishReason) Valid() bool {
+	switch e {
+	case ModelMigrationRunCannotFinishReasonCONTROLNOTCOMPLETE:
+		return true
+	case ModelMigrationRunCannotFinishReasonNOSETTINGCOMPLETE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunFailureCode.
+const (
+	ModelMigrationRunFailureCodeINTERNAL            ModelMigrationRunFailureCode = "INTERNAL"
+	ModelMigrationRunFailureCodeMODELACCESSREFUSED  ModelMigrationRunFailureCode = "MODEL_ACCESS_REFUSED"
+	ModelMigrationRunFailureCodePROVIDERUNAVAILABLE ModelMigrationRunFailureCode = "PROVIDER_UNAVAILABLE"
+	ModelMigrationRunFailureCodeREQUESTREJECTED     ModelMigrationRunFailureCode = "REQUEST_REJECTED"
+	ModelMigrationRunFailureCodeRESULTNOTWRITTEN    ModelMigrationRunFailureCode = "RESULT_NOT_WRITTEN"
+	ModelMigrationRunFailureCodeRUNNOTENABLED       ModelMigrationRunFailureCode = "RUN_NOT_ENABLED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunFailureCode enum.
+func (e ModelMigrationRunFailureCode) Valid() bool {
+	switch e {
+	case ModelMigrationRunFailureCodeINTERNAL:
+		return true
+	case ModelMigrationRunFailureCodeMODELACCESSREFUSED:
+		return true
+	case ModelMigrationRunFailureCodePROVIDERUNAVAILABLE:
+		return true
+	case ModelMigrationRunFailureCodeREQUESTREJECTED:
+		return true
+	case ModelMigrationRunFailureCodeRESULTNOTWRITTEN:
+		return true
+	case ModelMigrationRunFailureCodeRUNNOTENABLED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunPlatformAnswersApiFamilyMayChange.
+const (
+	ModelMigrationRunPlatformAnswersApiFamilyMayChangeNO       ModelMigrationRunPlatformAnswersApiFamilyMayChange = "NO"
+	ModelMigrationRunPlatformAnswersApiFamilyMayChangeNOTKNOWN ModelMigrationRunPlatformAnswersApiFamilyMayChange = "NOT_KNOWN"
+	ModelMigrationRunPlatformAnswersApiFamilyMayChangeYES      ModelMigrationRunPlatformAnswersApiFamilyMayChange = "YES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunPlatformAnswersApiFamilyMayChange enum.
+func (e ModelMigrationRunPlatformAnswersApiFamilyMayChange) Valid() bool {
+	switch e {
+	case ModelMigrationRunPlatformAnswersApiFamilyMayChangeNO:
+		return true
+	case ModelMigrationRunPlatformAnswersApiFamilyMayChangeNOTKNOWN:
+		return true
+	case ModelMigrationRunPlatformAnswersApiFamilyMayChangeYES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunPlatformAnswersHandoverToSelf.
+const (
+	ModelMigrationRunPlatformAnswersHandoverToSelfCARRIESON ModelMigrationRunPlatformAnswersHandoverToSelf = "CARRIES_ON"
+	ModelMigrationRunPlatformAnswersHandoverToSelfNOTKNOWN  ModelMigrationRunPlatformAnswersHandoverToSelf = "NOT_KNOWN"
+	ModelMigrationRunPlatformAnswersHandoverToSelfREFUSED   ModelMigrationRunPlatformAnswersHandoverToSelf = "REFUSED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunPlatformAnswersHandoverToSelf enum.
+func (e ModelMigrationRunPlatformAnswersHandoverToSelf) Valid() bool {
+	switch e {
+	case ModelMigrationRunPlatformAnswersHandoverToSelfCARRIESON:
+		return true
+	case ModelMigrationRunPlatformAnswersHandoverToSelfNOTKNOWN:
+		return true
+	case ModelMigrationRunPlatformAnswersHandoverToSelfREFUSED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt.
+const (
+	ModelMigrationRunPlatformAnswersReasoningEffortPerPromptNO       ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt = "NO"
+	ModelMigrationRunPlatformAnswersReasoningEffortPerPromptNOTKNOWN ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt = "NOT_KNOWN"
+	ModelMigrationRunPlatformAnswersReasoningEffortPerPromptYES      ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt = "YES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt enum.
+func (e ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt) Valid() bool {
+	switch e {
+	case ModelMigrationRunPlatformAnswersReasoningEffortPerPromptNO:
+		return true
+	case ModelMigrationRunPlatformAnswersReasoningEffortPerPromptNOTKNOWN:
+		return true
+	case ModelMigrationRunPlatformAnswersReasoningEffortPerPromptYES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunPlatformAnswersSilenceFallback.
+const (
+	ModelMigrationRunPlatformAnswersSilenceFallbackNO       ModelMigrationRunPlatformAnswersSilenceFallback = "NO"
+	ModelMigrationRunPlatformAnswersSilenceFallbackNOTKNOWN ModelMigrationRunPlatformAnswersSilenceFallback = "NOT_KNOWN"
+	ModelMigrationRunPlatformAnswersSilenceFallbackYES      ModelMigrationRunPlatformAnswersSilenceFallback = "YES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunPlatformAnswersSilenceFallback enum.
+func (e ModelMigrationRunPlatformAnswersSilenceFallback) Valid() bool {
+	switch e {
+	case ModelMigrationRunPlatformAnswersSilenceFallbackNO:
+		return true
+	case ModelMigrationRunPlatformAnswersSilenceFallbackNOTKNOWN:
+		return true
+	case ModelMigrationRunPlatformAnswersSilenceFallbackYES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunPromptsBaselineSource.
+const (
+	ModelMigrationRunPromptsBaselineSourceCUSTOMERSTATEMENT ModelMigrationRunPromptsBaselineSource = "CUSTOMER_STATEMENT"
+	ModelMigrationRunPromptsBaselineSourceRECORDED          ModelMigrationRunPromptsBaselineSource = "RECORDED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunPromptsBaselineSource enum.
+func (e ModelMigrationRunPromptsBaselineSource) Valid() bool {
+	switch e {
+	case ModelMigrationRunPromptsBaselineSourceCUSTOMERSTATEMENT:
+		return true
+	case ModelMigrationRunPromptsBaselineSourceRECORDED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunPromptsNotComparedReason.
+const (
+	ModelMigrationRunPromptsNotComparedReasonNOACCESS         ModelMigrationRunPromptsNotComparedReason = "NO_ACCESS"
+	ModelMigrationRunPromptsNotComparedReasonNOPRICE          ModelMigrationRunPromptsNotComparedReason = "NO_PRICE"
+	ModelMigrationRunPromptsNotComparedReasonNOUSABLEREQUESTS ModelMigrationRunPromptsNotComparedReason = "NO_USABLE_REQUESTS"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunPromptsNotComparedReason enum.
+func (e ModelMigrationRunPromptsNotComparedReason) Valid() bool {
+	switch e {
+	case ModelMigrationRunPromptsNotComparedReasonNOACCESS:
+		return true
+	case ModelMigrationRunPromptsNotComparedReasonNOPRICE:
+		return true
+	case ModelMigrationRunPromptsNotComparedReasonNOUSABLEREQUESTS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunResultOnlyFrom.
+const (
+	ModelMigrationRunResultOnlyFromCANCELLED          ModelMigrationRunResultOnlyFrom = "CANCELLED"
+	ModelMigrationRunResultOnlyFromRESULTNOTWRITTEN   ModelMigrationRunResultOnlyFrom = "RESULT_NOT_WRITTEN"
+	ModelMigrationRunResultOnlyFromSTOPPEDATSPENDCAP  ModelMigrationRunResultOnlyFrom = "STOPPED_AT_SPEND_CAP"
+	ModelMigrationRunResultOnlyFromSTOPPEDATTIMELIMIT ModelMigrationRunResultOnlyFrom = "STOPPED_AT_TIME_LIMIT"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunResultOnlyFrom enum.
+func (e ModelMigrationRunResultOnlyFrom) Valid() bool {
+	switch e {
+	case ModelMigrationRunResultOnlyFromCANCELLED:
+		return true
+	case ModelMigrationRunResultOnlyFromRESULTNOTWRITTEN:
+		return true
+	case ModelMigrationRunResultOnlyFromSTOPPEDATSPENDCAP:
+		return true
+	case ModelMigrationRunResultOnlyFromSTOPPEDATTIMELIMIT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunSidesApiFamily.
+const (
+	ModelMigrationRunSidesApiFamilyCHATCOMPLETIONS ModelMigrationRunSidesApiFamily = "CHAT_COMPLETIONS"
+	ModelMigrationRunSidesApiFamilyRESPONSES       ModelMigrationRunSidesApiFamily = "RESPONSES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunSidesApiFamily enum.
+func (e ModelMigrationRunSidesApiFamily) Valid() bool {
+	switch e {
+	case ModelMigrationRunSidesApiFamilyCHATCOMPLETIONS:
+		return true
+	case ModelMigrationRunSidesApiFamilyRESPONSES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunStage.
+const (
+	ModelMigrationRunStageACCESSCHECK        ModelMigrationRunStage = "ACCESS_CHECK"
+	ModelMigrationRunStageCONTROLANDSWEEP    ModelMigrationRunStage = "CONTROL_AND_SWEEP"
+	ModelMigrationRunStageSCENARIOGENERATION ModelMigrationRunStage = "SCENARIO_GENERATION"
+	ModelMigrationRunStageSCORING            ModelMigrationRunStage = "SCORING"
+	ModelMigrationRunStageSIMULATION         ModelMigrationRunStage = "SIMULATION"
+	ModelMigrationRunStageSIMULATIONGRADING  ModelMigrationRunStage = "SIMULATION_GRADING"
+	ModelMigrationRunStageSPEEDCOLD          ModelMigrationRunStage = "SPEED_COLD"
+	ModelMigrationRunStageSPEEDWARM          ModelMigrationRunStage = "SPEED_WARM"
+	ModelMigrationRunStageWRITINGRESULT      ModelMigrationRunStage = "WRITING_RESULT"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunStage enum.
+func (e ModelMigrationRunStage) Valid() bool {
+	switch e {
+	case ModelMigrationRunStageACCESSCHECK:
+		return true
+	case ModelMigrationRunStageCONTROLANDSWEEP:
+		return true
+	case ModelMigrationRunStageSCENARIOGENERATION:
+		return true
+	case ModelMigrationRunStageSCORING:
+		return true
+	case ModelMigrationRunStageSIMULATION:
+		return true
+	case ModelMigrationRunStageSIMULATIONGRADING:
+		return true
+	case ModelMigrationRunStageSPEEDCOLD:
+		return true
+	case ModelMigrationRunStageSPEEDWARM:
+		return true
+	case ModelMigrationRunStageWRITINGRESULT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunStageResultsFiguresKey.
+const (
+	ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSFAILED      ModelMigrationRunStageResultsFiguresKey = "CONVERSATIONS_FAILED"
+	ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSFINISHED    ModelMigrationRunStageResultsFiguresKey = "CONVERSATIONS_FINISHED"
+	ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSGRADED      ModelMigrationRunStageResultsFiguresKey = "CONVERSATIONS_GRADED"
+	ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSNOTFINISHED ModelMigrationRunStageResultsFiguresKey = "CONVERSATIONS_NOT_FINISHED"
+	ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSNOTGRADED   ModelMigrationRunStageResultsFiguresKey = "CONVERSATIONS_NOT_GRADED"
+	ModelMigrationRunStageResultsFiguresKeyMEDIANTIMETOFIRSTTOKENMS ModelMigrationRunStageResultsFiguresKey = "MEDIAN_TIME_TO_FIRST_TOKEN_MS"
+	ModelMigrationRunStageResultsFiguresKeyPROMPTSWITHOUTSCENARIOS  ModelMigrationRunStageResultsFiguresKey = "PROMPTS_WITHOUT_SCENARIOS"
+	ModelMigrationRunStageResultsFiguresKeyREQUESTSDIFFERENT        ModelMigrationRunStageResultsFiguresKey = "REQUESTS_DIFFERENT"
+	ModelMigrationRunStageResultsFiguresKeyREQUESTSNOTSETTLED       ModelMigrationRunStageResultsFiguresKey = "REQUESTS_NOT_SETTLED"
+	ModelMigrationRunStageResultsFiguresKeyREQUESTSSAME             ModelMigrationRunStageResultsFiguresKey = "REQUESTS_SAME"
+	ModelMigrationRunStageResultsFiguresKeyREQUESTSSETTLED          ModelMigrationRunStageResultsFiguresKey = "REQUESTS_SETTLED"
+	ModelMigrationRunStageResultsFiguresKeySCENARIOS                ModelMigrationRunStageResultsFiguresKey = "SCENARIOS"
+	ModelMigrationRunStageResultsFiguresKeySCENARIOSDROPPEDDRYRUN   ModelMigrationRunStageResultsFiguresKey = "SCENARIOS_DROPPED_DRY_RUN"
+	ModelMigrationRunStageResultsFiguresKeySCENARIOSDROPPEDUNUSABLE ModelMigrationRunStageResultsFiguresKey = "SCENARIOS_DROPPED_UNUSABLE"
+	ModelMigrationRunStageResultsFiguresKeySCENARIOSWRITTEN         ModelMigrationRunStageResultsFiguresKey = "SCENARIOS_WRITTEN"
+	ModelMigrationRunStageResultsFiguresKeySETTINGSANSWERING        ModelMigrationRunStageResultsFiguresKey = "SETTINGS_ANSWERING"
+	ModelMigrationRunStageResultsFiguresKeySETTINGSNOTANSWERING     ModelMigrationRunStageResultsFiguresKey = "SETTINGS_NOT_ANSWERING"
+	ModelMigrationRunStageResultsFiguresKeyTIMEDREQUESTCOUNT        ModelMigrationRunStageResultsFiguresKey = "TIMED_REQUEST_COUNT"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunStageResultsFiguresKey enum.
+func (e ModelMigrationRunStageResultsFiguresKey) Valid() bool {
+	switch e {
+	case ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSFAILED:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSFINISHED:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSGRADED:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSNOTFINISHED:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSNOTGRADED:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyMEDIANTIMETOFIRSTTOKENMS:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyPROMPTSWITHOUTSCENARIOS:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyREQUESTSDIFFERENT:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyREQUESTSNOTSETTLED:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyREQUESTSSAME:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyREQUESTSSETTLED:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeySCENARIOS:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeySCENARIOSDROPPEDDRYRUN:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeySCENARIOSDROPPEDUNUSABLE:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeySCENARIOSWRITTEN:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeySETTINGSANSWERING:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeySETTINGSNOTANSWERING:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyTIMEDREQUESTCOUNT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunStageResultsStage.
+const (
+	ModelMigrationRunStageResultsStageACCESSCHECK        ModelMigrationRunStageResultsStage = "ACCESS_CHECK"
+	ModelMigrationRunStageResultsStageCONTROLANDSWEEP    ModelMigrationRunStageResultsStage = "CONTROL_AND_SWEEP"
+	ModelMigrationRunStageResultsStageSCENARIOGENERATION ModelMigrationRunStageResultsStage = "SCENARIO_GENERATION"
+	ModelMigrationRunStageResultsStageSCORING            ModelMigrationRunStageResultsStage = "SCORING"
+	ModelMigrationRunStageResultsStageSIMULATION         ModelMigrationRunStageResultsStage = "SIMULATION"
+	ModelMigrationRunStageResultsStageSIMULATIONGRADING  ModelMigrationRunStageResultsStage = "SIMULATION_GRADING"
+	ModelMigrationRunStageResultsStageSPEEDCOLD          ModelMigrationRunStageResultsStage = "SPEED_COLD"
+	ModelMigrationRunStageResultsStageSPEEDWARM          ModelMigrationRunStageResultsStage = "SPEED_WARM"
+	ModelMigrationRunStageResultsStageWRITINGRESULT      ModelMigrationRunStageResultsStage = "WRITING_RESULT"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunStageResultsStage enum.
+func (e ModelMigrationRunStageResultsStage) Valid() bool {
+	switch e {
+	case ModelMigrationRunStageResultsStageACCESSCHECK:
+		return true
+	case ModelMigrationRunStageResultsStageCONTROLANDSWEEP:
+		return true
+	case ModelMigrationRunStageResultsStageSCENARIOGENERATION:
+		return true
+	case ModelMigrationRunStageResultsStageSCORING:
+		return true
+	case ModelMigrationRunStageResultsStageSIMULATION:
+		return true
+	case ModelMigrationRunStageResultsStageSIMULATIONGRADING:
+		return true
+	case ModelMigrationRunStageResultsStageSPEEDCOLD:
+		return true
+	case ModelMigrationRunStageResultsStageSPEEDWARM:
+		return true
+	case ModelMigrationRunStageResultsStageWRITINGRESULT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunStagesStage.
+const (
+	ModelMigrationRunStagesStageACCESSCHECK        ModelMigrationRunStagesStage = "ACCESS_CHECK"
+	ModelMigrationRunStagesStageCONTROL            ModelMigrationRunStagesStage = "CONTROL"
+	ModelMigrationRunStagesStageJUDGE              ModelMigrationRunStagesStage = "JUDGE"
+	ModelMigrationRunStagesStageSCENARIOGENERATION ModelMigrationRunStagesStage = "SCENARIO_GENERATION"
+	ModelMigrationRunStagesStageSIMULATION         ModelMigrationRunStagesStage = "SIMULATION"
+	ModelMigrationRunStagesStageSIMULATIONGRADING  ModelMigrationRunStagesStage = "SIMULATION_GRADING"
+	ModelMigrationRunStagesStageSPEEDCOLD          ModelMigrationRunStagesStage = "SPEED_COLD"
+	ModelMigrationRunStagesStageSPEEDWARM          ModelMigrationRunStagesStage = "SPEED_WARM"
+	ModelMigrationRunStagesStageSWEEP              ModelMigrationRunStagesStage = "SWEEP"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunStagesStage enum.
+func (e ModelMigrationRunStagesStage) Valid() bool {
+	switch e {
+	case ModelMigrationRunStagesStageACCESSCHECK:
+		return true
+	case ModelMigrationRunStagesStageCONTROL:
+		return true
+	case ModelMigrationRunStagesStageJUDGE:
+		return true
+	case ModelMigrationRunStagesStageSCENARIOGENERATION:
+		return true
+	case ModelMigrationRunStagesStageSIMULATION:
+		return true
+	case ModelMigrationRunStagesStageSIMULATIONGRADING:
+		return true
+	case ModelMigrationRunStagesStageSPEEDCOLD:
+		return true
+	case ModelMigrationRunStagesStageSPEEDWARM:
+		return true
+	case ModelMigrationRunStagesStageSWEEP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunStopsReason.
+const (
+	ModelMigrationRunStopsReasonNOOUTPUTLIMIT   ModelMigrationRunStopsReason = "NO_OUTPUT_LIMIT"
+	ModelMigrationRunStopsReasonREJECTEDBYMODEL ModelMigrationRunStopsReason = "REJECTED_BY_MODEL"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunStopsReason enum.
+func (e ModelMigrationRunStopsReason) Valid() bool {
+	switch e {
+	case ModelMigrationRunStopsReasonNOOUTPUTLIMIT:
+		return true
+	case ModelMigrationRunStopsReasonREJECTEDBYMODEL:
 		return true
 	default:
 		return false
@@ -23841,8 +25491,9 @@ func (e SimulationTemplateSweepProperty) Valid() bool {
 
 // Defines values for SimulationToolMockRecordSource.
 const (
-	SimulationToolMockRecordSourceFIXTURE   SimulationToolMockRecordSource = "FIXTURE"
-	SimulationToolMockRecordSourceGENERATED SimulationToolMockRecordSource = "GENERATED"
+	SimulationToolMockRecordSourceFIXTURE        SimulationToolMockRecordSource = "FIXTURE"
+	SimulationToolMockRecordSourceGENERATED      SimulationToolMockRecordSource = "GENERATED"
+	SimulationToolMockRecordSourceMISSINGFIXTURE SimulationToolMockRecordSource = "MISSING_FIXTURE"
 )
 
 // Valid indicates whether the value is a known member of the SimulationToolMockRecordSource enum.
@@ -23852,6 +25503,8 @@ func (e SimulationToolMockRecordSource) Valid() bool {
 		return true
 	case SimulationToolMockRecordSourceGENERATED:
 		return true
+	case SimulationToolMockRecordSourceMISSINGFIXTURE:
+		return true
 	default:
 		return false
 	}
@@ -23859,8 +25512,9 @@ func (e SimulationToolMockRecordSource) Valid() bool {
 
 // Defines values for SimulationToolMockResponseSource.
 const (
-	SimulationToolMockResponseSourceFIXTURE   SimulationToolMockResponseSource = "FIXTURE"
-	SimulationToolMockResponseSourceGENERATED SimulationToolMockResponseSource = "GENERATED"
+	SimulationToolMockResponseSourceFIXTURE        SimulationToolMockResponseSource = "FIXTURE"
+	SimulationToolMockResponseSourceGENERATED      SimulationToolMockResponseSource = "GENERATED"
+	SimulationToolMockResponseSourceMISSINGFIXTURE SimulationToolMockResponseSource = "MISSING_FIXTURE"
 )
 
 // Valid indicates whether the value is a known member of the SimulationToolMockResponseSource enum.
@@ -23869,6 +25523,8 @@ func (e SimulationToolMockResponseSource) Valid() bool {
 	case SimulationToolMockResponseSourceFIXTURE:
 		return true
 	case SimulationToolMockResponseSourceGENERATED:
+		return true
+	case SimulationToolMockResponseSourceMISSINGFIXTURE:
 		return true
 	default:
 		return false
@@ -37798,19 +39454,19 @@ type AutoimproveJob struct {
 	// RolledBackByUserId Who rolled the promoted version back. Null until a person does.
 	RolledBackByUserId *openapi_types.UUID `json:"rolledBackByUserId"`
 
-	// SavedTestsCheckedAt When the agent's saved tests were last checked on the job's changes (ISO 8601). Null until they were.
+	// SavedTestsCheckedAt When the agent's Autoimprove suite was last run on the job's changes (ISO 8601). Null until it was.
 	SavedTestsCheckedAt *string `json:"savedTestsCheckedAt"`
 
-	// SavedTestsCopyRunPlanJobId The run of the agent's saved tests on the job's changes. Null when none ran.
+	// SavedTestsCopyRunPlanJobId The run of the agent's Autoimprove suite on the job's changes. Null when none ran.
 	SavedTestsCopyRunPlanJobId *openapi_types.UUID `json:"savedTestsCopyRunPlanJobId"`
 
-	// SavedTestsLiveRunPlanJobId The run of the saved tests on the live agent that the changes were compared with. Null when none ran.
+	// SavedTestsLiveRunPlanJobId The run of the Autoimprove suite on the live agent that the changes were compared with. Null when none ran.
 	SavedTestsLiveRunPlanJobId *openapi_types.UUID `json:"savedTestsLiveRunPlanJobId"`
 
-	// SavedTestsRegressedMetricDefinitionIds The saved checks that passed on the live agent and failed on the changes. Null unless REGRESSED.
+	// SavedTestsRegressedMetricDefinitionIds The suite checks that passed on the live agent and failed on the changes. Null unless REGRESSED.
 	SavedTestsRegressedMetricDefinitionIds *[]openapi_types.UUID `json:"savedTestsRegressedMetricDefinitionIds"`
 
-	// SavedTestsResult How the agent's saved tests did on the job's changes before it was offered: PASSED, REGRESSED (a saved check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS, BUDGET_USED (the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
+	// SavedTestsResult How the agent's Autoimprove suite did on the job's changes before it was offered: PASSED, REGRESSED (a suite check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS (the agent has no suite yet), BUDGET_USED (the suite's share of the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
 	SavedTestsResult *AutoimproveJobSavedTestsResult `json:"savedTestsResult"`
 	SimCallsUsed     int                             `json:"simCallsUsed"`
 	StagingAgentId   openapi_types.UUID              `json:"stagingAgentId"`
@@ -37831,7 +39487,7 @@ type AutoimproveJob struct {
 // AutoimproveJobDismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER. Null unless it was dismissed with a reason.
 type AutoimproveJobDismissReason string
 
-// AutoimproveJobSavedTestsResult How the agent's saved tests did on the job's changes before it was offered: PASSED, REGRESSED (a saved check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS, BUDGET_USED (the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
+// AutoimproveJobSavedTestsResult How the agent's Autoimprove suite did on the job's changes before it was offered: PASSED, REGRESSED (a suite check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS (the agent has no suite yet), BUDGET_USED (the suite's share of the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
 type AutoimproveJobSavedTestsResult string
 
 // AutoimproveJobStagingKind defines model for AutoimproveJob.StagingKind.
@@ -37903,19 +39559,19 @@ type AutoimproveJobDetail struct {
 	// RolledBackByUserId Who rolled the promoted version back. Null until a person does.
 	RolledBackByUserId *openapi_types.UUID `json:"rolledBackByUserId"`
 
-	// SavedTestsCheckedAt When the agent's saved tests were last checked on the job's changes (ISO 8601). Null until they were.
+	// SavedTestsCheckedAt When the agent's Autoimprove suite was last run on the job's changes (ISO 8601). Null until it was.
 	SavedTestsCheckedAt *string `json:"savedTestsCheckedAt"`
 
-	// SavedTestsCopyRunPlanJobId The run of the agent's saved tests on the job's changes. Null when none ran.
+	// SavedTestsCopyRunPlanJobId The run of the agent's Autoimprove suite on the job's changes. Null when none ran.
 	SavedTestsCopyRunPlanJobId *openapi_types.UUID `json:"savedTestsCopyRunPlanJobId"`
 
-	// SavedTestsLiveRunPlanJobId The run of the saved tests on the live agent that the changes were compared with. Null when none ran.
+	// SavedTestsLiveRunPlanJobId The run of the Autoimprove suite on the live agent that the changes were compared with. Null when none ran.
 	SavedTestsLiveRunPlanJobId *openapi_types.UUID `json:"savedTestsLiveRunPlanJobId"`
 
-	// SavedTestsRegressedMetricDefinitionIds The saved checks that passed on the live agent and failed on the changes. Null unless REGRESSED.
+	// SavedTestsRegressedMetricDefinitionIds The suite checks that passed on the live agent and failed on the changes. Null unless REGRESSED.
 	SavedTestsRegressedMetricDefinitionIds *[]openapi_types.UUID `json:"savedTestsRegressedMetricDefinitionIds"`
 
-	// SavedTestsResult How the agent's saved tests did on the job's changes before it was offered: PASSED, REGRESSED (a saved check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS, BUDGET_USED (the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
+	// SavedTestsResult How the agent's Autoimprove suite did on the job's changes before it was offered: PASSED, REGRESSED (a suite check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS (the agent has no suite yet), BUDGET_USED (the suite's share of the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
 	SavedTestsResult *AutoimproveJobDetailSavedTestsResult `json:"savedTestsResult"`
 	SimCallsUsed     int                                   `json:"simCallsUsed"`
 	StagingAgentId   openapi_types.UUID                    `json:"stagingAgentId"`
@@ -37936,7 +39592,7 @@ type AutoimproveJobDetail struct {
 // AutoimproveJobDetailDismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER. Null unless it was dismissed with a reason.
 type AutoimproveJobDetailDismissReason string
 
-// AutoimproveJobDetailSavedTestsResult How the agent's saved tests did on the job's changes before it was offered: PASSED, REGRESSED (a saved check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS, BUDGET_USED (the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
+// AutoimproveJobDetailSavedTestsResult How the agent's Autoimprove suite did on the job's changes before it was offered: PASSED, REGRESSED (a suite check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS (the agent has no suite yet), BUDGET_USED (the suite's share of the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
 type AutoimproveJobDetailSavedTestsResult string
 
 // AutoimproveJobDetailStagingKind defines model for AutoimproveJobDetail.StagingKind.
@@ -37959,6 +39615,9 @@ type AutoimproveJobEffect struct {
 	// CheckedAt When Roark last checked (ISO 8601).
 	CheckedAt *string `json:"checkedAt"`
 
+	// IssueClosedAt When the fix resolved its issue on going live (ISO 8601). Null when it did not: no issue, the issue was already resolved, or a newer fix speaks for it.
+	IssueClosedAt *string `json:"issueClosedAt"`
+
 	// SettledAt When the watch reached HELD, HELD_FEW_CALLS or CAME_BACK (ISO 8601).
 	SettledAt *string `json:"settledAt"`
 
@@ -37971,11 +39630,11 @@ type AutoimproveJobEffect struct {
 	// StartedAt When the watch started: when the fix went live (ISO 8601).
 	StartedAt string `json:"startedAt"`
 
-	// State WATCHING: still checking live calls and chats. HELD: the issue stopped where at least 5 repeats were expected, or fell by 90 percent, after at least 24 hours live; the issue was resolved. HELD_FEW_CALLS: too few calls to tell after 30 days, but nothing repeated and the saved test passes; the issue was resolved. CAME_BACK: the issue repeated within 30 days; the issue was reopened.
+	// State The issue is resolved when the fix goes live (FIX_APPLIED). WATCHING: still checking live calls and chats. HELD: the issue stopped where at least 5 repeats were expected, or fell by 90 percent, after at least 24 hours live; the fix is confirmed on the issue (FIX_HELD). HELD_FEW_CALLS: too few conversations to tell after 30 days, but nothing repeated and the saved test passes; the fix is confirmed on the issue (FIX_HELD). CAME_BACK: the issue repeated or reopened within 30 days; the issue was reopened as a regression. When the fix is rolled back, or a version without it goes live, the watch stops where it was and the issue the fix resolved stays resolved; it reopens as a regression if the problem comes back.
 	State AutoimproveJobEffectState `json:"state"`
 }
 
-// AutoimproveJobEffectState WATCHING: still checking live calls and chats. HELD: the issue stopped where at least 5 repeats were expected, or fell by 90 percent, after at least 24 hours live; the issue was resolved. HELD_FEW_CALLS: too few calls to tell after 30 days, but nothing repeated and the saved test passes; the issue was resolved. CAME_BACK: the issue repeated within 30 days; the issue was reopened.
+// AutoimproveJobEffectState The issue is resolved when the fix goes live (FIX_APPLIED). WATCHING: still checking live calls and chats. HELD: the issue stopped where at least 5 repeats were expected, or fell by 90 percent, after at least 24 hours live; the fix is confirmed on the issue (FIX_HELD). HELD_FEW_CALLS: too few conversations to tell after 30 days, but nothing repeated and the saved test passes; the fix is confirmed on the issue (FIX_HELD). CAME_BACK: the issue repeated or reopened within 30 days; the issue was reopened as a regression. When the fix is rolled back, or a version without it goes live, the watch stops where it was and the issue the fix resolved stays resolved; it reopens as a regression if the problem comes back.
 type AutoimproveJobEffectState string
 
 // AutoimproveLogEntry One entry in the job's worklog: what Roark did or observed at that step. VALIDATION entries carry the batch's trial count and pass-rate movement; QUESTION entries carry the quick-reply options Roark is waiting on.
@@ -39613,10 +41272,19 @@ type CreateImprovCustomerFlowInput struct {
 // CreateImprovCustomerFlowInputType defines model for CreateImprovCustomerFlowInput.Type.
 type CreateImprovCustomerFlowInputType string
 
-// CreateIssueEvidence A call or chat to attach as evidence (exactly one of `callId` / `chatId`)
+// CreateIssueEvidence A call or chat to attach as evidence (exactly one of `callId` / `chatId`), optionally with the part of its transcript that shows the problem. An issue whose evidence has such a part is grouped by cause: later conversations Roark finds with the same problem join it.
 type CreateIssueEvidence struct {
 	CallId *openapi_types.UUID `json:"callId,omitempty"`
 	ChatId *openapi_types.UUID `json:"chatId,omitempty"`
+
+	// EndOffsetMs Where that part ends, in milliseconds. Not before `startOffsetMs`.
+	EndOffsetMs *int `json:"endOffsetMs,omitempty"`
+
+	// Note What is wrong in that part, at most 300 characters. Needs `startOffsetMs` and `endOffsetMs`.
+	Note *string `json:"note,omitempty"`
+
+	// StartOffsetMs Where the part of the transcript that shows the problem starts, in milliseconds into the conversation. Give it with `endOffsetMs`.
+	StartOffsetMs *int `json:"startOffsetMs,omitempty"`
 }
 
 // CreateIssueInput defines model for CreateIssueInput.
@@ -39741,6 +41409,17 @@ type CreateMetricVariantInput struct {
 	// Name Name for the new variant. Must be unique for this metric within your organization and cannot be `Default`.
 	//
 	// Example: Strict
+	Name string `json:"name"`
+}
+
+// CreateModelMigrationReplaySetInput A file of recorded requests to upload
+type CreateModelMigrationReplaySetInput struct {
+	// ByteCount The size of the file in bytes, at most 250 MB. The upload link takes exactly this many bytes.
+	//
+	// Example: 482113
+	ByteCount int `json:"byteCount"`
+
+	// Name What to call the set, such as the file name. Up to 200 characters.
 	Name string `json:"name"`
 }
 
@@ -40694,6 +42373,15 @@ type CreateWebhookResponse struct {
 
 // CreateWebhookResponseEvents defines model for CreateWebhookResponse.Events.
 type CreateWebhookResponseEvents string
+
+// CreatedModelMigrationReplaySet The new set and where to send its file
+type CreatedModelMigrationReplaySet struct {
+	// ReplaySet A file of recorded requests and what a check of it found
+	ReplaySet ModelMigrationReplaySet `json:"replaySet"`
+
+	// Upload Where and how to send the file: one PUT of the whole file as the body, nothing else. Then submit the set.
+	Upload ModelMigrationReplaySetUpload `json:"upload"`
+}
 
 // CustomerFlow The conversation a simulated customer has with the agent under test.
 type CustomerFlow struct {
@@ -43952,7 +45640,7 @@ type ImprovCustomerFlow struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
-		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
@@ -44683,6 +46371,9 @@ type Issue struct {
 	// Evidence Calls / chats attached as evidence
 	Evidence []IssueEvidence `json:"evidence"`
 
+	// FiledByUserId The user who filed the issue in Roark (`source` MANUAL). Null for every other source, including issues created through the API, and when that user has been removed.
+	FiledByUserId *openapi_types.UUID `json:"filedByUserId"`
+
 	// Fingerprint Producer-supplied dedup key. Same fingerprint coalesces into the same issue.
 	Fingerprint string             `json:"fingerprint"`
 	Id          openapi_types.UUID `json:"id"`
@@ -44690,18 +46381,32 @@ type Issue struct {
 	// LastEventAt Timestamp of the most recent occurrence, or null if no events yet.
 	LastEventAt *string `json:"lastEventAt"`
 
+	// LatestFixId The newest autoimprove job for this issue, whatever its state: running, waiting for a person, applied, or ended without a fix. Read it at GET /v1/autoimprove/job/{jobId}. Null when none was started.
+	LatestFixId *openapi_types.UUID `json:"latestFixId"`
+
 	// MergedIntoIssueId The issue this one was merged into, or null
 	MergedIntoIssueId *openapi_types.UUID `json:"mergedIntoIssueId"`
 	OpenedAt          string              `json:"openedAt"`
 	OrganizationId    openapi_types.UUID  `json:"organizationId"`
 	ProjectId         openapi_types.UUID  `json:"projectId"`
 
+	// PromotedFixId The newest autoimprove job whose fix went live for this issue, kept after the issue reopens. Read it at GET /v1/autoimprove/job/{jobId}. Null when none did.
+	PromotedFixId *openapi_types.UUID `json:"promotedFixId"`
+
+	// RegressedAt When the problem last came back after the issue resolved, which reopened it (a regression). Null when it never came back. An issue a fix closed stays closed when the fix is rolled back, until the problem shows again.
+	//
+	// Example: 2026-12-16T10:00:00.000Z
+	RegressedAt *string `json:"regressedAt"`
+
 	// Resolution Why the issue resolved. Null while it is active, and on issues resolved before reasons were kept.
 	Resolution *IssueResolution `json:"resolution"`
 	ResolvedAt *string          `json:"resolvedAt"`
 
-	// ResolvedByFixId The autoimprove job whose promoted fix closed the issue once it held on live calls and chats. Null otherwise, and again if the issue comes back.
+	// ResolvedByFixId The autoimprove job whose fix closed the issue when it went live. Null otherwise, and again if the issue comes back.
 	ResolvedByFixId *openapi_types.UUID `json:"resolvedByFixId"`
+
+	// ResolvedByUserId The user who resolved the issue by hand (`resolution.reason` MANUAL). Null for every other reason, while the issue is active, and on issues resolved by hand before this was recorded.
+	ResolvedByUserId *openapi_types.UUID `json:"resolvedByUserId"`
 
 	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
 	Scope *IssueScope `json:"scope"`
@@ -44805,6 +46510,9 @@ type IssueConversation struct {
 
 		// Moment Where the cause shows in the call, for a cause from a simulation run report. Null for causes written without one.
 		Moment *struct {
+			// EndOffsetMs Where the part of the transcript the issue was filed on ends, in milliseconds. Null on moments Roark wrote.
+			EndOffsetMs *int `json:"endOffsetMs"`
+
 			// Note What is wrong there
 			Note *string `json:"note"`
 
@@ -44934,6 +46642,9 @@ type IssueDetail struct {
 	// Evidence Calls / chats attached as evidence
 	Evidence []IssueEvidence `json:"evidence"`
 
+	// FiledByUserId The user who filed the issue in Roark (`source` MANUAL). Null for every other source, including issues created through the API, and when that user has been removed.
+	FiledByUserId *openapi_types.UUID `json:"filedByUserId"`
+
 	// Fingerprint Producer-supplied dedup key. Same fingerprint coalesces into the same issue.
 	Fingerprint string             `json:"fingerprint"`
 	Id          openapi_types.UUID `json:"id"`
@@ -44941,18 +46652,32 @@ type IssueDetail struct {
 	// LastEventAt Timestamp of the most recent occurrence, or null if no events yet.
 	LastEventAt *string `json:"lastEventAt"`
 
+	// LatestFixId The newest autoimprove job for this issue, whatever its state: running, waiting for a person, applied, or ended without a fix. Read it at GET /v1/autoimprove/job/{jobId}. Null when none was started.
+	LatestFixId *openapi_types.UUID `json:"latestFixId"`
+
 	// MergedIntoIssueId The issue this one was merged into, or null
 	MergedIntoIssueId *openapi_types.UUID `json:"mergedIntoIssueId"`
 	OpenedAt          string              `json:"openedAt"`
 	OrganizationId    openapi_types.UUID  `json:"organizationId"`
 	ProjectId         openapi_types.UUID  `json:"projectId"`
 
+	// PromotedFixId The newest autoimprove job whose fix went live for this issue, kept after the issue reopens. Read it at GET /v1/autoimprove/job/{jobId}. Null when none did.
+	PromotedFixId *openapi_types.UUID `json:"promotedFixId"`
+
+	// RegressedAt When the problem last came back after the issue resolved, which reopened it (a regression). Null when it never came back. An issue a fix closed stays closed when the fix is rolled back, until the problem shows again.
+	//
+	// Example: 2026-12-16T10:00:00.000Z
+	RegressedAt *string `json:"regressedAt"`
+
 	// Resolution Why the issue resolved. Null while it is active, and on issues resolved before reasons were kept.
 	Resolution *IssueResolution `json:"resolution"`
 	ResolvedAt *string          `json:"resolvedAt"`
 
-	// ResolvedByFixId The autoimprove job whose promoted fix closed the issue once it held on live calls and chats. Null otherwise, and again if the issue comes back.
+	// ResolvedByFixId The autoimprove job whose fix closed the issue when it went live. Null otherwise, and again if the issue comes back.
 	ResolvedByFixId *openapi_types.UUID `json:"resolvedByFixId"`
+
+	// ResolvedByUserId The user who resolved the issue by hand (`resolution.reason` MANUAL). Null for every other reason, while the issue is active, and on issues resolved by hand before this was recorded.
+	ResolvedByUserId *openapi_types.UUID `json:"resolvedByUserId"`
 
 	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
 	Scope *IssueDetailScope `json:"scope"`
@@ -45060,22 +46785,31 @@ type IssueOpenedWebhookVersion string
 
 // IssueResolution Why an issue resolved
 type IssueResolution struct {
+	// AlertId CHECKS_PASSED and NO_FAILURES: the window alert whose checks closed the issue. Its limit, window and minimum calls per check are on the alert, as they are now. Otherwise null, and on issues resolved before this was kept.
+	AlertId *openapi_types.UUID `json:"alertId"`
+
+	// CheckEveryMinutes CHECKS_PASSED and NO_FAILURES: how often the alert is checked, in minutes. Each check reads the alert's whole window, so checks overlap when the window is longer. Otherwise null.
+	CheckEveryMinutes *int `json:"checkEveryMinutes"`
+
 	// Count CHECKS_PASSED: checks that passed in a row. NO_FAILURES: checks in a row without a failure. CALLS_PASSED: calls that passed in a row. FIX_HELD: calls and chats checked since the fix went live. Otherwise null.
 	Count *int `json:"count"`
 
 	// Minutes NO_FAILURES: minutes since the last failing check. QUIET: minutes since the last occurrence. FIX_HELD: minutes since the fix went live. Otherwise null.
 	Minutes *int `json:"minutes"`
 
-	// Reason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while. FIX_HELD: a promoted fix held on live calls and chats.
+	// Reason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while. FIX_APPLIED: a fix for it went live, and is being watched on live calls and chats. FIX_HELD: that fix then held on live calls and chats.
 	Reason IssueResolutionReason `json:"reason"`
 
-	// Summary The reason in one sentence
+	// Summary The reason in one sentence, for display. Branch on `reason`, not on this text.
 	//
-	// Example: 3 checks in a row passed
+	// Example: No longer happening: within its limit 3 checks in a row
 	Summary string `json:"summary"`
+
+	// ThinChecks Of the `count` checks, how many had too few calls and chats to judge (fewer than the alert's minimum, often none). NO_FAILURES counts them as checks without a failure; CHECKS_PASSED never counts them, so it is 0 there. Otherwise null, when not known, and on issues resolved before this was kept.
+	ThinChecks *int `json:"thinChecks"`
 }
 
-// IssueResolutionReason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while. FIX_HELD: a promoted fix held on live calls and chats.
+// IssueResolutionReason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while. FIX_APPLIED: a fix for it went live, and is being watched on live calls and chats. FIX_HELD: that fix then held on live calls and chats.
 type IssueResolutionReason string
 
 // IssueResolvedWebhook defines model for IssueResolvedWebhook.
@@ -45185,6 +46919,21 @@ type ListMetricDefinitionsResponse struct {
 		HasMore    bool    `json:"hasMore"`
 		Limit      int     `json:"limit"`
 		NextCursor *string `json:"nextCursor"`
+	} `json:"pagination"`
+}
+
+// ListModelMigrationsResponse A page of model migrations, newest first
+type ListModelMigrationsResponse struct {
+	Data       []ModelMigration `json:"data"`
+	Pagination struct {
+		// HasMore Whether there are more items to fetch
+		HasMore bool `json:"hasMore"`
+
+		// NextCursor Cursor for the next page of items
+		NextCursor *string `json:"nextCursor"`
+
+		// Total Total number of items
+		Total float64 `json:"total"`
 	} `json:"pagination"`
 }
 
@@ -47526,6 +49275,991 @@ type MetricVariantResponse struct {
 	VersionId *openapi_types.UUID `json:"versionId"`
 }
 
+// ModelMigration A check of whether an agent can move to other models
+type ModelMigration struct {
+	// ComparedSettings The settings compared with the model in use.
+	ComparedSettings []struct {
+		Model           string  `json:"model"`
+		ReasoningEffort *string `json:"reasoningEffort"`
+	} `json:"comparedSettings"`
+	ConversationCount int `json:"conversationCount"`
+
+	// CreatedAt When it was started or imported (ISO 8601).
+	CreatedAt string `json:"createdAt"`
+
+	// CurrentModel The provider's name for the model in use.
+	CurrentModel      string `json:"currentModel"`
+	CurrentModelLabel string `json:"currentModelLabel"`
+
+	// Evidence What the result rests on. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended. Null while there is no result, and for an imported one.
+	Evidence *ModelMigrationEvidence `json:"evidence"`
+
+	// FinishedAt When it ended. Null while it has not (ISO 8601).
+	FinishedAt *string `json:"finishedAt"`
+
+	// Headline The verdict in one sentence. Null while there is no result.
+	Headline *string            `json:"headline"`
+	Id       openapi_types.UUID `json:"id"`
+	Name     string             `json:"name"`
+
+	// RecommendedModelLabel The model the result points to. Null when it names none, and while there is no result.
+	RecommendedModelLabel *string `json:"recommendedModelLabel"`
+	RequestCount          int     `json:"requestCount"`
+
+	// Source ROARK: a run Roark made. IMPORTED: a result Roark brought in from a run made elsewhere.
+	Source ModelMigrationSource `json:"source"`
+
+	// Status PENDING and RUNNING: under way, ask again. STOPPED_AT_SPEND_CAP and STOPPED_AT_TIME_LIMIT: stopped with what it has; continue or finish it. CANCELLED: stopped by a person. COMPLETED: it has a result. FAILED: see `run.failure`.
+	Status ModelMigrationStatus `json:"status"`
+
+	// UpdatedAt When it last changed (ISO 8601).
+	UpdatedAt string `json:"updatedAt"`
+
+	// Verdict Null while there is no result.
+	Verdict *ModelMigrationVerdict `json:"verdict"`
+
+	// VerdictBasis RESULT: the verdict is the result's own. ANSWERS: it follows the answers given to the result's questions. WAITING_ON_RERUN: an answer needs a new run, so it is not known yet.
+	VerdictBasis ModelMigrationVerdictBasis `json:"verdictBasis"`
+}
+
+// ModelMigrationEvidence What the result rests on. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended. Null while there is no result, and for an imported one.
+type ModelMigrationEvidence string
+
+// ModelMigrationSource ROARK: a run Roark made. IMPORTED: a result Roark brought in from a run made elsewhere.
+type ModelMigrationSource string
+
+// ModelMigrationStatus PENDING and RUNNING: under way, ask again. STOPPED_AT_SPEND_CAP and STOPPED_AT_TIME_LIMIT: stopped with what it has; continue or finish it. CANCELLED: stopped by a person. COMPLETED: it has a result. FAILED: see `run.failure`.
+type ModelMigrationStatus string
+
+// ModelMigrationVerdict Null while there is no result.
+type ModelMigrationVerdict string
+
+// ModelMigrationVerdictBasis RESULT: the verdict is the result's own. ANSWERS: it follows the answers given to the result's questions. WAITING_ON_RERUN: an answer needs a new run, so it is not known yet.
+type ModelMigrationVerdictBasis string
+
+// ModelMigrationCandidateInput One setting to compare with the model in use: a model and, where it takes one, a reasoning effort. The API family is chosen by Roark.
+type ModelMigrationCandidateInput struct {
+	// Model The provider's name for the model, as `GET /v1/model-migration/models` lists it.
+	//
+	// Example: gpt-5.1
+	Model string `json:"model"`
+
+	// ReasoningEffort As the provider spells it, such as `low`, from the model's `reasoningEfforts`. Left out: the model's own default, or none for a model that takes none.
+	//
+	// Example: low
+	ReasoningEffort *string `json:"reasoningEffort,omitempty"`
+}
+
+// ModelMigrationDetail One model migration with its run and its result
+type ModelMigrationDetail struct {
+	// ComparedSettings The settings compared with the model in use.
+	ComparedSettings []struct {
+		Model           string  `json:"model"`
+		ReasoningEffort *string `json:"reasoningEffort"`
+	} `json:"comparedSettings"`
+	ConversationCount int `json:"conversationCount"`
+
+	// CreatedAt When it was started or imported (ISO 8601).
+	CreatedAt string `json:"createdAt"`
+
+	// CurrentModel The provider's name for the model in use.
+	CurrentModel      string `json:"currentModel"`
+	CurrentModelLabel string `json:"currentModelLabel"`
+
+	// Evidence What the result rests on. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended. Null while there is no result, and for an imported one.
+	Evidence *ModelMigrationDetailEvidence `json:"evidence"`
+
+	// FinishedAt When it ended. Null while it has not (ISO 8601).
+	FinishedAt *string `json:"finishedAt"`
+
+	// Headline The verdict in one sentence. Null while there is no result.
+	Headline *string            `json:"headline"`
+	Id       openapi_types.UUID `json:"id"`
+	Name     string             `json:"name"`
+
+	// RecommendedModelLabel The model the result points to. Null when it names none, and while there is no result.
+	RecommendedModelLabel *string `json:"recommendedModelLabel"`
+	RequestCount          int     `json:"requestCount"`
+
+	// Result Null while there is none.
+	Result *ModelMigrationResult `json:"result"`
+
+	// Run For a run Roark makes: its settings and progress. Null for an imported result.
+	Run *ModelMigrationRun `json:"run"`
+
+	// Source ROARK: a run Roark made. IMPORTED: a result Roark brought in from a run made elsewhere.
+	Source ModelMigrationDetailSource `json:"source"`
+
+	// Status PENDING and RUNNING: under way, ask again. STOPPED_AT_SPEND_CAP and STOPPED_AT_TIME_LIMIT: stopped with what it has; continue or finish it. CANCELLED: stopped by a person. COMPLETED: it has a result. FAILED: see `run.failure`.
+	Status ModelMigrationDetailStatus `json:"status"`
+
+	// UpdatedAt When it last changed (ISO 8601).
+	UpdatedAt string `json:"updatedAt"`
+
+	// Verdict Null while there is no result.
+	Verdict *ModelMigrationDetailVerdict `json:"verdict"`
+
+	// VerdictBasis RESULT: the verdict is the result's own. ANSWERS: it follows the answers given to the result's questions. WAITING_ON_RERUN: an answer needs a new run, so it is not known yet.
+	VerdictBasis ModelMigrationDetailVerdictBasis `json:"verdictBasis"`
+}
+
+// ModelMigrationDetailEvidence What the result rests on. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended. Null while there is no result, and for an imported one.
+type ModelMigrationDetailEvidence string
+
+// ModelMigrationDetailSource ROARK: a run Roark made. IMPORTED: a result Roark brought in from a run made elsewhere.
+type ModelMigrationDetailSource string
+
+// ModelMigrationDetailStatus PENDING and RUNNING: under way, ask again. STOPPED_AT_SPEND_CAP and STOPPED_AT_TIME_LIMIT: stopped with what it has; continue or finish it. CANCELLED: stopped by a person. COMPLETED: it has a result. FAILED: see `run.failure`.
+type ModelMigrationDetailStatus string
+
+// ModelMigrationDetailVerdict Null while there is no result.
+type ModelMigrationDetailVerdict string
+
+// ModelMigrationDetailVerdictBasis RESULT: the verdict is the result's own. ANSWERS: it follows the answers given to the result's questions. WAITING_ON_RERUN: an answer needs a new run, so it is not known yet.
+type ModelMigrationDetailVerdictBasis string
+
+// ModelMigrationEstimate What a model migration would cost with these choices, and what stops its start. Worked out from the check of the set: no model is called.
+type ModelMigrationEstimate struct {
+	// ChargeBps Roark's charge on top of model cost, in hundredths of a percent.
+	ChargeBps *int `json:"chargeBps"`
+
+	// ChargeHighUsdMicros Roark's charge, high. In millionths of a dollar.
+	ChargeHighUsdMicros *float64 `json:"chargeHighUsdMicros"`
+
+	// ChargeLowUsdMicros Roark's charge, low. In millionths of a dollar.
+	ChargeLowUsdMicros *float64 `json:"chargeLowUsdMicros"`
+
+	// ChargeSet False while Roark's charge is not set: a start is refused.
+	ChargeSet bool `json:"chargeSet"`
+
+	// CreditBalanceUsdMicros The organization's spendable credit. Null for a key without `billing:read`. In millionths of a dollar.
+	CreditBalanceUsdMicros *float64 `json:"creditBalanceUsdMicros"`
+
+	// ModelCostHighUsdMicros Model cost of the whole run, high. In millionths of a dollar.
+	ModelCostHighUsdMicros float64 `json:"modelCostHighUsdMicros"`
+
+	// ModelCostLowUsdMicros Model cost of the whole run, low. In millionths of a dollar.
+	ModelCostLowUsdMicros float64 `json:"modelCostLowUsdMicros"`
+
+	// ModelInUse The model in use, which every compared request is sent to as well.
+	ModelInUse struct {
+		CallCount int `json:"callCount"`
+
+		// HighUsdMicros What you pay, high: the most it can be charged. Null while Roark's charge is not set. In millionths of a dollar.
+		HighUsdMicros *float64 `json:"highUsdMicros"`
+
+		// LowUsdMicros What you pay, low. Null while Roark's charge is not set. In millionths of a dollar.
+		LowUsdMicros *float64 `json:"lowUsdMicros"`
+
+		// ModelCostHighUsdMicros Model cost at the providers' prices, high. In millionths of a dollar.
+		ModelCostHighUsdMicros float64 `json:"modelCostHighUsdMicros"`
+
+		// ModelCostLowUsdMicros Model cost at the providers' prices, low. In millionths of a dollar.
+		ModelCostLowUsdMicros float64 `json:"modelCostLowUsdMicros"`
+		NotRun                []struct {
+			Reason       ModelMigrationEstimateModelInUseNotRunReason `json:"reason"`
+			RequestCount int                                          `json:"requestCount"`
+		} `json:"notRun"`
+		RequestCount int `json:"requestCount"`
+	} `json:"modelInUse"`
+
+	// NotSimulatedReason Why a run on this set plays no simulated conversations, as far as the set alone tells. `HELPER_PROMPT`: a router, guard, signal, filler or other helper prompt takes part. `PROMPT_NOT_COMPARED`: an agent prompt is left out of the run. `AGENTS_NOT_HANDED_OVER`: several agent prompts, and no tool to hand the conversation between them. Null when it may simulate, and for a project whose runs do not simulate.
+	NotSimulatedReason *ModelMigrationEstimateNotSimulatedReason `json:"notSimulatedReason"`
+	Passes             struct {
+		// ControlRunCount Times each request is sent to the model in use.
+		ControlRunCount int `json:"controlRunCount"`
+
+		// SettingRunCount Times each request is sent to each setting.
+		SettingRunCount int `json:"settingRunCount"`
+
+		// SpeedRequestCount Requests per prompt timed for speed, at most.
+		SpeedRequestCount int `json:"speedRequestCount"`
+	} `json:"passes"`
+
+	// Problems What stops a start with these choices. Empty: it can start.
+	Problems []ModelMigrationEstimateProblems `json:"problems"`
+
+	// PromptsOnOtherModel Prompts compared with the model they were recorded on, not the one named in use.
+	PromptsOnOtherModel []struct {
+		BaselineModel string `json:"baselineModel"`
+
+		// Problem Set when Roark cannot run that model: the prompt is left out of the run.
+		Problem      *ModelMigrationEstimatePromptsOnOtherModelProblem `json:"problem"`
+		PromptKey    string                                            `json:"promptKey"`
+		RequestCount int                                               `json:"requestCount"`
+	} `json:"promptsOnOtherModel"`
+	RecordedModels []struct {
+		Model        string `json:"model"`
+		RequestCount int    `json:"requestCount"`
+	} `json:"recordedModels"`
+
+	// Settings Each candidate, in the order given.
+	Settings []struct {
+		// ApiFamily The family most of its requests run on. Null when it has a problem.
+		ApiFamily *ModelMigrationEstimateSettingsApiFamily `json:"apiFamily"`
+
+		// ApiFamilyMixed Its requests run on both families.
+		ApiFamilyMixed bool `json:"apiFamilyMixed"`
+
+		// ApiFamilyNotConfirmed Run on the Responses API although you did not know whether requests may move to it. The result asks you.
+		ApiFamilyNotConfirmed bool `json:"apiFamilyNotConfirmed"`
+		CallCount             int  `json:"callCount"`
+
+		// HighUsdMicros What you pay, high: the most it can be charged. Null while Roark's charge is not set. In millionths of a dollar.
+		HighUsdMicros *float64 `json:"highUsdMicros"`
+
+		// LowUsdMicros What you pay, low. Null while Roark's charge is not set. In millionths of a dollar.
+		LowUsdMicros *float64 `json:"lowUsdMicros"`
+		Model        string   `json:"model"`
+
+		// ModelCostHighUsdMicros Model cost at the providers' prices, high. In millionths of a dollar.
+		ModelCostHighUsdMicros float64 `json:"modelCostHighUsdMicros"`
+
+		// ModelCostLowUsdMicros Model cost at the providers' prices, low. In millionths of a dollar.
+		ModelCostLowUsdMicros float64 `json:"modelCostLowUsdMicros"`
+		NotRun                []struct {
+			Reason       ModelMigrationEstimateSettingsNotRunReason `json:"reason"`
+			RequestCount int                                        `json:"requestCount"`
+		} `json:"notRun"`
+
+		// Problem Set for a setting that cannot be run. It costs nothing.
+		Problem         *ModelMigrationEstimateSettingsProblem `json:"problem"`
+		ReasoningEffort *string                                `json:"reasoningEffort"`
+		RequestCount    int                                    `json:"requestCount"`
+	} `json:"settings"`
+
+	// Simulation The run's simulated conversations, counted in `stages` and the totals: scenarios written from the recorded conversations of each compared prompt, each one kept after its dry run played three times on the model in use and on every setting, and graded. Priced as a typical run makes them. Their budget is twice the typical cost, fixed at the start: once they have spent it, or what the cap leaves, they stop and the run goes on to its result without them. Null for a project whose runs do not simulate, or when nothing of the set can be simulated or priced.
+	Simulation *struct {
+		// BudgetUsdMicros The most you pay for them. In millionths of a dollar.
+		BudgetUsdMicros *float64 `json:"budgetUsdMicros"`
+
+		// CallCount Calls a typical run makes for them.
+		CallCount int `json:"callCount"`
+
+		// ConversationCount Conversations a typical run plays, over every side: the scenarios it keeps after their dry runs, three times each, not counting the dry runs.
+		ConversationCount int `json:"conversationCount"`
+
+		// ModelCostBudgetUsdMicros Model cost of their budget. In millionths of a dollar.
+		ModelCostBudgetUsdMicros float64 `json:"modelCostBudgetUsdMicros"`
+
+		// ModelCostTypicalUsdMicros Model cost of a typical run of them. In millionths of a dollar.
+		ModelCostTypicalUsdMicros float64 `json:"modelCostTypicalUsdMicros"`
+
+		// ScenarioCount Scenarios asked for, ten per compared prompt.
+		ScenarioCount int `json:"scenarioCount"`
+
+		// TypicalUsdMicros What you pay for a typical run of them. In millionths of a dollar.
+		TypicalUsdMicros *float64 `json:"typicalUsdMicros"`
+	} `json:"simulation"`
+
+	// Stages The cost per kind of call.
+	Stages []struct {
+		CallCount int `json:"callCount"`
+
+		// CallCountIsTypical True for a stage of the simulated conversations: the count is what a typical run makes, the low its typical cost and the high twice that. Those stages share one budget, their highs summed (`simulation.budgetUsdMicros`).
+		CallCountIsTypical    bool     `json:"callCountIsTypical"`
+		CallCountIsUpperBound bool     `json:"callCountIsUpperBound"`
+		HighUsdMicros         *float64 `json:"highUsdMicros"`
+
+		// Included False for a stage this version does not run.
+		Included               bool                              `json:"included"`
+		LowUsdMicros           *float64                          `json:"lowUsdMicros"`
+		ModelCostHighUsdMicros *float64                          `json:"modelCostHighUsdMicros"`
+		ModelCostLowUsdMicros  *float64                          `json:"modelCostLowUsdMicros"`
+		Stage                  ModelMigrationEstimateStagesStage `json:"stage"`
+	} `json:"stages"`
+	TotalCallCount int `json:"totalCallCount"`
+
+	// TotalHighUsdMicros What you pay for the run, high: the most it can be charged, and the cap to start with. In millionths of a dollar.
+	TotalHighUsdMicros *float64 `json:"totalHighUsdMicros"`
+
+	// TotalLowUsdMicros What you pay for the run, low. In millionths of a dollar.
+	TotalLowUsdMicros *float64 `json:"totalLowUsdMicros"`
+
+	// UnknownRecordedNames Requests recorded under a name Roark does not know, run on the model named in use.
+	UnknownRecordedNames []struct {
+		PromptKey    string `json:"promptKey"`
+		RecordedName string `json:"recordedName"`
+		RequestCount int    `json:"requestCount"`
+	} `json:"unknownRecordedNames"`
+
+	// UnpricedRecordedModels Requests recorded on a model Roark has no price for. A start is refused.
+	UnpricedRecordedModels []struct {
+		PromptKey    string `json:"promptKey"`
+		RecordedName string `json:"recordedName"`
+		RequestCount int    `json:"requestCount"`
+	} `json:"unpricedRecordedModels"`
+}
+
+// ModelMigrationEstimateModelInUseNotRunReason defines model for ModelMigrationEstimate.ModelInUse.NotRun.Reason.
+type ModelMigrationEstimateModelInUseNotRunReason string
+
+// ModelMigrationEstimateNotSimulatedReason Why a run on this set plays no simulated conversations, as far as the set alone tells. `HELPER_PROMPT`: a router, guard, signal, filler or other helper prompt takes part. `PROMPT_NOT_COMPARED`: an agent prompt is left out of the run. `AGENTS_NOT_HANDED_OVER`: several agent prompts, and no tool to hand the conversation between them. Null when it may simulate, and for a project whose runs do not simulate.
+type ModelMigrationEstimateNotSimulatedReason string
+
+// ModelMigrationEstimateProblems defines model for ModelMigrationEstimate.Problems.
+type ModelMigrationEstimateProblems string
+
+// ModelMigrationEstimatePromptsOnOtherModelProblem Set when Roark cannot run that model: the prompt is left out of the run.
+type ModelMigrationEstimatePromptsOnOtherModelProblem string
+
+// ModelMigrationEstimateSettingsApiFamily The family most of its requests run on. Null when it has a problem.
+type ModelMigrationEstimateSettingsApiFamily string
+
+// ModelMigrationEstimateSettingsNotRunReason defines model for ModelMigrationEstimate.Settings.NotRun.Reason.
+type ModelMigrationEstimateSettingsNotRunReason string
+
+// ModelMigrationEstimateSettingsProblem Set for a setting that cannot be run. It costs nothing.
+type ModelMigrationEstimateSettingsProblem string
+
+// ModelMigrationEstimateStagesStage defines model for ModelMigrationEstimate.Stages.Stage.
+type ModelMigrationEstimateStagesStage string
+
+// ModelMigrationEstimateInput The choices to work out a cost for
+type ModelMigrationEstimateInput struct {
+	// Candidates One to six settings, each a different model or a different reasoning effort.
+	Candidates []ModelMigrationCandidateInput `json:"candidates"`
+
+	// CurrentModel The provider's name for the model in use, one the models list says `canBeCurrent`. Each prompt is compared with the model its requests were recorded on; this one stands in where they name none Roark knows.
+	//
+	// Example: gpt-4.1
+	CurrentModel string `json:"currentModel"`
+
+	// PlatformAnswers What you know about the platform your agents run on. NOT_KNOWN is an answer: a finding that rests on it becomes an open question of the result.
+	PlatformAnswers ModelMigrationPlatformAnswersInput `json:"platformAnswers"`
+
+	// ReplaySetId A set of recorded requests whose status is READY.
+	ReplaySetId string `json:"replaySetId"`
+}
+
+// ModelMigrationModelOptions The models a migration can be started with. `canBeCurrent`: can be named as the model in use. `canBeTested`: can be a candidate. A model with either false is listed with its `blockedReason`. A reasoning effort with `needsResponsesApi` can only be asked for on the Responses API.
+type ModelMigrationModelOptions struct {
+	MaxSettingCount int `json:"maxSettingCount"`
+	Models          []struct {
+		ApiFamilies            []ModelMigrationModelOptionsModelsApiFamilies        `json:"apiFamilies"`
+		BlockedReason          *ModelMigrationModelOptionsModelsBlockedReason       `json:"blockedReason"`
+		CanBeCurrent           bool                                                 `json:"canBeCurrent"`
+		CanBeTested            bool                                                 `json:"canBeTested"`
+		ChatCompletionsTools   ModelMigrationModelOptionsModelsChatCompletionsTools `json:"chatCompletionsTools"`
+		DefaultReasoningEffort *string                                              `json:"defaultReasoningEffort"`
+		Deprecated             bool                                                 `json:"deprecated"`
+		Model                  string                                               `json:"model"`
+		Name                   string                                               `json:"name"`
+		ReasoningEfforts       []struct {
+			NeedsResponsesApi bool   `json:"needsResponsesApi"`
+			ReasoningEffort   string `json:"reasoningEffort"`
+		} `json:"reasoningEfforts"`
+	} `json:"models"`
+}
+
+// ModelMigrationModelOptionsModelsApiFamilies defines model for ModelMigrationModelOptions.Models.ApiFamilies.
+type ModelMigrationModelOptionsModelsApiFamilies string
+
+// ModelMigrationModelOptionsModelsBlockedReason defines model for ModelMigrationModelOptions.Models.BlockedReason.
+type ModelMigrationModelOptionsModelsBlockedReason string
+
+// ModelMigrationModelOptionsModelsChatCompletionsTools defines model for ModelMigrationModelOptions.Models.ChatCompletionsTools.
+type ModelMigrationModelOptionsModelsChatCompletionsTools string
+
+// ModelMigrationPlatformAnswersInput What you know about the platform your agents run on. NOT_KNOWN is an answer: a finding that rests on it becomes an open question of the result.
+type ModelMigrationPlatformAnswersInput struct {
+	// ApiFamilyMayChange May requests move between Chat Completions and Responses?
+	ApiFamilyMayChange ModelMigrationPlatformAnswersInputApiFamilyMayChange `json:"apiFamilyMayChange"`
+
+	// ReasoningEffortPerPrompt Can reasoning effort be set for each prompt on its own?
+	ReasoningEffortPerPrompt ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt `json:"reasoningEffortPerPrompt"`
+}
+
+// ModelMigrationPlatformAnswersInputApiFamilyMayChange May requests move between Chat Completions and Responses?
+type ModelMigrationPlatformAnswersInputApiFamilyMayChange string
+
+// ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt Can reasoning effort be set for each prompt on its own?
+type ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt string
+
+// ModelMigrationReplaySet A file of recorded requests and what a check of it found
+type ModelMigrationReplaySet struct {
+	ByteCount int `json:"byteCount"`
+
+	// CheckedAt When the check ended (ISO 8601).
+	CheckedAt         *string `json:"checkedAt"`
+	ConversationCount *int    `json:"conversationCount"`
+
+	// CreatedAt When the set was made (ISO 8601).
+	CreatedAt string `json:"createdAt"`
+
+	// Files For a zip: its files by what became of them. READ, NO_REQUESTS, NOT_READ (only .json, .jsonl and .ndjson are read), NOT_JSON, TOO_LARGE, OVER_LIMIT, UNSAFE_NAME, ENCRYPTED, UNSUPPORTED_COMPRESSION, NESTED_ZIP, DAMAGED. Empty for anything else.
+	Files []struct {
+		FileCount int                                 `json:"fileCount"`
+		Outcome   ModelMigrationReplaySetFilesOutcome `json:"outcome"`
+	} `json:"files"`
+
+	// Format How the file was written. JSON_LINES: one request a line. JSON: one document, an array of requests or one request. ZIP: a zip of JSON and JSON Lines files. Null until checked.
+	Format *ModelMigrationReplaySetFormat `json:"format"`
+	Id     openapi_types.UUID             `json:"id"`
+
+	// Issues The first 50 reasons records were skipped: the file inside a zip (null otherwise), the line or array item from 1 (0 for the whole file), where in it, and why. A reason never repeats a value from the file.
+	Issues []struct {
+		File   *string `json:"file"`
+		Line   int     `json:"line"`
+		Path   string  `json:"path"`
+		Reason string  `json:"reason"`
+	} `json:"issues"`
+
+	// Models The models the requests were recorded on.
+	Models []string `json:"models"`
+	Name   string   `json:"name"`
+
+	// Prompts Per prompt: its requests, the model it is compared with, and the API family it uses.
+	Prompts []struct {
+		ApiFamily            *ModelMigrationReplaySetPromptsApiFamily `json:"apiFamily"`
+		BaselineModel        *string                                  `json:"baselineModel"`
+		BaselineRecordedName *string                                  `json:"baselineRecordedName"`
+		ConversationCount    int                                      `json:"conversationCount"`
+		Key                  string                                   `json:"key"`
+		Kind                 *ModelMigrationReplaySetPromptsKind      `json:"kind"`
+		Models               []string                                 `json:"models"`
+		Name                 string                                   `json:"name"`
+		RecordedModels       []struct {
+			Model              string `json:"model"`
+			RecordedName       string `json:"recordedName"`
+			RequestCount       int    `json:"requestCount"`
+			UsableRequestCount int    `json:"usableRequestCount"`
+		} `json:"recordedModels"`
+		RequestCount int `json:"requestCount"`
+		TokenCheck   *struct {
+			CheckedRequestCount   int `json:"checkedRequestCount"`
+			DifferingRequestCount int `json:"differingRequestCount"`
+			UncheckedRequestCount int `json:"uncheckedRequestCount"`
+		} `json:"tokenCheck"`
+		UsableRequestCount int `json:"usableRequestCount"`
+	} `json:"prompts"`
+
+	// RefusedLineCount Records skipped in all.
+	RefusedLineCount int `json:"refusedLineCount"`
+
+	// RefusedReason NOTHING_USABLE: no record is a request that can be replayed. TOO_MANY_REQUESTS: more requests than one set holds. TOO_MANY_RECORDS: more records than a check reads, counting those that are not requests. EMPTY and INVALID_LINES are given only on sets checked before NOTHING_USABLE.
+	RefusedReason *ModelMigrationReplaySetRefusedReason `json:"refusedReason"`
+
+	// RequestCount Requests in the file. Null until checked.
+	RequestCount *int `json:"requestCount"`
+
+	// Skipped Records that were not read as requests, by reason: NOT_UTF_8, TOO_LONG, NOT_JSON, NOT_A_REQUEST (`issues` says how), DUPLICATE_REQUEST_ID. A record is a line, or an item of a JSON array. Skipped records never refuse a set by themselves.
+	Skipped []struct {
+		Reason      ModelMigrationReplaySetSkippedReason `json:"reason"`
+		RecordCount int                                  `json:"recordCount"`
+	} `json:"skipped"`
+
+	// Status AWAITING_UPLOAD: waiting for the file and the submit. CHECKING: being read, which can wait its turn; ask again. READY: it can be used. REFUSED: it cannot; make a new set and upload again.
+	Status ModelMigrationReplaySetStatus `json:"status"`
+
+	// SubmittedAt When the file was submitted (ISO 8601).
+	SubmittedAt *string `json:"submittedAt"`
+
+	// TokenCheck Whether the rebuilt requests have the tokens their answers report. Null for a set that is not READY.
+	TokenCheck *struct {
+		CheckedRequestCount   int   `json:"checkedRequestCount"`
+		DifferingLines        []int `json:"differingLines"`
+		DifferingRequestCount int   `json:"differingRequestCount"`
+		Unchecked             []struct {
+			Reason       ModelMigrationReplaySetTokenCheckUncheckedReason `json:"reason"`
+			RequestCount int                                              `json:"requestCount"`
+		} `json:"unchecked"`
+	} `json:"tokenCheck"`
+
+	// Unusable Accepted requests that cannot be replayed, by reason.
+	Unusable []struct {
+		Reason       ModelMigrationReplaySetUnusableReason `json:"reason"`
+		RequestCount int                                   `json:"requestCount"`
+	} `json:"unusable"`
+
+	// UsableRequestCount Requests that can be replayed and compared. Null until checked.
+	UsableRequestCount *int `json:"usableRequestCount"`
+
+	// Warnings What the file does not cover well. A warning never refuses a set.
+	Warnings []struct {
+		Detail       string                              `json:"detail"`
+		Kind         ModelMigrationReplaySetWarningsKind `json:"kind"`
+		PromptKey    *string                             `json:"promptKey"`
+		RequestCount int                                 `json:"requestCount"`
+	} `json:"warnings"`
+}
+
+// ModelMigrationReplaySetFilesOutcome defines model for ModelMigrationReplaySet.Files.Outcome.
+type ModelMigrationReplaySetFilesOutcome string
+
+// ModelMigrationReplaySetFormat How the file was written. JSON_LINES: one request a line. JSON: one document, an array of requests or one request. ZIP: a zip of JSON and JSON Lines files. Null until checked.
+type ModelMigrationReplaySetFormat string
+
+// ModelMigrationReplaySetPromptsApiFamily defines model for ModelMigrationReplaySet.Prompts.ApiFamily.
+type ModelMigrationReplaySetPromptsApiFamily string
+
+// ModelMigrationReplaySetPromptsKind defines model for ModelMigrationReplaySet.Prompts.Kind.
+type ModelMigrationReplaySetPromptsKind string
+
+// ModelMigrationReplaySetRefusedReason NOTHING_USABLE: no record is a request that can be replayed. TOO_MANY_REQUESTS: more requests than one set holds. TOO_MANY_RECORDS: more records than a check reads, counting those that are not requests. EMPTY and INVALID_LINES are given only on sets checked before NOTHING_USABLE.
+type ModelMigrationReplaySetRefusedReason string
+
+// ModelMigrationReplaySetSkippedReason defines model for ModelMigrationReplaySet.Skipped.Reason.
+type ModelMigrationReplaySetSkippedReason string
+
+// ModelMigrationReplaySetStatus AWAITING_UPLOAD: waiting for the file and the submit. CHECKING: being read, which can wait its turn; ask again. READY: it can be used. REFUSED: it cannot; make a new set and upload again.
+type ModelMigrationReplaySetStatus string
+
+// ModelMigrationReplaySetTokenCheckUncheckedReason defines model for ModelMigrationReplaySet.TokenCheck.Unchecked.Reason.
+type ModelMigrationReplaySetTokenCheckUncheckedReason string
+
+// ModelMigrationReplaySetUnusableReason defines model for ModelMigrationReplaySet.Unusable.Reason.
+type ModelMigrationReplaySetUnusableReason string
+
+// ModelMigrationReplaySetWarningsKind defines model for ModelMigrationReplaySet.Warnings.Kind.
+type ModelMigrationReplaySetWarningsKind string
+
+// ModelMigrationReplaySetUpload Where and how to send the file: one PUT of the whole file as the body, nothing else. Then submit the set.
+type ModelMigrationReplaySetUpload struct {
+	// ExpiresAt When the link stops working, 15 minutes after it was made (ISO 8601).
+	ExpiresAt string `json:"expiresAt"`
+
+	// Headers Send exactly these headers, whatever the file is: JSON Lines, a JSON document, or a zip of them. Any other size or type is refused by the link.
+	Headers struct {
+		// ContentLength The `byteCount` the set was made with.
+		ContentLength string                                          `json:"Content-Length"`
+		ContentType   ModelMigrationReplaySetUploadHeadersContentType `json:"Content-Type"`
+	} `json:"headers"`
+	Method ModelMigrationReplaySetUploadMethod `json:"method"`
+
+	// Url The signed link to send the file to.
+	Url string `json:"url"`
+}
+
+// ModelMigrationReplaySetUploadHeadersContentType defines model for ModelMigrationReplaySetUpload.Headers.ContentType.
+type ModelMigrationReplaySetUploadHeadersContentType string
+
+// ModelMigrationReplaySetUploadMethod defines model for ModelMigrationReplaySetUpload.Method.
+type ModelMigrationReplaySetUploadMethod string
+
+// ModelMigrationResult The result of a model migration
+type ModelMigrationResult struct {
+	// Candidates Each setting compared, with its outcome.
+	Candidates []struct {
+		ChangeCount     *int                                  `json:"changeCount"`
+		Id              string                                `json:"id"`
+		Label           string                                `json:"label"`
+		Model           string                                `json:"model"`
+		Outcome         ModelMigrationResultCandidatesOutcome `json:"outcome"`
+		OutcomeLabel    string                                `json:"outcomeLabel"`
+		PlatformChanges []struct {
+			Detail  string  `json:"detail"`
+			Summary *string `json:"summary,omitempty"`
+			Title   string  `json:"title"`
+		} `json:"platformChanges"`
+		Reason           *string                            `json:"reason,omitempty"`
+		ReasonSummary    *string                            `json:"reasonSummary,omitempty"`
+		Role             ModelMigrationResultCandidatesRole `json:"role"`
+		Settings         *string                            `json:"settings,omitempty"`
+		SettingsByPrompt []struct {
+			Label                 string   `json:"label"`
+			MeasuredAsCandidateId *string  `json:"measuredAsCandidateId,omitempty"`
+			PromptIds             []string `json:"promptIds"`
+			Settings              string   `json:"settings"`
+		} `json:"settingsByPrompt"`
+	} `json:"candidates"`
+
+	// Comparison The model in use against itself and each setting, in total and per prompt. Null for a result that does not carry it.
+	Comparison *struct {
+		Current struct {
+			Always    int `json:"always"`
+			Never     int `json:"never"`
+			NotRun    int `json:"notRun"`
+			Sometimes int `json:"sometimes"`
+		} `json:"current"`
+		Prompts []struct {
+			Current struct {
+				Always    int `json:"always"`
+				Never     int `json:"never"`
+				NotRun    int `json:"notRun"`
+				Sometimes int `json:"sometimes"`
+			} `json:"current"`
+			PromptId string `json:"promptId"`
+			Settings []struct {
+				CandidateId    string                                              `json:"candidateId"`
+				CutByTestCount int                                                 `json:"cutByTestCount"`
+				Level          *ModelMigrationResultComparisonPromptsSettingsLevel `json:"level"`
+				NotRunCount    int                                                 `json:"notRunCount"`
+				Of             int                                                 `json:"of"`
+				Same           int                                                 `json:"same"`
+			} `json:"settings"`
+		} `json:"prompts"`
+		Settings []struct {
+			CandidateId      string                                                  `json:"candidateId"`
+			CutByTestCount   int                                                     `json:"cutByTestCount"`
+			Level            *ModelMigrationResultComparisonSettingsLevel            `json:"level"`
+			NotRunCount      int                                                     `json:"notRunCount"`
+			Of               int                                                     `json:"of"`
+			Same             int                                                     `json:"same"`
+			WorstPromptLevel *ModelMigrationResultComparisonSettingsWorstPromptLevel `json:"worstPromptLevel"`
+		} `json:"settings"`
+	} `json:"comparison"`
+	CurrentModel struct {
+		Label string `json:"label"`
+		Model string `json:"model"`
+	} `json:"currentModel"`
+
+	// Evidence Null for an imported result, which says what it rests on in its own words.
+	Evidence *ModelMigrationResultEvidence `json:"evidence"`
+
+	// LevelRule What a level means. OK: the same on every settled request. LOW: short by at most the larger of `shortByAtLeast` requests and `shortByAtMostShare` of them. BAD: short by more.
+	LevelRule *struct {
+		ShortByAtLeast     int     `json:"shortByAtLeast"`
+		ShortByAtMostShare float64 `json:"shortByAtMostShare"`
+	} `json:"levelRule"`
+
+	// OpenQuestions What only you can decide, each with its possible answers and what follows from each. Answer them on the result page.
+	OpenQuestions []struct {
+		Answers []struct {
+			Answer string                                         `json:"answer"`
+			Basis  *ModelMigrationResultOpenQuestionsAnswersBasis `json:"basis,omitempty"`
+			Change string                                         `json:"change"`
+			Id     *string                                        `json:"id,omitempty"`
+			Rerun  *struct {
+				Estimate struct {
+					Minutes      int `json:"minutes"`
+					RequestCount int `json:"requestCount"`
+					UsdMicros    int `json:"usdMicros"`
+				} `json:"estimate"`
+			} `json:"rerun,omitempty"`
+		} `json:"answers"`
+		Detail         string                                `json:"detail"`
+		Id             string                                `json:"id"`
+		Kind           ModelMigrationResultOpenQuestionsKind `json:"kind"`
+		PartId         *string                               `json:"partId,omitempty"`
+		Question       string                                `json:"question"`
+		RelatedPartIds []string                              `json:"relatedPartIds"`
+		Requests       []struct {
+			ConversationNumber int     `json:"conversationNumber"`
+			Note               *string `json:"note,omitempty"`
+			PromptId           string  `json:"promptId"`
+			RequestId          string  `json:"requestId"`
+			Title              string  `json:"title"`
+			TurnNumber         *int    `json:"turnNumber"`
+		} `json:"requests"`
+		SyntheticSetId *string `json:"syntheticSetId,omitempty"`
+	} `json:"openQuestions"`
+
+	// Parts Each part of the pipeline (an agent, the router, a kind of behaviour) with its verdict and, per check, how often each setting did the same as the model in use on the settled requests.
+	Parts []struct {
+		Basis  ModelMigrationResultPartsBasis `json:"basis"`
+		Checks []struct {
+			Current struct {
+				Always    int `json:"always"`
+				Never     int `json:"never"`
+				NotRun    int `json:"notRun"`
+				Sometimes int `json:"sometimes"`
+			} `json:"current"`
+			Detail *string `json:"detail,omitempty"`
+			Id     string  `json:"id"`
+			Label  string  `json:"label"`
+			Noisy  bool    `json:"noisy"`
+			Note   *string `json:"note,omitempty"`
+			Scores []struct {
+				CandidateId *string                                      `json:"candidateId"`
+				Level       *ModelMigrationResultPartsChecksScoresLevel  `json:"level"`
+				Of          *int                                         `json:"of"`
+				Same        *int                                         `json:"same"`
+				Variant     ModelMigrationResultPartsChecksScoresVariant `json:"variant"`
+			} `json:"scores"`
+			Tolerance int `json:"tolerance"`
+		} `json:"checks"`
+		Detail       *string  `json:"detail,omitempty"`
+		Id           string   `json:"id"`
+		Indicative   bool     `json:"indicative"`
+		Label        string   `json:"label"`
+		PromptIds    []string `json:"promptIds"`
+		RequestCount int      `json:"requestCount"`
+		SettledCount int      `json:"settledCount"`
+		Verdict      struct {
+			Label   string                                  `json:"label"`
+			Note    *string                                 `json:"note,omitempty"`
+			Outcome ModelMigrationResultPartsVerdictOutcome `json:"outcome"`
+		} `json:"verdict"`
+	} `json:"parts"`
+
+	// ResultVersion Names this result. It changes when the result is replaced.
+	ResultVersion string `json:"resultVersion"`
+
+	// Verdict The verdict, its headline and its paragraph. `recommendedCandidateId` is null when the answer is to stay, and always for a result that rests on recorded requests only.
+	Verdict struct {
+		Headline               string                             `json:"headline"`
+		Indicative             bool                               `json:"indicative"`
+		Outcome                ModelMigrationResultVerdictOutcome `json:"outcome"`
+		RecommendedCandidateId *string                            `json:"recommendedCandidateId"`
+		Summary                string                             `json:"summary"`
+		SummaryLine            *string                            `json:"summaryLine,omitempty"`
+	} `json:"verdict"`
+}
+
+// ModelMigrationResultCandidatesOutcome defines model for ModelMigrationResult.Candidates.Outcome.
+type ModelMigrationResultCandidatesOutcome string
+
+// ModelMigrationResultCandidatesRole defines model for ModelMigrationResult.Candidates.Role.
+type ModelMigrationResultCandidatesRole string
+
+// ModelMigrationResultComparisonPromptsSettingsLevel defines model for ModelMigrationResult.Comparison.Prompts.Settings.Level.
+type ModelMigrationResultComparisonPromptsSettingsLevel string
+
+// ModelMigrationResultComparisonSettingsLevel defines model for ModelMigrationResult.Comparison.Settings.Level.
+type ModelMigrationResultComparisonSettingsLevel string
+
+// ModelMigrationResultComparisonSettingsWorstPromptLevel defines model for ModelMigrationResult.Comparison.Settings.WorstPromptLevel.
+type ModelMigrationResultComparisonSettingsWorstPromptLevel string
+
+// ModelMigrationResultEvidence Null for an imported result, which says what it rests on in its own words.
+type ModelMigrationResultEvidence string
+
+// ModelMigrationResultOpenQuestionsAnswersBasis defines model for ModelMigrationResult.OpenQuestions.Answers.Basis.
+type ModelMigrationResultOpenQuestionsAnswersBasis string
+
+// ModelMigrationResultOpenQuestionsKind defines model for ModelMigrationResult.OpenQuestions.Kind.
+type ModelMigrationResultOpenQuestionsKind string
+
+// ModelMigrationResultPartsBasis defines model for ModelMigrationResult.Parts.Basis.
+type ModelMigrationResultPartsBasis string
+
+// ModelMigrationResultPartsChecksScoresLevel defines model for ModelMigrationResult.Parts.Checks.Scores.Level.
+type ModelMigrationResultPartsChecksScoresLevel string
+
+// ModelMigrationResultPartsChecksScoresVariant defines model for ModelMigrationResult.Parts.Checks.Scores.Variant.
+type ModelMigrationResultPartsChecksScoresVariant string
+
+// ModelMigrationResultPartsVerdictOutcome defines model for ModelMigrationResult.Parts.Verdict.Outcome.
+type ModelMigrationResultPartsVerdictOutcome string
+
+// ModelMigrationResultVerdictOutcome defines model for ModelMigrationResult.Verdict.Outcome.
+type ModelMigrationResultVerdictOutcome string
+
+// ModelMigrationRun A run Roark makes: what was asked for, where it is and what it has spent.
+type ModelMigrationRun struct {
+	// CanContinue Whether `POST /v1/model-migration/{migrationId}/continue` carries the run on.
+	CanContinue bool `json:"canContinue"`
+
+	// CanFinish Whether `POST /v1/model-migration/{migrationId}/finish` writes a result from what the run has done, with no more calls.
+	CanFinish bool `json:"canFinish"`
+
+	// Candidates The settings every prompt is compared with, with the API family Roark chose for each.
+	Candidates []struct {
+		ApiFamily             *ModelMigrationRunCandidatesApiFamily    `json:"apiFamily"`
+		ApiFamilyNotConfirmed bool                                     `json:"apiFamilyNotConfirmed"`
+		Model                 string                                   `json:"model"`
+		NotRunReason          *ModelMigrationRunCandidatesNotRunReason `json:"notRunReason"`
+		ReasoningEffort       *string                                  `json:"reasoningEffort"`
+		ServiceTier           *string                                  `json:"serviceTier"`
+		Verbosity             *string                                  `json:"verbosity"`
+	} `json:"candidates"`
+
+	// CannotFinishReason Why a stopped run cannot be finished with what it has yet. Continue it instead.
+	CannotFinishReason *ModelMigrationRunCannotFinishReason `json:"cannotFinishReason"`
+
+	// EstimateAtStart The totals of the estimate the run was started on, the range its estimate showed. For a run started with simulation on, they count its simulated conversations from their typical cost to their budget, both kept in `simulation`; that is null for a run started with simulation off, or whose prompts are known at the start not to simulate. A run that has it can still find its prompts cannot be simulated, and then spends none of it.
+	EstimateAtStart *struct {
+		ChargeBps              *int `json:"chargeBps"`
+		ModelCostHighUsdMicros int  `json:"modelCostHighUsdMicros"`
+		ModelCostLowUsdMicros  int  `json:"modelCostLowUsdMicros"`
+		Simulation             *struct {
+			BudgetUsdMicros  int `json:"budgetUsdMicros"`
+			TypicalUsdMicros int `json:"typicalUsdMicros"`
+		} `json:"simulation"`
+		TotalCallCount     int  `json:"totalCallCount"`
+		TotalHighUsdMicros *int `json:"totalHighUsdMicros"`
+		TotalLowUsdMicros  *int `json:"totalLowUsdMicros"`
+	} `json:"estimateAtStart"`
+
+	// EstimatedSpentUsdMicros The part of spentUsdMicros that is an estimate. In millionths of a dollar.
+	EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
+
+	// Failure Set while the status is FAILED. MODEL_ACCESS_REFUSED: a provider refused Roark's access to a model. REQUEST_REJECTED: a model refuses the requests as sent. PROVIDER_UNAVAILABLE: calls kept failing after their retries. RESULT_NOT_WRITTEN: every call was made and the result could not be written; finish it. RUN_NOT_ENABLED: starting migrations was switched off for the project while it ran. INTERNAL: a fault of Roark's own.
+	Failure *struct {
+		CanContinue bool                         `json:"canContinue"`
+		Code        ModelMigrationRunFailureCode `json:"code"`
+	} `json:"failure"`
+
+	// NoCallerDetailsConfirmedAt When it was confirmed that the recorded requests hold no caller details (ISO 8601).
+	NoCallerDetailsConfirmedAt *string `json:"noCallerDetailsConfirmedAt"`
+
+	// NoCallerDetailsConfirmedBy Who confirmed it. Null when that person no longer exists.
+	NoCallerDetailsConfirmedBy *struct {
+		Id   openapi_types.UUID `json:"id"`
+		Name *string            `json:"name"`
+	} `json:"noCallerDetailsConfirmedBy"`
+
+	// PlannedCalls Calls planned per side over every stage. Empty until the plan is made.
+	PlannedCalls []struct {
+		CallCount int `json:"callCount"`
+
+		// CandidateIndex The setting's place in `candidates`, from 0. Null for the model in use.
+		CandidateIndex *int `json:"candidateIndex"`
+	} `json:"plannedCalls"`
+	PlatformAnswers *struct {
+		ApiFamilyMayChange       ModelMigrationRunPlatformAnswersApiFamilyMayChange       `json:"apiFamilyMayChange"`
+		HandoverToSelf           ModelMigrationRunPlatformAnswersHandoverToSelf           `json:"handoverToSelf"`
+		ReasoningEffortPerPrompt ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt `json:"reasoningEffortPerPrompt"`
+		SilenceFallback          ModelMigrationRunPlatformAnswersSilenceFallback          `json:"silenceFallback"`
+	} `json:"platformAnswers"`
+
+	// Prompts Per prompt, the model it is compared against, fixed when the run started.
+	Prompts []struct {
+		BaselineModel     string                                     `json:"baselineModel"`
+		BaselineSource    ModelMigrationRunPromptsBaselineSource     `json:"baselineSource"`
+		NotComparedReason *ModelMigrationRunPromptsNotComparedReason `json:"notComparedReason"`
+		PromptKey         string                                     `json:"promptKey"`
+	} `json:"prompts"`
+	ReplaySetId *openapi_types.UUID `json:"replaySetId"`
+
+	// ResultOnlyFrom Set when continue and finish only write the result from the answers the run has: no call, no charge, and the cap kept.
+	ResultOnlyFrom *ModelMigrationRunResultOnlyFrom `json:"resultOnlyFrom"`
+
+	// Sides The same calls per model and settings. The model in use has entries of its own. Roark's own scenario writer, simulated caller and grader are counted in stages and in the run's spend, not here.
+	Sides []struct {
+		ApiFamily ModelMigrationRunSidesApiFamily `json:"apiFamily"`
+
+		// CallCount Calls started so far.
+		CallCount int `json:"callCount"`
+
+		// EndedCallCount Calls that have ended, answered or not.
+		EndedCallCount int `json:"endedCallCount"`
+
+		// EstimatedSpentUsdMicros The part of spentUsdMicros that is an estimate: calls whose cost could not be known, charged at the most they could have cost. In millionths of a dollar.
+		EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
+
+		// FailedCallCount Calls that still had an error after their retries.
+		FailedCallCount int     `json:"failedCallCount"`
+		Model           string  `json:"model"`
+		ReasoningEffort *string `json:"reasoningEffort"`
+
+		// RejectedCallCount Calls the model refused as they were sent.
+		RejectedCallCount int `json:"rejectedCallCount"`
+
+		// SpentUsdMicros What these calls cost you. In millionths of a dollar.
+		SpentUsdMicros float64 `json:"spentUsdMicros"`
+	} `json:"sides"`
+
+	// SpendCapChangedAt When the cap was last changed after the start (ISO 8601).
+	SpendCapChangedAt *string `json:"spendCapChangedAt"`
+
+	// SpendCapUsdMicros The cap. The run stops at it with what it has. In millionths of a dollar.
+	SpendCapUsdMicros *float64 `json:"spendCapUsdMicros"`
+
+	// SpentUsdMicros What the run has cost you so far. In millionths of a dollar.
+	SpentUsdMicros float64 `json:"spentUsdMicros"`
+
+	// Stage Where the run is. Null until it has begun its first stage.
+	Stage *ModelMigrationRunStage `json:"stage"`
+
+	// StageResults Per stage that has ended, what it found, as figures.
+	StageResults []struct {
+		Figures []struct {
+			CandidateIndex *int                                    `json:"candidateIndex"`
+			Key            ModelMigrationRunStageResultsFiguresKey `json:"key"`
+			Value          float64                                 `json:"value"`
+		} `json:"figures"`
+		NotRun []struct {
+			CandidateIndex *int   `json:"candidateIndex"`
+			Reason         string `json:"reason"`
+			RequestCount   int    `json:"requestCount"`
+		} `json:"notRun"`
+		Stage ModelMigrationRunStageResultsStage `json:"stage"`
+	} `json:"stageResults"`
+
+	// Stages One entry per kind of call the run has made so far.
+	Stages []struct {
+		// CallCount Calls started so far.
+		CallCount int `json:"callCount"`
+
+		// EndedCallCount Calls that have ended, answered or not.
+		EndedCallCount int `json:"endedCallCount"`
+
+		// EstimatedSpentUsdMicros The part of spentUsdMicros that is an estimate: calls whose cost could not be known, charged at the most they could have cost. In millionths of a dollar.
+		EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
+
+		// FailedCallCount Calls that still had an error after their retries.
+		FailedCallCount int `json:"failedCallCount"`
+
+		// SpentUsdMicros What these calls cost you. In millionths of a dollar.
+		SpentUsdMicros float64                      `json:"spentUsdMicros"`
+		Stage          ModelMigrationRunStagesStage `json:"stage"`
+	} `json:"stages"`
+
+	// Stops The sides that send no more requests of a prompt, and why. Their other prompts carry on.
+	Stops []struct {
+		// CandidateIndex The setting's place in `candidates`, from 0. Null for the model in use.
+		CandidateIndex *int `json:"candidateIndex"`
+
+		// ErrorClass The provider's own code or type for the refusal. Never its message.
+		ErrorClass *string `json:"errorClass"`
+
+		// PromptIndex The prompt's place in `prompts`, from 0.
+		PromptIndex int                          `json:"promptIndex"`
+		Reason      ModelMigrationRunStopsReason `json:"reason"`
+	} `json:"stops"`
+}
+
+// ModelMigrationRunCandidatesApiFamily defines model for ModelMigrationRun.Candidates.ApiFamily.
+type ModelMigrationRunCandidatesApiFamily string
+
+// ModelMigrationRunCandidatesNotRunReason defines model for ModelMigrationRun.Candidates.NotRunReason.
+type ModelMigrationRunCandidatesNotRunReason string
+
+// ModelMigrationRunCannotFinishReason Why a stopped run cannot be finished with what it has yet. Continue it instead.
+type ModelMigrationRunCannotFinishReason string
+
+// ModelMigrationRunFailureCode defines model for ModelMigrationRun.Failure.Code.
+type ModelMigrationRunFailureCode string
+
+// ModelMigrationRunPlatformAnswersApiFamilyMayChange defines model for ModelMigrationRun.PlatformAnswers.ApiFamilyMayChange.
+type ModelMigrationRunPlatformAnswersApiFamilyMayChange string
+
+// ModelMigrationRunPlatformAnswersHandoverToSelf defines model for ModelMigrationRun.PlatformAnswers.HandoverToSelf.
+type ModelMigrationRunPlatformAnswersHandoverToSelf string
+
+// ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt defines model for ModelMigrationRun.PlatformAnswers.ReasoningEffortPerPrompt.
+type ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt string
+
+// ModelMigrationRunPlatformAnswersSilenceFallback defines model for ModelMigrationRun.PlatformAnswers.SilenceFallback.
+type ModelMigrationRunPlatformAnswersSilenceFallback string
+
+// ModelMigrationRunPromptsBaselineSource defines model for ModelMigrationRun.Prompts.BaselineSource.
+type ModelMigrationRunPromptsBaselineSource string
+
+// ModelMigrationRunPromptsNotComparedReason defines model for ModelMigrationRun.Prompts.NotComparedReason.
+type ModelMigrationRunPromptsNotComparedReason string
+
+// ModelMigrationRunResultOnlyFrom Set when continue and finish only write the result from the answers the run has: no call, no charge, and the cap kept.
+type ModelMigrationRunResultOnlyFrom string
+
+// ModelMigrationRunSidesApiFamily defines model for ModelMigrationRun.Sides.ApiFamily.
+type ModelMigrationRunSidesApiFamily string
+
+// ModelMigrationRunStage Where the run is. Null until it has begun its first stage.
+type ModelMigrationRunStage string
+
+// ModelMigrationRunStageResultsFiguresKey defines model for ModelMigrationRun.StageResults.Figures.Key.
+type ModelMigrationRunStageResultsFiguresKey string
+
+// ModelMigrationRunStageResultsStage defines model for ModelMigrationRun.StageResults.Stage.
+type ModelMigrationRunStageResultsStage string
+
+// ModelMigrationRunStagesStage defines model for ModelMigrationRun.Stages.Stage.
+type ModelMigrationRunStagesStage string
+
+// ModelMigrationRunStopsReason defines model for ModelMigrationRun.Stops.Reason.
+type ModelMigrationRunStopsReason string
+
+// ModelMigrationSpendCapInput A spending cap for a model migration
+type ModelMigrationSpendCapInput struct {
+	// SpendCapUsdMicros The cap in millionths of a dollar: a whole number above zero and at most 10,000 dollars.
+	//
+	// Example: 150000000
+	SpendCapUsdMicros float64 `json:"spendCapUsdMicros"`
+}
+
 // NewAgentEndpointInput The phone number or connection Roark calls to test the agent
 type NewAgentEndpointInput struct {
 	// Direction Call direction: INCOMING, OUTGOING, or INCOMING_AND_OUTGOING
@@ -49036,6 +51770,9 @@ type RunPlanResponse struct {
 	// IncludeFlowMetrics Whether this plan also collects each attached flow's own metrics, on top of its own list.
 	IncludeFlowMetrics bool `json:"includeFlowMetrics"`
 
+	// IsAutoimproveSuite Whether this plan is an agent's Autoimprove suite: the scenarios and checks Roark keeps from the fixes approved on the agent. Roark changes it; PUT and DELETE on it return 409 `autoimprove_suite_locked`. You can run it, or copy it and change the copy.
+	IsAutoimproveSuite bool `json:"isAutoimproveSuite"`
+
 	// IsConfigManaged Whether this plan is managed by config as code. A managed plan is reconciled from your config: PUT and DELETE on it return 409, and changes belong in the config file.
 	IsConfigManaged bool `json:"isConfigManaged"`
 
@@ -49864,7 +52601,7 @@ type ScriptedCustomerFlow struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
-		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
@@ -53106,8 +55843,32 @@ type SimulationTemplateSweep struct {
 // Example: BACKGROUND_NOISE
 type SimulationTemplateSweepProperty string
 
+// SimulationToolArgumentMatch Argument values a tool call must carry, by argument name (a dotted path such as `address.postcode` reaches into nested objects). Values compare as text, ignoring case and spacing, so `4417` matches `"4417"`. Extra arguments never matter. Empty matches any call. At most 20 arguments and 1 KB as JSON.
+//
+// Example: {"card_last4":"4417"}
+type SimulationToolArgumentMatch map[string]*SimulationToolArgumentMatch_AdditionalProperties
+
+// SimulationToolArgumentMatch0 defines model for SimulationToolArgumentMatch.0.
+type SimulationToolArgumentMatch0 = string
+
+// SimulationToolArgumentMatch1 defines model for SimulationToolArgumentMatch.1.
+type SimulationToolArgumentMatch1 = float64
+
+// SimulationToolArgumentMatch2 defines model for SimulationToolArgumentMatch.2.
+type SimulationToolArgumentMatch2 = bool
+
+// SimulationToolArgumentMatch_AdditionalProperties defines model for SimulationToolArgumentMatch.AdditionalProperties.
+type SimulationToolArgumentMatch_AdditionalProperties struct {
+	union json.RawMessage
+}
+
 // SimulationToolFixture A deterministic tool response for Roark test calls: where the scenario-aware model makes mocked tools plausible, a fixture makes one exact, so a simulation can force the branch under test. Never applies to real callers.
 type SimulationToolFixture struct {
+	// ArgumentMatch Argument values a tool call must carry, by argument name (a dotted path such as `address.postcode` reaches into nested objects). Values compare as text, ignoring case and spacing, so `4417` matches `"4417"`. Extra arguments never matter. Empty matches any call. At most 20 arguments and 1 KB as JSON.
+	//
+	// Example: {"card_last4":"4417"}
+	ArgumentMatch SimulationToolArgumentMatch `json:"argumentMatch"`
+
 	// CreatedAt ISO 8601.
 	CreatedAt string `json:"createdAt"`
 
@@ -53119,8 +55880,11 @@ type SimulationToolFixture struct {
 	Enabled     bool               `json:"enabled"`
 	Id          openapi_types.UUID `json:"id"`
 
-	// Response The exact JSON the tool returns during Roark test calls.
+	// Response The exact JSON the tool returns during Roark test calls: on every call, or after `responses` is used up.
 	Response interface{} `json:"response,omitempty"`
+
+	// Responses Answers for the fixture's 1st, 2nd, ... call within one simulation, in order. Null when `response` answers every call.
+	Responses *[]interface{} `json:"responses"`
 
 	// ToolName Example: lookup_availability
 	ToolName string `json:"toolName"`
@@ -53142,12 +55906,12 @@ type SimulationToolMockRecord struct {
 	Result    interface{} `json:"result,omitempty"`
 	SessionId *string     `json:"sessionId"`
 
-	// Source GENERATED = the scenario-aware model answered; FIXTURE = a pinned deterministic response.
+	// Source GENERATED = the scenario-aware model answered; FIXTURE = a pinned deterministic response; MISSING_FIXTURE = a fixtures-only run had no fixture for the call and the tool got an error.
 	Source   SimulationToolMockRecordSource `json:"source"`
 	ToolName string                         `json:"toolName"`
 }
 
-// SimulationToolMockRecordSource GENERATED = the scenario-aware model answered; FIXTURE = a pinned deterministic response.
+// SimulationToolMockRecordSource GENERATED = the scenario-aware model answered; FIXTURE = a pinned deterministic response; MISSING_FIXTURE = a fixtures-only run had no fixture for the call and the tool got an error.
 type SimulationToolMockRecordSource string
 
 // SimulationToolMockRequest defines model for SimulationToolMockRequest.
@@ -53183,13 +55947,43 @@ type SimulationToolMockResponse struct {
 	Reused          bool               `json:"reused"`
 	SimulationJobId openapi_types.UUID `json:"simulationJobId"`
 
-	// Source GENERATED = the scenario-aware model answered; FIXTURE = a pinned deterministic response you configured answered.
+	// Source GENERATED = the scenario-aware model answered; FIXTURE = a pinned deterministic response you configured answered; MISSING_FIXTURE = the run plan answers tools from fixtures only and none matched this call, so `result` is an error. Return it to the agent like any other result.
 	Source   SimulationToolMockResponseSource `json:"source"`
 	ToolName string                           `json:"toolName"`
 }
 
-// SimulationToolMockResponseSource GENERATED = the scenario-aware model answered; FIXTURE = a pinned deterministic response you configured answered.
+// SimulationToolMockResponseSource GENERATED = the scenario-aware model answered; FIXTURE = a pinned deterministic response you configured answered; MISSING_FIXTURE = the run plan answers tools from fixtures only and none matched this call, so `result` is an error. Return it to the agent like any other result.
 type SimulationToolMockResponseSource string
+
+// StartModelMigrationInput What starting a model migration needs. Nothing here has a default.
+type StartModelMigrationInput struct {
+	// Candidates One to six settings, each a different model or a different reasoning effort.
+	Candidates []ModelMigrationCandidateInput `json:"candidates"`
+
+	// CurrentModel The provider's name for the model in use, one the models list says `canBeCurrent`. Each prompt is compared with the model its requests were recorded on; this one stands in where they name none Roark knows.
+	//
+	// Example: gpt-4.1
+	CurrentModel string `json:"currentModel"`
+
+	// Name Up to 200 characters.
+	//
+	// Example: Move the payments agent
+	Name string `json:"name"`
+
+	// NoCallerDetailsConfirmed You confirm that the recorded requests hold no caller details. They are sent to the models exactly as uploaded. Must be true: refused with `model_migration_caller_details_not_confirmed` otherwise.
+	NoCallerDetailsConfirmed bool `json:"noCallerDetailsConfirmed"`
+
+	// PlatformAnswers What you know about the platform your agents run on. NOT_KNOWN is an answer: a finding that rests on it becomes an open question of the result.
+	PlatformAnswers ModelMigrationPlatformAnswersInput `json:"platformAnswers"`
+
+	// ReplaySetId A set of recorded requests whose status is READY.
+	ReplaySetId string `json:"replaySetId"`
+
+	// SpendCapUsdMicros The most the migration may cost you, in millionths of a dollar: a whole number above zero and at most 10,000 dollars. The migration stops at it with what it has. Take it from the estimate: `totalHighUsdMicros` is the most the run can be charged.
+	//
+	// Example: 120000000
+	SpendCapUsdMicros float64 `json:"spendCapUsdMicros"`
+}
 
 // ThresholdAlertInput defines model for ThresholdAlertInput.
 type ThresholdAlertInput struct {
@@ -55031,10 +57825,18 @@ type UpdateSimulationToolFixtureRequest struct {
 	Description *string     `json:"description,omitempty"`
 	Enabled     *bool       `json:"enabled,omitempty"`
 	Response    interface{} `json:"response,omitempty"`
+
+	// Responses Answers in order; null removes them so `response` answers every call.
+	Responses *[]interface{} `json:"responses,omitempty"`
 }
 
 // UpsertSimulationToolFixtureRequest defines model for UpsertSimulationToolFixtureRequest.
 type UpsertSimulationToolFixtureRequest struct {
+	// ArgumentMatch Argument values a tool call must carry, by argument name (a dotted path such as `address.postcode` reaches into nested objects). Values compare as text, ignoring case and spacing, so `4417` matches `"4417"`. Extra arguments never matter. Empty matches any call. At most 20 arguments and 1 KB as JSON.
+	//
+	// Example: {"card_last4":"4417"}
+	ArgumentMatch *SimulationToolArgumentMatch `json:"argumentMatch,omitempty"`
+
 	// CustomerFlowVariantId Pin the fixture to one flow variant (scenario). Omit for a project-wide fixture. A variant-pinned fixture beats the project-wide one.
 	CustomerFlowVariantId *openapi_types.UUID `json:"customerFlowVariantId,omitempty"`
 
@@ -55046,10 +57848,15 @@ type UpsertSimulationToolFixtureRequest struct {
 	// Enabled Defaults to true.
 	Enabled *bool `json:"enabled,omitempty"`
 
-	// Response The exact JSON to return.
+	// Response The exact JSON to return: on every call, or after `responses` is used up. Defaults to the last of `responses`. One of the two is required.
 	//
 	// Example: {"slots":[]}
 	Response interface{} `json:"response,omitempty"`
+
+	// Responses Answers for the fixture's 1st, 2nd, ... call within one simulation, in order, to test a retry or a changed state (no slot, then a slot). Calls answered this way are never treated as retries.
+	//
+	// Example: [{"slots":[]},{"slots":["2026-12-18T10:00:00Z"]}]
+	Responses *[]interface{} `json:"responses,omitempty"`
 
 	// ToolName The tool this fixture answers for.
 	//
@@ -55167,7 +57974,7 @@ type VoicemailCustomerFlow struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
-		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
@@ -57405,6 +60212,12 @@ type GetV1MetricPronunciationListsParams struct {
 	SearchText *string `form:"searchText,omitempty" json:"searchText,omitempty"`
 }
 
+// GetV1ModelMigrationParams defines parameters for GetV1ModelMigration.
+type GetV1ModelMigrationParams struct {
+	Limit *int                `form:"limit,omitempty" json:"limit,omitempty"`
+	After *openapi_types.UUID `form:"after,omitempty" json:"after,omitempty"`
+}
+
 // GetV1OrgProjectParams defines parameters for GetV1OrgProject.
 type GetV1OrgProjectParams struct {
 	Page  *int `form:"page,omitempty" json:"page,omitempty"`
@@ -58213,6 +61026,21 @@ type PutV1MetricPronunciationListsByListIdJSONRequestBody = UpdatePronunciationL
 
 // PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody defines body for PutV1MetricPronunciationListsByListIdEntries for application/json ContentType.
 type PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody = ReplacePronunciationListEntriesInput
+
+// PostV1ModelMigrationJSONRequestBody defines body for PostV1ModelMigration for application/json ContentType.
+type PostV1ModelMigrationJSONRequestBody = StartModelMigrationInput
+
+// PostV1ModelMigrationEstimateJSONRequestBody defines body for PostV1ModelMigrationEstimate for application/json ContentType.
+type PostV1ModelMigrationEstimateJSONRequestBody = ModelMigrationEstimateInput
+
+// PostV1ModelMigrationReplaySetJSONRequestBody defines body for PostV1ModelMigrationReplaySet for application/json ContentType.
+type PostV1ModelMigrationReplaySetJSONRequestBody = CreateModelMigrationReplaySetInput
+
+// PostV1ModelMigrationByMigrationIdContinueJSONRequestBody defines body for PostV1ModelMigrationByMigrationIdContinue for application/json ContentType.
+type PostV1ModelMigrationByMigrationIdContinueJSONRequestBody = ModelMigrationSpendCapInput
+
+// PutV1ModelMigrationByMigrationIdSpendCapJSONRequestBody defines body for PutV1ModelMigrationByMigrationIdSpendCap for application/json ContentType.
+type PutV1ModelMigrationByMigrationIdSpendCapJSONRequestBody = ModelMigrationSpendCapInput
 
 // PostV1OrgProjectJSONRequestBody defines body for PostV1OrgProject for application/json ContentType.
 type PostV1OrgProjectJSONRequestBody = CreateOrgProjectInput
@@ -68827,6 +71655,94 @@ func (t *SimulationRunPlanJobVerdictFailure) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsSimulationToolArgumentMatch0 returns the union data inside the SimulationToolArgumentMatch_AdditionalProperties as a SimulationToolArgumentMatch0
+func (t SimulationToolArgumentMatch_AdditionalProperties) AsSimulationToolArgumentMatch0() (SimulationToolArgumentMatch0, error) {
+	var body SimulationToolArgumentMatch0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSimulationToolArgumentMatch0 overwrites any union data inside the SimulationToolArgumentMatch_AdditionalProperties as the provided SimulationToolArgumentMatch0
+func (t *SimulationToolArgumentMatch_AdditionalProperties) FromSimulationToolArgumentMatch0(v SimulationToolArgumentMatch0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSimulationToolArgumentMatch0 performs a merge with any union data inside the SimulationToolArgumentMatch_AdditionalProperties, using the provided SimulationToolArgumentMatch0
+func (t *SimulationToolArgumentMatch_AdditionalProperties) MergeSimulationToolArgumentMatch0(v SimulationToolArgumentMatch0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSimulationToolArgumentMatch1 returns the union data inside the SimulationToolArgumentMatch_AdditionalProperties as a SimulationToolArgumentMatch1
+func (t SimulationToolArgumentMatch_AdditionalProperties) AsSimulationToolArgumentMatch1() (SimulationToolArgumentMatch1, error) {
+	var body SimulationToolArgumentMatch1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSimulationToolArgumentMatch1 overwrites any union data inside the SimulationToolArgumentMatch_AdditionalProperties as the provided SimulationToolArgumentMatch1
+func (t *SimulationToolArgumentMatch_AdditionalProperties) FromSimulationToolArgumentMatch1(v SimulationToolArgumentMatch1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSimulationToolArgumentMatch1 performs a merge with any union data inside the SimulationToolArgumentMatch_AdditionalProperties, using the provided SimulationToolArgumentMatch1
+func (t *SimulationToolArgumentMatch_AdditionalProperties) MergeSimulationToolArgumentMatch1(v SimulationToolArgumentMatch1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSimulationToolArgumentMatch2 returns the union data inside the SimulationToolArgumentMatch_AdditionalProperties as a SimulationToolArgumentMatch2
+func (t SimulationToolArgumentMatch_AdditionalProperties) AsSimulationToolArgumentMatch2() (SimulationToolArgumentMatch2, error) {
+	var body SimulationToolArgumentMatch2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSimulationToolArgumentMatch2 overwrites any union data inside the SimulationToolArgumentMatch_AdditionalProperties as the provided SimulationToolArgumentMatch2
+func (t *SimulationToolArgumentMatch_AdditionalProperties) FromSimulationToolArgumentMatch2(v SimulationToolArgumentMatch2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSimulationToolArgumentMatch2 performs a merge with any union data inside the SimulationToolArgumentMatch_AdditionalProperties, using the provided SimulationToolArgumentMatch2
+func (t *SimulationToolArgumentMatch_AdditionalProperties) MergeSimulationToolArgumentMatch2(v SimulationToolArgumentMatch2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t SimulationToolArgumentMatch_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *SimulationToolArgumentMatch_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsThresholdMetricConfigValue0 returns the union data inside the ThresholdMetricConfig_Value as a ThresholdMetricConfigValue0
 func (t ThresholdMetricConfig_Value) AsThresholdMetricConfigValue0() (ThresholdMetricConfigValue0, error) {
 	var body ThresholdMetricConfigValue0
@@ -74072,7 +76988,7 @@ type ClientInterface interface {
 
 	// PostV1IssueWithBody Create an issue
 	//
-	// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue.
+	// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue. Evidence can name the part of its transcript that shows the problem (`startOffsetMs`, `endOffsetMs`, `note`): the issue then keeps that part as each conversation's `cause.moment`, quoting the transcript there, and is grouped by cause, so later conversations Roark finds with the same problem join it. Such evidence must be all live or all simulated, and each part must hold at least one message of its conversation.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -74081,7 +76997,7 @@ type ClientInterface interface {
 
 	// PostV1Issue Create an issue
 	//
-	// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue.
+	// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue. Evidence can name the part of its transcript that shows the problem (`startOffsetMs`, `endOffsetMs`, `note`): the issue then keeps that part as each conversation's `cause.moment`, quoting the transcript there, and is grouped by cause, so later conversations Roark finds with the same problem join it. Such evidence must be all live or all simulated, and each part must hold at least one message of its conversation.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -74684,6 +77600,192 @@ type ClientInterface interface {
 	//
 	// Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
 	PutV1MetricPronunciationListsByListIdEntries(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1ModelMigration List model migrations
+	//
+	// The project's model migrations, newest first: those Roark ran and results it imported. Each has its status, the models compared and its verdict once it has one. Pass the previous page's `nextCursor` as `after` for the next page. Read one with `GET /v1/model-migration/{migrationId}` for its progress and result.
+	//
+	// Corresponds with GET /v1/model-migration (the `GetV1ModelMigration` operationId).
+	GetV1ModelMigration(ctx context.Context, params *GetV1ModelMigrationParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigrationWithBody Start a model migration
+	//
+	// Starts a model migration: Roark replays a READY set of recorded requests on the model in use and on each candidate, compares what they do, and writes a result. It costs money: model cost plus Roark's charge, never more than the cap.
+	//
+	// Before it: list the models (`GET /v1/model-migration/models`), upload and submit a set until it is READY, and estimate (`POST /v1/model-migration/estimate`) with the same choices. A start is refused for whatever the estimate lists in `problems`.
+	//
+	// The migration is PENDING, then RUNNING; read it with `GET /v1/model-migration/{migrationId}` for its stage, calls and spend, and again until it ends. A project has one migration running at a time; when another has not ended, the refusal names it in `details.migrationId`.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. The migration records that person as the one who confirmed that the file holds no caller details.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/model-migration (the `PostV1ModelMigration` operationId).
+	PostV1ModelMigrationWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigration Start a model migration
+	//
+	// Starts a model migration: Roark replays a READY set of recorded requests on the model in use and on each candidate, compares what they do, and writes a result. It costs money: model cost plus Roark's charge, never more than the cap.
+	//
+	// Before it: list the models (`GET /v1/model-migration/models`), upload and submit a set until it is READY, and estimate (`POST /v1/model-migration/estimate`) with the same choices. A start is refused for whatever the estimate lists in `problems`.
+	//
+	// The migration is PENDING, then RUNNING; read it with `GET /v1/model-migration/{migrationId}` for its stage, calls and spend, and again until it ends. A project has one migration running at a time; when another has not ended, the refusal names it in `details.migrationId`.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. The migration records that person as the one who confirmed that the file holds no caller details.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/model-migration (the `PostV1ModelMigration` operationId).
+	PostV1ModelMigration(ctx context.Context, body PostV1ModelMigrationJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigrationEstimateWithBody Estimate a model migration
+	//
+	// What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
+	//
+	// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/model-migration/estimate (the `PostV1ModelMigrationEstimate` operationId).
+	PostV1ModelMigrationEstimateWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigrationEstimate Estimate a model migration
+	//
+	// What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
+	//
+	// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/model-migration/estimate (the `PostV1ModelMigrationEstimate` operationId).
+	PostV1ModelMigrationEstimate(ctx context.Context, body PostV1ModelMigrationEstimateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1ModelMigrationModels List the models a migration can use
+	//
+	// The models a model migration can be started with. Needs no uploaded file: read it first.
+	//
+	// Name the model in use from those with `canBeCurrent`, and the models to compare from those with `canBeTested`, at most `maxSettingCount` of them. Send `model` (the provider name), never `name`. A reasoning effort is one of the model's `reasoningEfforts`.
+	//
+	// Corresponds with GET /v1/model-migration/models (the `GetV1ModelMigrationModels` operationId).
+	GetV1ModelMigrationModels(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1ModelMigrationReplaySet List sets of recorded requests
+	//
+	// The project's submitted sets of recorded requests, newest first, whatever their status. A READY one can start any number of migrations. Sets whose file was never submitted are left out.
+	//
+	// Corresponds with GET /v1/model-migration/replay-set (the `GetV1ModelMigrationReplaySet` operationId).
+	GetV1ModelMigrationReplaySet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigrationReplaySetWithBody Start an upload of recorded requests
+	//
+	// Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
+	//
+	// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+	//
+	// Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. A set whose file is not submitted within an hour is removed.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/model-migration/replay-set (the `PostV1ModelMigrationReplaySet` operationId).
+	PostV1ModelMigrationReplaySetWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigrationReplaySet Start an upload of recorded requests
+	//
+	// Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
+	//
+	// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+	//
+	// Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. A set whose file is not submitted within an hour is removed.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/model-migration/replay-set (the `PostV1ModelMigrationReplaySet` operationId).
+	PostV1ModelMigrationReplaySet(ctx context.Context, body PostV1ModelMigrationReplaySetJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1ModelMigrationReplaySetByReplaySetId Get a set of recorded requests
+	//
+	// One set of recorded requests and what the check of its file found. While its status is CHECKING, ask again: a check can wait its turn behind other files and has no set time.
+	//
+	// A set always ends READY or REFUSED. READY: start a migration with it, or estimate one first. REFUSED: `refusedReason` and `issues` say why; fix the file, make a new set and upload again. A set whose file was never submitted is removed after an hour and then answers 404.
+	//
+	// Corresponds with GET /v1/model-migration/replay-set/{replaySetId} (the `GetV1ModelMigrationReplaySetByReplaySetId` operationId).
+	GetV1ModelMigrationReplaySetByReplaySetId(ctx context.Context, replaySetId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigrationReplaySetByReplaySetIdSubmit Submit an uploaded file of recorded requests
+	//
+	// Says the file has been sent to the upload link and asks for it to be checked, once. The set goes to CHECKING; read it with `GET /v1/model-migration/replay-set/{replaySetId}` until it is READY or REFUSED.
+	//
+	// Corresponds with POST /v1/model-migration/replay-set/{replaySetId}/submit (the `PostV1ModelMigrationReplaySetByReplaySetIdSubmit` operationId).
+	PostV1ModelMigrationReplaySetByReplaySetIdSubmit(ctx context.Context, replaySetId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1ModelMigrationByMigrationId Get a model migration
+	//
+	// One model migration with its run and its result.
+	//
+	// While the status is PENDING or RUNNING, `run` says where it is: its `stage`, calls started and ended per stage and per model, what it has spent against `spendCapUsdMicros`, and the sides that stopped on a prompt (`stops`). Ask again every minute or so until it ends.
+	//
+	// Once COMPLETED, `result` has the verdict, each part of the pipeline with its figures, and the open questions only you can answer. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
+	//
+	// Corresponds with GET /v1/model-migration/{migrationId} (the `GetV1ModelMigrationByMigrationId` operationId).
+	GetV1ModelMigrationByMigrationId(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigrationByMigrationIdCancel Stop a model migration
+	//
+	// Stops a model migration Roark is running. No further call is paid for once this returns. It can be continued later (`run.canContinue`), or finished with what it has (`run.canFinish`). A migration that has already ended is returned as it is.
+	//
+	// Corresponds with POST /v1/model-migration/{migrationId}/cancel (the `PostV1ModelMigrationByMigrationIdCancel` operationId).
+	PostV1ModelMigrationByMigrationIdCancel(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigrationByMigrationIdContinueWithBody Continue a model migration
+	//
+	// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/model-migration/{migrationId}/continue (the `PostV1ModelMigrationByMigrationIdContinue` operationId).
+	PostV1ModelMigrationByMigrationIdContinueWithBody(ctx context.Context, migrationId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigrationByMigrationIdContinue Continue a model migration
+	//
+	// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/model-migration/{migrationId}/continue (the `PostV1ModelMigrationByMigrationIdContinue` operationId).
+	PostV1ModelMigrationByMigrationIdContinue(ctx context.Context, migrationId string, body PostV1ModelMigrationByMigrationIdContinueJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigrationByMigrationIdFinish Finish a model migration with what it has
+	//
+	// Writes the result of a stopped migration from what it has done, when `run.canFinish` is true, and makes no more calls: it charges nothing. The migration ends COMPLETED; a setting that did not answer every request is shown as not run. Read it until its status is COMPLETED.
+	//
+	// Corresponds with POST /v1/model-migration/{migrationId}/finish (the `PostV1ModelMigrationByMigrationIdFinish` operationId).
+	PostV1ModelMigrationByMigrationIdFinish(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PutV1ModelMigrationByMigrationIdSpendCapWithBody Change the spending cap of a model migration
+	//
+	// Changes the cap of a migration that has not ended, up or down. The next call it makes is held to the new cap. To carry on one that stopped at its cap, continue it with a higher cap instead. Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with PUT /v1/model-migration/{migrationId}/spend-cap (the `PutV1ModelMigrationByMigrationIdSpendCap` operationId).
+	PutV1ModelMigrationByMigrationIdSpendCapWithBody(ctx context.Context, migrationId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PutV1ModelMigrationByMigrationIdSpendCap Change the spending cap of a model migration
+	//
+	// Changes the cap of a migration that has not ended, up or down. The next call it makes is held to the new cap. To carry on one that stopped at its cap, continue it with a higher cap instead. Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with PUT /v1/model-migration/{migrationId}/spend-cap (the `PutV1ModelMigrationByMigrationIdSpendCap` operationId).
+	PutV1ModelMigrationByMigrationIdSpendCap(ctx context.Context, migrationId string, body PutV1ModelMigrationByMigrationIdSpendCapJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1OrgMember List organization members
 	//
@@ -75428,7 +78530,7 @@ type ClientInterface interface {
 
 	// DeleteV1SimulationPlanByPlanId Delete a run plan
 	//
-	// Soft-deletes a simulation run plan by its ID.
+	// Soft-deletes a simulation run plan by its ID. An agent's Autoimprove suite (`isAutoimproveSuite`) cannot be deleted: the request is refused with 409 `autoimprove_suite_locked`.
 	//
 	// Corresponds with DELETE /v1/simulation/plan/{planId} (the `DeleteV1SimulationPlanByPlanId` operationId).
 	DeleteV1SimulationPlanByPlanId(ctx context.Context, planId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -75442,7 +78544,7 @@ type ClientInterface interface {
 
 	// PutV1SimulationPlanByPlanIdWithBody Update a run plan
 	//
-	// Updates an existing simulation run plan by its ID.
+	// Updates an existing simulation run plan by its ID. An agent's Autoimprove suite (`isAutoimproveSuite`) cannot be changed: Roark keeps it, and the request is refused with 409 `autoimprove_suite_locked`. Copy it to change a copy.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -75451,7 +78553,7 @@ type ClientInterface interface {
 
 	// PutV1SimulationPlanByPlanId Update a run plan
 	//
-	// Updates an existing simulation run plan by its ID.
+	// Updates an existing simulation run plan by its ID. An agent's Autoimprove suite (`isAutoimproveSuite`) cannot be changed: Roark keeps it, and the request is refused with 409 `autoimprove_suite_locked`. Copy it to change a copy.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -75613,7 +78715,7 @@ type ClientInterface interface {
 
 	// PostV1SimulationToolFixtureWithBody Set a tool fixture
 	//
-	// Create-or-replace by scope: one fixture per tool project-wide, plus one per (tool, flow variant). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected.
+	// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -75622,7 +78724,7 @@ type ClientInterface interface {
 
 	// PostV1SimulationToolFixture Set a tool fixture
 	//
-	// Create-or-replace by scope: one fixture per tool project-wide, plus one per (tool, flow variant). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected.
+	// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -75638,7 +78740,7 @@ type ClientInterface interface {
 
 	// PutV1SimulationToolFixtureByFixtureIdWithBody Update a tool fixture
 	//
-	// Change the response, description, or enabled state of an existing fixture.
+	// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -75647,7 +78749,7 @@ type ClientInterface interface {
 
 	// PutV1SimulationToolFixtureByFixtureId Update a tool fixture
 	//
-	// Change the response, description, or enabled state of an existing fixture.
+	// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -79501,7 +82603,7 @@ func (c *Client) GetV1Issue(ctx context.Context, params *GetV1IssueParams, reqEd
 
 // PostV1IssueWithBody Create an issue
 //
-// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue.
+// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue. Evidence can name the part of its transcript that shows the problem (`startOffsetMs`, `endOffsetMs`, `note`): the issue then keeps that part as each conversation's `cause.moment`, quoting the transcript there, and is grouped by cause, so later conversations Roark finds with the same problem join it. Such evidence must be all live or all simulated, and each part must hold at least one message of its conversation.
 //
 // Takes any type of body and a specified content type.
 //
@@ -79520,7 +82622,7 @@ func (c *Client) PostV1IssueWithBody(ctx context.Context, contentType string, bo
 
 // PostV1Issue Create an issue
 //
-// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue.
+// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue. Evidence can name the part of its transcript that shows the problem (`startOffsetMs`, `endOffsetMs`, `note`): the issue then keeps that part as each conversation's `cause.moment`, quoting the transcript there, and is grouped by cause, so later conversations Roark finds with the same problem join it. Such evidence must be all live or all simulated, and each part must hold at least one message of its conversation.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -80784,6 +83886,372 @@ func (c *Client) PutV1MetricPronunciationListsByListIdEntriesWithBody(ctx contex
 // Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
 func (c *Client) PutV1MetricPronunciationListsByListIdEntries(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPutV1MetricPronunciationListsByListIdEntriesRequest(c.Server, listId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1ModelMigration List model migrations
+//
+// The project's model migrations, newest first: those Roark ran and results it imported. Each has its status, the models compared and its verdict once it has one. Pass the previous page's `nextCursor` as `after` for the next page. Read one with `GET /v1/model-migration/{migrationId}` for its progress and result.
+//
+// Corresponds with GET /v1/model-migration (the `GetV1ModelMigration` operationId).
+func (c *Client) GetV1ModelMigration(ctx context.Context, params *GetV1ModelMigrationParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1ModelMigrationRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigrationWithBody Start a model migration
+//
+// Starts a model migration: Roark replays a READY set of recorded requests on the model in use and on each candidate, compares what they do, and writes a result. It costs money: model cost plus Roark's charge, never more than the cap.
+//
+// Before it: list the models (`GET /v1/model-migration/models`), upload and submit a set until it is READY, and estimate (`POST /v1/model-migration/estimate`) with the same choices. A start is refused for whatever the estimate lists in `problems`.
+//
+// The migration is PENDING, then RUNNING; read it with `GET /v1/model-migration/{migrationId}` for its stage, calls and spend, and again until it ends. A project has one migration running at a time; when another has not ended, the refusal names it in `details.migrationId`.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. The migration records that person as the one who confirmed that the file holds no caller details.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/model-migration (the `PostV1ModelMigration` operationId).
+func (c *Client) PostV1ModelMigrationWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigration Start a model migration
+//
+// Starts a model migration: Roark replays a READY set of recorded requests on the model in use and on each candidate, compares what they do, and writes a result. It costs money: model cost plus Roark's charge, never more than the cap.
+//
+// Before it: list the models (`GET /v1/model-migration/models`), upload and submit a set until it is READY, and estimate (`POST /v1/model-migration/estimate`) with the same choices. A start is refused for whatever the estimate lists in `problems`.
+//
+// The migration is PENDING, then RUNNING; read it with `GET /v1/model-migration/{migrationId}` for its stage, calls and spend, and again until it ends. A project has one migration running at a time; when another has not ended, the refusal names it in `details.migrationId`.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. The migration records that person as the one who confirmed that the file holds no caller details.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/model-migration (the `PostV1ModelMigration` operationId).
+func (c *Client) PostV1ModelMigration(ctx context.Context, body PostV1ModelMigrationJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigrationEstimateWithBody Estimate a model migration
+//
+// What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
+//
+// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/model-migration/estimate (the `PostV1ModelMigrationEstimate` operationId).
+func (c *Client) PostV1ModelMigrationEstimateWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationEstimateRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigrationEstimate Estimate a model migration
+//
+// What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
+//
+// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/model-migration/estimate (the `PostV1ModelMigrationEstimate` operationId).
+func (c *Client) PostV1ModelMigrationEstimate(ctx context.Context, body PostV1ModelMigrationEstimateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationEstimateRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1ModelMigrationModels List the models a migration can use
+//
+// The models a model migration can be started with. Needs no uploaded file: read it first.
+//
+// Name the model in use from those with `canBeCurrent`, and the models to compare from those with `canBeTested`, at most `maxSettingCount` of them. Send `model` (the provider name), never `name`. A reasoning effort is one of the model's `reasoningEfforts`.
+//
+// Corresponds with GET /v1/model-migration/models (the `GetV1ModelMigrationModels` operationId).
+func (c *Client) GetV1ModelMigrationModels(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1ModelMigrationModelsRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1ModelMigrationReplaySet List sets of recorded requests
+//
+// The project's submitted sets of recorded requests, newest first, whatever their status. A READY one can start any number of migrations. Sets whose file was never submitted are left out.
+//
+// Corresponds with GET /v1/model-migration/replay-set (the `GetV1ModelMigrationReplaySet` operationId).
+func (c *Client) GetV1ModelMigrationReplaySet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1ModelMigrationReplaySetRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigrationReplaySetWithBody Start an upload of recorded requests
+//
+// Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
+//
+// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+//
+// Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. A set whose file is not submitted within an hour is removed.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/model-migration/replay-set (the `PostV1ModelMigrationReplaySet` operationId).
+func (c *Client) PostV1ModelMigrationReplaySetWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationReplaySetRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigrationReplaySet Start an upload of recorded requests
+//
+// Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
+//
+// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+//
+// Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. A set whose file is not submitted within an hour is removed.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/model-migration/replay-set (the `PostV1ModelMigrationReplaySet` operationId).
+func (c *Client) PostV1ModelMigrationReplaySet(ctx context.Context, body PostV1ModelMigrationReplaySetJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationReplaySetRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1ModelMigrationReplaySetByReplaySetId Get a set of recorded requests
+//
+// One set of recorded requests and what the check of its file found. While its status is CHECKING, ask again: a check can wait its turn behind other files and has no set time.
+//
+// A set always ends READY or REFUSED. READY: start a migration with it, or estimate one first. REFUSED: `refusedReason` and `issues` say why; fix the file, make a new set and upload again. A set whose file was never submitted is removed after an hour and then answers 404.
+//
+// Corresponds with GET /v1/model-migration/replay-set/{replaySetId} (the `GetV1ModelMigrationReplaySetByReplaySetId` operationId).
+func (c *Client) GetV1ModelMigrationReplaySetByReplaySetId(ctx context.Context, replaySetId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1ModelMigrationReplaySetByReplaySetIdRequest(c.Server, replaySetId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigrationReplaySetByReplaySetIdSubmit Submit an uploaded file of recorded requests
+//
+// Says the file has been sent to the upload link and asks for it to be checked, once. The set goes to CHECKING; read it with `GET /v1/model-migration/replay-set/{replaySetId}` until it is READY or REFUSED.
+//
+// Corresponds with POST /v1/model-migration/replay-set/{replaySetId}/submit (the `PostV1ModelMigrationReplaySetByReplaySetIdSubmit` operationId).
+func (c *Client) PostV1ModelMigrationReplaySetByReplaySetIdSubmit(ctx context.Context, replaySetId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationReplaySetByReplaySetIdSubmitRequest(c.Server, replaySetId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1ModelMigrationByMigrationId Get a model migration
+//
+// One model migration with its run and its result.
+//
+// While the status is PENDING or RUNNING, `run` says where it is: its `stage`, calls started and ended per stage and per model, what it has spent against `spendCapUsdMicros`, and the sides that stopped on a prompt (`stops`). Ask again every minute or so until it ends.
+//
+// Once COMPLETED, `result` has the verdict, each part of the pipeline with its figures, and the open questions only you can answer. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
+//
+// Corresponds with GET /v1/model-migration/{migrationId} (the `GetV1ModelMigrationByMigrationId` operationId).
+func (c *Client) GetV1ModelMigrationByMigrationId(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1ModelMigrationByMigrationIdRequest(c.Server, migrationId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigrationByMigrationIdCancel Stop a model migration
+//
+// Stops a model migration Roark is running. No further call is paid for once this returns. It can be continued later (`run.canContinue`), or finished with what it has (`run.canFinish`). A migration that has already ended is returned as it is.
+//
+// Corresponds with POST /v1/model-migration/{migrationId}/cancel (the `PostV1ModelMigrationByMigrationIdCancel` operationId).
+func (c *Client) PostV1ModelMigrationByMigrationIdCancel(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationByMigrationIdCancelRequest(c.Server, migrationId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigrationByMigrationIdContinueWithBody Continue a model migration
+//
+// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/model-migration/{migrationId}/continue (the `PostV1ModelMigrationByMigrationIdContinue` operationId).
+func (c *Client) PostV1ModelMigrationByMigrationIdContinueWithBody(ctx context.Context, migrationId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationByMigrationIdContinueRequestWithBody(c.Server, migrationId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigrationByMigrationIdContinue Continue a model migration
+//
+// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/model-migration/{migrationId}/continue (the `PostV1ModelMigrationByMigrationIdContinue` operationId).
+func (c *Client) PostV1ModelMigrationByMigrationIdContinue(ctx context.Context, migrationId string, body PostV1ModelMigrationByMigrationIdContinueJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationByMigrationIdContinueRequest(c.Server, migrationId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigrationByMigrationIdFinish Finish a model migration with what it has
+//
+// Writes the result of a stopped migration from what it has done, when `run.canFinish` is true, and makes no more calls: it charges nothing. The migration ends COMPLETED; a setting that did not answer every request is shown as not run. Read it until its status is COMPLETED.
+//
+// Corresponds with POST /v1/model-migration/{migrationId}/finish (the `PostV1ModelMigrationByMigrationIdFinish` operationId).
+func (c *Client) PostV1ModelMigrationByMigrationIdFinish(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationByMigrationIdFinishRequest(c.Server, migrationId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PutV1ModelMigrationByMigrationIdSpendCapWithBody Change the spending cap of a model migration
+//
+// Changes the cap of a migration that has not ended, up or down. The next call it makes is held to the new cap. To carry on one that stopped at its cap, continue it with a higher cap instead. Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with PUT /v1/model-migration/{migrationId}/spend-cap (the `PutV1ModelMigrationByMigrationIdSpendCap` operationId).
+func (c *Client) PutV1ModelMigrationByMigrationIdSpendCapWithBody(ctx context.Context, migrationId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPutV1ModelMigrationByMigrationIdSpendCapRequestWithBody(c.Server, migrationId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PutV1ModelMigrationByMigrationIdSpendCap Change the spending cap of a model migration
+//
+// Changes the cap of a migration that has not ended, up or down. The next call it makes is held to the new cap. To carry on one that stopped at its cap, continue it with a higher cap instead. Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with PUT /v1/model-migration/{migrationId}/spend-cap (the `PutV1ModelMigrationByMigrationIdSpendCap` operationId).
+func (c *Client) PutV1ModelMigrationByMigrationIdSpendCap(ctx context.Context, migrationId string, body PutV1ModelMigrationByMigrationIdSpendCapJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPutV1ModelMigrationByMigrationIdSpendCapRequest(c.Server, migrationId, body)
 	if err != nil {
 		return nil, err
 	}
@@ -82357,7 +85825,7 @@ func (c *Client) GetV1SimulationPlanJobs(ctx context.Context, params *GetV1Simul
 
 // DeleteV1SimulationPlanByPlanId Delete a run plan
 //
-// Soft-deletes a simulation run plan by its ID.
+// Soft-deletes a simulation run plan by its ID. An agent's Autoimprove suite (`isAutoimproveSuite`) cannot be deleted: the request is refused with 409 `autoimprove_suite_locked`.
 //
 // Corresponds with DELETE /v1/simulation/plan/{planId} (the `DeleteV1SimulationPlanByPlanId` operationId).
 func (c *Client) DeleteV1SimulationPlanByPlanId(ctx context.Context, planId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -82391,7 +85859,7 @@ func (c *Client) GetV1SimulationPlanByPlanId(ctx context.Context, planId openapi
 
 // PutV1SimulationPlanByPlanIdWithBody Update a run plan
 //
-// Updates an existing simulation run plan by its ID.
+// Updates an existing simulation run plan by its ID. An agent's Autoimprove suite (`isAutoimproveSuite`) cannot be changed: Roark keeps it, and the request is refused with 409 `autoimprove_suite_locked`. Copy it to change a copy.
 //
 // Takes any type of body and a specified content type.
 //
@@ -82410,7 +85878,7 @@ func (c *Client) PutV1SimulationPlanByPlanIdWithBody(ctx context.Context, planId
 
 // PutV1SimulationPlanByPlanId Update a run plan
 //
-// Updates an existing simulation run plan by its ID.
+// Updates an existing simulation run plan by its ID. An agent's Autoimprove suite (`isAutoimproveSuite`) cannot be changed: Roark keeps it, and the request is refused with 409 `autoimprove_suite_locked`. Copy it to change a copy.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -82700,7 +86168,7 @@ func (c *Client) GetV1SimulationToolFixture(ctx context.Context, params *GetV1Si
 
 // PostV1SimulationToolFixtureWithBody Set a tool fixture
 //
-// Create-or-replace by scope: one fixture per tool project-wide, plus one per (tool, flow variant). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected.
+// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
 //
 // Takes any type of body and a specified content type.
 //
@@ -82719,7 +86187,7 @@ func (c *Client) PostV1SimulationToolFixtureWithBody(ctx context.Context, conten
 
 // PostV1SimulationToolFixture Set a tool fixture
 //
-// Create-or-replace by scope: one fixture per tool project-wide, plus one per (tool, flow variant). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected.
+// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -82755,7 +86223,7 @@ func (c *Client) DeleteV1SimulationToolFixtureByFixtureId(ctx context.Context, f
 
 // PutV1SimulationToolFixtureByFixtureIdWithBody Update a tool fixture
 //
-// Change the response, description, or enabled state of an existing fixture.
+// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
 //
 // Takes any type of body and a specified content type.
 //
@@ -82774,7 +86242,7 @@ func (c *Client) PutV1SimulationToolFixtureByFixtureIdWithBody(ctx context.Conte
 
 // PutV1SimulationToolFixtureByFixtureId Update a tool fixture
 //
-// Change the response, description, or enabled state of an existing fixture.
+// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -92084,6 +95552,510 @@ func NewPutV1MetricPronunciationListsByListIdEntriesRequestWithBody(server strin
 	return req, nil
 }
 
+// NewGetV1ModelMigrationRequest constructs an http.Request for the GetV1ModelMigration method
+func NewGetV1ModelMigrationRequest(server string, params *GetV1ModelMigrationParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.Limit != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.After != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "after", *params.After, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: "uuid"}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPostV1ModelMigrationRequest calls the generic PostV1ModelMigration builder with application/json body
+func NewPostV1ModelMigrationRequest(server string, body PostV1ModelMigrationJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1ModelMigrationRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewPostV1ModelMigrationRequestWithBody constructs an http.Request for the PostV1ModelMigration method, with any body, and a specified content type
+func NewPostV1ModelMigrationRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewPostV1ModelMigrationEstimateRequest calls the generic PostV1ModelMigrationEstimate builder with application/json body
+func NewPostV1ModelMigrationEstimateRequest(server string, body PostV1ModelMigrationEstimateJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1ModelMigrationEstimateRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewPostV1ModelMigrationEstimateRequestWithBody constructs an http.Request for the PostV1ModelMigrationEstimate method, with any body, and a specified content type
+func NewPostV1ModelMigrationEstimateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/estimate")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewGetV1ModelMigrationModelsRequest constructs an http.Request for the GetV1ModelMigrationModels method
+func NewGetV1ModelMigrationModelsRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/models")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewGetV1ModelMigrationReplaySetRequest constructs an http.Request for the GetV1ModelMigrationReplaySet method
+func NewGetV1ModelMigrationReplaySetRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/replay-set")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPostV1ModelMigrationReplaySetRequest calls the generic PostV1ModelMigrationReplaySet builder with application/json body
+func NewPostV1ModelMigrationReplaySetRequest(server string, body PostV1ModelMigrationReplaySetJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1ModelMigrationReplaySetRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewPostV1ModelMigrationReplaySetRequestWithBody constructs an http.Request for the PostV1ModelMigrationReplaySet method, with any body, and a specified content type
+func NewPostV1ModelMigrationReplaySetRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/replay-set")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewGetV1ModelMigrationReplaySetByReplaySetIdRequest constructs an http.Request for the GetV1ModelMigrationReplaySetByReplaySetId method
+func NewGetV1ModelMigrationReplaySetByReplaySetIdRequest(server string, replaySetId string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "replaySetId", replaySetId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/replay-set/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPostV1ModelMigrationReplaySetByReplaySetIdSubmitRequest constructs an http.Request for the PostV1ModelMigrationReplaySetByReplaySetIdSubmit method
+func NewPostV1ModelMigrationReplaySetByReplaySetIdSubmitRequest(server string, replaySetId string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "replaySetId", replaySetId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/replay-set/%s/submit", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewGetV1ModelMigrationByMigrationIdRequest constructs an http.Request for the GetV1ModelMigrationByMigrationId method
+func NewGetV1ModelMigrationByMigrationIdRequest(server string, migrationId string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "migrationId", migrationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPostV1ModelMigrationByMigrationIdCancelRequest constructs an http.Request for the PostV1ModelMigrationByMigrationIdCancel method
+func NewPostV1ModelMigrationByMigrationIdCancelRequest(server string, migrationId string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "migrationId", migrationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/%s/cancel", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPostV1ModelMigrationByMigrationIdContinueRequest calls the generic PostV1ModelMigrationByMigrationIdContinue builder with application/json body
+func NewPostV1ModelMigrationByMigrationIdContinueRequest(server string, migrationId string, body PostV1ModelMigrationByMigrationIdContinueJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1ModelMigrationByMigrationIdContinueRequestWithBody(server, migrationId, "application/json", bodyReader)
+}
+
+// NewPostV1ModelMigrationByMigrationIdContinueRequestWithBody constructs an http.Request for the PostV1ModelMigrationByMigrationIdContinue method, with any body, and a specified content type
+func NewPostV1ModelMigrationByMigrationIdContinueRequestWithBody(server string, migrationId string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "migrationId", migrationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/%s/continue", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewPostV1ModelMigrationByMigrationIdFinishRequest constructs an http.Request for the PostV1ModelMigrationByMigrationIdFinish method
+func NewPostV1ModelMigrationByMigrationIdFinishRequest(server string, migrationId string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "migrationId", migrationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/%s/finish", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPutV1ModelMigrationByMigrationIdSpendCapRequest calls the generic PutV1ModelMigrationByMigrationIdSpendCap builder with application/json body
+func NewPutV1ModelMigrationByMigrationIdSpendCapRequest(server string, migrationId string, body PutV1ModelMigrationByMigrationIdSpendCapJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPutV1ModelMigrationByMigrationIdSpendCapRequestWithBody(server, migrationId, "application/json", bodyReader)
+}
+
+// NewPutV1ModelMigrationByMigrationIdSpendCapRequestWithBody constructs an http.Request for the PutV1ModelMigrationByMigrationIdSpendCap method, with any body, and a specified content type
+func NewPutV1ModelMigrationByMigrationIdSpendCapRequestWithBody(server string, migrationId string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "migrationId", migrationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/%s/spend-cap", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPut, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewGetV1OrgMemberRequest constructs an http.Request for the GetV1OrgMember method
 func NewGetV1OrgMemberRequest(server string) (*http.Request, error) {
 	var err error
@@ -97937,7 +101909,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1IssueWithBodyWithResponse Create an issue
 	//
-	// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue.
+	// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue. Evidence can name the part of its transcript that shows the problem (`startOffsetMs`, `endOffsetMs`, `note`): the issue then keeps that part as each conversation's `cause.moment`, quoting the transcript there, and is grouped by cause, so later conversations Roark finds with the same problem join it. Such evidence must be all live or all simulated, and each part must hold at least one message of its conversation.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -97946,7 +101918,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1IssueWithResponse Create an issue
 	//
-	// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue.
+	// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue. Evidence can name the part of its transcript that shows the problem (`startOffsetMs`, `endOffsetMs`, `note`): the issue then keeps that part as each conversation's `cause.moment`, quoting the transcript there, and is grouped by cause, so later conversations Roark finds with the same problem join it. Such evidence must be all live or all simulated, and each part must hold at least one message of its conversation.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -98605,6 +102577,208 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with PUT /v1/metric/pronunciation-lists/{listId}/entries (the `PutV1MetricPronunciationListsByListIdEntries` operationId).
 	PutV1MetricPronunciationListsByListIdEntriesWithResponse(ctx context.Context, listId openapi_types.UUID, body PutV1MetricPronunciationListsByListIdEntriesJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1MetricPronunciationListsByListIdEntriesResponse, error)
+
+	// GetV1ModelMigrationWithResponse List model migrations
+	//
+	// The project's model migrations, newest first: those Roark ran and results it imported. Each has its status, the models compared and its verdict once it has one. Pass the previous page's `nextCursor` as `after` for the next page. Read one with `GET /v1/model-migration/{migrationId}` for its progress and result.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/model-migration (the `GetV1ModelMigration` operationId).
+	GetV1ModelMigrationWithResponse(ctx context.Context, params *GetV1ModelMigrationParams, reqEditors ...RequestEditorFn) (*GetV1ModelMigrationResponse, error)
+
+	// PostV1ModelMigrationWithBodyWithResponse Start a model migration
+	//
+	// Starts a model migration: Roark replays a READY set of recorded requests on the model in use and on each candidate, compares what they do, and writes a result. It costs money: model cost plus Roark's charge, never more than the cap.
+	//
+	// Before it: list the models (`GET /v1/model-migration/models`), upload and submit a set until it is READY, and estimate (`POST /v1/model-migration/estimate`) with the same choices. A start is refused for whatever the estimate lists in `problems`.
+	//
+	// The migration is PENDING, then RUNNING; read it with `GET /v1/model-migration/{migrationId}` for its stage, calls and spend, and again until it ends. A project has one migration running at a time; when another has not ended, the refusal names it in `details.migrationId`.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. The migration records that person as the one who confirmed that the file holds no caller details.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration (the `PostV1ModelMigration` operationId).
+	PostV1ModelMigrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationResponse, error)
+
+	// PostV1ModelMigrationWithResponse Start a model migration
+	//
+	// Starts a model migration: Roark replays a READY set of recorded requests on the model in use and on each candidate, compares what they do, and writes a result. It costs money: model cost plus Roark's charge, never more than the cap.
+	//
+	// Before it: list the models (`GET /v1/model-migration/models`), upload and submit a set until it is READY, and estimate (`POST /v1/model-migration/estimate`) with the same choices. A start is refused for whatever the estimate lists in `problems`.
+	//
+	// The migration is PENDING, then RUNNING; read it with `GET /v1/model-migration/{migrationId}` for its stage, calls and spend, and again until it ends. A project has one migration running at a time; when another has not ended, the refusal names it in `details.migrationId`.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. The migration records that person as the one who confirmed that the file holds no caller details.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration (the `PostV1ModelMigration` operationId).
+	PostV1ModelMigrationWithResponse(ctx context.Context, body PostV1ModelMigrationJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationResponse, error)
+
+	// PostV1ModelMigrationEstimateWithBodyWithResponse Estimate a model migration
+	//
+	// What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
+	//
+	// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration/estimate (the `PostV1ModelMigrationEstimate` operationId).
+	PostV1ModelMigrationEstimateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationEstimateResponse, error)
+
+	// PostV1ModelMigrationEstimateWithResponse Estimate a model migration
+	//
+	// What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
+	//
+	// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration/estimate (the `PostV1ModelMigrationEstimate` operationId).
+	PostV1ModelMigrationEstimateWithResponse(ctx context.Context, body PostV1ModelMigrationEstimateJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationEstimateResponse, error)
+
+	// GetV1ModelMigrationModelsWithResponse List the models a migration can use
+	//
+	// The models a model migration can be started with. Needs no uploaded file: read it first.
+	//
+	// Name the model in use from those with `canBeCurrent`, and the models to compare from those with `canBeTested`, at most `maxSettingCount` of them. Send `model` (the provider name), never `name`. A reasoning effort is one of the model's `reasoningEfforts`.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/model-migration/models (the `GetV1ModelMigrationModels` operationId).
+	GetV1ModelMigrationModelsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1ModelMigrationModelsResponse, error)
+
+	// GetV1ModelMigrationReplaySetWithResponse List sets of recorded requests
+	//
+	// The project's submitted sets of recorded requests, newest first, whatever their status. A READY one can start any number of migrations. Sets whose file was never submitted are left out.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/model-migration/replay-set (the `GetV1ModelMigrationReplaySet` operationId).
+	GetV1ModelMigrationReplaySetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1ModelMigrationReplaySetResponse, error)
+
+	// PostV1ModelMigrationReplaySetWithBodyWithResponse Start an upload of recorded requests
+	//
+	// Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
+	//
+	// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+	//
+	// Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. A set whose file is not submitted within an hour is removed.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration/replay-set (the `PostV1ModelMigrationReplaySet` operationId).
+	PostV1ModelMigrationReplaySetWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationReplaySetResponse, error)
+
+	// PostV1ModelMigrationReplaySetWithResponse Start an upload of recorded requests
+	//
+	// Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
+	//
+	// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+	//
+	// Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. A set whose file is not submitted within an hour is removed.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration/replay-set (the `PostV1ModelMigrationReplaySet` operationId).
+	PostV1ModelMigrationReplaySetWithResponse(ctx context.Context, body PostV1ModelMigrationReplaySetJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationReplaySetResponse, error)
+
+	// GetV1ModelMigrationReplaySetByReplaySetIdWithResponse Get a set of recorded requests
+	//
+	// One set of recorded requests and what the check of its file found. While its status is CHECKING, ask again: a check can wait its turn behind other files and has no set time.
+	//
+	// A set always ends READY or REFUSED. READY: start a migration with it, or estimate one first. REFUSED: `refusedReason` and `issues` say why; fix the file, make a new set and upload again. A set whose file was never submitted is removed after an hour and then answers 404.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/model-migration/replay-set/{replaySetId} (the `GetV1ModelMigrationReplaySetByReplaySetId` operationId).
+	GetV1ModelMigrationReplaySetByReplaySetIdWithResponse(ctx context.Context, replaySetId string, reqEditors ...RequestEditorFn) (*GetV1ModelMigrationReplaySetByReplaySetIdResponse, error)
+
+	// PostV1ModelMigrationReplaySetByReplaySetIdSubmitWithResponse Submit an uploaded file of recorded requests
+	//
+	// Says the file has been sent to the upload link and asks for it to be checked, once. The set goes to CHECKING; read it with `GET /v1/model-migration/replay-set/{replaySetId}` until it is READY or REFUSED.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration/replay-set/{replaySetId}/submit (the `PostV1ModelMigrationReplaySetByReplaySetIdSubmit` operationId).
+	PostV1ModelMigrationReplaySetByReplaySetIdSubmitWithResponse(ctx context.Context, replaySetId string, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse, error)
+
+	// GetV1ModelMigrationByMigrationIdWithResponse Get a model migration
+	//
+	// One model migration with its run and its result.
+	//
+	// While the status is PENDING or RUNNING, `run` says where it is: its `stage`, calls started and ended per stage and per model, what it has spent against `spendCapUsdMicros`, and the sides that stopped on a prompt (`stops`). Ask again every minute or so until it ends.
+	//
+	// Once COMPLETED, `result` has the verdict, each part of the pipeline with its figures, and the open questions only you can answer. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/model-migration/{migrationId} (the `GetV1ModelMigrationByMigrationId` operationId).
+	GetV1ModelMigrationByMigrationIdWithResponse(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*GetV1ModelMigrationByMigrationIdResponse, error)
+
+	// PostV1ModelMigrationByMigrationIdCancelWithResponse Stop a model migration
+	//
+	// Stops a model migration Roark is running. No further call is paid for once this returns. It can be continued later (`run.canContinue`), or finished with what it has (`run.canFinish`). A migration that has already ended is returned as it is.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration/{migrationId}/cancel (the `PostV1ModelMigrationByMigrationIdCancel` operationId).
+	PostV1ModelMigrationByMigrationIdCancelWithResponse(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdCancelResponse, error)
+
+	// PostV1ModelMigrationByMigrationIdContinueWithBodyWithResponse Continue a model migration
+	//
+	// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration/{migrationId}/continue (the `PostV1ModelMigrationByMigrationIdContinue` operationId).
+	PostV1ModelMigrationByMigrationIdContinueWithBodyWithResponse(ctx context.Context, migrationId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdContinueResponse, error)
+
+	// PostV1ModelMigrationByMigrationIdContinueWithResponse Continue a model migration
+	//
+	// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration/{migrationId}/continue (the `PostV1ModelMigrationByMigrationIdContinue` operationId).
+	PostV1ModelMigrationByMigrationIdContinueWithResponse(ctx context.Context, migrationId string, body PostV1ModelMigrationByMigrationIdContinueJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdContinueResponse, error)
+
+	// PostV1ModelMigrationByMigrationIdFinishWithResponse Finish a model migration with what it has
+	//
+	// Writes the result of a stopped migration from what it has done, when `run.canFinish` is true, and makes no more calls: it charges nothing. The migration ends COMPLETED; a setting that did not answer every request is shown as not run. Read it until its status is COMPLETED.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration/{migrationId}/finish (the `PostV1ModelMigrationByMigrationIdFinish` operationId).
+	PostV1ModelMigrationByMigrationIdFinishWithResponse(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdFinishResponse, error)
+
+	// PutV1ModelMigrationByMigrationIdSpendCapWithBodyWithResponse Change the spending cap of a model migration
+	//
+	// Changes the cap of a migration that has not ended, up or down. The next call it makes is held to the new cap. To carry on one that stopped at its cap, continue it with a higher cap instead. Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /v1/model-migration/{migrationId}/spend-cap (the `PutV1ModelMigrationByMigrationIdSpendCap` operationId).
+	PutV1ModelMigrationByMigrationIdSpendCapWithBodyWithResponse(ctx context.Context, migrationId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1ModelMigrationByMigrationIdSpendCapResponse, error)
+
+	// PutV1ModelMigrationByMigrationIdSpendCapWithResponse Change the spending cap of a model migration
+	//
+	// Changes the cap of a migration that has not ended, up or down. The next call it makes is held to the new cap. To carry on one that stopped at its cap, continue it with a higher cap instead. Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /v1/model-migration/{migrationId}/spend-cap (the `PutV1ModelMigrationByMigrationIdSpendCap` operationId).
+	PutV1ModelMigrationByMigrationIdSpendCapWithResponse(ctx context.Context, migrationId string, body PutV1ModelMigrationByMigrationIdSpendCapJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1ModelMigrationByMigrationIdSpendCapResponse, error)
 
 	// GetV1OrgMemberWithResponse List organization members
 	//
@@ -99433,7 +103607,7 @@ type ClientWithResponsesInterface interface {
 
 	// DeleteV1SimulationPlanByPlanIdWithResponse Delete a run plan
 	//
-	// Soft-deletes a simulation run plan by its ID.
+	// Soft-deletes a simulation run plan by its ID. An agent's Autoimprove suite (`isAutoimproveSuite`) cannot be deleted: the request is refused with 409 `autoimprove_suite_locked`.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -99451,7 +103625,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1SimulationPlanByPlanIdWithBodyWithResponse Update a run plan
 	//
-	// Updates an existing simulation run plan by its ID.
+	// Updates an existing simulation run plan by its ID. An agent's Autoimprove suite (`isAutoimproveSuite`) cannot be changed: Roark keeps it, and the request is refused with 409 `autoimprove_suite_locked`. Copy it to change a copy.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -99460,7 +103634,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1SimulationPlanByPlanIdWithResponse Update a run plan
 	//
-	// Updates an existing simulation run plan by its ID.
+	// Updates an existing simulation run plan by its ID. An agent's Autoimprove suite (`isAutoimproveSuite`) cannot be changed: Roark keeps it, and the request is refused with 409 `autoimprove_suite_locked`. Copy it to change a copy.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -99634,7 +103808,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1SimulationToolFixtureWithBodyWithResponse Set a tool fixture
 	//
-	// Create-or-replace by scope: one fixture per tool project-wide, plus one per (tool, flow variant). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected.
+	// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -99643,7 +103817,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1SimulationToolFixtureWithResponse Set a tool fixture
 	//
-	// Create-or-replace by scope: one fixture per tool project-wide, plus one per (tool, flow variant). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected.
+	// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -99661,7 +103835,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1SimulationToolFixtureByFixtureIdWithBodyWithResponse Update a tool fixture
 	//
-	// Change the response, description, or enabled state of an existing fixture.
+	// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -99670,7 +103844,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1SimulationToolFixtureByFixtureIdWithResponse Update a tool fixture
 	//
-	// Change the response, description, or enabled state of an existing fixture.
+	// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -99914,7 +104088,7 @@ type GetV1AgentResponse struct {
 			// Name Name of the agent
 			Name string `json:"name"`
 
-			// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 			// UpdatedAt Last update timestamp in ISO 8601 format
@@ -99967,7 +104141,7 @@ func (r GetV1AgentResponse) GetJSON200() *struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
-		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
@@ -100059,7 +104233,7 @@ type PostV1AgentResponse struct {
 			// Name Name of the agent
 			Name string `json:"name"`
 
-			// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 			// UpdatedAt Last update timestamp in ISO 8601 format
@@ -100108,7 +104282,7 @@ func (r PostV1AgentResponse) GetJSON201() *struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
-		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
@@ -100726,7 +104900,7 @@ type PostV1AgentBuildResponse struct {
 			// Name Name of the agent
 			Name string `json:"name"`
 
-			// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 			// UpdatedAt Last update timestamp in ISO 8601 format
@@ -100773,7 +104947,7 @@ func (r PostV1AgentBuildResponse) GetJSON201() *struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
-		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
@@ -101343,7 +105517,7 @@ type GetV1AgentByAgentIdResponse struct {
 			// Name Name of the agent
 			Name string `json:"name"`
 
-			// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 			// UpdatedAt Last update timestamp in ISO 8601 format
@@ -101388,7 +105562,7 @@ func (r GetV1AgentByAgentIdResponse) GetJSON200() *struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
-		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
@@ -101475,7 +105649,7 @@ type PutV1AgentByAgentIdResponse struct {
 			// Name Name of the agent
 			Name string `json:"name"`
 
-			// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 			// UpdatedAt Last update timestamp in ISO 8601 format
@@ -101522,7 +105696,7 @@ func (r PutV1AgentByAgentIdResponse) GetJSON200() *struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
-		// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
@@ -119075,6 +123249,1183 @@ func (r PutV1MetricPronunciationListsByListIdEntriesResponse) ContentType() stri
 	return ""
 }
 
+type GetV1ModelMigrationResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListModelMigrationsResponse
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1ModelMigrationResponse) GetJSON200() *ListModelMigrationsResponse {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1ModelMigrationResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1ModelMigrationResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1ModelMigrationResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV1ModelMigrationResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1ModelMigrationResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1ModelMigrationResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1ModelMigrationResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1ModelMigrationResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1ModelMigrationResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1ModelMigrationResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *struct {
+		// Data One model migration with its run and its result
+		Data ModelMigrationDetail `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r PostV1ModelMigrationResponse) GetJSON201() *struct {
+	// Data One model migration with its run and its result
+	Data ModelMigrationDetail `json:"data"`
+} {
+	return r.JSON201
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1ModelMigrationResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1ModelMigrationResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r PostV1ModelMigrationResponse) GetJSON402() *ErrorResponse {
+	return r.JSON402
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1ModelMigrationResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1ModelMigrationResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1ModelMigrationResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1ModelMigrationResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1ModelMigrationResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1ModelMigrationResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1ModelMigrationResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1ModelMigrationResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1ModelMigrationResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1ModelMigrationEstimateResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data What a model migration would cost with these choices, and what stops its start. Worked out from the check of the set: no model is called.
+		Data ModelMigrationEstimate `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1ModelMigrationEstimateResponse) GetJSON200() *struct {
+	// Data What a model migration would cost with these choices, and what stops its start. Worked out from the check of the set: no model is called.
+	Data ModelMigrationEstimate `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1ModelMigrationEstimateResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1ModelMigrationEstimateResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1ModelMigrationEstimateResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1ModelMigrationEstimateResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1ModelMigrationEstimateResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1ModelMigrationEstimateResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1ModelMigrationEstimateResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1ModelMigrationEstimateResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1ModelMigrationEstimateResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1ModelMigrationEstimateResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1ModelMigrationEstimateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV1ModelMigrationModelsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data The models a migration can be started with. `canBeCurrent`: can be named as the model in use. `canBeTested`: can be a candidate. A model with either false is listed with its `blockedReason`. A reasoning effort with `needsResponsesApi` can only be asked for on the Responses API.
+		Data ModelMigrationModelOptions `json:"data"`
+	}
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1ModelMigrationModelsResponse) GetJSON200() *struct {
+	// Data The models a migration can be started with. `canBeCurrent`: can be named as the model in use. `canBeTested`: can be a candidate. A model with either false is listed with its `blockedReason`. A reasoning effort with `needsResponsesApi` can only be asked for on the Responses API.
+	Data ModelMigrationModelOptions `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1ModelMigrationModelsResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1ModelMigrationModelsResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV1ModelMigrationModelsResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1ModelMigrationModelsResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1ModelMigrationModelsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1ModelMigrationModelsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1ModelMigrationModelsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1ModelMigrationModelsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV1ModelMigrationReplaySetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data []ModelMigrationReplaySet `json:"data"`
+	}
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1ModelMigrationReplaySetResponse) GetJSON200() *struct {
+	Data []ModelMigrationReplaySet `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1ModelMigrationReplaySetResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1ModelMigrationReplaySetResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV1ModelMigrationReplaySetResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1ModelMigrationReplaySetResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1ModelMigrationReplaySetResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1ModelMigrationReplaySetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1ModelMigrationReplaySetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1ModelMigrationReplaySetResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1ModelMigrationReplaySetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *struct {
+		// Data The new set and where to send its file
+		Data CreatedModelMigrationReplaySet `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r PostV1ModelMigrationReplaySetResponse) GetJSON201() *struct {
+	// Data The new set and where to send its file
+	Data CreatedModelMigrationReplaySet `json:"data"`
+} {
+	return r.JSON201
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1ModelMigrationReplaySetResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1ModelMigrationReplaySetResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1ModelMigrationReplaySetResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1ModelMigrationReplaySetResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1ModelMigrationReplaySetResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1ModelMigrationReplaySetResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1ModelMigrationReplaySetResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1ModelMigrationReplaySetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1ModelMigrationReplaySetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1ModelMigrationReplaySetResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV1ModelMigrationReplaySetByReplaySetIdResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data A file of recorded requests and what a check of it found
+		Data ModelMigrationReplaySet `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) GetJSON200() *struct {
+	// Data A file of recorded requests and what a check of it found
+	Data ModelMigrationReplaySet `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data A file of recorded requests and what a check of it found
+		Data ModelMigrationReplaySet `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) GetJSON200() *struct {
+	// Data A file of recorded requests and what a check of it found
+	Data ModelMigrationReplaySet `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV1ModelMigrationByMigrationIdResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data One model migration with its run and its result
+		Data ModelMigrationDetail `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdResponse) GetJSON200() *struct {
+	// Data One model migration with its run and its result
+	Data ModelMigrationDetail `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1ModelMigrationByMigrationIdResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1ModelMigrationByMigrationIdResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1ModelMigrationByMigrationIdResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1ModelMigrationByMigrationIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1ModelMigrationByMigrationIdCancelResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data One model migration with its run and its result
+		Data ModelMigrationDetail `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdCancelResponse) GetJSON200() *struct {
+	// Data One model migration with its run and its result
+	Data ModelMigrationDetail `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdCancelResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdCancelResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdCancelResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdCancelResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdCancelResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdCancelResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1ModelMigrationByMigrationIdCancelResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1ModelMigrationByMigrationIdCancelResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1ModelMigrationByMigrationIdCancelResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1ModelMigrationByMigrationIdCancelResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1ModelMigrationByMigrationIdContinueResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data One model migration with its run and its result
+		Data ModelMigrationDetail `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetJSON200() *struct {
+	// Data One model migration with its run and its result
+	Data ModelMigrationDetail `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetJSON402() *ErrorResponse {
+	return r.JSON402
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1ModelMigrationByMigrationIdFinishResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data One model migration with its run and its result
+		Data ModelMigrationDetail `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) GetJSON200() *struct {
+	// Data One model migration with its run and its result
+	Data ModelMigrationDetail `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PutV1ModelMigrationByMigrationIdSpendCapResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data One model migration with its run and its result
+		Data ModelMigrationDetail `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetJSON200() *struct {
+	// Data One model migration with its run and its result
+	Data ModelMigrationDetail `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetJSON402() *ErrorResponse {
+	return r.JSON402
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type GetV1OrgMemberResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -130031,7 +135382,7 @@ func (c *ClientWithResponses) GetV1IssueWithResponse(ctx context.Context, params
 
 // PostV1IssueWithBodyWithResponse Create an issue
 //
-// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue.
+// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue. Evidence can name the part of its transcript that shows the problem (`startOffsetMs`, `endOffsetMs`, `note`): the issue then keeps that part as each conversation's `cause.moment`, quoting the transcript there, and is grouped by cause, so later conversations Roark finds with the same problem join it. Such evidence must be all live or all simulated, and each part must hold at least one message of its conversation.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -130046,7 +135397,7 @@ func (c *ClientWithResponses) PostV1IssueWithBodyWithResponse(ctx context.Contex
 
 // PostV1IssueWithResponse Create an issue
 //
-// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue.
+// Opens a new issue with `source: API`. The supplied evidence (calls / chats) is attached in the same transaction; an invalid reference fails the whole request rather than leaving a half-created issue. Evidence can name the part of its transcript that shows the problem (`startOffsetMs`, `endOffsetMs`, `note`): the issue then keeps that part as each conversation's `cause.moment`, quoting the transcript there, and is grouped by cause, so later conversations Roark finds with the same problem join it. Such evidence must be all live or all simulated, and each part must hold at least one message of its conversation.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -131106,6 +136457,316 @@ func (c *ClientWithResponses) PutV1MetricPronunciationListsByListIdEntriesWithRe
 		return nil, err
 	}
 	return ParsePutV1MetricPronunciationListsByListIdEntriesResponse(rsp)
+}
+
+// GetV1ModelMigrationWithResponse List model migrations
+//
+// The project's model migrations, newest first: those Roark ran and results it imported. Each has its status, the models compared and its verdict once it has one. Pass the previous page's `nextCursor` as `after` for the next page. Read one with `GET /v1/model-migration/{migrationId}` for its progress and result.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/model-migration (the `GetV1ModelMigration` operationId).
+func (c *ClientWithResponses) GetV1ModelMigrationWithResponse(ctx context.Context, params *GetV1ModelMigrationParams, reqEditors ...RequestEditorFn) (*GetV1ModelMigrationResponse, error) {
+	rsp, err := c.GetV1ModelMigration(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1ModelMigrationResponse(rsp)
+}
+
+// PostV1ModelMigrationWithBodyWithResponse Start a model migration
+//
+// Starts a model migration: Roark replays a READY set of recorded requests on the model in use and on each candidate, compares what they do, and writes a result. It costs money: model cost plus Roark's charge, never more than the cap.
+//
+// Before it: list the models (`GET /v1/model-migration/models`), upload and submit a set until it is READY, and estimate (`POST /v1/model-migration/estimate`) with the same choices. A start is refused for whatever the estimate lists in `problems`.
+//
+// The migration is PENDING, then RUNNING; read it with `GET /v1/model-migration/{migrationId}` for its stage, calls and spend, and again until it ends. A project has one migration running at a time; when another has not ended, the refusal names it in `details.migrationId`.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. The migration records that person as the one who confirmed that the file holds no caller details.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration (the `PostV1ModelMigration` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationResponse, error) {
+	rsp, err := c.PostV1ModelMigrationWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationResponse(rsp)
+}
+
+// PostV1ModelMigrationWithResponse Start a model migration
+//
+// Starts a model migration: Roark replays a READY set of recorded requests on the model in use and on each candidate, compares what they do, and writes a result. It costs money: model cost plus Roark's charge, never more than the cap.
+//
+// Before it: list the models (`GET /v1/model-migration/models`), upload and submit a set until it is READY, and estimate (`POST /v1/model-migration/estimate`) with the same choices. A start is refused for whatever the estimate lists in `problems`.
+//
+// The migration is PENDING, then RUNNING; read it with `GET /v1/model-migration/{migrationId}` for its stage, calls and spend, and again until it ends. A project has one migration running at a time; when another has not ended, the refusal names it in `details.migrationId`.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. The migration records that person as the one who confirmed that the file holds no caller details.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration (the `PostV1ModelMigration` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationWithResponse(ctx context.Context, body PostV1ModelMigrationJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationResponse, error) {
+	rsp, err := c.PostV1ModelMigration(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationResponse(rsp)
+}
+
+// PostV1ModelMigrationEstimateWithBodyWithResponse Estimate a model migration
+//
+// What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
+//
+// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration/estimate (the `PostV1ModelMigrationEstimate` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationEstimateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationEstimateResponse, error) {
+	rsp, err := c.PostV1ModelMigrationEstimateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationEstimateResponse(rsp)
+}
+
+// PostV1ModelMigrationEstimateWithResponse Estimate a model migration
+//
+// What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
+//
+// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration/estimate (the `PostV1ModelMigrationEstimate` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationEstimateWithResponse(ctx context.Context, body PostV1ModelMigrationEstimateJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationEstimateResponse, error) {
+	rsp, err := c.PostV1ModelMigrationEstimate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationEstimateResponse(rsp)
+}
+
+// GetV1ModelMigrationModelsWithResponse List the models a migration can use
+//
+// The models a model migration can be started with. Needs no uploaded file: read it first.
+//
+// Name the model in use from those with `canBeCurrent`, and the models to compare from those with `canBeTested`, at most `maxSettingCount` of them. Send `model` (the provider name), never `name`. A reasoning effort is one of the model's `reasoningEfforts`.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/model-migration/models (the `GetV1ModelMigrationModels` operationId).
+func (c *ClientWithResponses) GetV1ModelMigrationModelsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1ModelMigrationModelsResponse, error) {
+	rsp, err := c.GetV1ModelMigrationModels(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1ModelMigrationModelsResponse(rsp)
+}
+
+// GetV1ModelMigrationReplaySetWithResponse List sets of recorded requests
+//
+// The project's submitted sets of recorded requests, newest first, whatever their status. A READY one can start any number of migrations. Sets whose file was never submitted are left out.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/model-migration/replay-set (the `GetV1ModelMigrationReplaySet` operationId).
+func (c *ClientWithResponses) GetV1ModelMigrationReplaySetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1ModelMigrationReplaySetResponse, error) {
+	rsp, err := c.GetV1ModelMigrationReplaySet(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1ModelMigrationReplaySetResponse(rsp)
+}
+
+// PostV1ModelMigrationReplaySetWithBodyWithResponse Start an upload of recorded requests
+//
+// Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
+//
+// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+//
+// Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. A set whose file is not submitted within an hour is removed.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration/replay-set (the `PostV1ModelMigrationReplaySet` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationReplaySetWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationReplaySetResponse, error) {
+	rsp, err := c.PostV1ModelMigrationReplaySetWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationReplaySetResponse(rsp)
+}
+
+// PostV1ModelMigrationReplaySetWithResponse Start an upload of recorded requests
+//
+// Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
+//
+// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+//
+// Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project. A set whose file is not submitted within an hour is removed.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration/replay-set (the `PostV1ModelMigrationReplaySet` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationReplaySetWithResponse(ctx context.Context, body PostV1ModelMigrationReplaySetJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationReplaySetResponse, error) {
+	rsp, err := c.PostV1ModelMigrationReplaySet(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationReplaySetResponse(rsp)
+}
+
+// GetV1ModelMigrationReplaySetByReplaySetIdWithResponse Get a set of recorded requests
+//
+// One set of recorded requests and what the check of its file found. While its status is CHECKING, ask again: a check can wait its turn behind other files and has no set time.
+//
+// A set always ends READY or REFUSED. READY: start a migration with it, or estimate one first. REFUSED: `refusedReason` and `issues` say why; fix the file, make a new set and upload again. A set whose file was never submitted is removed after an hour and then answers 404.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/model-migration/replay-set/{replaySetId} (the `GetV1ModelMigrationReplaySetByReplaySetId` operationId).
+func (c *ClientWithResponses) GetV1ModelMigrationReplaySetByReplaySetIdWithResponse(ctx context.Context, replaySetId string, reqEditors ...RequestEditorFn) (*GetV1ModelMigrationReplaySetByReplaySetIdResponse, error) {
+	rsp, err := c.GetV1ModelMigrationReplaySetByReplaySetId(ctx, replaySetId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1ModelMigrationReplaySetByReplaySetIdResponse(rsp)
+}
+
+// PostV1ModelMigrationReplaySetByReplaySetIdSubmitWithResponse Submit an uploaded file of recorded requests
+//
+// Says the file has been sent to the upload link and asks for it to be checked, once. The set goes to CHECKING; read it with `GET /v1/model-migration/replay-set/{replaySetId}` until it is READY or REFUSED.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration/replay-set/{replaySetId}/submit (the `PostV1ModelMigrationReplaySetByReplaySetIdSubmit` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationReplaySetByReplaySetIdSubmitWithResponse(ctx context.Context, replaySetId string, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse, error) {
+	rsp, err := c.PostV1ModelMigrationReplaySetByReplaySetIdSubmit(ctx, replaySetId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse(rsp)
+}
+
+// GetV1ModelMigrationByMigrationIdWithResponse Get a model migration
+//
+// One model migration with its run and its result.
+//
+// While the status is PENDING or RUNNING, `run` says where it is: its `stage`, calls started and ended per stage and per model, what it has spent against `spendCapUsdMicros`, and the sides that stopped on a prompt (`stops`). Ask again every minute or so until it ends.
+//
+// Once COMPLETED, `result` has the verdict, each part of the pipeline with its figures, and the open questions only you can answer. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/model-migration/{migrationId} (the `GetV1ModelMigrationByMigrationId` operationId).
+func (c *ClientWithResponses) GetV1ModelMigrationByMigrationIdWithResponse(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*GetV1ModelMigrationByMigrationIdResponse, error) {
+	rsp, err := c.GetV1ModelMigrationByMigrationId(ctx, migrationId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1ModelMigrationByMigrationIdResponse(rsp)
+}
+
+// PostV1ModelMigrationByMigrationIdCancelWithResponse Stop a model migration
+//
+// Stops a model migration Roark is running. No further call is paid for once this returns. It can be continued later (`run.canContinue`), or finished with what it has (`run.canFinish`). A migration that has already ended is returned as it is.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration/{migrationId}/cancel (the `PostV1ModelMigrationByMigrationIdCancel` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationByMigrationIdCancelWithResponse(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdCancelResponse, error) {
+	rsp, err := c.PostV1ModelMigrationByMigrationIdCancel(ctx, migrationId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationByMigrationIdCancelResponse(rsp)
+}
+
+// PostV1ModelMigrationByMigrationIdContinueWithBodyWithResponse Continue a model migration
+//
+// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration/{migrationId}/continue (the `PostV1ModelMigrationByMigrationIdContinue` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationByMigrationIdContinueWithBodyWithResponse(ctx context.Context, migrationId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdContinueResponse, error) {
+	rsp, err := c.PostV1ModelMigrationByMigrationIdContinueWithBody(ctx, migrationId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationByMigrationIdContinueResponse(rsp)
+}
+
+// PostV1ModelMigrationByMigrationIdContinueWithResponse Continue a model migration
+//
+// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration/{migrationId}/continue (the `PostV1ModelMigrationByMigrationIdContinue` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationByMigrationIdContinueWithResponse(ctx context.Context, migrationId string, body PostV1ModelMigrationByMigrationIdContinueJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdContinueResponse, error) {
+	rsp, err := c.PostV1ModelMigrationByMigrationIdContinue(ctx, migrationId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationByMigrationIdContinueResponse(rsp)
+}
+
+// PostV1ModelMigrationByMigrationIdFinishWithResponse Finish a model migration with what it has
+//
+// Writes the result of a stopped migration from what it has done, when `run.canFinish` is true, and makes no more calls: it charges nothing. The migration ends COMPLETED; a setting that did not answer every request is shown as not run. Read it until its status is COMPLETED.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration/{migrationId}/finish (the `PostV1ModelMigrationByMigrationIdFinish` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationByMigrationIdFinishWithResponse(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdFinishResponse, error) {
+	rsp, err := c.PostV1ModelMigrationByMigrationIdFinish(ctx, migrationId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationByMigrationIdFinishResponse(rsp)
+}
+
+// PutV1ModelMigrationByMigrationIdSpendCapWithBodyWithResponse Change the spending cap of a model migration
+//
+// Changes the cap of a migration that has not ended, up or down. The next call it makes is held to the new cap. To carry on one that stopped at its cap, continue it with a higher cap instead. Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/model-migration/{migrationId}/spend-cap (the `PutV1ModelMigrationByMigrationIdSpendCap` operationId).
+func (c *ClientWithResponses) PutV1ModelMigrationByMigrationIdSpendCapWithBodyWithResponse(ctx context.Context, migrationId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1ModelMigrationByMigrationIdSpendCapResponse, error) {
+	rsp, err := c.PutV1ModelMigrationByMigrationIdSpendCapWithBody(ctx, migrationId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePutV1ModelMigrationByMigrationIdSpendCapResponse(rsp)
+}
+
+// PutV1ModelMigrationByMigrationIdSpendCapWithResponse Change the spending cap of a model migration
+//
+// Changes the cap of a migration that has not ended, up or down. The next call it makes is held to the new cap. To carry on one that stopped at its cap, continue it with a higher cap instead. Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/model-migration/{migrationId}/spend-cap (the `PutV1ModelMigrationByMigrationIdSpendCap` operationId).
+func (c *ClientWithResponses) PutV1ModelMigrationByMigrationIdSpendCapWithResponse(ctx context.Context, migrationId string, body PutV1ModelMigrationByMigrationIdSpendCapJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1ModelMigrationByMigrationIdSpendCapResponse, error) {
+	rsp, err := c.PutV1ModelMigrationByMigrationIdSpendCap(ctx, migrationId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePutV1ModelMigrationByMigrationIdSpendCapResponse(rsp)
 }
 
 // GetV1OrgMemberWithResponse List organization members
@@ -132427,7 +138088,7 @@ func (c *ClientWithResponses) GetV1SimulationPlanJobsWithResponse(ctx context.Co
 
 // DeleteV1SimulationPlanByPlanIdWithResponse Delete a run plan
 //
-// Soft-deletes a simulation run plan by its ID.
+// Soft-deletes a simulation run plan by its ID. An agent's Autoimprove suite (`isAutoimproveSuite`) cannot be deleted: the request is refused with 409 `autoimprove_suite_locked`.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -132457,7 +138118,7 @@ func (c *ClientWithResponses) GetV1SimulationPlanByPlanIdWithResponse(ctx contex
 
 // PutV1SimulationPlanByPlanIdWithBodyWithResponse Update a run plan
 //
-// Updates an existing simulation run plan by its ID.
+// Updates an existing simulation run plan by its ID. An agent's Autoimprove suite (`isAutoimproveSuite`) cannot be changed: Roark keeps it, and the request is refused with 409 `autoimprove_suite_locked`. Copy it to change a copy.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -132472,7 +138133,7 @@ func (c *ClientWithResponses) PutV1SimulationPlanByPlanIdWithBodyWithResponse(ct
 
 // PutV1SimulationPlanByPlanIdWithResponse Update a run plan
 //
-// Updates an existing simulation run plan by its ID.
+// Updates an existing simulation run plan by its ID. An agent's Autoimprove suite (`isAutoimproveSuite`) cannot be changed: Roark keeps it, and the request is refused with 409 `autoimprove_suite_locked`. Copy it to change a copy.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -132723,7 +138384,7 @@ func (c *ClientWithResponses) GetV1SimulationToolFixtureWithResponse(ctx context
 
 // PostV1SimulationToolFixtureWithBodyWithResponse Set a tool fixture
 //
-// Create-or-replace by scope: one fixture per tool project-wide, plus one per (tool, flow variant). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected.
+// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -132738,7 +138399,7 @@ func (c *ClientWithResponses) PostV1SimulationToolFixtureWithBodyWithResponse(ct
 
 // PostV1SimulationToolFixtureWithResponse Set a tool fixture
 //
-// Create-or-replace by scope: one fixture per tool project-wide, plus one per (tool, flow variant). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected.
+// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -132768,7 +138429,7 @@ func (c *ClientWithResponses) DeleteV1SimulationToolFixtureByFixtureIdWithRespon
 
 // PutV1SimulationToolFixtureByFixtureIdWithBodyWithResponse Update a tool fixture
 //
-// Change the response, description, or enabled state of an existing fixture.
+// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -132783,7 +138444,7 @@ func (c *ClientWithResponses) PutV1SimulationToolFixtureByFixtureIdWithBodyWithR
 
 // PutV1SimulationToolFixtureByFixtureIdWithResponse Update a tool fixture
 //
-// Change the response, description, or enabled state of an existing fixture.
+// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -133116,7 +138777,7 @@ func ParseGetV1AgentResponse(rsp *http.Response) (*GetV1AgentResponse, error) {
 				// Name Name of the agent
 				Name string `json:"name"`
 
-				// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 				// UpdatedAt Last update timestamp in ISO 8601 format
@@ -133201,7 +138862,7 @@ func ParsePostV1AgentResponse(rsp *http.Response) (*PostV1AgentResponse, error) 
 				// Name Name of the agent
 				Name string `json:"name"`
 
-				// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 				// UpdatedAt Last update timestamp in ISO 8601 format
@@ -133713,7 +139374,7 @@ func ParsePostV1AgentBuildResponse(rsp *http.Response) (*PostV1AgentBuildRespons
 				// Name Name of the agent
 				Name string `json:"name"`
 
-				// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 				// UpdatedAt Last update timestamp in ISO 8601 format
@@ -134158,7 +139819,7 @@ func ParseGetV1AgentByAgentIdResponse(rsp *http.Response) (*GetV1AgentByAgentIdR
 				// Name Name of the agent
 				Name string `json:"name"`
 
-				// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 				// UpdatedAt Last update timestamp in ISO 8601 format
@@ -134240,7 +139901,7 @@ func ParsePutV1AgentByAgentIdResponse(rsp *http.Response) (*PutV1AgentByAgentIdR
 				// Name Name of the agent
 				Name string `json:"name"`
 
-				// SavedTestsPlanId The run plan holding the agent's saved tests: the scenarios and checks kept from each approved fix. Run them with POST /v1/simulation/run and this id as `planId`. Null until a fix on the agent is approved.
+				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 				// UpdatedAt Last update timestamp in ISO 8601 format
@@ -146789,6 +152450,953 @@ func ParsePutV1MetricPronunciationListsByListIdEntriesResponse(rsp *http.Respons
 			return nil, err
 		}
 		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1ModelMigrationResponse parses an HTTP response from a GetV1ModelMigrationWithResponse call
+func ParseGetV1ModelMigrationResponse(rsp *http.Response) (*GetV1ModelMigrationResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1ModelMigrationResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListModelMigrationsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1ModelMigrationResponse parses an HTTP response from a PostV1ModelMigrationWithResponse call
+func ParsePostV1ModelMigrationResponse(rsp *http.Response) (*PostV1ModelMigrationResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1ModelMigrationResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest struct {
+			// Data One model migration with its run and its result
+			Data ModelMigrationDetail `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1ModelMigrationEstimateResponse parses an HTTP response from a PostV1ModelMigrationEstimateWithResponse call
+func ParsePostV1ModelMigrationEstimateResponse(rsp *http.Response) (*PostV1ModelMigrationEstimateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1ModelMigrationEstimateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data What a model migration would cost with these choices, and what stops its start. Worked out from the check of the set: no model is called.
+			Data ModelMigrationEstimate `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1ModelMigrationModelsResponse parses an HTTP response from a GetV1ModelMigrationModelsWithResponse call
+func ParseGetV1ModelMigrationModelsResponse(rsp *http.Response) (*GetV1ModelMigrationModelsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1ModelMigrationModelsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data The models a migration can be started with. `canBeCurrent`: can be named as the model in use. `canBeTested`: can be a candidate. A model with either false is listed with its `blockedReason`. A reasoning effort with `needsResponsesApi` can only be asked for on the Responses API.
+			Data ModelMigrationModelOptions `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1ModelMigrationReplaySetResponse parses an HTTP response from a GetV1ModelMigrationReplaySetWithResponse call
+func ParseGetV1ModelMigrationReplaySetResponse(rsp *http.Response) (*GetV1ModelMigrationReplaySetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1ModelMigrationReplaySetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data []ModelMigrationReplaySet `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1ModelMigrationReplaySetResponse parses an HTTP response from a PostV1ModelMigrationReplaySetWithResponse call
+func ParsePostV1ModelMigrationReplaySetResponse(rsp *http.Response) (*PostV1ModelMigrationReplaySetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1ModelMigrationReplaySetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest struct {
+			// Data The new set and where to send its file
+			Data CreatedModelMigrationReplaySet `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1ModelMigrationReplaySetByReplaySetIdResponse parses an HTTP response from a GetV1ModelMigrationReplaySetByReplaySetIdWithResponse call
+func ParseGetV1ModelMigrationReplaySetByReplaySetIdResponse(rsp *http.Response) (*GetV1ModelMigrationReplaySetByReplaySetIdResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1ModelMigrationReplaySetByReplaySetIdResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data A file of recorded requests and what a check of it found
+			Data ModelMigrationReplaySet `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse parses an HTTP response from a PostV1ModelMigrationReplaySetByReplaySetIdSubmitWithResponse call
+func ParsePostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse(rsp *http.Response) (*PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data A file of recorded requests and what a check of it found
+			Data ModelMigrationReplaySet `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1ModelMigrationByMigrationIdResponse parses an HTTP response from a GetV1ModelMigrationByMigrationIdWithResponse call
+func ParseGetV1ModelMigrationByMigrationIdResponse(rsp *http.Response) (*GetV1ModelMigrationByMigrationIdResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1ModelMigrationByMigrationIdResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data One model migration with its run and its result
+			Data ModelMigrationDetail `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1ModelMigrationByMigrationIdCancelResponse parses an HTTP response from a PostV1ModelMigrationByMigrationIdCancelWithResponse call
+func ParsePostV1ModelMigrationByMigrationIdCancelResponse(rsp *http.Response) (*PostV1ModelMigrationByMigrationIdCancelResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1ModelMigrationByMigrationIdCancelResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data One model migration with its run and its result
+			Data ModelMigrationDetail `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1ModelMigrationByMigrationIdContinueResponse parses an HTTP response from a PostV1ModelMigrationByMigrationIdContinueWithResponse call
+func ParsePostV1ModelMigrationByMigrationIdContinueResponse(rsp *http.Response) (*PostV1ModelMigrationByMigrationIdContinueResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1ModelMigrationByMigrationIdContinueResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data One model migration with its run and its result
+			Data ModelMigrationDetail `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1ModelMigrationByMigrationIdFinishResponse parses an HTTP response from a PostV1ModelMigrationByMigrationIdFinishWithResponse call
+func ParsePostV1ModelMigrationByMigrationIdFinishResponse(rsp *http.Response) (*PostV1ModelMigrationByMigrationIdFinishResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1ModelMigrationByMigrationIdFinishResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data One model migration with its run and its result
+			Data ModelMigrationDetail `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePutV1ModelMigrationByMigrationIdSpendCapResponse parses an HTTP response from a PutV1ModelMigrationByMigrationIdSpendCapWithResponse call
+func ParsePutV1ModelMigrationByMigrationIdSpendCapResponse(rsp *http.Response) (*PutV1ModelMigrationByMigrationIdSpendCapResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PutV1ModelMigrationByMigrationIdSpendCapResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data One model migration with its run and its result
+			Data ModelMigrationDetail `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
 		var dest ErrorResponse

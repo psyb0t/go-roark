@@ -2,6 +2,40 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.35.2, 2026-12-17
+
+- Regenerated the generated code (1 file changed, 6996 insertions(+), 388 deletions(-)).
+- `ClientInterface.GetV1ModelMigration`: added.
+- `ClientInterface.GetV1ModelMigrationByMigrationId`: added.
+- `ClientInterface.GetV1ModelMigrationModels`: added.
+- `ClientInterface.GetV1ModelMigrationReplaySet`: added.
+- `ClientInterface.GetV1ModelMigrationReplaySetByReplaySetId`: added.
+- `ClientInterface.PostV1ModelMigration`: added.
+- `ClientInterface.PostV1ModelMigrationByMigrationIdCancel`: added.
+- `ClientInterface.PostV1ModelMigrationByMigrationIdContinue`: added.
+- `ClientInterface.PostV1ModelMigrationByMigrationIdContinueWithBody`: added.
+- `ClientInterface.PostV1ModelMigrationByMigrationIdFinish`: added.
+- `ClientInterface.PostV1ModelMigrationEstimate`: added.
+- `ClientInterface.PostV1ModelMigrationEstimateWithBody`: added.
+- `ClientInterface.PostV1ModelMigrationReplaySet`: added.
+- `ClientInterface.PostV1ModelMigrationReplaySetByReplaySetIdSubmit`: added.
+- `ClientInterface.PostV1ModelMigrationReplaySetWithBody`: added.
+- `ClientInterface.PostV1ModelMigrationWithBody`: added.
+- `ClientInterface.PutV1ModelMigrationByMigrationIdSpendCap`: added.
+- `ClientInterface.PutV1ModelMigrationByMigrationIdSpendCapWithBody`: added.
+- `ClientWithResponsesInterface.GetV1ModelMigrationByMigrationIdWithResponse`: added.
+- `ClientWithResponsesInterface.GetV1ModelMigrationModelsWithResponse`: added.
+- `ClientWithResponsesInterface.GetV1ModelMigrationReplaySetByReplaySetIdWithResponse`: added.
+- `ClientWithResponsesInterface.GetV1ModelMigrationReplaySetWithResponse`: added.
+- `ClientWithResponsesInterface.GetV1ModelMigrationWithResponse`: added.
+- `ClientWithResponsesInterface.PostV1ModelMigrationByMigrationIdCancelWithResponse`: added.
+- `ClientWithResponsesInterface.PostV1ModelMigrationByMigrationIdContinueWithBodyWithResponse`: added.
+- `ClientWithResponsesInterface.PostV1ModelMigrationByMigrationIdContinueWithResponse`: added.
+- `ClientWithResponsesInterface.PostV1ModelMigrationByMigrationIdFinishWithResponse`: added.
+- `ClientWithResponsesInterface.PostV1ModelMigrationEstimateWithBodyWithResponse`: added.
+- `ClientWithResponsesInterface.PostV1ModelMigrationEstimateWithResponse`: added.
+- `ClientWithResponsesInterface.PostV1ModelMigrationReplaySetByReplaySetIdSubmitWithResponse`: added.
+
 ## v0.35.1, 2026-12-16
 
 - Regenerated the generated code (1 file changed, 526 insertions(+), 41 deletions(-)).

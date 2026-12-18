@@ -3871,6 +3871,21 @@ func (e AutoimproveLogEntryKind) Valid() bool {
 	}
 }
 
+// Defines values for AutoimproveLogEntryQuestionKind.
+const (
+	AutoimproveLogEntryQuestionKindFACT AutoimproveLogEntryQuestionKind = "FACT"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveLogEntryQuestionKind enum.
+func (e AutoimproveLogEntryQuestionKind) Valid() bool {
+	switch e {
+	case AutoimproveLogEntryQuestionKindFACT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AutoimproveLogEntrySentVia.
 const (
 	AutoimproveLogEntrySentViaAPI      AutoimproveLogEntrySentVia = "API"
@@ -3886,6 +3901,123 @@ func (e AutoimproveLogEntrySentVia) Valid() bool {
 	case AutoimproveLogEntrySentViaPLATFORM:
 		return true
 	case AutoimproveLogEntrySentViaROARKY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoimproveSuiteCaseKind.
+const (
+	AutoimproveSuiteCaseKindFLOW     AutoimproveSuiteCaseKind = "FLOW"
+	AutoimproveSuiteCaseKindSEQUENCE AutoimproveSuiteCaseKind = "SEQUENCE"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveSuiteCaseKind enum.
+func (e AutoimproveSuiteCaseKind) Valid() bool {
+	switch e {
+	case AutoimproveSuiteCaseKindFLOW:
+		return true
+	case AutoimproveSuiteCaseKindSEQUENCE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoimproveSuiteCaseLastResultOutcome.
+const (
+	AutoimproveSuiteCaseLastResultOutcomeFAILED   AutoimproveSuiteCaseLastResultOutcome = "FAILED"
+	AutoimproveSuiteCaseLastResultOutcomeFLAKY    AutoimproveSuiteCaseLastResultOutcome = "FLAKY"
+	AutoimproveSuiteCaseLastResultOutcomePASSED   AutoimproveSuiteCaseLastResultOutcome = "PASSED"
+	AutoimproveSuiteCaseLastResultOutcomeUNGRADED AutoimproveSuiteCaseLastResultOutcome = "UNGRADED"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveSuiteCaseLastResultOutcome enum.
+func (e AutoimproveSuiteCaseLastResultOutcome) Valid() bool {
+	switch e {
+	case AutoimproveSuiteCaseLastResultOutcomeFAILED:
+		return true
+	case AutoimproveSuiteCaseLastResultOutcomeFLAKY:
+		return true
+	case AutoimproveSuiteCaseLastResultOutcomePASSED:
+		return true
+	case AutoimproveSuiteCaseLastResultOutcomeUNGRADED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoimproveSuiteCaseSeverity.
+const (
+	AutoimproveSuiteCaseSeverityCRITICAL AutoimproveSuiteCaseSeverity = "CRITICAL"
+	AutoimproveSuiteCaseSeverityHIGH     AutoimproveSuiteCaseSeverity = "HIGH"
+	AutoimproveSuiteCaseSeverityLOW      AutoimproveSuiteCaseSeverity = "LOW"
+	AutoimproveSuiteCaseSeverityMEDIUM   AutoimproveSuiteCaseSeverity = "MEDIUM"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveSuiteCaseSeverity enum.
+func (e AutoimproveSuiteCaseSeverity) Valid() bool {
+	switch e {
+	case AutoimproveSuiteCaseSeverityCRITICAL:
+		return true
+	case AutoimproveSuiteCaseSeverityHIGH:
+		return true
+	case AutoimproveSuiteCaseSeverityLOW:
+		return true
+	case AutoimproveSuiteCaseSeverityMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoimproveSuiteChangeDecidedBy.
+const (
+	AutoimproveSuiteChangeDecidedByMODEL AutoimproveSuiteChangeDecidedBy = "MODEL"
+	AutoimproveSuiteChangeDecidedByRULE  AutoimproveSuiteChangeDecidedBy = "RULE"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveSuiteChangeDecidedBy enum.
+func (e AutoimproveSuiteChangeDecidedBy) Valid() bool {
+	switch e {
+	case AutoimproveSuiteChangeDecidedByMODEL:
+		return true
+	case AutoimproveSuiteChangeDecidedByRULE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoimproveSuiteChangeKind.
+const (
+	AutoimproveSuiteChangeKindADDED    AutoimproveSuiteChangeKind = "ADDED"
+	AutoimproveSuiteChangeKindDROPPED  AutoimproveSuiteChangeKind = "DROPPED"
+	AutoimproveSuiteChangeKindMERGED   AutoimproveSuiteChangeKind = "MERGED"
+	AutoimproveSuiteChangeKindREPLACED AutoimproveSuiteChangeKind = "REPLACED"
+	AutoimproveSuiteChangeKindRESTORED AutoimproveSuiteChangeKind = "RESTORED"
+	AutoimproveSuiteChangeKindRETIRED  AutoimproveSuiteChangeKind = "RETIRED"
+	AutoimproveSuiteChangeKindTRIMMED  AutoimproveSuiteChangeKind = "TRIMMED"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveSuiteChangeKind enum.
+func (e AutoimproveSuiteChangeKind) Valid() bool {
+	switch e {
+	case AutoimproveSuiteChangeKindADDED:
+		return true
+	case AutoimproveSuiteChangeKindDROPPED:
+		return true
+	case AutoimproveSuiteChangeKindMERGED:
+		return true
+	case AutoimproveSuiteChangeKindREPLACED:
+		return true
+	case AutoimproveSuiteChangeKindRESTORED:
+		return true
+	case AutoimproveSuiteChangeKindRETIRED:
+		return true
+	case AutoimproveSuiteChangeKindTRIMMED:
 		return true
 	default:
 		return false
@@ -13636,6 +13768,51 @@ func (e IssueStatus) Valid() bool {
 	}
 }
 
+// Defines values for IssueConversationCauseFactBasis.
+const (
+	IssueConversationCauseFactBasisCONTRADICTSCONVERSATION IssueConversationCauseFactBasis = "CONTRADICTS_CONVERSATION"
+	IssueConversationCauseFactBasisCONTRADICTSGIVEN        IssueConversationCauseFactBasis = "CONTRADICTS_GIVEN"
+	IssueConversationCauseFactBasisNOTGIVEN                IssueConversationCauseFactBasis = "NOT_GIVEN"
+)
+
+// Valid indicates whether the value is a known member of the IssueConversationCauseFactBasis enum.
+func (e IssueConversationCauseFactBasis) Valid() bool {
+	switch e {
+	case IssueConversationCauseFactBasisCONTRADICTSCONVERSATION:
+		return true
+	case IssueConversationCauseFactBasisCONTRADICTSGIVEN:
+		return true
+	case IssueConversationCauseFactBasisNOTGIVEN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for IssueConversationCauseFactTruthSourceKind.
+const (
+	IssueConversationCauseFactTruthSourceKindAGENTPROMPT   IssueConversationCauseFactTruthSourceKind = "AGENT_PROMPT"
+	IssueConversationCauseFactTruthSourceKindCALLER        IssueConversationCauseFactTruthSourceKind = "CALLER"
+	IssueConversationCauseFactTruthSourceKindKNOWLEDGEBASE IssueConversationCauseFactTruthSourceKind = "KNOWLEDGE_BASE"
+	IssueConversationCauseFactTruthSourceKindTOOLRESULT    IssueConversationCauseFactTruthSourceKind = "TOOL_RESULT"
+)
+
+// Valid indicates whether the value is a known member of the IssueConversationCauseFactTruthSourceKind enum.
+func (e IssueConversationCauseFactTruthSourceKind) Valid() bool {
+	switch e {
+	case IssueConversationCauseFactTruthSourceKindAGENTPROMPT:
+		return true
+	case IssueConversationCauseFactTruthSourceKindCALLER:
+		return true
+	case IssueConversationCauseFactTruthSourceKindKNOWLEDGEBASE:
+		return true
+	case IssueConversationCauseFactTruthSourceKindTOOLRESULT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for IssueConversationMetricValuesParticipantRole.
 const (
 	IssueConversationMetricValuesParticipantRoleAgent    IssueConversationMetricValuesParticipantRole = "agent"
@@ -14509,6 +14686,51 @@ func (e LiveReportDocumentDocumentChartsSeriesType) Valid() bool {
 	}
 }
 
+// Defines values for LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasis.
+const (
+	LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasisCONTRADICTSCONVERSATION LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasis = "CONTRADICTS_CONVERSATION"
+	LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasisCONTRADICTSGIVEN        LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasis = "CONTRADICTS_GIVEN"
+	LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasisNOTGIVEN                LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasis = "NOT_GIVEN"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasis enum.
+func (e LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasis) Valid() bool {
+	switch e {
+	case LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasisCONTRADICTSCONVERSATION:
+		return true
+	case LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasisCONTRADICTSGIVEN:
+		return true
+	case LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasisNOTGIVEN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind.
+const (
+	LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindAGENTPROMPT   LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind = "AGENT_PROMPT"
+	LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindCALLER        LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind = "CALLER"
+	LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindKNOWLEDGEBASE LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind = "KNOWLEDGE_BASE"
+	LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindTOOLRESULT    LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind = "TOOL_RESULT"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind enum.
+func (e LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind) Valid() bool {
+	switch e {
+	case LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindAGENTPROMPT:
+		return true
+	case LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindCALLER:
+		return true
+	case LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindKNOWLEDGEBASE:
+		return true
+	case LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindTOOLRESULT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for LiveReportDocumentDocumentHeadlineCadence.
 const (
 	LiveReportDocumentDocumentHeadlineCadenceDAILY   LiveReportDocumentDocumentHeadlineCadence = "DAILY"
@@ -14845,6 +15067,51 @@ func (e LiveReportDocumentDocumentThemesLifecycle) Valid() bool {
 	case LiveReportDocumentDocumentThemesLifecycleNEW:
 		return true
 	case LiveReportDocumentDocumentThemesLifecyclePERSISTENT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDocumentThemesMemberCallsFactBasis.
+const (
+	LiveReportDocumentDocumentThemesMemberCallsFactBasisCONTRADICTSCONVERSATION LiveReportDocumentDocumentThemesMemberCallsFactBasis = "CONTRADICTS_CONVERSATION"
+	LiveReportDocumentDocumentThemesMemberCallsFactBasisCONTRADICTSGIVEN        LiveReportDocumentDocumentThemesMemberCallsFactBasis = "CONTRADICTS_GIVEN"
+	LiveReportDocumentDocumentThemesMemberCallsFactBasisNOTGIVEN                LiveReportDocumentDocumentThemesMemberCallsFactBasis = "NOT_GIVEN"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDocumentThemesMemberCallsFactBasis enum.
+func (e LiveReportDocumentDocumentThemesMemberCallsFactBasis) Valid() bool {
+	switch e {
+	case LiveReportDocumentDocumentThemesMemberCallsFactBasisCONTRADICTSCONVERSATION:
+		return true
+	case LiveReportDocumentDocumentThemesMemberCallsFactBasisCONTRADICTSGIVEN:
+		return true
+	case LiveReportDocumentDocumentThemesMemberCallsFactBasisNOTGIVEN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKind.
+const (
+	LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKindAGENTPROMPT   LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKind = "AGENT_PROMPT"
+	LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKindCALLER        LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKind = "CALLER"
+	LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKindKNOWLEDGEBASE LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKind = "KNOWLEDGE_BASE"
+	LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKindTOOLRESULT    LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKind = "TOOL_RESULT"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKind enum.
+func (e LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKind) Valid() bool {
+	switch e {
+	case LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKindAGENTPROMPT:
+		return true
+	case LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKindCALLER:
+		return true
+	case LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKindKNOWLEDGEBASE:
+		return true
+	case LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKindTOOLRESULT:
 		return true
 	default:
 		return false
@@ -15307,6 +15574,51 @@ func (e LiveReportDocumentDetailDocumentChartsSeriesType) Valid() bool {
 	}
 }
 
+// Defines values for LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasis.
+const (
+	LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasisCONTRADICTSCONVERSATION LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasis = "CONTRADICTS_CONVERSATION"
+	LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasisCONTRADICTSGIVEN        LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasis = "CONTRADICTS_GIVEN"
+	LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasisNOTGIVEN                LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasis = "NOT_GIVEN"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasis enum.
+func (e LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasis) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasisCONTRADICTSCONVERSATION:
+		return true
+	case LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasisCONTRADICTSGIVEN:
+		return true
+	case LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasisNOTGIVEN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind.
+const (
+	LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindAGENTPROMPT   LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind = "AGENT_PROMPT"
+	LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindCALLER        LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind = "CALLER"
+	LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindKNOWLEDGEBASE LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind = "KNOWLEDGE_BASE"
+	LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindTOOLRESULT    LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind = "TOOL_RESULT"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind enum.
+func (e LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindAGENTPROMPT:
+		return true
+	case LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindCALLER:
+		return true
+	case LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindKNOWLEDGEBASE:
+		return true
+	case LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKindTOOLRESULT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for LiveReportDocumentDetailDocumentHeadlineCadence.
 const (
 	LiveReportDocumentDetailDocumentHeadlineCadenceDAILY   LiveReportDocumentDetailDocumentHeadlineCadence = "DAILY"
@@ -15643,6 +15955,51 @@ func (e LiveReportDocumentDetailDocumentThemesLifecycle) Valid() bool {
 	case LiveReportDocumentDetailDocumentThemesLifecycleNEW:
 		return true
 	case LiveReportDocumentDetailDocumentThemesLifecyclePERSISTENT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentThemesMemberCallsFactBasis.
+const (
+	LiveReportDocumentDetailDocumentThemesMemberCallsFactBasisCONTRADICTSCONVERSATION LiveReportDocumentDetailDocumentThemesMemberCallsFactBasis = "CONTRADICTS_CONVERSATION"
+	LiveReportDocumentDetailDocumentThemesMemberCallsFactBasisCONTRADICTSGIVEN        LiveReportDocumentDetailDocumentThemesMemberCallsFactBasis = "CONTRADICTS_GIVEN"
+	LiveReportDocumentDetailDocumentThemesMemberCallsFactBasisNOTGIVEN                LiveReportDocumentDetailDocumentThemesMemberCallsFactBasis = "NOT_GIVEN"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentThemesMemberCallsFactBasis enum.
+func (e LiveReportDocumentDetailDocumentThemesMemberCallsFactBasis) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentThemesMemberCallsFactBasisCONTRADICTSCONVERSATION:
+		return true
+	case LiveReportDocumentDetailDocumentThemesMemberCallsFactBasisCONTRADICTSGIVEN:
+		return true
+	case LiveReportDocumentDetailDocumentThemesMemberCallsFactBasisNOTGIVEN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKind.
+const (
+	LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKindAGENTPROMPT   LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKind = "AGENT_PROMPT"
+	LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKindCALLER        LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKind = "CALLER"
+	LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKindKNOWLEDGEBASE LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKind = "KNOWLEDGE_BASE"
+	LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKindTOOLRESULT    LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKind = "TOOL_RESULT"
+)
+
+// Valid indicates whether the value is a known member of the LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKind enum.
+func (e LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKind) Valid() bool {
+	switch e {
+	case LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKindAGENTPROMPT:
+		return true
+	case LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKindCALLER:
+		return true
+	case LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKindKNOWLEDGEBASE:
+		return true
+	case LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKindTOOLRESULT:
 		return true
 	default:
 		return false
@@ -17158,6 +17515,375 @@ func (e ModelMigrationVerdictBasis) Valid() bool {
 	}
 }
 
+// Defines values for ModelMigrationDecisionsEffectiveVerdictBasis.
+const (
+	ModelMigrationDecisionsEffectiveVerdictBasisANSWERS        ModelMigrationDecisionsEffectiveVerdictBasis = "ANSWERS"
+	ModelMigrationDecisionsEffectiveVerdictBasisRESULT         ModelMigrationDecisionsEffectiveVerdictBasis = "RESULT"
+	ModelMigrationDecisionsEffectiveVerdictBasisWAITINGONRERUN ModelMigrationDecisionsEffectiveVerdictBasis = "WAITING_ON_RERUN"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsEffectiveVerdictBasis enum.
+func (e ModelMigrationDecisionsEffectiveVerdictBasis) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsEffectiveVerdictBasisANSWERS:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictBasisRESULT:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictBasisWAITINGONRERUN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome.
+const (
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeNEEDSCHANGES    ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome = "NEEDS_CHANGES"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeNEEDSDECISION   ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome = "NEEDS_DECISION"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeNOTCHECKED      ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome = "NOT_CHECKED"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeNOTFINISHED     ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome = "NOT_FINISHED"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeNOTSAFE         ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome = "NOT_SAFE"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeSAFE            ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome = "SAFE"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeSAFEWITHCHANGES ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome = "SAFE_WITH_CHANGES"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeTOOFEW          ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome = "TOO_FEW"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome enum.
+func (e ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeNEEDSCHANGES:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeNEEDSDECISION:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeNOTCHECKED:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeNOTFINISHED:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeNOTSAFE:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeSAFE:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeSAFEWITHCHANGES:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcomeTOOFEW:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeSyntheticOverridesVariant.
+const (
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeSyntheticOverridesVariantUNCHANGED   ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeSyntheticOverridesVariant = "UNCHANGED"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeSyntheticOverridesVariantWITHCHANGES ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeSyntheticOverridesVariant = "WITH_CHANGES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeSyntheticOverridesVariant enum.
+func (e ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeSyntheticOverridesVariant) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeSyntheticOverridesVariantUNCHANGED:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeSyntheticOverridesVariantWITHCHANGES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKind.
+const (
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKindCANDIDATE    ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKind = "CANDIDATE"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKindCOVERAGE     ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKind = "COVERAGE"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKindPART         ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKind = "PART"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKindPROMPT       ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKind = "PROMPT"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKindSPEED        ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKind = "SPEED"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKindSYNTHETICSET ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKind = "SYNTHETIC_SET"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKind enum.
+func (e ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKind) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKindCANDIDATE:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKindCOVERAGE:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKindPART:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKindPROMPT:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKindSPEED:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKindSYNTHETICSET:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroup.
+const (
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroupBETTER     ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroup = "BETTER"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroupCOMPARABLE ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroup = "COMPARABLE"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroupSPEED      ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroup = "SPEED"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroupWORSE      ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroup = "WORSE"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroup enum.
+func (e ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroup) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroupBETTER:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroupCOMPARABLE:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroupSPEED:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroupWORSE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcome.
+const (
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcomeNEEDSCHANGES    ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcome = "NEEDS_CHANGES"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcomeNEEDSDECISION   ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcome = "NEEDS_DECISION"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcomeNOTSAFE         ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcome = "NOT_SAFE"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcomeSAFE            ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcome = "SAFE"
+	ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcomeSAFEWITHCHANGES ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcome = "SAFE_WITH_CHANGES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcome enum.
+func (e ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcome) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcomeNEEDSCHANGES:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcomeNEEDSDECISION:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcomeNOTSAFE:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcomeSAFE:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcomeSAFEWITHCHANGES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsEffectiveVerdictOutcome.
+const (
+	ModelMigrationDecisionsEffectiveVerdictOutcomeNEEDSCHANGES    ModelMigrationDecisionsEffectiveVerdictOutcome = "NEEDS_CHANGES"
+	ModelMigrationDecisionsEffectiveVerdictOutcomeNEEDSDECISION   ModelMigrationDecisionsEffectiveVerdictOutcome = "NEEDS_DECISION"
+	ModelMigrationDecisionsEffectiveVerdictOutcomeNOTSAFE         ModelMigrationDecisionsEffectiveVerdictOutcome = "NOT_SAFE"
+	ModelMigrationDecisionsEffectiveVerdictOutcomeSAFE            ModelMigrationDecisionsEffectiveVerdictOutcome = "SAFE"
+	ModelMigrationDecisionsEffectiveVerdictOutcomeSAFEWITHCHANGES ModelMigrationDecisionsEffectiveVerdictOutcome = "SAFE_WITH_CHANGES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsEffectiveVerdictOutcome enum.
+func (e ModelMigrationDecisionsEffectiveVerdictOutcome) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsEffectiveVerdictOutcomeNEEDSCHANGES:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictOutcomeNEEDSDECISION:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictOutcomeNOTSAFE:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictOutcomeSAFE:
+		return true
+	case ModelMigrationDecisionsEffectiveVerdictOutcomeSAFEWITHCHANGES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsQuestionsAnswerBasis.
+const (
+	ModelMigrationDecisionsQuestionsAnswerBasisMEASURED  ModelMigrationDecisionsQuestionsAnswerBasis = "MEASURED"
+	ModelMigrationDecisionsQuestionsAnswerBasisNEEDSRUN  ModelMigrationDecisionsQuestionsAnswerBasis = "NEEDS_RUN"
+	ModelMigrationDecisionsQuestionsAnswerBasisRECOUNTED ModelMigrationDecisionsQuestionsAnswerBasis = "RECOUNTED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsQuestionsAnswerBasis enum.
+func (e ModelMigrationDecisionsQuestionsAnswerBasis) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsQuestionsAnswerBasisMEASURED:
+		return true
+	case ModelMigrationDecisionsQuestionsAnswerBasisNEEDSRUN:
+		return true
+	case ModelMigrationDecisionsQuestionsAnswerBasisRECOUNTED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsQuestionsAnswerRerunMode.
+const (
+	ModelMigrationDecisionsQuestionsAnswerRerunModeAUTOMATIC ModelMigrationDecisionsQuestionsAnswerRerunMode = "AUTOMATIC"
+	ModelMigrationDecisionsQuestionsAnswerRerunModeMANUAL    ModelMigrationDecisionsQuestionsAnswerRerunMode = "MANUAL"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsQuestionsAnswerRerunMode enum.
+func (e ModelMigrationDecisionsQuestionsAnswerRerunMode) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsQuestionsAnswerRerunModeAUTOMATIC:
+		return true
+	case ModelMigrationDecisionsQuestionsAnswerRerunModeMANUAL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReason.
+const (
+	ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReasonFAILED             ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReason = "FAILED"
+	ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReasonFEWERREQUESTS      ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReason = "FEWER_REQUESTS"
+	ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReasonNOTPLAYEDAGAIN     ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReason = "NOT_PLAYED_AGAIN"
+	ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReasonSTOPPEDATSPENDCAP  ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReason = "STOPPED_AT_SPEND_CAP"
+	ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReasonSTOPPEDATTIMELIMIT ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReason = "STOPPED_AT_TIME_LIMIT"
+	ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReasonSTOPPEDBYMEMBER    ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReason = "STOPPED_BY_MEMBER"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReason enum.
+func (e ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReason) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReasonFAILED:
+		return true
+	case ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReasonFEWERREQUESTS:
+		return true
+	case ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReasonNOTPLAYEDAGAIN:
+		return true
+	case ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReasonSTOPPEDATSPENDCAP:
+		return true
+	case ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReasonSTOPPEDATTIMELIMIT:
+		return true
+	case ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReasonSTOPPEDBYMEMBER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsQuestionsAnswerState.
+const (
+	ModelMigrationDecisionsQuestionsAnswerStateAPPLIED        ModelMigrationDecisionsQuestionsAnswerState = "APPLIED"
+	ModelMigrationDecisionsQuestionsAnswerStateCHOICESCHANGED ModelMigrationDecisionsQuestionsAnswerState = "CHOICES_CHANGED"
+	ModelMigrationDecisionsQuestionsAnswerStateINRESULT       ModelMigrationDecisionsQuestionsAnswerState = "IN_RESULT"
+	ModelMigrationDecisionsQuestionsAnswerStateWAITINGONRERUN ModelMigrationDecisionsQuestionsAnswerState = "WAITING_ON_RERUN"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsQuestionsAnswerState enum.
+func (e ModelMigrationDecisionsQuestionsAnswerState) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsQuestionsAnswerStateAPPLIED:
+		return true
+	case ModelMigrationDecisionsQuestionsAnswerStateCHOICESCHANGED:
+		return true
+	case ModelMigrationDecisionsQuestionsAnswerStateINRESULT:
+		return true
+	case ModelMigrationDecisionsQuestionsAnswerStateWAITINGONRERUN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsQuestionsHistoryBasis.
+const (
+	ModelMigrationDecisionsQuestionsHistoryBasisMEASURED  ModelMigrationDecisionsQuestionsHistoryBasis = "MEASURED"
+	ModelMigrationDecisionsQuestionsHistoryBasisNEEDSRUN  ModelMigrationDecisionsQuestionsHistoryBasis = "NEEDS_RUN"
+	ModelMigrationDecisionsQuestionsHistoryBasisRECOUNTED ModelMigrationDecisionsQuestionsHistoryBasis = "RECOUNTED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsQuestionsHistoryBasis enum.
+func (e ModelMigrationDecisionsQuestionsHistoryBasis) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsQuestionsHistoryBasisMEASURED:
+		return true
+	case ModelMigrationDecisionsQuestionsHistoryBasisNEEDSRUN:
+		return true
+	case ModelMigrationDecisionsQuestionsHistoryBasisRECOUNTED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsQuestionsHistoryRerunMode.
+const (
+	ModelMigrationDecisionsQuestionsHistoryRerunModeAUTOMATIC ModelMigrationDecisionsQuestionsHistoryRerunMode = "AUTOMATIC"
+	ModelMigrationDecisionsQuestionsHistoryRerunModeMANUAL    ModelMigrationDecisionsQuestionsHistoryRerunMode = "MANUAL"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsQuestionsHistoryRerunMode enum.
+func (e ModelMigrationDecisionsQuestionsHistoryRerunMode) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsQuestionsHistoryRerunModeAUTOMATIC:
+		return true
+	case ModelMigrationDecisionsQuestionsHistoryRerunModeMANUAL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReason.
+const (
+	ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReasonFAILED             ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReason = "FAILED"
+	ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReasonFEWERREQUESTS      ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReason = "FEWER_REQUESTS"
+	ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReasonNOTPLAYEDAGAIN     ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReason = "NOT_PLAYED_AGAIN"
+	ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReasonSTOPPEDATSPENDCAP  ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReason = "STOPPED_AT_SPEND_CAP"
+	ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReasonSTOPPEDATTIMELIMIT ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReason = "STOPPED_AT_TIME_LIMIT"
+	ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReasonSTOPPEDBYMEMBER    ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReason = "STOPPED_BY_MEMBER"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReason enum.
+func (e ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReason) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReasonFAILED:
+		return true
+	case ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReasonFEWERREQUESTS:
+		return true
+	case ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReasonNOTPLAYEDAGAIN:
+		return true
+	case ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReasonSTOPPEDATSPENDCAP:
+		return true
+	case ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReasonSTOPPEDATTIMELIMIT:
+		return true
+	case ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReasonSTOPPEDBYMEMBER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationDecisionsQuestionsHistoryState.
+const (
+	ModelMigrationDecisionsQuestionsHistoryStateAPPLIED        ModelMigrationDecisionsQuestionsHistoryState = "APPLIED"
+	ModelMigrationDecisionsQuestionsHistoryStateCHOICESCHANGED ModelMigrationDecisionsQuestionsHistoryState = "CHOICES_CHANGED"
+	ModelMigrationDecisionsQuestionsHistoryStateINRESULT       ModelMigrationDecisionsQuestionsHistoryState = "IN_RESULT"
+	ModelMigrationDecisionsQuestionsHistoryStateWAITINGONRERUN ModelMigrationDecisionsQuestionsHistoryState = "WAITING_ON_RERUN"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationDecisionsQuestionsHistoryState enum.
+func (e ModelMigrationDecisionsQuestionsHistoryState) Valid() bool {
+	switch e {
+	case ModelMigrationDecisionsQuestionsHistoryStateAPPLIED:
+		return true
+	case ModelMigrationDecisionsQuestionsHistoryStateCHOICESCHANGED:
+		return true
+	case ModelMigrationDecisionsQuestionsHistoryStateINRESULT:
+		return true
+	case ModelMigrationDecisionsQuestionsHistoryStateWAITINGONRERUN:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ModelMigrationDetailEvidence.
 const (
 	ModelMigrationDetailEvidenceRECORDEDREQUESTSANDSIMULATION ModelMigrationDetailEvidence = "RECORDED_REQUESTS_AND_SIMULATION"
@@ -17275,6 +18001,99 @@ func (e ModelMigrationDetailVerdictBasis) Valid() bool {
 	}
 }
 
+// Defines values for ModelMigrationEstimateCreditCapStagesCoverage.
+const (
+	ModelMigrationEstimateCreditCapStagesCoverageCOVERED      ModelMigrationEstimateCreditCapStagesCoverage = "COVERED"
+	ModelMigrationEstimateCreditCapStagesCoverageMAYSTOPEARLY ModelMigrationEstimateCreditCapStagesCoverage = "MAY_STOP_EARLY"
+	ModelMigrationEstimateCreditCapStagesCoverageNOTREACHED   ModelMigrationEstimateCreditCapStagesCoverage = "NOT_REACHED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEstimateCreditCapStagesCoverage enum.
+func (e ModelMigrationEstimateCreditCapStagesCoverage) Valid() bool {
+	switch e {
+	case ModelMigrationEstimateCreditCapStagesCoverageCOVERED:
+		return true
+	case ModelMigrationEstimateCreditCapStagesCoverageMAYSTOPEARLY:
+		return true
+	case ModelMigrationEstimateCreditCapStagesCoverageNOTREACHED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationEstimateCreditCapStagesStage.
+const (
+	ModelMigrationEstimateCreditCapStagesStageACCESSCHECK        ModelMigrationEstimateCreditCapStagesStage = "ACCESS_CHECK"
+	ModelMigrationEstimateCreditCapStagesStageCHANGEGATE         ModelMigrationEstimateCreditCapStagesStage = "CHANGE_GATE"
+	ModelMigrationEstimateCreditCapStagesStageCHANGEPROPOSAL     ModelMigrationEstimateCreditCapStagesStage = "CHANGE_PROPOSAL"
+	ModelMigrationEstimateCreditCapStagesStageCONTROL            ModelMigrationEstimateCreditCapStagesStage = "CONTROL"
+	ModelMigrationEstimateCreditCapStagesStageJUDGE              ModelMigrationEstimateCreditCapStagesStage = "JUDGE"
+	ModelMigrationEstimateCreditCapStagesStagePROBE              ModelMigrationEstimateCreditCapStagesStage = "PROBE"
+	ModelMigrationEstimateCreditCapStagesStagePROBEWRITING       ModelMigrationEstimateCreditCapStagesStage = "PROBE_WRITING"
+	ModelMigrationEstimateCreditCapStagesStageQUESTIONFINDING    ModelMigrationEstimateCreditCapStagesStage = "QUESTION_FINDING"
+	ModelMigrationEstimateCreditCapStagesStageSCENARIOGENERATION ModelMigrationEstimateCreditCapStagesStage = "SCENARIO_GENERATION"
+	ModelMigrationEstimateCreditCapStagesStageSIMULATION         ModelMigrationEstimateCreditCapStagesStage = "SIMULATION"
+	ModelMigrationEstimateCreditCapStagesStageSIMULATIONGRADING  ModelMigrationEstimateCreditCapStagesStage = "SIMULATION_GRADING"
+	ModelMigrationEstimateCreditCapStagesStageSPEEDCOLD          ModelMigrationEstimateCreditCapStagesStage = "SPEED_COLD"
+	ModelMigrationEstimateCreditCapStagesStageSPEEDWARM          ModelMigrationEstimateCreditCapStagesStage = "SPEED_WARM"
+	ModelMigrationEstimateCreditCapStagesStageSWEEP              ModelMigrationEstimateCreditCapStagesStage = "SWEEP"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEstimateCreditCapStagesStage enum.
+func (e ModelMigrationEstimateCreditCapStagesStage) Valid() bool {
+	switch e {
+	case ModelMigrationEstimateCreditCapStagesStageACCESSCHECK:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStageCHANGEGATE:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStageCHANGEPROPOSAL:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStageCONTROL:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStageJUDGE:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStagePROBE:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStagePROBEWRITING:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStageQUESTIONFINDING:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStageSCENARIOGENERATION:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStageSIMULATION:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStageSIMULATIONGRADING:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStageSPEEDCOLD:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStageSPEEDWARM:
+		return true
+	case ModelMigrationEstimateCreditCapStagesStageSWEEP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationEstimateDocumentedNotBuiltMissing.
+const (
+	ModelMigrationEstimateDocumentedNotBuiltMissingPROMPTTEXT ModelMigrationEstimateDocumentedNotBuiltMissing = "PROMPT_TEXT"
+	ModelMigrationEstimateDocumentedNotBuiltMissingVALUES     ModelMigrationEstimateDocumentedNotBuiltMissing = "VALUES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEstimateDocumentedNotBuiltMissing enum.
+func (e ModelMigrationEstimateDocumentedNotBuiltMissing) Valid() bool {
+	switch e {
+	case ModelMigrationEstimateDocumentedNotBuiltMissingPROMPTTEXT:
+		return true
+	case ModelMigrationEstimateDocumentedNotBuiltMissingVALUES:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ModelMigrationEstimateModelInUseNotRunReason.
 const (
 	ModelMigrationEstimateModelInUseNotRunReasonINPUTNOTCOUNTED    ModelMigrationEstimateModelInUseNotRunReason = "INPUT_NOT_COUNTED"
@@ -17310,9 +18129,13 @@ func (e ModelMigrationEstimateModelInUseNotRunReason) Valid() bool {
 
 // Defines values for ModelMigrationEstimateNotSimulatedReason.
 const (
-	ModelMigrationEstimateNotSimulatedReasonAGENTSNOTHANDEDOVER ModelMigrationEstimateNotSimulatedReason = "AGENTS_NOT_HANDED_OVER"
-	ModelMigrationEstimateNotSimulatedReasonHELPERPROMPT        ModelMigrationEstimateNotSimulatedReason = "HELPER_PROMPT"
-	ModelMigrationEstimateNotSimulatedReasonPROMPTNOTCOMPARED   ModelMigrationEstimateNotSimulatedReason = "PROMPT_NOT_COMPARED"
+	ModelMigrationEstimateNotSimulatedReasonAGENTSNOTHANDEDOVER      ModelMigrationEstimateNotSimulatedReason = "AGENTS_NOT_HANDED_OVER"
+	ModelMigrationEstimateNotSimulatedReasonDOCUMENTEDPROMPTNOTBUILT ModelMigrationEstimateNotSimulatedReason = "DOCUMENTED_PROMPT_NOT_BUILT"
+	ModelMigrationEstimateNotSimulatedReasonHELPERPROMPT             ModelMigrationEstimateNotSimulatedReason = "HELPER_PROMPT"
+	ModelMigrationEstimateNotSimulatedReasonPROMPTNOTCOMPARED        ModelMigrationEstimateNotSimulatedReason = "PROMPT_NOT_COMPARED"
+	ModelMigrationEstimateNotSimulatedReasonROUTERANSWERSNOTGIVEN    ModelMigrationEstimateNotSimulatedReason = "ROUTER_ANSWERS_NOT_GIVEN"
+	ModelMigrationEstimateNotSimulatedReasonSEVERALROUTERS           ModelMigrationEstimateNotSimulatedReason = "SEVERAL_ROUTERS"
+	ModelMigrationEstimateNotSimulatedReasonTOOMANYGUESSES           ModelMigrationEstimateNotSimulatedReason = "TOO_MANY_GUESSES"
 )
 
 // Valid indicates whether the value is a known member of the ModelMigrationEstimateNotSimulatedReason enum.
@@ -17320,9 +18143,17 @@ func (e ModelMigrationEstimateNotSimulatedReason) Valid() bool {
 	switch e {
 	case ModelMigrationEstimateNotSimulatedReasonAGENTSNOTHANDEDOVER:
 		return true
+	case ModelMigrationEstimateNotSimulatedReasonDOCUMENTEDPROMPTNOTBUILT:
+		return true
 	case ModelMigrationEstimateNotSimulatedReasonHELPERPROMPT:
 		return true
 	case ModelMigrationEstimateNotSimulatedReasonPROMPTNOTCOMPARED:
+		return true
+	case ModelMigrationEstimateNotSimulatedReasonROUTERANSWERSNOTGIVEN:
+		return true
+	case ModelMigrationEstimateNotSimulatedReasonSEVERALROUTERS:
+		return true
+	case ModelMigrationEstimateNotSimulatedReasonTOOMANYGUESSES:
 		return true
 	default:
 		return false
@@ -17369,6 +18200,7 @@ func (e ModelMigrationEstimateProblems) Valid() bool {
 const (
 	ModelMigrationEstimatePromptsOnOtherModelProblemNOACCESS         ModelMigrationEstimatePromptsOnOtherModelProblem = "NO_ACCESS"
 	ModelMigrationEstimatePromptsOnOtherModelProblemNOPRICE          ModelMigrationEstimatePromptsOnOtherModelProblem = "NO_PRICE"
+	ModelMigrationEstimatePromptsOnOtherModelProblemNOTRECORDED      ModelMigrationEstimatePromptsOnOtherModelProblem = "NOT_RECORDED"
 	ModelMigrationEstimatePromptsOnOtherModelProblemNOUSABLEREQUESTS ModelMigrationEstimatePromptsOnOtherModelProblem = "NO_USABLE_REQUESTS"
 )
 
@@ -17378,6 +18210,8 @@ func (e ModelMigrationEstimatePromptsOnOtherModelProblem) Valid() bool {
 	case ModelMigrationEstimatePromptsOnOtherModelProblemNOACCESS:
 		return true
 	case ModelMigrationEstimatePromptsOnOtherModelProblemNOPRICE:
+		return true
+	case ModelMigrationEstimatePromptsOnOtherModelProblemNOTRECORDED:
 		return true
 	case ModelMigrationEstimatePromptsOnOtherModelProblemNOUSABLEREQUESTS:
 		return true
@@ -17464,8 +18298,13 @@ func (e ModelMigrationEstimateSettingsProblem) Valid() bool {
 // Defines values for ModelMigrationEstimateStagesStage.
 const (
 	ModelMigrationEstimateStagesStageACCESSCHECK        ModelMigrationEstimateStagesStage = "ACCESS_CHECK"
+	ModelMigrationEstimateStagesStageCHANGEGATE         ModelMigrationEstimateStagesStage = "CHANGE_GATE"
+	ModelMigrationEstimateStagesStageCHANGEPROPOSAL     ModelMigrationEstimateStagesStage = "CHANGE_PROPOSAL"
 	ModelMigrationEstimateStagesStageCONTROL            ModelMigrationEstimateStagesStage = "CONTROL"
 	ModelMigrationEstimateStagesStageJUDGE              ModelMigrationEstimateStagesStage = "JUDGE"
+	ModelMigrationEstimateStagesStagePROBE              ModelMigrationEstimateStagesStage = "PROBE"
+	ModelMigrationEstimateStagesStagePROBEWRITING       ModelMigrationEstimateStagesStage = "PROBE_WRITING"
+	ModelMigrationEstimateStagesStageQUESTIONFINDING    ModelMigrationEstimateStagesStage = "QUESTION_FINDING"
 	ModelMigrationEstimateStagesStageSCENARIOGENERATION ModelMigrationEstimateStagesStage = "SCENARIO_GENERATION"
 	ModelMigrationEstimateStagesStageSIMULATION         ModelMigrationEstimateStagesStage = "SIMULATION"
 	ModelMigrationEstimateStagesStageSIMULATIONGRADING  ModelMigrationEstimateStagesStage = "SIMULATION_GRADING"
@@ -17479,9 +18318,19 @@ func (e ModelMigrationEstimateStagesStage) Valid() bool {
 	switch e {
 	case ModelMigrationEstimateStagesStageACCESSCHECK:
 		return true
+	case ModelMigrationEstimateStagesStageCHANGEGATE:
+		return true
+	case ModelMigrationEstimateStagesStageCHANGEPROPOSAL:
+		return true
 	case ModelMigrationEstimateStagesStageCONTROL:
 		return true
 	case ModelMigrationEstimateStagesStageJUDGE:
+		return true
+	case ModelMigrationEstimateStagesStagePROBE:
+		return true
+	case ModelMigrationEstimateStagesStagePROBEWRITING:
+		return true
+	case ModelMigrationEstimateStagesStageQUESTIONFINDING:
 		return true
 	case ModelMigrationEstimateStagesStageSCENARIOGENERATION:
 		return true
@@ -17749,13 +18598,40 @@ func (e ModelMigrationReplaySetRefusedReason) Valid() bool {
 	}
 }
 
+// Defines values for ModelMigrationReplaySetShapes.
+const (
+	ModelMigrationReplaySetShapesBATCHFILES           ModelMigrationReplaySetShapes = "BATCH_FILES"
+	ModelMigrationReplaySetShapesCALLTRACEPACKAGE     ModelMigrationReplaySetShapes = "CALL_TRACE_PACKAGE"
+	ModelMigrationReplaySetShapesRECORDEDREQUESTS     ModelMigrationReplaySetShapes = "RECORDED_REQUESTS"
+	ModelMigrationReplaySetShapesREQUESTRESPONSEPAIRS ModelMigrationReplaySetShapes = "REQUEST_RESPONSE_PAIRS"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationReplaySetShapes enum.
+func (e ModelMigrationReplaySetShapes) Valid() bool {
+	switch e {
+	case ModelMigrationReplaySetShapesBATCHFILES:
+		return true
+	case ModelMigrationReplaySetShapesCALLTRACEPACKAGE:
+		return true
+	case ModelMigrationReplaySetShapesRECORDEDREQUESTS:
+		return true
+	case ModelMigrationReplaySetShapesREQUESTRESPONSEPAIRS:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ModelMigrationReplaySetSkippedReason.
 const (
 	ModelMigrationReplaySetSkippedReasonDUPLICATEREQUESTID ModelMigrationReplaySetSkippedReason = "DUPLICATE_REQUEST_ID"
+	ModelMigrationReplaySetSkippedReasonINPUTNOTRECORDED   ModelMigrationReplaySetSkippedReason = "INPUT_NOT_RECORDED"
 	ModelMigrationReplaySetSkippedReasonNOTAREQUEST        ModelMigrationReplaySetSkippedReason = "NOT_A_REQUEST"
 	ModelMigrationReplaySetSkippedReasonNOTJSON            ModelMigrationReplaySetSkippedReason = "NOT_JSON"
 	ModelMigrationReplaySetSkippedReasonNOTUTF8            ModelMigrationReplaySetSkippedReason = "NOT_UTF_8"
+	ModelMigrationReplaySetSkippedReasonPROMPTNOTINPACKAGE ModelMigrationReplaySetSkippedReason = "PROMPT_NOT_IN_PACKAGE"
 	ModelMigrationReplaySetSkippedReasonTOOLONG            ModelMigrationReplaySetSkippedReason = "TOO_LONG"
+	ModelMigrationReplaySetSkippedReasonWARMUP             ModelMigrationReplaySetSkippedReason = "WARM_UP"
 )
 
 // Valid indicates whether the value is a known member of the ModelMigrationReplaySetSkippedReason enum.
@@ -17763,13 +18639,19 @@ func (e ModelMigrationReplaySetSkippedReason) Valid() bool {
 	switch e {
 	case ModelMigrationReplaySetSkippedReasonDUPLICATEREQUESTID:
 		return true
+	case ModelMigrationReplaySetSkippedReasonINPUTNOTRECORDED:
+		return true
 	case ModelMigrationReplaySetSkippedReasonNOTAREQUEST:
 		return true
 	case ModelMigrationReplaySetSkippedReasonNOTJSON:
 		return true
 	case ModelMigrationReplaySetSkippedReasonNOTUTF8:
 		return true
+	case ModelMigrationReplaySetSkippedReasonPROMPTNOTINPACKAGE:
+		return true
 	case ModelMigrationReplaySetSkippedReasonTOOLONG:
+		return true
+	case ModelMigrationReplaySetSkippedReasonWARMUP:
 		return true
 	default:
 		return false
@@ -17995,6 +18877,48 @@ func (e ModelMigrationResultCandidatesRole) Valid() bool {
 	}
 }
 
+// Defines values for ModelMigrationResultChangesDiffKind.
+const (
+	ModelMigrationResultChangesDiffKindADD     ModelMigrationResultChangesDiffKind = "ADD"
+	ModelMigrationResultChangesDiffKindCONTEXT ModelMigrationResultChangesDiffKind = "CONTEXT"
+	ModelMigrationResultChangesDiffKindREMOVE  ModelMigrationResultChangesDiffKind = "REMOVE"
+	ModelMigrationResultChangesDiffKindSKIP    ModelMigrationResultChangesDiffKind = "SKIP"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultChangesDiffKind enum.
+func (e ModelMigrationResultChangesDiffKind) Valid() bool {
+	switch e {
+	case ModelMigrationResultChangesDiffKindADD:
+		return true
+	case ModelMigrationResultChangesDiffKindCONTEXT:
+		return true
+	case ModelMigrationResultChangesDiffKindREMOVE:
+		return true
+	case ModelMigrationResultChangesDiffKindSKIP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultChangesStatus.
+const (
+	ModelMigrationResultChangesStatusDISCARDED ModelMigrationResultChangesStatus = "DISCARDED"
+	ModelMigrationResultChangesStatusKEPT      ModelMigrationResultChangesStatus = "KEPT"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultChangesStatus enum.
+func (e ModelMigrationResultChangesStatus) Valid() bool {
+	switch e {
+	case ModelMigrationResultChangesStatusDISCARDED:
+		return true
+	case ModelMigrationResultChangesStatusKEPT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ModelMigrationResultComparisonPromptsSettingsLevel.
 const (
 	ModelMigrationResultComparisonPromptsSettingsLevelBAD ModelMigrationResultComparisonPromptsSettingsLevel = "BAD"
@@ -18058,6 +18982,141 @@ func (e ModelMigrationResultComparisonSettingsWorstPromptLevel) Valid() bool {
 	}
 }
 
+// Defines values for ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome.
+const (
+	ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeNEEDSCHANGES    ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome = "NEEDS_CHANGES"
+	ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeNEEDSDECISION   ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome = "NEEDS_DECISION"
+	ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeNOTCHECKED      ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome = "NOT_CHECKED"
+	ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeNOTFINISHED     ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome = "NOT_FINISHED"
+	ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeNOTSAFE         ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome = "NOT_SAFE"
+	ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeSAFE            ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome = "SAFE"
+	ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeSAFEWITHCHANGES ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome = "SAFE_WITH_CHANGES"
+	ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeTOOFEW          ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome = "TOO_FEW"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome enum.
+func (e ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome) Valid() bool {
+	switch e {
+	case ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeNEEDSCHANGES:
+		return true
+	case ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeNEEDSDECISION:
+		return true
+	case ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeNOTCHECKED:
+		return true
+	case ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeNOTFINISHED:
+		return true
+	case ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeNOTSAFE:
+		return true
+	case ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeSAFE:
+		return true
+	case ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeSAFEWITHCHANGES:
+		return true
+	case ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcomeTOOFEW:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultDecisionOutcomesSyntheticOverridesVariant.
+const (
+	ModelMigrationResultDecisionOutcomesSyntheticOverridesVariantUNCHANGED   ModelMigrationResultDecisionOutcomesSyntheticOverridesVariant = "UNCHANGED"
+	ModelMigrationResultDecisionOutcomesSyntheticOverridesVariantWITHCHANGES ModelMigrationResultDecisionOutcomesSyntheticOverridesVariant = "WITH_CHANGES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultDecisionOutcomesSyntheticOverridesVariant enum.
+func (e ModelMigrationResultDecisionOutcomesSyntheticOverridesVariant) Valid() bool {
+	switch e {
+	case ModelMigrationResultDecisionOutcomesSyntheticOverridesVariantUNCHANGED:
+		return true
+	case ModelMigrationResultDecisionOutcomesSyntheticOverridesVariantWITHCHANGES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKind.
+const (
+	ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKindCANDIDATE    ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKind = "CANDIDATE"
+	ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKindCOVERAGE     ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKind = "COVERAGE"
+	ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKindPART         ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKind = "PART"
+	ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKindPROMPT       ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKind = "PROMPT"
+	ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKindSPEED        ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKind = "SPEED"
+	ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKindSYNTHETICSET ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKind = "SYNTHETIC_SET"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKind enum.
+func (e ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKind) Valid() bool {
+	switch e {
+	case ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKindCANDIDATE:
+		return true
+	case ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKindCOVERAGE:
+		return true
+	case ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKindPART:
+		return true
+	case ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKindPROMPT:
+		return true
+	case ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKindSPEED:
+		return true
+	case ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKindSYNTHETICSET:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultDecisionOutcomesTakeawaysGroup.
+const (
+	ModelMigrationResultDecisionOutcomesTakeawaysGroupBETTER     ModelMigrationResultDecisionOutcomesTakeawaysGroup = "BETTER"
+	ModelMigrationResultDecisionOutcomesTakeawaysGroupCOMPARABLE ModelMigrationResultDecisionOutcomesTakeawaysGroup = "COMPARABLE"
+	ModelMigrationResultDecisionOutcomesTakeawaysGroupSPEED      ModelMigrationResultDecisionOutcomesTakeawaysGroup = "SPEED"
+	ModelMigrationResultDecisionOutcomesTakeawaysGroupWORSE      ModelMigrationResultDecisionOutcomesTakeawaysGroup = "WORSE"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultDecisionOutcomesTakeawaysGroup enum.
+func (e ModelMigrationResultDecisionOutcomesTakeawaysGroup) Valid() bool {
+	switch e {
+	case ModelMigrationResultDecisionOutcomesTakeawaysGroupBETTER:
+		return true
+	case ModelMigrationResultDecisionOutcomesTakeawaysGroupCOMPARABLE:
+		return true
+	case ModelMigrationResultDecisionOutcomesTakeawaysGroupSPEED:
+		return true
+	case ModelMigrationResultDecisionOutcomesTakeawaysGroupWORSE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultDecisionOutcomesVerdictOutcome.
+const (
+	ModelMigrationResultDecisionOutcomesVerdictOutcomeNEEDSCHANGES    ModelMigrationResultDecisionOutcomesVerdictOutcome = "NEEDS_CHANGES"
+	ModelMigrationResultDecisionOutcomesVerdictOutcomeNEEDSDECISION   ModelMigrationResultDecisionOutcomesVerdictOutcome = "NEEDS_DECISION"
+	ModelMigrationResultDecisionOutcomesVerdictOutcomeNOTSAFE         ModelMigrationResultDecisionOutcomesVerdictOutcome = "NOT_SAFE"
+	ModelMigrationResultDecisionOutcomesVerdictOutcomeSAFE            ModelMigrationResultDecisionOutcomesVerdictOutcome = "SAFE"
+	ModelMigrationResultDecisionOutcomesVerdictOutcomeSAFEWITHCHANGES ModelMigrationResultDecisionOutcomesVerdictOutcome = "SAFE_WITH_CHANGES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultDecisionOutcomesVerdictOutcome enum.
+func (e ModelMigrationResultDecisionOutcomesVerdictOutcome) Valid() bool {
+	switch e {
+	case ModelMigrationResultDecisionOutcomesVerdictOutcomeNEEDSCHANGES:
+		return true
+	case ModelMigrationResultDecisionOutcomesVerdictOutcomeNEEDSDECISION:
+		return true
+	case ModelMigrationResultDecisionOutcomesVerdictOutcomeNOTSAFE:
+		return true
+	case ModelMigrationResultDecisionOutcomesVerdictOutcomeSAFE:
+		return true
+	case ModelMigrationResultDecisionOutcomesVerdictOutcomeSAFEWITHCHANGES:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ModelMigrationResultEvidence.
 const (
 	ModelMigrationResultEvidenceRECORDEDREQUESTSANDSIMULATION ModelMigrationResultEvidence = "RECORDED_REQUESTS_AND_SIMULATION"
@@ -18070,6 +19129,24 @@ func (e ModelMigrationResultEvidence) Valid() bool {
 	case ModelMigrationResultEvidenceRECORDEDREQUESTSANDSIMULATION:
 		return true
 	case ModelMigrationResultEvidenceRECORDEDREQUESTSONLY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultHighlightsKind.
+const (
+	ModelMigrationResultHighlightsKindTOKNOW ModelMigrationResultHighlightsKind = "TO_KNOW"
+	ModelMigrationResultHighlightsKindWORSE  ModelMigrationResultHighlightsKind = "WORSE"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultHighlightsKind enum.
+func (e ModelMigrationResultHighlightsKind) Valid() bool {
+	switch e {
+	case ModelMigrationResultHighlightsKindTOKNOW:
+		return true
+	case ModelMigrationResultHighlightsKindWORSE:
 		return true
 	default:
 		return false
@@ -18100,6 +19177,7 @@ func (e ModelMigrationResultOpenQuestionsAnswersBasis) Valid() bool {
 // Defines values for ModelMigrationResultOpenQuestionsKind.
 const (
 	ModelMigrationResultOpenQuestionsKindAGAINSTPROMPT ModelMigrationResultOpenQuestionsKind = "AGAINST_PROMPT"
+	ModelMigrationResultOpenQuestionsKindAMBIGUOUS     ModelMigrationResultOpenQuestionsKind = "AMBIGUOUS"
 	ModelMigrationResultOpenQuestionsKindPLATFORM      ModelMigrationResultOpenQuestionsKind = "PLATFORM"
 	ModelMigrationResultOpenQuestionsKindVARIES        ModelMigrationResultOpenQuestionsKind = "VARIES"
 )
@@ -18108,6 +19186,8 @@ const (
 func (e ModelMigrationResultOpenQuestionsKind) Valid() bool {
 	switch e {
 	case ModelMigrationResultOpenQuestionsKindAGAINSTPROMPT:
+		return true
+	case ModelMigrationResultOpenQuestionsKindAMBIGUOUS:
 		return true
 	case ModelMigrationResultOpenQuestionsKindPLATFORM:
 		return true
@@ -18211,6 +19291,366 @@ func (e ModelMigrationResultPartsVerdictOutcome) Valid() bool {
 	}
 }
 
+// Defines values for ModelMigrationResultPhase.
+const (
+	ModelMigrationResultPhaseMEASURED  ModelMigrationResultPhase = "MEASURED"
+	ModelMigrationResultPhaseREWRITTEN ModelMigrationResultPhase = "REWRITTEN"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultPhase enum.
+func (e ModelMigrationResultPhase) Valid() bool {
+	switch e {
+	case ModelMigrationResultPhaseMEASURED:
+		return true
+	case ModelMigrationResultPhaseREWRITTEN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultPromptsKind.
+const (
+	ModelMigrationResultPromptsKindAGENT  ModelMigrationResultPromptsKind = "AGENT"
+	ModelMigrationResultPromptsKindFILLER ModelMigrationResultPromptsKind = "FILLER"
+	ModelMigrationResultPromptsKindGUARD  ModelMigrationResultPromptsKind = "GUARD"
+	ModelMigrationResultPromptsKindOTHER  ModelMigrationResultPromptsKind = "OTHER"
+	ModelMigrationResultPromptsKindROUTER ModelMigrationResultPromptsKind = "ROUTER"
+	ModelMigrationResultPromptsKindSHARED ModelMigrationResultPromptsKind = "SHARED"
+	ModelMigrationResultPromptsKindSIGNAL ModelMigrationResultPromptsKind = "SIGNAL"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultPromptsKind enum.
+func (e ModelMigrationResultPromptsKind) Valid() bool {
+	switch e {
+	case ModelMigrationResultPromptsKindAGENT:
+		return true
+	case ModelMigrationResultPromptsKindFILLER:
+		return true
+	case ModelMigrationResultPromptsKindGUARD:
+		return true
+	case ModelMigrationResultPromptsKindOTHER:
+		return true
+	case ModelMigrationResultPromptsKindROUTER:
+		return true
+	case ModelMigrationResultPromptsKindSHARED:
+		return true
+	case ModelMigrationResultPromptsKindSIGNAL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultPromptsVerdictOutcome.
+const (
+	ModelMigrationResultPromptsVerdictOutcomeNEEDSCHANGES    ModelMigrationResultPromptsVerdictOutcome = "NEEDS_CHANGES"
+	ModelMigrationResultPromptsVerdictOutcomeNEEDSDECISION   ModelMigrationResultPromptsVerdictOutcome = "NEEDS_DECISION"
+	ModelMigrationResultPromptsVerdictOutcomeNOTCHECKED      ModelMigrationResultPromptsVerdictOutcome = "NOT_CHECKED"
+	ModelMigrationResultPromptsVerdictOutcomeNOTFINISHED     ModelMigrationResultPromptsVerdictOutcome = "NOT_FINISHED"
+	ModelMigrationResultPromptsVerdictOutcomeNOTSAFE         ModelMigrationResultPromptsVerdictOutcome = "NOT_SAFE"
+	ModelMigrationResultPromptsVerdictOutcomeSAFE            ModelMigrationResultPromptsVerdictOutcome = "SAFE"
+	ModelMigrationResultPromptsVerdictOutcomeSAFEWITHCHANGES ModelMigrationResultPromptsVerdictOutcome = "SAFE_WITH_CHANGES"
+	ModelMigrationResultPromptsVerdictOutcomeTOOFEW          ModelMigrationResultPromptsVerdictOutcome = "TOO_FEW"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultPromptsVerdictOutcome enum.
+func (e ModelMigrationResultPromptsVerdictOutcome) Valid() bool {
+	switch e {
+	case ModelMigrationResultPromptsVerdictOutcomeNEEDSCHANGES:
+		return true
+	case ModelMigrationResultPromptsVerdictOutcomeNEEDSDECISION:
+		return true
+	case ModelMigrationResultPromptsVerdictOutcomeNOTCHECKED:
+		return true
+	case ModelMigrationResultPromptsVerdictOutcomeNOTFINISHED:
+		return true
+	case ModelMigrationResultPromptsVerdictOutcomeNOTSAFE:
+		return true
+	case ModelMigrationResultPromptsVerdictOutcomeSAFE:
+		return true
+	case ModelMigrationResultPromptsVerdictOutcomeSAFEWITHCHANGES:
+		return true
+	case ModelMigrationResultPromptsVerdictOutcomeTOOFEW:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultRunMayChange.
+const (
+	ModelMigrationResultRunMayChangeAGENTPROMPTS       ModelMigrationResultRunMayChange = "AGENT_PROMPTS"
+	ModelMigrationResultRunMayChangeSHAREDRULES        ModelMigrationResultRunMayChange = "SHARED_RULES"
+	ModelMigrationResultRunMayChangeSURROUNDINGPROMPTS ModelMigrationResultRunMayChange = "SURROUNDING_PROMPTS"
+	ModelMigrationResultRunMayChangeTOOLDESCRIPTIONS   ModelMigrationResultRunMayChange = "TOOL_DESCRIPTIONS"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultRunMayChange enum.
+func (e ModelMigrationResultRunMayChange) Valid() bool {
+	switch e {
+	case ModelMigrationResultRunMayChangeAGENTPROMPTS:
+		return true
+	case ModelMigrationResultRunMayChangeSHAREDRULES:
+		return true
+	case ModelMigrationResultRunMayChangeSURROUNDINGPROMPTS:
+		return true
+	case ModelMigrationResultRunMayChangeTOOLDESCRIPTIONS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultRunRecordingsModality.
+const (
+	ModelMigrationResultRunRecordingsModalityCHAT  ModelMigrationResultRunRecordingsModality = "CHAT"
+	ModelMigrationResultRunRecordingsModalityVOICE ModelMigrationResultRunRecordingsModality = "VOICE"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultRunRecordingsModality enum.
+func (e ModelMigrationResultRunRecordingsModality) Valid() bool {
+	switch e {
+	case ModelMigrationResultRunRecordingsModalityCHAT:
+		return true
+	case ModelMigrationResultRunRecordingsModalityVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultRunRecordingsSource.
+const (
+	ModelMigrationResultRunRecordingsSourceHOSTEDAGENT ModelMigrationResultRunRecordingsSource = "HOSTED_AGENT"
+	ModelMigrationResultRunRecordingsSourceTRACES      ModelMigrationResultRunRecordingsSource = "TRACES"
+	ModelMigrationResultRunRecordingsSourceUPLOAD      ModelMigrationResultRunRecordingsSource = "UPLOAD"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultRunRecordingsSource enum.
+func (e ModelMigrationResultRunRecordingsSource) Valid() bool {
+	switch e {
+	case ModelMigrationResultRunRecordingsSourceHOSTEDAGENT:
+		return true
+	case ModelMigrationResultRunRecordingsSourceTRACES:
+		return true
+	case ModelMigrationResultRunRecordingsSourceUPLOAD:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultSpeedRowsRoundTripsLevel.
+const (
+	ModelMigrationResultSpeedRowsRoundTripsLevelBAD ModelMigrationResultSpeedRowsRoundTripsLevel = "BAD"
+	ModelMigrationResultSpeedRowsRoundTripsLevelLOW ModelMigrationResultSpeedRowsRoundTripsLevel = "LOW"
+	ModelMigrationResultSpeedRowsRoundTripsLevelOK  ModelMigrationResultSpeedRowsRoundTripsLevel = "OK"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultSpeedRowsRoundTripsLevel enum.
+func (e ModelMigrationResultSpeedRowsRoundTripsLevel) Valid() bool {
+	switch e {
+	case ModelMigrationResultSpeedRowsRoundTripsLevelBAD:
+		return true
+	case ModelMigrationResultSpeedRowsRoundTripsLevelLOW:
+		return true
+	case ModelMigrationResultSpeedRowsRoundTripsLevelOK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultSpeedRowsTimingsLevel.
+const (
+	ModelMigrationResultSpeedRowsTimingsLevelBAD ModelMigrationResultSpeedRowsTimingsLevel = "BAD"
+	ModelMigrationResultSpeedRowsTimingsLevelLOW ModelMigrationResultSpeedRowsTimingsLevel = "LOW"
+	ModelMigrationResultSpeedRowsTimingsLevelOK  ModelMigrationResultSpeedRowsTimingsLevel = "OK"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultSpeedRowsTimingsLevel enum.
+func (e ModelMigrationResultSpeedRowsTimingsLevel) Valid() bool {
+	switch e {
+	case ModelMigrationResultSpeedRowsTimingsLevelBAD:
+		return true
+	case ModelMigrationResultSpeedRowsTimingsLevelLOW:
+		return true
+	case ModelMigrationResultSpeedRowsTimingsLevelOK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultSpeedRowsVariant.
+const (
+	ModelMigrationResultSpeedRowsVariantUNCHANGED   ModelMigrationResultSpeedRowsVariant = "UNCHANGED"
+	ModelMigrationResultSpeedRowsVariantWITHCHANGES ModelMigrationResultSpeedRowsVariant = "WITH_CHANGES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultSpeedRowsVariant enum.
+func (e ModelMigrationResultSpeedRowsVariant) Valid() bool {
+	switch e {
+	case ModelMigrationResultSpeedRowsVariantUNCHANGED:
+		return true
+	case ModelMigrationResultSpeedRowsVariantWITHCHANGES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultSpeedVerdictOutcome.
+const (
+	ModelMigrationResultSpeedVerdictOutcomeNEEDSCHANGES    ModelMigrationResultSpeedVerdictOutcome = "NEEDS_CHANGES"
+	ModelMigrationResultSpeedVerdictOutcomeNEEDSDECISION   ModelMigrationResultSpeedVerdictOutcome = "NEEDS_DECISION"
+	ModelMigrationResultSpeedVerdictOutcomeNOTCHECKED      ModelMigrationResultSpeedVerdictOutcome = "NOT_CHECKED"
+	ModelMigrationResultSpeedVerdictOutcomeNOTFINISHED     ModelMigrationResultSpeedVerdictOutcome = "NOT_FINISHED"
+	ModelMigrationResultSpeedVerdictOutcomeNOTSAFE         ModelMigrationResultSpeedVerdictOutcome = "NOT_SAFE"
+	ModelMigrationResultSpeedVerdictOutcomeSAFE            ModelMigrationResultSpeedVerdictOutcome = "SAFE"
+	ModelMigrationResultSpeedVerdictOutcomeSAFEWITHCHANGES ModelMigrationResultSpeedVerdictOutcome = "SAFE_WITH_CHANGES"
+	ModelMigrationResultSpeedVerdictOutcomeTOOFEW          ModelMigrationResultSpeedVerdictOutcome = "TOO_FEW"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultSpeedVerdictOutcome enum.
+func (e ModelMigrationResultSpeedVerdictOutcome) Valid() bool {
+	switch e {
+	case ModelMigrationResultSpeedVerdictOutcomeNEEDSCHANGES:
+		return true
+	case ModelMigrationResultSpeedVerdictOutcomeNEEDSDECISION:
+		return true
+	case ModelMigrationResultSpeedVerdictOutcomeNOTCHECKED:
+		return true
+	case ModelMigrationResultSpeedVerdictOutcomeNOTFINISHED:
+		return true
+	case ModelMigrationResultSpeedVerdictOutcomeNOTSAFE:
+		return true
+	case ModelMigrationResultSpeedVerdictOutcomeSAFE:
+		return true
+	case ModelMigrationResultSpeedVerdictOutcomeSAFEWITHCHANGES:
+		return true
+	case ModelMigrationResultSpeedVerdictOutcomeTOOFEW:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultStatus.
+const (
+	ModelMigrationResultStatusCOMPLETED          ModelMigrationResultStatus = "COMPLETED"
+	ModelMigrationResultStatusSTOPPEDATSPENDCAP  ModelMigrationResultStatus = "STOPPED_AT_SPEND_CAP"
+	ModelMigrationResultStatusSTOPPEDATTIMELIMIT ModelMigrationResultStatus = "STOPPED_AT_TIME_LIMIT"
+	ModelMigrationResultStatusSTOPPEDBYMEMBER    ModelMigrationResultStatus = "STOPPED_BY_MEMBER"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultStatus enum.
+func (e ModelMigrationResultStatus) Valid() bool {
+	switch e {
+	case ModelMigrationResultStatusCOMPLETED:
+		return true
+	case ModelMigrationResultStatusSTOPPEDATSPENDCAP:
+		return true
+	case ModelMigrationResultStatusSTOPPEDATTIMELIMIT:
+		return true
+	case ModelMigrationResultStatusSTOPPEDBYMEMBER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultSyntheticSetsKind.
+const (
+	ModelMigrationResultSyntheticSetsKindPROBE      ModelMigrationResultSyntheticSetsKind = "PROBE"
+	ModelMigrationResultSyntheticSetsKindSIMULATION ModelMigrationResultSyntheticSetsKind = "SIMULATION"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultSyntheticSetsKind enum.
+func (e ModelMigrationResultSyntheticSetsKind) Valid() bool {
+	switch e {
+	case ModelMigrationResultSyntheticSetsKindPROBE:
+		return true
+	case ModelMigrationResultSyntheticSetsKindSIMULATION:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultSyntheticSetsResultsVariant.
+const (
+	ModelMigrationResultSyntheticSetsResultsVariantUNCHANGED   ModelMigrationResultSyntheticSetsResultsVariant = "UNCHANGED"
+	ModelMigrationResultSyntheticSetsResultsVariantWITHCHANGES ModelMigrationResultSyntheticSetsResultsVariant = "WITH_CHANGES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultSyntheticSetsResultsVariant enum.
+func (e ModelMigrationResultSyntheticSetsResultsVariant) Valid() bool {
+	switch e {
+	case ModelMigrationResultSyntheticSetsResultsVariantUNCHANGED:
+		return true
+	case ModelMigrationResultSyntheticSetsResultsVariantWITHCHANGES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultTakeawaysEvidenceKind.
+const (
+	ModelMigrationResultTakeawaysEvidenceKindCANDIDATE    ModelMigrationResultTakeawaysEvidenceKind = "CANDIDATE"
+	ModelMigrationResultTakeawaysEvidenceKindCOVERAGE     ModelMigrationResultTakeawaysEvidenceKind = "COVERAGE"
+	ModelMigrationResultTakeawaysEvidenceKindPART         ModelMigrationResultTakeawaysEvidenceKind = "PART"
+	ModelMigrationResultTakeawaysEvidenceKindPROMPT       ModelMigrationResultTakeawaysEvidenceKind = "PROMPT"
+	ModelMigrationResultTakeawaysEvidenceKindSPEED        ModelMigrationResultTakeawaysEvidenceKind = "SPEED"
+	ModelMigrationResultTakeawaysEvidenceKindSYNTHETICSET ModelMigrationResultTakeawaysEvidenceKind = "SYNTHETIC_SET"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultTakeawaysEvidenceKind enum.
+func (e ModelMigrationResultTakeawaysEvidenceKind) Valid() bool {
+	switch e {
+	case ModelMigrationResultTakeawaysEvidenceKindCANDIDATE:
+		return true
+	case ModelMigrationResultTakeawaysEvidenceKindCOVERAGE:
+		return true
+	case ModelMigrationResultTakeawaysEvidenceKindPART:
+		return true
+	case ModelMigrationResultTakeawaysEvidenceKindPROMPT:
+		return true
+	case ModelMigrationResultTakeawaysEvidenceKindSPEED:
+		return true
+	case ModelMigrationResultTakeawaysEvidenceKindSYNTHETICSET:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationResultTakeawaysGroup.
+const (
+	ModelMigrationResultTakeawaysGroupBETTER     ModelMigrationResultTakeawaysGroup = "BETTER"
+	ModelMigrationResultTakeawaysGroupCOMPARABLE ModelMigrationResultTakeawaysGroup = "COMPARABLE"
+	ModelMigrationResultTakeawaysGroupSPEED      ModelMigrationResultTakeawaysGroup = "SPEED"
+	ModelMigrationResultTakeawaysGroupWORSE      ModelMigrationResultTakeawaysGroup = "WORSE"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultTakeawaysGroup enum.
+func (e ModelMigrationResultTakeawaysGroup) Valid() bool {
+	switch e {
+	case ModelMigrationResultTakeawaysGroupBETTER:
+		return true
+	case ModelMigrationResultTakeawaysGroupCOMPARABLE:
+		return true
+	case ModelMigrationResultTakeawaysGroupSPEED:
+		return true
+	case ModelMigrationResultTakeawaysGroupWORSE:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ModelMigrationResultVerdictOutcome.
 const (
 	ModelMigrationResultVerdictOutcomeNEEDSCHANGES    ModelMigrationResultVerdictOutcome = "NEEDS_CHANGES"
@@ -18283,6 +19723,39 @@ func (e ModelMigrationRunCannotFinishReason) Valid() bool {
 	case ModelMigrationRunCannotFinishReasonCONTROLNOTCOMPLETE:
 		return true
 	case ModelMigrationRunCannotFinishReasonNOSETTINGCOMPLETE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunEstimateAtStartNotSimulatedReason.
+const (
+	ModelMigrationRunEstimateAtStartNotSimulatedReasonAGENTSNOTHANDEDOVER      ModelMigrationRunEstimateAtStartNotSimulatedReason = "AGENTS_NOT_HANDED_OVER"
+	ModelMigrationRunEstimateAtStartNotSimulatedReasonDOCUMENTEDPROMPTNOTBUILT ModelMigrationRunEstimateAtStartNotSimulatedReason = "DOCUMENTED_PROMPT_NOT_BUILT"
+	ModelMigrationRunEstimateAtStartNotSimulatedReasonHELPERPROMPT             ModelMigrationRunEstimateAtStartNotSimulatedReason = "HELPER_PROMPT"
+	ModelMigrationRunEstimateAtStartNotSimulatedReasonPROMPTNOTCOMPARED        ModelMigrationRunEstimateAtStartNotSimulatedReason = "PROMPT_NOT_COMPARED"
+	ModelMigrationRunEstimateAtStartNotSimulatedReasonROUTERANSWERSNOTGIVEN    ModelMigrationRunEstimateAtStartNotSimulatedReason = "ROUTER_ANSWERS_NOT_GIVEN"
+	ModelMigrationRunEstimateAtStartNotSimulatedReasonSEVERALROUTERS           ModelMigrationRunEstimateAtStartNotSimulatedReason = "SEVERAL_ROUTERS"
+	ModelMigrationRunEstimateAtStartNotSimulatedReasonTOOMANYGUESSES           ModelMigrationRunEstimateAtStartNotSimulatedReason = "TOO_MANY_GUESSES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunEstimateAtStartNotSimulatedReason enum.
+func (e ModelMigrationRunEstimateAtStartNotSimulatedReason) Valid() bool {
+	switch e {
+	case ModelMigrationRunEstimateAtStartNotSimulatedReasonAGENTSNOTHANDEDOVER:
+		return true
+	case ModelMigrationRunEstimateAtStartNotSimulatedReasonDOCUMENTEDPROMPTNOTBUILT:
+		return true
+	case ModelMigrationRunEstimateAtStartNotSimulatedReasonHELPERPROMPT:
+		return true
+	case ModelMigrationRunEstimateAtStartNotSimulatedReasonPROMPTNOTCOMPARED:
+		return true
+	case ModelMigrationRunEstimateAtStartNotSimulatedReasonROUTERANSWERSNOTGIVEN:
+		return true
+	case ModelMigrationRunEstimateAtStartNotSimulatedReasonSEVERALROUTERS:
+		return true
+	case ModelMigrationRunEstimateAtStartNotSimulatedReasonTOOMANYGUESSES:
 		return true
 	default:
 		return false
@@ -18425,6 +19898,7 @@ func (e ModelMigrationRunPromptsBaselineSource) Valid() bool {
 const (
 	ModelMigrationRunPromptsNotComparedReasonNOACCESS         ModelMigrationRunPromptsNotComparedReason = "NO_ACCESS"
 	ModelMigrationRunPromptsNotComparedReasonNOPRICE          ModelMigrationRunPromptsNotComparedReason = "NO_PRICE"
+	ModelMigrationRunPromptsNotComparedReasonNOTRECORDED      ModelMigrationRunPromptsNotComparedReason = "NOT_RECORDED"
 	ModelMigrationRunPromptsNotComparedReasonNOUSABLEREQUESTS ModelMigrationRunPromptsNotComparedReason = "NO_USABLE_REQUESTS"
 )
 
@@ -18434,6 +19908,8 @@ func (e ModelMigrationRunPromptsNotComparedReason) Valid() bool {
 	case ModelMigrationRunPromptsNotComparedReasonNOACCESS:
 		return true
 	case ModelMigrationRunPromptsNotComparedReasonNOPRICE:
+		return true
+	case ModelMigrationRunPromptsNotComparedReasonNOTRECORDED:
 		return true
 	case ModelMigrationRunPromptsNotComparedReasonNOUSABLEREQUESTS:
 		return true
@@ -18488,6 +19964,10 @@ func (e ModelMigrationRunSidesApiFamily) Valid() bool {
 const (
 	ModelMigrationRunStageACCESSCHECK        ModelMigrationRunStage = "ACCESS_CHECK"
 	ModelMigrationRunStageCONTROLANDSWEEP    ModelMigrationRunStage = "CONTROL_AND_SWEEP"
+	ModelMigrationRunStageJUDGING            ModelMigrationRunStage = "JUDGING"
+	ModelMigrationRunStagePROBES             ModelMigrationRunStage = "PROBES"
+	ModelMigrationRunStagePROMPTCHANGES      ModelMigrationRunStage = "PROMPT_CHANGES"
+	ModelMigrationRunStagePROMPTQUESTIONS    ModelMigrationRunStage = "PROMPT_QUESTIONS"
 	ModelMigrationRunStageSCENARIOGENERATION ModelMigrationRunStage = "SCENARIO_GENERATION"
 	ModelMigrationRunStageSCORING            ModelMigrationRunStage = "SCORING"
 	ModelMigrationRunStageSIMULATION         ModelMigrationRunStage = "SIMULATION"
@@ -18503,6 +19983,14 @@ func (e ModelMigrationRunStage) Valid() bool {
 	case ModelMigrationRunStageACCESSCHECK:
 		return true
 	case ModelMigrationRunStageCONTROLANDSWEEP:
+		return true
+	case ModelMigrationRunStageJUDGING:
+		return true
+	case ModelMigrationRunStagePROBES:
+		return true
+	case ModelMigrationRunStagePROMPTCHANGES:
+		return true
+	case ModelMigrationRunStagePROMPTQUESTIONS:
 		return true
 	case ModelMigrationRunStageSCENARIOGENERATION:
 		return true
@@ -18525,12 +20013,18 @@ func (e ModelMigrationRunStage) Valid() bool {
 
 // Defines values for ModelMigrationRunStageResultsFiguresKey.
 const (
+	ModelMigrationRunStageResultsFiguresKeyCHANGESDROPPED           ModelMigrationRunStageResultsFiguresKey = "CHANGES_DROPPED"
+	ModelMigrationRunStageResultsFiguresKeyCHANGESKEPT              ModelMigrationRunStageResultsFiguresKey = "CHANGES_KEPT"
+	ModelMigrationRunStageResultsFiguresKeyCHANGESTRIED             ModelMigrationRunStageResultsFiguresKey = "CHANGES_TRIED"
 	ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSFAILED      ModelMigrationRunStageResultsFiguresKey = "CONVERSATIONS_FAILED"
 	ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSFINISHED    ModelMigrationRunStageResultsFiguresKey = "CONVERSATIONS_FINISHED"
 	ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSGRADED      ModelMigrationRunStageResultsFiguresKey = "CONVERSATIONS_GRADED"
 	ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSNOTFINISHED ModelMigrationRunStageResultsFiguresKey = "CONVERSATIONS_NOT_FINISHED"
 	ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSNOTGRADED   ModelMigrationRunStageResultsFiguresKey = "CONVERSATIONS_NOT_GRADED"
 	ModelMigrationRunStageResultsFiguresKeyMEDIANTIMETOFIRSTTOKENMS ModelMigrationRunStageResultsFiguresKey = "MEDIAN_TIME_TO_FIRST_TOKEN_MS"
+	ModelMigrationRunStageResultsFiguresKeyPROBESDROPPED            ModelMigrationRunStageResultsFiguresKey = "PROBES_DROPPED"
+	ModelMigrationRunStageResultsFiguresKeyPROBESETS                ModelMigrationRunStageResultsFiguresKey = "PROBE_SETS"
+	ModelMigrationRunStageResultsFiguresKeyPROBESWRITTEN            ModelMigrationRunStageResultsFiguresKey = "PROBES_WRITTEN"
 	ModelMigrationRunStageResultsFiguresKeyPROMPTSWITHOUTSCENARIOS  ModelMigrationRunStageResultsFiguresKey = "PROMPTS_WITHOUT_SCENARIOS"
 	ModelMigrationRunStageResultsFiguresKeyREQUESTSDIFFERENT        ModelMigrationRunStageResultsFiguresKey = "REQUESTS_DIFFERENT"
 	ModelMigrationRunStageResultsFiguresKeyREQUESTSNOTSETTLED       ModelMigrationRunStageResultsFiguresKey = "REQUESTS_NOT_SETTLED"
@@ -18548,6 +20042,12 @@ const (
 // Valid indicates whether the value is a known member of the ModelMigrationRunStageResultsFiguresKey enum.
 func (e ModelMigrationRunStageResultsFiguresKey) Valid() bool {
 	switch e {
+	case ModelMigrationRunStageResultsFiguresKeyCHANGESDROPPED:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyCHANGESKEPT:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyCHANGESTRIED:
+		return true
 	case ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSFAILED:
 		return true
 	case ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSFINISHED:
@@ -18559,6 +20059,12 @@ func (e ModelMigrationRunStageResultsFiguresKey) Valid() bool {
 	case ModelMigrationRunStageResultsFiguresKeyCONVERSATIONSNOTGRADED:
 		return true
 	case ModelMigrationRunStageResultsFiguresKeyMEDIANTIMETOFIRSTTOKENMS:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyPROBESDROPPED:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyPROBESETS:
+		return true
+	case ModelMigrationRunStageResultsFiguresKeyPROBESWRITTEN:
 		return true
 	case ModelMigrationRunStageResultsFiguresKeyPROMPTSWITHOUTSCENARIOS:
 		return true
@@ -18593,6 +20099,10 @@ func (e ModelMigrationRunStageResultsFiguresKey) Valid() bool {
 const (
 	ModelMigrationRunStageResultsStageACCESSCHECK        ModelMigrationRunStageResultsStage = "ACCESS_CHECK"
 	ModelMigrationRunStageResultsStageCONTROLANDSWEEP    ModelMigrationRunStageResultsStage = "CONTROL_AND_SWEEP"
+	ModelMigrationRunStageResultsStageJUDGING            ModelMigrationRunStageResultsStage = "JUDGING"
+	ModelMigrationRunStageResultsStagePROBES             ModelMigrationRunStageResultsStage = "PROBES"
+	ModelMigrationRunStageResultsStagePROMPTCHANGES      ModelMigrationRunStageResultsStage = "PROMPT_CHANGES"
+	ModelMigrationRunStageResultsStagePROMPTQUESTIONS    ModelMigrationRunStageResultsStage = "PROMPT_QUESTIONS"
 	ModelMigrationRunStageResultsStageSCENARIOGENERATION ModelMigrationRunStageResultsStage = "SCENARIO_GENERATION"
 	ModelMigrationRunStageResultsStageSCORING            ModelMigrationRunStageResultsStage = "SCORING"
 	ModelMigrationRunStageResultsStageSIMULATION         ModelMigrationRunStageResultsStage = "SIMULATION"
@@ -18608,6 +20118,14 @@ func (e ModelMigrationRunStageResultsStage) Valid() bool {
 	case ModelMigrationRunStageResultsStageACCESSCHECK:
 		return true
 	case ModelMigrationRunStageResultsStageCONTROLANDSWEEP:
+		return true
+	case ModelMigrationRunStageResultsStageJUDGING:
+		return true
+	case ModelMigrationRunStageResultsStagePROBES:
+		return true
+	case ModelMigrationRunStageResultsStagePROMPTCHANGES:
+		return true
+	case ModelMigrationRunStageResultsStagePROMPTQUESTIONS:
 		return true
 	case ModelMigrationRunStageResultsStageSCENARIOGENERATION:
 		return true
@@ -18631,8 +20149,13 @@ func (e ModelMigrationRunStageResultsStage) Valid() bool {
 // Defines values for ModelMigrationRunStagesStage.
 const (
 	ModelMigrationRunStagesStageACCESSCHECK        ModelMigrationRunStagesStage = "ACCESS_CHECK"
+	ModelMigrationRunStagesStageCHANGEGATE         ModelMigrationRunStagesStage = "CHANGE_GATE"
+	ModelMigrationRunStagesStageCHANGEPROPOSAL     ModelMigrationRunStagesStage = "CHANGE_PROPOSAL"
 	ModelMigrationRunStagesStageCONTROL            ModelMigrationRunStagesStage = "CONTROL"
 	ModelMigrationRunStagesStageJUDGE              ModelMigrationRunStagesStage = "JUDGE"
+	ModelMigrationRunStagesStagePROBE              ModelMigrationRunStagesStage = "PROBE"
+	ModelMigrationRunStagesStagePROBEWRITING       ModelMigrationRunStagesStage = "PROBE_WRITING"
+	ModelMigrationRunStagesStageQUESTIONFINDING    ModelMigrationRunStagesStage = "QUESTION_FINDING"
 	ModelMigrationRunStagesStageSCENARIOGENERATION ModelMigrationRunStagesStage = "SCENARIO_GENERATION"
 	ModelMigrationRunStagesStageSIMULATION         ModelMigrationRunStagesStage = "SIMULATION"
 	ModelMigrationRunStagesStageSIMULATIONGRADING  ModelMigrationRunStagesStage = "SIMULATION_GRADING"
@@ -18646,9 +20169,19 @@ func (e ModelMigrationRunStagesStage) Valid() bool {
 	switch e {
 	case ModelMigrationRunStagesStageACCESSCHECK:
 		return true
+	case ModelMigrationRunStagesStageCHANGEGATE:
+		return true
+	case ModelMigrationRunStagesStageCHANGEPROPOSAL:
+		return true
 	case ModelMigrationRunStagesStageCONTROL:
 		return true
 	case ModelMigrationRunStagesStageJUDGE:
+		return true
+	case ModelMigrationRunStagesStagePROBE:
+		return true
+	case ModelMigrationRunStagesStagePROBEWRITING:
+		return true
+	case ModelMigrationRunStagesStageQUESTIONFINDING:
 		return true
 	case ModelMigrationRunStagesStageSCENARIOGENERATION:
 		return true
@@ -18679,6 +20212,42 @@ func (e ModelMigrationRunStopsReason) Valid() bool {
 	case ModelMigrationRunStopsReasonNOOUTPUTLIMIT:
 		return true
 	case ModelMigrationRunStopsReasonREJECTEDBYMODEL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationSimulationQuestionKind.
+const (
+	ModelMigrationSimulationQuestionKindHANDOVER     ModelMigrationSimulationQuestionKind = "HANDOVER"
+	ModelMigrationSimulationQuestionKindSIGNALRECORD ModelMigrationSimulationQuestionKind = "SIGNAL_RECORD"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationSimulationQuestionKind enum.
+func (e ModelMigrationSimulationQuestionKind) Valid() bool {
+	switch e {
+	case ModelMigrationSimulationQuestionKindHANDOVER:
+		return true
+	case ModelMigrationSimulationQuestionKindSIGNALRECORD:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationSimulationQuestionAnswerAnswer.
+const (
+	ModelMigrationSimulationQuestionAnswerAnswerNO  ModelMigrationSimulationQuestionAnswerAnswer = "NO"
+	ModelMigrationSimulationQuestionAnswerAnswerYES ModelMigrationSimulationQuestionAnswerAnswer = "YES"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationSimulationQuestionAnswerAnswer enum.
+func (e ModelMigrationSimulationQuestionAnswerAnswer) Valid() bool {
+	switch e {
+	case ModelMigrationSimulationQuestionAnswerAnswerNO:
+		return true
+	case ModelMigrationSimulationQuestionAnswerAnswerYES:
 		return true
 	default:
 		return false
@@ -25525,6 +27094,30 @@ func (e SimulationToolMockResponseSource) Valid() bool {
 	case SimulationToolMockResponseSourceGENERATED:
 		return true
 	case SimulationToolMockResponseSourceMISSINGFIXTURE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for StatedFactSourceKind.
+const (
+	StatedFactSourceKindAGENTPROMPT    StatedFactSourceKind = "AGENT_PROMPT"
+	StatedFactSourceKindCUSTOMERANSWER StatedFactSourceKind = "CUSTOMER_ANSWER"
+	StatedFactSourceKindKNOWLEDGEBASE  StatedFactSourceKind = "KNOWLEDGE_BASE"
+	StatedFactSourceKindWEBSITE        StatedFactSourceKind = "WEBSITE"
+)
+
+// Valid indicates whether the value is a known member of the StatedFactSourceKind enum.
+func (e StatedFactSourceKind) Valid() bool {
+	switch e {
+	case StatedFactSourceKindAGENTPROMPT:
+		return true
+	case StatedFactSourceKindCUSTOMERANSWER:
+		return true
+	case StatedFactSourceKindKNOWLEDGEBASE:
+		return true
+	case StatedFactSourceKindWEBSITE:
 		return true
 	default:
 		return false
@@ -37120,6 +38713,18 @@ func (e GetV1ToolParamsIncludeBuiltIn) Valid() bool {
 // AddFlowEdgeCaseInput defines model for AddFlowEdgeCaseInput.
 type AddFlowEdgeCaseInput = FlowEdgeCaseInput
 
+// AgentAutoimproveSuite defines model for AgentAutoimproveSuite.
+type AgentAutoimproveSuite struct {
+	// Cases At most 10, the highest severity first.
+	Cases []AutoimproveSuiteCase `json:"cases"`
+
+	// Changes The latest 50 changes, the newest first.
+	Changes []AutoimproveSuiteChange `json:"changes"`
+
+	// RunPlanId The suite's run plan. You can run and copy it; only Roark changes it. Null until a fix on the agent is approved.
+	RunPlanId *openapi_types.UUID `json:"runPlanId"`
+}
+
 // AgentCascadeModelConfig A transcriber, a text model and a voice. A component that fails during a call moves to its next entry; the others stay.
 type AgentCascadeModelConfig struct {
 	// Llm One to three text models, in the order a call tries them.
@@ -39280,6 +40885,25 @@ type AnalyticsSchemaMetricsDefaultAggregation string
 // AnalyticsSchemaOperators defines model for AnalyticsSchema.Operators.
 type AnalyticsSchemaOperators string
 
+// AnswerModelMigrationQuestionInput An answer to one open question of a model migration result
+type AnswerModelMigrationQuestionInput struct {
+	// AnswerId One of the question's `answers[].id`. Leave it out and say what instead in `note` for none of them.
+	//
+	// Example: refuse
+	AnswerId *string `json:"answerId,omitempty"`
+
+	// ConfirmedRerunUsdMicros Starts the re-run the answer needs, for an answer in `run.answerRerunAnswers`: the answer's `rerun.highUsdMicros`, which the person confirmed. Credit is held for it as for a start, and it is charged like a run. Left out, the answer is saved and Roark re-runs it by hand.
+	//
+	// Example: 840000
+	ConfirmedRerunUsdMicros *float64 `json:"confirmedRerunUsdMicros,omitempty"`
+
+	// Note Up to 2,000 characters, read by a person at Roark. Needed when `answerId` is left out. It is never run or sent anywhere automatically.
+	Note *string `json:"note,omitempty"`
+
+	// ResultVersion The `result.resultVersion` the answer was chosen on. Refused with `model_migration_result_changed` once the result has been replaced.
+	ResultVersion string `json:"resultVersion"`
+}
+
 // ApiCheckMetricConfig defines model for ApiCheckMetricConfig.
 type ApiCheckMetricConfig struct {
 	CalculationType  ApiCheckMetricConfigCalculationType `json:"calculationType"`
@@ -39454,6 +41078,12 @@ type AutoimproveJob struct {
 	// RolledBackByUserId Who rolled the promoted version back. Null until a person does.
 	RolledBackByUserId *openapi_types.UUID `json:"rolledBackByUserId"`
 
+	// SavedTestsCasesChecked How many of the Autoimprove suite's cases ran on the changes. Fewer than savedTestsCasesTotal when the month's suite test calls paid for only some. Null until the suite ran on the changes.
+	SavedTestsCasesChecked *int `json:"savedTestsCasesChecked"`
+
+	// SavedTestsCasesTotal How many cases the Autoimprove suite held when it ran on the changes. Null until it ran.
+	SavedTestsCasesTotal *int `json:"savedTestsCasesTotal"`
+
 	// SavedTestsCheckedAt When the agent's Autoimprove suite was last run on the job's changes (ISO 8601). Null until it was.
 	SavedTestsCheckedAt *string `json:"savedTestsCheckedAt"`
 
@@ -39468,8 +41098,11 @@ type AutoimproveJob struct {
 
 	// SavedTestsResult How the agent's Autoimprove suite did on the job's changes before it was offered: PASSED, REGRESSED (a suite check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS (the agent has no suite yet), BUDGET_USED (the suite's share of the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
 	SavedTestsResult *AutoimproveJobSavedTestsResult `json:"savedTestsResult"`
-	SimCallsUsed     int                             `json:"simCallsUsed"`
-	StagingAgentId   openapi_types.UUID              `json:"stagingAgentId"`
+
+	// SavedTestsRetryRunPlanJobId The second try of the suite cases that failed on the changes and passed on the live agent. Null when no case needed one.
+	SavedTestsRetryRunPlanJobId *openapi_types.UUID `json:"savedTestsRetryRunPlanJobId"`
+	SimCallsUsed                int                 `json:"simCallsUsed"`
+	StagingAgentId              openapi_types.UUID  `json:"stagingAgentId"`
 
 	// StagingBaseVersionId For an agent hosted on Roark: the version that was live when the job copied its settings. Rolling back returns to it. Null for every other agent.
 	StagingBaseVersionId *openapi_types.UUID       `json:"stagingBaseVersionId"`
@@ -39559,6 +41192,12 @@ type AutoimproveJobDetail struct {
 	// RolledBackByUserId Who rolled the promoted version back. Null until a person does.
 	RolledBackByUserId *openapi_types.UUID `json:"rolledBackByUserId"`
 
+	// SavedTestsCasesChecked How many of the Autoimprove suite's cases ran on the changes. Fewer than savedTestsCasesTotal when the month's suite test calls paid for only some. Null until the suite ran on the changes.
+	SavedTestsCasesChecked *int `json:"savedTestsCasesChecked"`
+
+	// SavedTestsCasesTotal How many cases the Autoimprove suite held when it ran on the changes. Null until it ran.
+	SavedTestsCasesTotal *int `json:"savedTestsCasesTotal"`
+
 	// SavedTestsCheckedAt When the agent's Autoimprove suite was last run on the job's changes (ISO 8601). Null until it was.
 	SavedTestsCheckedAt *string `json:"savedTestsCheckedAt"`
 
@@ -39573,8 +41212,11 @@ type AutoimproveJobDetail struct {
 
 	// SavedTestsResult How the agent's Autoimprove suite did on the job's changes before it was offered: PASSED, REGRESSED (a suite check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS (the agent has no suite yet), BUDGET_USED (the suite's share of the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
 	SavedTestsResult *AutoimproveJobDetailSavedTestsResult `json:"savedTestsResult"`
-	SimCallsUsed     int                                   `json:"simCallsUsed"`
-	StagingAgentId   openapi_types.UUID                    `json:"stagingAgentId"`
+
+	// SavedTestsRetryRunPlanJobId The second try of the suite cases that failed on the changes and passed on the live agent. Null when no case needed one.
+	SavedTestsRetryRunPlanJobId *openapi_types.UUID `json:"savedTestsRetryRunPlanJobId"`
+	SimCallsUsed                int                 `json:"simCallsUsed"`
+	StagingAgentId              openapi_types.UUID  `json:"stagingAgentId"`
 
 	// StagingBaseVersionId For an agent hosted on Roark: the version that was live when the job copied its settings. Rolling back returns to it. Null for every other agent.
 	StagingBaseVersionId *openapi_types.UUID             `json:"stagingBaseVersionId"`
@@ -39637,12 +41279,15 @@ type AutoimproveJobEffect struct {
 // AutoimproveJobEffectState The issue is resolved when the fix goes live (FIX_APPLIED). WATCHING: still checking live calls and chats. HELD: the issue stopped where at least 5 repeats were expected, or fell by 90 percent, after at least 24 hours live; the fix is confirmed on the issue (FIX_HELD). HELD_FEW_CALLS: too few conversations to tell after 30 days, but nothing repeated and the saved test passes; the fix is confirmed on the issue (FIX_HELD). CAME_BACK: the issue repeated or reopened within 30 days; the issue was reopened as a regression. When the fix is rolled back, or a version without it goes live, the watch stops where it was and the issue the fix resolved stays resolved; it reopens as a regression if the problem comes back.
 type AutoimproveJobEffectState string
 
-// AutoimproveLogEntry One entry in the job's worklog: what Roark did or observed at that step. VALIDATION entries carry the batch's trial count and pass-rate movement; QUESTION entries carry the quick-reply options Roark is waiting on.
+// AutoimproveLogEntry One entry in the job's worklog: what Roark did or observed at that step. VALIDATION entries carry the batch's trial count and pass-rate movement; QUESTION entries carry the quick-reply options Roark is waiting on, and questionKind FACT when Roark asks for a fact about the business that no source states (answer it in your own words: the answer goes into the agent's prompt through the job's next change); CHANGE entries carry the facts they wrote.
 type AutoimproveLogEntry struct {
 	ConfigPushId *openapi_types.UUID `json:"configPushId"`
 
 	// CreatedAt When the entry was written (ISO 8601).
-	CreatedAt      string                  `json:"createdAt"`
+	CreatedAt string `json:"createdAt"`
+
+	// Facts CHANGE entries: every business fact the change wrote, each with where it came from. Empty for a change that only tells the agent how to act, for other kinds, and for changes made before facts were recorded.
+	Facts          []StatedFact            `json:"facts"`
 	Id             openapi_types.UUID      `json:"id"`
 	Kind           AutoimproveLogEntryKind `json:"kind"`
 	OrderIndex     int                     `json:"orderIndex"`
@@ -39657,20 +41302,111 @@ type AutoimproveLogEntry struct {
 	// QuestionDefault QUESTION entries: the option the job goes ahead with if nobody answers.
 	//
 	// Example: Keep the greeting
-	QuestionDefault        *string                     `json:"questionDefault"`
-	QuestionOptions        *[]string                   `json:"questionOptions"`
-	SentById               *openapi_types.UUID         `json:"sentById"`
-	SentVia                *AutoimproveLogEntrySentVia `json:"sentVia"`
-	SimulationRunPlanJobId *openapi_types.UUID         `json:"simulationRunPlanJobId"`
-	Text                   string                      `json:"text"`
-	TrialCount             *int                        `json:"trialCount"`
+	QuestionDefault        *string                          `json:"questionDefault"`
+	QuestionKind           *AutoimproveLogEntryQuestionKind `json:"questionKind"`
+	QuestionOptions        *[]string                        `json:"questionOptions"`
+	SentById               *openapi_types.UUID              `json:"sentById"`
+	SentVia                *AutoimproveLogEntrySentVia      `json:"sentVia"`
+	SimulationRunPlanJobId *openapi_types.UUID              `json:"simulationRunPlanJobId"`
+	Text                   string                           `json:"text"`
+	TrialCount             *int                             `json:"trialCount"`
 }
 
 // AutoimproveLogEntryKind defines model for AutoimproveLogEntry.Kind.
 type AutoimproveLogEntryKind string
 
+// AutoimproveLogEntryQuestionKind defines model for AutoimproveLogEntry.QuestionKind.
+type AutoimproveLogEntryQuestionKind string
+
 // AutoimproveLogEntrySentVia defines model for AutoimproveLogEntry.SentVia.
 type AutoimproveLogEntrySentVia string
+
+// AutoimproveSuiteCase defines model for AutoimproveSuiteCase.
+type AutoimproveSuiteCase struct {
+	AddedAt time.Time `json:"addedAt"`
+
+	// Checks The checks graded on the case, its own first. At most three, after merges.
+	Checks []struct {
+		MetricDefinitionId openapi_types.UUID `json:"metricDefinitionId"`
+
+		// Name Example: Confirms the new appointment time
+		Name string `json:"name"`
+	} `json:"checks"`
+
+	// CustomerFlowIds The customer flows the case runs.
+	CustomerFlowIds []openapi_types.UUID `json:"customerFlowIds"`
+
+	// FixId The Autoimprove job whose test this case is. Null for a case the suite held before cases were recorded.
+	FixId *openapi_types.UUID `json:"fixId"`
+
+	// Flaky Flaky in at least 3 of its last 10 runs, so worth a look.
+	Flaky bool               `json:"flaky"`
+	Id    openapi_types.UUID `json:"id"`
+
+	// IssueId The issue the case tests. Null when none.
+	IssueId *openapi_types.UUID `json:"issueId"`
+
+	// Kind FLOW: one customer flow. SEQUENCE: several flows run as one conversation.
+	Kind AutoimproveSuiteCaseKind `json:"kind"`
+
+	// LastResult How the case did the last time it ran. Null when it has not run yet.
+	LastResult *struct {
+		At time.Time `json:"at"`
+
+		// OnChanges Whether it ran on an Autoimprove job's changes, not the live agent.
+		OnChanges bool `json:"onChanges"`
+
+		// Outcome PASSED, FAILED, FLAKY (failed its first call on an Autoimprove job and passed the second try) or UNGRADED (no check applied to the call).
+		Outcome AutoimproveSuiteCaseLastResultOutcome `json:"outcome"`
+	} `json:"lastResult"`
+
+	// MergePending A case was merged into this one and the merge is not proven yet: the suite's next run must grade every check on it, or the merged case comes back.
+	MergePending bool `json:"mergePending"`
+
+	// Severity The issue's severity, which ranks the case: the lowest gives way first when the suite is full, and Critical runs first when the month's test calls cannot pay for every case. Null when the case has no issue; it ranks as MEDIUM.
+	Severity *AutoimproveSuiteCaseSeverity `json:"severity"`
+
+	// Title Example: Caller asks to reschedule twice
+	Title string `json:"title"`
+}
+
+// AutoimproveSuiteCaseKind FLOW: one customer flow. SEQUENCE: several flows run as one conversation.
+type AutoimproveSuiteCaseKind string
+
+// AutoimproveSuiteCaseLastResultOutcome PASSED, FAILED, FLAKY (failed its first call on an Autoimprove job and passed the second try) or UNGRADED (no check applied to the call).
+type AutoimproveSuiteCaseLastResultOutcome string
+
+// AutoimproveSuiteCaseSeverity The issue's severity, which ranks the case: the lowest gives way first when the suite is full, and Critical runs first when the month's test calls cannot pay for every case. Null when the case has no issue; it ranks as MEDIUM.
+type AutoimproveSuiteCaseSeverity string
+
+// AutoimproveSuiteChange defines model for AutoimproveSuiteChange.
+type AutoimproveSuiteChange struct {
+	At        time.Time          `json:"at"`
+	CaseId    openapi_types.UUID `json:"caseId"`
+	CaseTitle string             `json:"caseTitle"`
+
+	// DecidedBy RULE: a fixed rule of the suite. MODEL: Roark's curation step, inside those rules.
+	DecidedBy AutoimproveSuiteChangeDecidedBy `json:"decidedBy"`
+
+	// FixId The Autoimprove job that made the change. Null when none did.
+	FixId *openapi_types.UUID `json:"fixId"`
+	Id    openapi_types.UUID  `json:"id"`
+
+	// Kind ADDED, REPLACED (a newer case tests the same issue), RETIRED (its issue stayed closed and it passed for 30 days), TRIMMED (the suite was full and it ranked lowest), DROPPED (its flow or check is gone, or another case covers it), MERGED (one call now tests it with another case) or RESTORED (a merge was not proven, so it runs on its own again).
+	Kind AutoimproveSuiteChangeKind `json:"kind"`
+
+	// Reason Example: It failed before the fix "Confirms the new appointment time" changed the agent.
+	Reason string `json:"reason"`
+
+	// RelatedCaseId The other case of a merge or replacement: the one this case went into or was replaced by.
+	RelatedCaseId *openapi_types.UUID `json:"relatedCaseId"`
+}
+
+// AutoimproveSuiteChangeDecidedBy RULE: a fixed rule of the suite. MODEL: Roark's curation step, inside those rules.
+type AutoimproveSuiteChangeDecidedBy string
+
+// AutoimproveSuiteChangeKind ADDED, REPLACED (a newer case tests the same issue), RETIRED (its issue stayed closed and it passed for 30 days), TRIMMED (the suite was full and it ranked lowest), DROPPED (its flow or check is gone, or another case covers it), MERGED (one call now tests it with another case) or RESTORED (a merge was not proven, so it runs on its own again).
+type AutoimproveSuiteChangeKind string
 
 // AutoimproveTextInput defines model for AutoimproveTextInput.
 type AutoimproveTextInput struct {
@@ -40997,20 +42733,20 @@ type CreateAutoimproveJobInput struct {
 	// MaxSimCalls Cap on simulated calls dialed. Defaults to 200.
 	MaxSimCalls *int `json:"maxSimCalls,omitempty"`
 
-	// ObjectiveLabel Human-readable label for the objective, shown everywhere the job appears.
+	// ObjectiveLabel Human-readable label for the objective, shown everywhere the job appears. Required with objectiveMetricDefinitionId.
 	//
 	// Example: Consent collection should pass
-	ObjectiveLabel string `json:"objectiveLabel"`
+	ObjectiveLabel *string `json:"objectiveLabel,omitempty"`
 
-	// ObjectiveMetricDefinitionId The metric that defines success: a pass/fail metric, or a threshold variant of a scale metric (for example "PII Handling >= 4"). Roark measures the pass rate of this metric across simulated calls.
+	// ObjectiveMetricDefinitionId The metric that defines success: a pass/fail metric, or a threshold variant of a scale metric (for example "PII Handling >= 4"). Roark measures the pass rate of this metric across simulated calls. Required unless issueId is set; with issueId and no metric, the job is started with the defaults of a one-click issue fix (the issue's check or one Roark writes from it, 90%, at most 50 simulated calls).
 	//
 	// Example: f2f0c8e2-4c1d-4f6a-9e2b-1a2b3c4d5e6f
-	ObjectiveMetricDefinitionId openapi_types.UUID `json:"objectiveMetricDefinitionId"`
+	ObjectiveMetricDefinitionId *openapi_types.UUID `json:"objectiveMetricDefinitionId,omitempty"`
 
 	// StagingAgentId An existing agent to stage changes on instead of the default shadow clone. Must be a different agent from agentId, on the same provider. Does not apply to an agent hosted on Roark.
 	StagingAgentId *openapi_types.UUID `json:"stagingAgentId,omitempty"`
 
-	// TargetValue The pass-rate percentage that counts as fixed. Defaults to 90.
+	// TargetValue The pass-rate percentage that counts as fixed. Defaults to 90, the only value an issue fix without objectiveMetricDefinitionId takes.
 	//
 	// Example: 90
 	TargetValue *float64 `json:"targetValue,omitempty"`
@@ -41530,7 +43266,7 @@ type CreateOrgProjectInput struct {
 	DataStorageRegion *CreateOrgProjectInputDataStorageRegion `json:"dataStorageRegion,omitempty"`
 	Description       *string                                 `json:"description,omitempty"`
 
-	// IssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed high or critical problem opens an issue from one call at any setting. Defaults to NORMAL.
+	// IssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed medium, high or critical problem opens an issue from one call at any setting. The counts apply to low-impact problems. Defaults to NORMAL.
 	IssueSensitivity *CreateOrgProjectInputIssueSensitivity `json:"issueSensitivity,omitempty"`
 
 	// Name Human-readable project name
@@ -41545,7 +43281,7 @@ type CreateOrgProjectInputCategory string
 // CreateOrgProjectInputDataStorageRegion Defaults to US_EAST_1
 type CreateOrgProjectInputDataStorageRegion string
 
-// CreateOrgProjectInputIssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed high or critical problem opens an issue from one call at any setting. Defaults to NORMAL.
+// CreateOrgProjectInputIssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed medium, high or critical problem opens an issue from one call at any setting. The counts apply to low-impact problems. Defaults to NORMAL.
 type CreateOrgProjectInputIssueSensitivity string
 
 // CreatePhoneNumberInput Input for buying a phone number
@@ -46508,6 +48244,21 @@ type IssueConversation struct {
 		// Detail Where it showed in this call or chat: the topic, question or step. Null for a cause written without a model.
 		Detail *string `json:"detail"`
 
+		// Fact For a cause about something the agent stated as true about the business or the caller: what it is measured against. Null otherwise, and when its prompt or the call supports what it said.
+		Fact *struct {
+			// Basis CONTRADICTS_GIVEN: the agent said the opposite of its prompt. CONTRADICTS_CONVERSATION: it said the opposite of what the call showed (a tool result or the caller). NOT_GIVEN: nothing it was given states it. Your knowledge base documents are not given to the agent: when one says otherwise, the basis is NOT_GIVEN and the other fields name that document.
+			Basis IssueConversationCauseFactBasis `json:"basis"`
+
+			// TruthQuote The words it contradicts, as they are in that source. Null for NOT_GIVEN unless a knowledge base document says otherwise.
+			TruthQuote *string `json:"truthQuote"`
+
+			// TruthRef Which one: a knowledge base document's ID, a tool's name, or a caller turn as "turn N". Null for the agent's prompt, and for NOT_GIVEN unless a knowledge base document says otherwise.
+			TruthRef *string `json:"truthRef"`
+
+			// TruthSourceKind Where the words it contradicts are: AGENT_PROMPT, TOOL_RESULT or CALLER, or KNOWLEDGE_BASE for a NOT_GIVEN fact a knowledge base document says otherwise about. Otherwise null for NOT_GIVEN.
+			TruthSourceKind *IssueConversationCauseFactTruthSourceKind `json:"truthSourceKind"`
+		} `json:"fact"`
+
 		// Moment Where the cause shows in the call, for a cause from a simulation run report. Null for causes written without one.
 		Moment *struct {
 			// EndOffsetMs Where the part of the transcript the issue was filed on ends, in milliseconds. Null on moments Roark wrote.
@@ -46576,6 +48327,12 @@ type IssueConversation struct {
 	// Title The call or chat's title, or null when it has none
 	Title *string `json:"title"`
 }
+
+// IssueConversationCauseFactBasis CONTRADICTS_GIVEN: the agent said the opposite of its prompt. CONTRADICTS_CONVERSATION: it said the opposite of what the call showed (a tool result or the caller). NOT_GIVEN: nothing it was given states it. Your knowledge base documents are not given to the agent: when one says otherwise, the basis is NOT_GIVEN and the other fields name that document.
+type IssueConversationCauseFactBasis string
+
+// IssueConversationCauseFactTruthSourceKind Where the words it contradicts are: AGENT_PROMPT, TOOL_RESULT or CALLER, or KNOWLEDGE_BASE for a NOT_GIVEN fact a knowledge base document says otherwise about. Otherwise null for NOT_GIVEN.
+type IssueConversationCauseFactTruthSourceKind string
 
 // IssueConversationMetricValuesParticipantRole Side of the conversation the value was measured on: `agent`, or `customer` (including a simulated customer). Null when the metric is not per participant or the value is for a background speaker.
 type IssueConversationMetricValuesParticipantRole string
@@ -47255,7 +49012,13 @@ type LiveReportDocument struct {
 					CallId         *string `json:"callId"`
 					ConversationId string  `json:"conversationId"`
 					CueMs          *int    `json:"cueMs"`
-					PersonaName    *string `json:"personaName"`
+					Fact           *struct {
+						Basis           LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasis            `json:"basis"`
+						TruthQuote      *string                                                                        `json:"truthQuote"`
+						TruthRef        *string                                                                        `json:"truthRef"`
+						TruthSourceKind *LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind `json:"truthSourceKind"`
+					} `json:"fact,omitempty"`
+					PersonaName *string `json:"personaName"`
 				} `json:"calls,omitempty"`
 				MetricDefinitionIds *[]string `json:"metricDefinitionIds,omitempty"`
 				ThemeSlugs          *[]string `json:"themeSlugs,omitempty"`
@@ -47374,7 +49137,13 @@ type LiveReportDocument struct {
 				CallId         *string `json:"callId"`
 				ConversationId string  `json:"conversationId"`
 				CueMs          *int    `json:"cueMs"`
-				PersonaName    *string `json:"personaName"`
+				Fact           *struct {
+					Basis           LiveReportDocumentDocumentThemesMemberCallsFactBasis            `json:"basis"`
+					TruthQuote      *string                                                         `json:"truthQuote"`
+					TruthRef        *string                                                         `json:"truthRef"`
+					TruthSourceKind *LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKind `json:"truthSourceKind"`
+				} `json:"fact,omitempty"`
+				PersonaName *string `json:"personaName"`
 			} `json:"memberCalls,omitempty"`
 			MemberConversationIds  []string                                          `json:"memberConversationIds"`
 			MetricDefinitionIds    []string                                          `json:"metricDefinitionIds"`
@@ -47480,6 +49249,12 @@ type LiveReportDocumentDocumentChartsSeriesAggregation string
 // LiveReportDocumentDocumentChartsSeriesType defines model for LiveReportDocument.Document.Charts.Series.Type.
 type LiveReportDocumentDocumentChartsSeriesType string
 
+// LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasis defines model for LiveReportDocument.Document.ExecutiveSummary.KeyFindings.Calls.Fact.Basis.
+type LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactBasis string
+
+// LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind defines model for LiveReportDocument.Document.ExecutiveSummary.KeyFindings.Calls.Fact.TruthSourceKind.
+type LiveReportDocumentDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind string
+
 // LiveReportDocumentDocumentHeadlineCadence defines model for LiveReportDocument.Document.Headline.Cadence.
 type LiveReportDocumentDocumentHeadlineCadence string
 
@@ -47524,6 +49299,12 @@ type LiveReportDocumentDocumentThemesImpact string
 
 // LiveReportDocumentDocumentThemesLifecycle defines model for LiveReportDocument.Document.Themes.Lifecycle.
 type LiveReportDocumentDocumentThemesLifecycle string
+
+// LiveReportDocumentDocumentThemesMemberCallsFactBasis defines model for LiveReportDocument.Document.Themes.MemberCalls.Fact.Basis.
+type LiveReportDocumentDocumentThemesMemberCallsFactBasis string
+
+// LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKind defines model for LiveReportDocument.Document.Themes.MemberCalls.Fact.TruthSourceKind.
+type LiveReportDocumentDocumentThemesMemberCallsFactTruthSourceKind string
 
 // LiveReportDocumentDocumentThemesPrevalence defines model for LiveReportDocument.Document.Themes.Prevalence.
 type LiveReportDocumentDocumentThemesPrevalence string
@@ -47668,7 +49449,13 @@ type LiveReportDocumentDetail struct {
 					CallId         *string `json:"callId"`
 					ConversationId string  `json:"conversationId"`
 					CueMs          *int    `json:"cueMs"`
-					PersonaName    *string `json:"personaName"`
+					Fact           *struct {
+						Basis           LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasis            `json:"basis"`
+						TruthQuote      *string                                                                              `json:"truthQuote"`
+						TruthRef        *string                                                                              `json:"truthRef"`
+						TruthSourceKind *LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind `json:"truthSourceKind"`
+					} `json:"fact,omitempty"`
+					PersonaName *string `json:"personaName"`
 				} `json:"calls,omitempty"`
 				MetricDefinitionIds *[]string `json:"metricDefinitionIds,omitempty"`
 				ThemeSlugs          *[]string `json:"themeSlugs,omitempty"`
@@ -47787,7 +49574,13 @@ type LiveReportDocumentDetail struct {
 				CallId         *string `json:"callId"`
 				ConversationId string  `json:"conversationId"`
 				CueMs          *int    `json:"cueMs"`
-				PersonaName    *string `json:"personaName"`
+				Fact           *struct {
+					Basis           LiveReportDocumentDetailDocumentThemesMemberCallsFactBasis            `json:"basis"`
+					TruthQuote      *string                                                               `json:"truthQuote"`
+					TruthRef        *string                                                               `json:"truthRef"`
+					TruthSourceKind *LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKind `json:"truthSourceKind"`
+				} `json:"fact,omitempty"`
+				PersonaName *string `json:"personaName"`
 			} `json:"memberCalls,omitempty"`
 			MemberConversationIds  []string                                                `json:"memberConversationIds"`
 			MetricDefinitionIds    []string                                                `json:"metricDefinitionIds"`
@@ -47918,6 +49711,12 @@ type LiveReportDocumentDetailDocumentChartsSeriesAggregation string
 // LiveReportDocumentDetailDocumentChartsSeriesType defines model for LiveReportDocumentDetail.Document.Charts.Series.Type.
 type LiveReportDocumentDetailDocumentChartsSeriesType string
 
+// LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasis defines model for LiveReportDocumentDetail.Document.ExecutiveSummary.KeyFindings.Calls.Fact.Basis.
+type LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactBasis string
+
+// LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind defines model for LiveReportDocumentDetail.Document.ExecutiveSummary.KeyFindings.Calls.Fact.TruthSourceKind.
+type LiveReportDocumentDetailDocumentExecutiveSummaryKeyFindingsCallsFactTruthSourceKind string
+
 // LiveReportDocumentDetailDocumentHeadlineCadence defines model for LiveReportDocumentDetail.Document.Headline.Cadence.
 type LiveReportDocumentDetailDocumentHeadlineCadence string
 
@@ -47962,6 +49761,12 @@ type LiveReportDocumentDetailDocumentThemesImpact string
 
 // LiveReportDocumentDetailDocumentThemesLifecycle defines model for LiveReportDocumentDetail.Document.Themes.Lifecycle.
 type LiveReportDocumentDetailDocumentThemesLifecycle string
+
+// LiveReportDocumentDetailDocumentThemesMemberCallsFactBasis defines model for LiveReportDocumentDetail.Document.Themes.MemberCalls.Fact.Basis.
+type LiveReportDocumentDetailDocumentThemesMemberCallsFactBasis string
+
+// LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKind defines model for LiveReportDocumentDetail.Document.Themes.MemberCalls.Fact.TruthSourceKind.
+type LiveReportDocumentDetailDocumentThemesMemberCallsFactTruthSourceKind string
 
 // LiveReportDocumentDetailDocumentThemesPrevalence defines model for LiveReportDocumentDetail.Document.Themes.Prevalence.
 type LiveReportDocumentDetailDocumentThemesPrevalence string
@@ -49279,8 +51084,10 @@ type MetricVariantResponse struct {
 type ModelMigration struct {
 	// ComparedSettings The settings compared with the model in use.
 	ComparedSettings []struct {
-		Model           string  `json:"model"`
-		ReasoningEffort *string `json:"reasoningEffort"`
+		// HelperReasoningEffort The effort for router, guard, signal and filler prompts. Null: the same as `reasoningEffort`.
+		HelperReasoningEffort *string `json:"helperReasoningEffort"`
+		Model                 string  `json:"model"`
+		ReasoningEffort       *string `json:"reasoningEffort"`
 	} `json:"comparedSettings"`
 	ConversationCount int `json:"conversationCount"`
 
@@ -49297,10 +51104,19 @@ type ModelMigration struct {
 	// FinishedAt When it ended. Null while it has not (ISO 8601).
 	FinishedAt *string `json:"finishedAt"`
 
-	// Headline The verdict in one sentence. Null while there is no result.
-	Headline *string            `json:"headline"`
-	Id       openapi_types.UUID `json:"id"`
-	Name     string             `json:"name"`
+	// Headline The verdict in one sentence. While a re-run you started plays the answer the verdict waits on, it reads "Re-running with your answer." Null while there is no result.
+	Headline *string `json:"headline"`
+
+	// HeldBackOnSafety Whether simulation held a setting back for breaking a safety expectation. False while there is no result, and for a result stored before this was kept.
+	HeldBackOnSafety bool               `json:"heldBackOnSafety"`
+	Id               openapi_types.UUID `json:"id"`
+	Name             string             `json:"name"`
+
+	// NamedModels The model each recorded name Roark does not know was run as, where one was named at the start.
+	NamedModels []struct {
+		Model        string `json:"model"`
+		RecordedName string `json:"recordedName"`
+	} `json:"namedModels"`
 
 	// RecommendedModelLabel The model the result points to. Null when it names none, and while there is no result.
 	RecommendedModelLabel *string `json:"recommendedModelLabel"`
@@ -49339,6 +51155,11 @@ type ModelMigrationVerdictBasis string
 
 // ModelMigrationCandidateInput One setting to compare with the model in use: a model and, where it takes one, a reasoning effort. The API family is chosen by Roark.
 type ModelMigrationCandidateInput struct {
+	// HelperReasoningEffort The effort for router, guard, signal and filler prompts, from the same `reasoningEfforts`. Only where effort can be set for each prompt on its own (`platformAnswers.reasoningEffortPerPrompt` is `YES`). Left out: the same as `reasoningEffort`.
+	//
+	// Example: none
+	HelperReasoningEffort *string `json:"helperReasoningEffort,omitempty"`
+
 	// Model The provider's name for the model, as `GET /v1/model-migration/models` lists it.
 	//
 	// Example: gpt-5.1
@@ -49350,12 +51171,186 @@ type ModelMigrationCandidateInput struct {
 	ReasoningEffort *string `json:"reasoningEffort,omitempty"`
 }
 
+// ModelMigrationDecisions The answers given to a result's open questions, and what they make of it
+type ModelMigrationDecisions struct {
+	// EffectiveVerdict The verdict for the answers given so far. `basis` RESULT: the result itself. ANSWERS: the outcome the answers match, in `decisionOutcome`. WAITING_ON_RERUN: an answer needs a re-run, so the verdict is not known yet.
+	EffectiveVerdict struct {
+		Basis           ModelMigrationDecisionsEffectiveVerdictBasis `json:"basis"`
+		DecisionOutcome *struct {
+			ChangeIds    *[]string `json:"changeIds,omitempty"`
+			HighlightIds *[]string `json:"highlightIds,omitempty"`
+			PartVerdicts []struct {
+				PartId  string `json:"partId"`
+				Verdict struct {
+					Label   string                                                                           `json:"label"`
+					Note    *string                                                                          `json:"note,omitempty"`
+					Outcome ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome `json:"outcome"`
+				} `json:"verdict"`
+			} `json:"partVerdicts"`
+			SyntheticOverrides []struct {
+				CandidateId    *string                                                                         `json:"candidateId"`
+				MetRunCount    int                                                                             `json:"metRunCount"`
+				PromptSet      *string                                                                         `json:"promptSet,omitempty"`
+				RunCount       int                                                                             `json:"runCount"`
+				SyntheticSetId string                                                                          `json:"syntheticSetId"`
+				Variant        ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeSyntheticOverridesVariant `json:"variant"`
+			} `json:"syntheticOverrides"`
+			Takeaways *[]struct {
+				Evidence *struct {
+					Id   *string                                                                     `json:"id,omitempty"`
+					Kind ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKind `json:"kind"`
+				} `json:"evidence,omitempty"`
+				Figure    *string                                                              `json:"figure,omitempty"`
+				Group     ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroup `json:"group"`
+				Statement string                                                               `json:"statement"`
+			} `json:"takeaways,omitempty"`
+			Verdict struct {
+				Headline               string                                                               `json:"headline"`
+				Indicative             bool                                                                 `json:"indicative"`
+				Outcome                ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcome `json:"outcome"`
+				RecommendedCandidateId *string                                                              `json:"recommendedCandidateId"`
+				Summary                string                                                               `json:"summary"`
+				SummaryLine            *string                                                              `json:"summaryLine,omitempty"`
+			} `json:"verdict"`
+			When map[string]string `json:"when"`
+		} `json:"decisionOutcome"`
+		Headline               string                                         `json:"headline"`
+		Outcome                ModelMigrationDecisionsEffectiveVerdictOutcome `json:"outcome"`
+		RecommendedCandidateId *string                                        `json:"recommendedCandidateId"`
+		Summary                string                                         `json:"summary"`
+		SummaryLine            *string                                        `json:"summaryLine"`
+		WaitingQuestionIds     []string                                       `json:"waitingQuestionIds"`
+	} `json:"effectiveVerdict"`
+	Progress struct {
+		Answered       int `json:"answered"`
+		Total          int `json:"total"`
+		WaitingOnRerun int `json:"waitingOnRerun"`
+	} `json:"progress"`
+
+	// Questions One per open question, in the result's order.
+	Questions []struct {
+		// Answer The current answer. Null: open.
+		Answer *struct {
+			AnswerId *string `json:"answerId"`
+
+			// AnsweredAt When it was given (ISO 8601).
+			AnsweredAt           string                                       `json:"answeredAt"`
+			AnsweredByName       *string                                      `json:"answeredByName"`
+			Basis                *ModelMigrationDecisionsQuestionsAnswerBasis `json:"basis"`
+			GivenOnEarlierResult bool                                         `json:"givenOnEarlierResult"`
+			Id                   openapi_types.UUID                           `json:"id"`
+
+			// InResultAt When a result run with this answer arrived. Set only in the IN_RESULT state (ISO 8601).
+			InResultAt *string `json:"inResultAt"`
+			Note       *string `json:"note"`
+			QuestionId string  `json:"questionId"`
+
+			// Rerun Set while the answer waits on a re-run. MANUAL: Roark starts it by hand. AUTOMATIC: a person started it by confirming its cost, and it runs now. `notKeptReason` is set when a started re-run ended without a result to keep: the result it re-ran stands, and Roark re-runs the answer by hand (MANUAL). STOPPED_BY_MEMBER: a member stopped it. STOPPED_AT_SPEND_CAP: it reached the amount confirmed for it. Both are charged for what they used. STOPPED_AT_TIME_LIMIT: it ran out of time. FEWER_REQUESTS: it finished with fewer requests than that result. NOT_PLAYED_AGAIN: it could not play again every conversation the answer changes. FAILED: it did not finish. These four are not charged: what they used is given back to your credit.
+			Rerun *struct {
+				ConfirmedUsdMicros *int                                                      `json:"confirmedUsdMicros"`
+				EstimateMinutes    *int                                                      `json:"estimateMinutes"`
+				Mode               ModelMigrationDecisionsQuestionsAnswerRerunMode           `json:"mode"`
+				NotKeptReason      *ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReason `json:"notKeptReason"`
+
+				// RequestedAt For an AUTOMATIC re-run: when it was started (ISO 8601).
+				RequestedAt *string `json:"requestedAt"`
+			} `json:"rerun"`
+			State *ModelMigrationDecisionsQuestionsAnswerState `json:"state"`
+
+			// SupersededAt When it was replaced or cleared. Null for the current answer (ISO 8601).
+			SupersededAt *string `json:"supersededAt"`
+		} `json:"answer"`
+		Answerable bool `json:"answerable"`
+
+		// History Every answer the question has had, newest first, the current one included.
+		History []struct {
+			AnswerId *string `json:"answerId"`
+
+			// AnsweredAt When it was given (ISO 8601).
+			AnsweredAt           string                                        `json:"answeredAt"`
+			AnsweredByName       *string                                       `json:"answeredByName"`
+			Basis                *ModelMigrationDecisionsQuestionsHistoryBasis `json:"basis"`
+			GivenOnEarlierResult bool                                          `json:"givenOnEarlierResult"`
+			Id                   openapi_types.UUID                            `json:"id"`
+
+			// InResultAt When a result run with this answer arrived. Set only in the IN_RESULT state (ISO 8601).
+			InResultAt *string `json:"inResultAt"`
+			Note       *string `json:"note"`
+			QuestionId string  `json:"questionId"`
+
+			// Rerun Set while the answer waits on a re-run. MANUAL: Roark starts it by hand. AUTOMATIC: a person started it by confirming its cost, and it runs now. `notKeptReason` is set when a started re-run ended without a result to keep: the result it re-ran stands, and Roark re-runs the answer by hand (MANUAL). STOPPED_BY_MEMBER: a member stopped it. STOPPED_AT_SPEND_CAP: it reached the amount confirmed for it. Both are charged for what they used. STOPPED_AT_TIME_LIMIT: it ran out of time. FEWER_REQUESTS: it finished with fewer requests than that result. NOT_PLAYED_AGAIN: it could not play again every conversation the answer changes. FAILED: it did not finish. These four are not charged: what they used is given back to your credit.
+			Rerun *struct {
+				ConfirmedUsdMicros *int                                                       `json:"confirmedUsdMicros"`
+				EstimateMinutes    *int                                                       `json:"estimateMinutes"`
+				Mode               ModelMigrationDecisionsQuestionsHistoryRerunMode           `json:"mode"`
+				NotKeptReason      *ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReason `json:"notKeptReason"`
+
+				// RequestedAt For an AUTOMATIC re-run: when it was started (ISO 8601).
+				RequestedAt *string `json:"requestedAt"`
+			} `json:"rerun"`
+			State *ModelMigrationDecisionsQuestionsHistoryState `json:"state"`
+
+			// SupersededAt When it was replaced or cleared. Null for the current answer (ISO 8601).
+			SupersededAt *string `json:"supersededAt"`
+		} `json:"history"`
+		QuestionId     string  `json:"questionId"`
+		ResultAnswerId *string `json:"resultAnswerId"`
+	} `json:"questions"`
+}
+
+// ModelMigrationDecisionsEffectiveVerdictBasis defines model for ModelMigrationDecisions.EffectiveVerdict.Basis.
+type ModelMigrationDecisionsEffectiveVerdictBasis string
+
+// ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome defines model for ModelMigrationDecisions.EffectiveVerdict.DecisionOutcome.PartVerdicts.Verdict.Outcome.
+type ModelMigrationDecisionsEffectiveVerdictDecisionOutcomePartVerdictsVerdictOutcome string
+
+// ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeSyntheticOverridesVariant defines model for ModelMigrationDecisions.EffectiveVerdict.DecisionOutcome.SyntheticOverrides.Variant.
+type ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeSyntheticOverridesVariant string
+
+// ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKind defines model for ModelMigrationDecisions.EffectiveVerdict.DecisionOutcome.Takeaways.Evidence.Kind.
+type ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysEvidenceKind string
+
+// ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroup defines model for ModelMigrationDecisions.EffectiveVerdict.DecisionOutcome.Takeaways.Group.
+type ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeTakeawaysGroup string
+
+// ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcome defines model for ModelMigrationDecisions.EffectiveVerdict.DecisionOutcome.Verdict.Outcome.
+type ModelMigrationDecisionsEffectiveVerdictDecisionOutcomeVerdictOutcome string
+
+// ModelMigrationDecisionsEffectiveVerdictOutcome defines model for ModelMigrationDecisions.EffectiveVerdict.Outcome.
+type ModelMigrationDecisionsEffectiveVerdictOutcome string
+
+// ModelMigrationDecisionsQuestionsAnswerBasis defines model for ModelMigrationDecisions.Questions.Answer.Basis.
+type ModelMigrationDecisionsQuestionsAnswerBasis string
+
+// ModelMigrationDecisionsQuestionsAnswerRerunMode defines model for ModelMigrationDecisions.Questions.Answer.Rerun.Mode.
+type ModelMigrationDecisionsQuestionsAnswerRerunMode string
+
+// ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReason defines model for ModelMigrationDecisions.Questions.Answer.Rerun.NotKeptReason.
+type ModelMigrationDecisionsQuestionsAnswerRerunNotKeptReason string
+
+// ModelMigrationDecisionsQuestionsAnswerState defines model for ModelMigrationDecisions.Questions.Answer.State.
+type ModelMigrationDecisionsQuestionsAnswerState string
+
+// ModelMigrationDecisionsQuestionsHistoryBasis defines model for ModelMigrationDecisions.Questions.History.Basis.
+type ModelMigrationDecisionsQuestionsHistoryBasis string
+
+// ModelMigrationDecisionsQuestionsHistoryRerunMode defines model for ModelMigrationDecisions.Questions.History.Rerun.Mode.
+type ModelMigrationDecisionsQuestionsHistoryRerunMode string
+
+// ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReason defines model for ModelMigrationDecisions.Questions.History.Rerun.NotKeptReason.
+type ModelMigrationDecisionsQuestionsHistoryRerunNotKeptReason string
+
+// ModelMigrationDecisionsQuestionsHistoryState defines model for ModelMigrationDecisions.Questions.History.State.
+type ModelMigrationDecisionsQuestionsHistoryState string
+
 // ModelMigrationDetail One model migration with its run and its result
 type ModelMigrationDetail struct {
 	// ComparedSettings The settings compared with the model in use.
 	ComparedSettings []struct {
-		Model           string  `json:"model"`
-		ReasoningEffort *string `json:"reasoningEffort"`
+		// HelperReasoningEffort The effort for router, guard, signal and filler prompts. Null: the same as `reasoningEffort`.
+		HelperReasoningEffort *string `json:"helperReasoningEffort"`
+		Model                 string  `json:"model"`
+		ReasoningEffort       *string `json:"reasoningEffort"`
 	} `json:"comparedSettings"`
 	ConversationCount int `json:"conversationCount"`
 
@@ -49366,16 +51361,28 @@ type ModelMigrationDetail struct {
 	CurrentModel      string `json:"currentModel"`
 	CurrentModelLabel string `json:"currentModelLabel"`
 
+	// Decisions The answers given to the result's open questions. Null while there is no result.
+	Decisions *ModelMigrationDecisions `json:"decisions"`
+
 	// Evidence What the result rests on. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended. Null while there is no result, and for an imported one.
 	Evidence *ModelMigrationDetailEvidence `json:"evidence"`
 
 	// FinishedAt When it ended. Null while it has not (ISO 8601).
 	FinishedAt *string `json:"finishedAt"`
 
-	// Headline The verdict in one sentence. Null while there is no result.
-	Headline *string            `json:"headline"`
-	Id       openapi_types.UUID `json:"id"`
-	Name     string             `json:"name"`
+	// Headline The verdict in one sentence. While a re-run you started plays the answer the verdict waits on, it reads "Re-running with your answer." Null while there is no result.
+	Headline *string `json:"headline"`
+
+	// HeldBackOnSafety Whether simulation held a setting back for breaking a safety expectation. False while there is no result, and for a result stored before this was kept.
+	HeldBackOnSafety bool               `json:"heldBackOnSafety"`
+	Id               openapi_types.UUID `json:"id"`
+	Name             string             `json:"name"`
+
+	// NamedModels The model each recorded name Roark does not know was run as, where one was named at the start.
+	NamedModels []struct {
+		Model        string `json:"model"`
+		RecordedName string `json:"recordedName"`
+	} `json:"namedModels"`
 
 	// RecommendedModelLabel The model the result points to. Null when it names none, and while there is no result.
 	RecommendedModelLabel *string `json:"recommendedModelLabel"`
@@ -49435,6 +51442,31 @@ type ModelMigrationEstimate struct {
 	// CreditBalanceUsdMicros The organization's spendable credit. Null for a key without `billing:read`. In millionths of a dollar.
 	CreditBalanceUsdMicros *float64 `json:"creditBalanceUsdMicros"`
 
+	// CreditCap Set when `totalHighUsdMicros` is more than the organization's spendable credit. Start holds the whole cap against credit, so a run started with a cap above the credit is refused with `model_migration_insufficient_credits`. This is the credit as the cap, with what it is likely to cover. Null while the credit holds the top of the estimate, and for a key without `billing:read`.
+	CreditCap *struct {
+		// CapUsdMicros The organization's spendable credit, offered as the run's `spendCapUsdMicros`. In millionths of a dollar.
+		CapUsdMicros float64 `json:"capUsdMicros"`
+
+		// Stages Each included stage, in the order of `stages`, with how far this cap is likely to carry it.
+		Stages []struct {
+			// Coverage `COVERED`: the cap holds this stage and every stage before it at their most. `MAY_STOP_EARLY`: the cap may run out in this stage; the run stops there with what it has, and its cap can be raised to carry on. `NOT_REACHED`: the stages before it are likely to spend the cap.
+			Coverage ModelMigrationEstimateCreditCapStagesCoverage `json:"coverage"`
+			Stage    ModelMigrationEstimateCreditCapStagesStage    `json:"stage"`
+		} `json:"stages"`
+	} `json:"creditCap"`
+
+	// DocumentedNotBuilt Set when `notSimulatedReason` is `DOCUMENTED_PROMPT_NOT_BUILT`: the agent prompt that could not be built and the one reason. Null otherwise.
+	DocumentedNotBuilt *struct {
+		// Missing `PROMPT_TEXT`: its prompt is not in your documents. `VALUES`: its prompt needs values that none of your recorded requests gives.
+		Missing ModelMigrationEstimateDocumentedNotBuiltMissing `json:"missing"`
+
+		// PromptKey The agent prompt with no recordings.
+		PromptKey string `json:"promptKey"`
+
+		// Values `VALUES`: the values its prompt needs, at most five. Empty otherwise.
+		Values []string `json:"values"`
+	} `json:"documentedNotBuilt"`
+
 	// ModelCostHighUsdMicros Model cost of the whole run, high. In millionths of a dollar.
 	ModelCostHighUsdMicros float64 `json:"modelCostHighUsdMicros"`
 
@@ -49445,10 +51477,10 @@ type ModelMigrationEstimate struct {
 	ModelInUse struct {
 		CallCount int `json:"callCount"`
 
-		// HighUsdMicros What you pay, high: the most it can be charged. Null while Roark's charge is not set. In millionths of a dollar.
+		// HighUsdMicros What you pay, high: twice the typical cost, more where a setting's reasoning has not been measured, with room for the calls in flight. Null while Roark's charge is not set. In millionths of a dollar.
 		HighUsdMicros *float64 `json:"highUsdMicros"`
 
-		// LowUsdMicros What you pay, low. Null while Roark's charge is not set. In millionths of a dollar.
+		// LowUsdMicros What you pay, low: the typical cost. Null while Roark's charge is not set. In millionths of a dollar.
 		LowUsdMicros *float64 `json:"lowUsdMicros"`
 
 		// ModelCostHighUsdMicros Model cost at the providers' prices, high. In millionths of a dollar.
@@ -49463,7 +51495,7 @@ type ModelMigrationEstimate struct {
 		RequestCount int `json:"requestCount"`
 	} `json:"modelInUse"`
 
-	// NotSimulatedReason Why a run on this set plays no simulated conversations, as far as the set alone tells. `HELPER_PROMPT`: a router, guard, signal, filler or other helper prompt takes part. `PROMPT_NOT_COMPARED`: an agent prompt is left out of the run. `AGENTS_NOT_HANDED_OVER`: several agent prompts, and no tool to hand the conversation between them. Null when it may simulate, and for a project whose runs do not simulate.
+	// NotSimulatedReason Why a run on this set plays no simulated conversations, as far as the set alone tells. `HELPER_PROMPT`: a helper prompt of a kind no simulated conversation plays takes part, or the recorded requests of a signal do not show how it reads the conversation or where its answers go; guards and fillers are left out of the conversation. `SEVERAL_ROUTERS`: more than one router prompt takes part. `ROUTER_ANSWERS_NOT_GIVEN`: some requests of the router do not say which agent each answer leads to. `PROMPT_NOT_COMPARED`: a prompt is left out of the run. `AGENTS_NOT_HANDED_OVER`: several agent prompts, no router, and no tool to hand the conversation between them. `TOO_MANY_GUESSES`: the recordings leave more points to confirm than a run takes answers for (50), so `simulationQuestions` is empty and none can be confirmed. `DOCUMENTED_PROMPT_NOT_BUILT`: an agent prompt has no recordings and its prompt could not be built from your documents; `documentedNotBuilt` says which and why. Null when it may simulate, and for a project whose runs do not simulate.
 	NotSimulatedReason *ModelMigrationEstimateNotSimulatedReason `json:"notSimulatedReason"`
 	Passes             struct {
 		// ControlRunCount Times each request is sent to the model in use.
@@ -49475,6 +51507,24 @@ type ModelMigrationEstimate struct {
 		// SpeedRequestCount Requests per prompt timed for speed, at most.
 		SpeedRequestCount int `json:"speedRequestCount"`
 	} `json:"passes"`
+
+	// Probes The run's probes, counted in `stages` and the totals from nothing to their budget: made-up requests written on one recorded turn where a setting differs on only a few recorded requests, each run three times on the model in use and on every setting. Their budget is fixed at the start. A run that finds no such difference spends nothing on them. Null for a project whose runs write no probes, or when they cannot be priced.
+	Probes *struct {
+		// BudgetUsdMicros The most you pay for them. In millionths of a dollar.
+		BudgetUsdMicros *float64 `json:"budgetUsdMicros"`
+
+		// CallCount Calls a run makes for them at most.
+		CallCount int `json:"callCount"`
+
+		// CaseCount Probes a run writes at most, over every set.
+		CaseCount int `json:"caseCount"`
+
+		// ModelCostBudgetUsdMicros Model cost of their budget. In millionths of a dollar.
+		ModelCostBudgetUsdMicros float64 `json:"modelCostBudgetUsdMicros"`
+
+		// SetCount Probe sets a run writes at most, one per difference.
+		SetCount int `json:"setCount"`
+	} `json:"probes"`
 
 	// Problems What stops a start with these choices. Empty: it can start.
 	Problems []ModelMigrationEstimateProblems `json:"problems"`
@@ -49505,10 +51555,13 @@ type ModelMigrationEstimate struct {
 		ApiFamilyNotConfirmed bool `json:"apiFamilyNotConfirmed"`
 		CallCount             int  `json:"callCount"`
 
-		// HighUsdMicros What you pay, high: the most it can be charged. Null while Roark's charge is not set. In millionths of a dollar.
+		// HelperReasoningEffort The effort for router, guard, signal and filler prompts. Null: the same as `reasoningEffort`.
+		HelperReasoningEffort *string `json:"helperReasoningEffort"`
+
+		// HighUsdMicros What you pay, high: twice the typical cost, more where a setting's reasoning has not been measured, with room for the calls in flight. Null while Roark's charge is not set. In millionths of a dollar.
 		HighUsdMicros *float64 `json:"highUsdMicros"`
 
-		// LowUsdMicros What you pay, low. Null while Roark's charge is not set. In millionths of a dollar.
+		// LowUsdMicros What you pay, low: the typical cost. Null while Roark's charge is not set. In millionths of a dollar.
 		LowUsdMicros *float64 `json:"lowUsdMicros"`
 		Model        string   `json:"model"`
 
@@ -49528,7 +51581,7 @@ type ModelMigrationEstimate struct {
 		RequestCount    int                                    `json:"requestCount"`
 	} `json:"settings"`
 
-	// Simulation The run's simulated conversations, counted in `stages` and the totals: scenarios written from the recorded conversations of each compared prompt, each one kept after its dry run played three times on the model in use and on every setting, and graded. Priced as a typical run makes them. Their budget is twice the typical cost, fixed at the start: once they have spent it, or what the cap leaves, they stop and the run goes on to its result without them. Null for a project whose runs do not simulate, or when nothing of the set can be simulated or priced.
+	// Simulation The run's simulated conversations, counted in `stages` and the totals: scenarios written from the recorded conversations of each compared prompt, each one kept after its dry run played three times on the model in use and on every setting, and graded. Priced as a typical run makes them. Their budget is twice the typical cost, fixed at the start, with grading's share kept for grading: once it is spent, or what the cap leaves, they stop, the conversations played are still graded, and the result reads each part with enough graded conversations. Null for a project whose runs do not simulate, or when nothing of the set can be simulated or priced.
 	Simulation *struct {
 		// BudgetUsdMicros The most you pay for them. In millionths of a dollar.
 		BudgetUsdMicros *float64 `json:"budgetUsdMicros"`
@@ -49545,18 +51598,24 @@ type ModelMigrationEstimate struct {
 		// ModelCostTypicalUsdMicros Model cost of a typical run of them. In millionths of a dollar.
 		ModelCostTypicalUsdMicros float64 `json:"modelCostTypicalUsdMicros"`
 
-		// ScenarioCount Scenarios asked for, ten per compared prompt.
+		// ScenarioCount Scenarios asked for, ten per compared agent prompt. A router writes none.
 		ScenarioCount int `json:"scenarioCount"`
 
 		// TypicalUsdMicros What you pay for a typical run of them. In millionths of a dollar.
 		TypicalUsdMicros *float64 `json:"typicalUsdMicros"`
 	} `json:"simulation"`
 
+	// SimulationQuestions Best guesses about the recordings that a run simulates on only once you confirm them: nothing in the recordings says otherwise, but they show it too few times to be sure. Answer them in `simulationAnswers` when you start. Empty when the run would not simulate, and for a project whose runs do not simulate.
+	SimulationQuestions []ModelMigrationSimulationQuestion `json:"simulationQuestions"`
+
+	// SimulationUnchecked True when `simulation` is set but checking the set for simulated conversations did not finish, so the estimate cannot say whether a run plays them: the run decides when it starts, and its result says if it played none. False otherwise, and for a project whose runs do not simulate.
+	SimulationUnchecked bool `json:"simulationUnchecked"`
+
 	// Stages The cost per kind of call.
 	Stages []struct {
 		CallCount int `json:"callCount"`
 
-		// CallCountIsTypical True for a stage of the simulated conversations: the count is what a typical run makes, the low its typical cost and the high twice that. Those stages share one budget, their highs summed (`simulation.budgetUsdMicros`).
+		// CallCountIsTypical True for a stage of the simulated conversations: the count is what a typical run makes, the low its typical cost and the high twice that. Those stages share one budget, their highs summed (`simulation.budgetUsdMicros`). Also true for `CHANGE_GATE` when it plays simulated conversations: the count is its tries at their most, each conversation at its typical length.
 		CallCountIsTypical    bool     `json:"callCountIsTypical"`
 		CallCountIsUpperBound bool     `json:"callCountIsUpperBound"`
 		HighUsdMicros         *float64 `json:"highUsdMicros"`
@@ -49568,20 +51627,31 @@ type ModelMigrationEstimate struct {
 		ModelCostLowUsdMicros  *float64                          `json:"modelCostLowUsdMicros"`
 		Stage                  ModelMigrationEstimateStagesStage `json:"stage"`
 	} `json:"stages"`
+
+	// SuggestedNamedModels The model Roark guesses each recorded name it does not know stands for, in alphabetical order of the name. A guess runs nothing: confirm it by sending it in `namedModels`, or send the model the name really is.
+	SuggestedNamedModels []struct {
+		Model        string `json:"model"`
+		RecordedName string `json:"recordedName"`
+	} `json:"suggestedNamedModels"`
 	TotalCallCount int `json:"totalCallCount"`
 
-	// TotalHighUsdMicros What you pay for the run, high: the most it can be charged, and the cap to start with. In millionths of a dollar.
+	// TotalHighUsdMicros What you pay for the run, high: twice the typical cost, more where a setting's reasoning has not been measured, with room for the calls in flight, and the cap to start with. A run that reaches its cap stops with what it has and can be carried on at a higher one. In millionths of a dollar.
 	TotalHighUsdMicros *float64 `json:"totalHighUsdMicros"`
 
 	// TotalLowUsdMicros What you pay for the run, low. In millionths of a dollar.
 	TotalLowUsdMicros *float64 `json:"totalLowUsdMicros"`
 
-	// UnknownRecordedNames Requests recorded under a name Roark does not know, run on the model named in use.
+	// UnknownRecordedNames Requests recorded under a name Roark does not know, run as the model `namedModels` names for it, else as `currentModel`.
 	UnknownRecordedNames []struct {
+		// Model The model its requests run as.
+		Model        string `json:"model"`
 		PromptKey    string `json:"promptKey"`
 		RecordedName string `json:"recordedName"`
 		RequestCount int    `json:"requestCount"`
 	} `json:"unknownRecordedNames"`
+
+	// UnnamedRecordedNames Recorded names Roark does not know that `namedModels` does not name, in alphabetical order. Their requests run as `currentModel`: name them to run them as another model.
+	UnnamedRecordedNames []string `json:"unnamedRecordedNames"`
 
 	// UnpricedRecordedModels Requests recorded on a model Roark has no price for. A start is refused.
 	UnpricedRecordedModels []struct {
@@ -49591,10 +51661,19 @@ type ModelMigrationEstimate struct {
 	} `json:"unpricedRecordedModels"`
 }
 
+// ModelMigrationEstimateCreditCapStagesCoverage `COVERED`: the cap holds this stage and every stage before it at their most. `MAY_STOP_EARLY`: the cap may run out in this stage; the run stops there with what it has, and its cap can be raised to carry on. `NOT_REACHED`: the stages before it are likely to spend the cap.
+type ModelMigrationEstimateCreditCapStagesCoverage string
+
+// ModelMigrationEstimateCreditCapStagesStage defines model for ModelMigrationEstimate.CreditCap.Stages.Stage.
+type ModelMigrationEstimateCreditCapStagesStage string
+
+// ModelMigrationEstimateDocumentedNotBuiltMissing `PROMPT_TEXT`: its prompt is not in your documents. `VALUES`: its prompt needs values that none of your recorded requests gives.
+type ModelMigrationEstimateDocumentedNotBuiltMissing string
+
 // ModelMigrationEstimateModelInUseNotRunReason defines model for ModelMigrationEstimate.ModelInUse.NotRun.Reason.
 type ModelMigrationEstimateModelInUseNotRunReason string
 
-// ModelMigrationEstimateNotSimulatedReason Why a run on this set plays no simulated conversations, as far as the set alone tells. `HELPER_PROMPT`: a router, guard, signal, filler or other helper prompt takes part. `PROMPT_NOT_COMPARED`: an agent prompt is left out of the run. `AGENTS_NOT_HANDED_OVER`: several agent prompts, and no tool to hand the conversation between them. Null when it may simulate, and for a project whose runs do not simulate.
+// ModelMigrationEstimateNotSimulatedReason Why a run on this set plays no simulated conversations, as far as the set alone tells. `HELPER_PROMPT`: a helper prompt of a kind no simulated conversation plays takes part, or the recorded requests of a signal do not show how it reads the conversation or where its answers go; guards and fillers are left out of the conversation. `SEVERAL_ROUTERS`: more than one router prompt takes part. `ROUTER_ANSWERS_NOT_GIVEN`: some requests of the router do not say which agent each answer leads to. `PROMPT_NOT_COMPARED`: a prompt is left out of the run. `AGENTS_NOT_HANDED_OVER`: several agent prompts, no router, and no tool to hand the conversation between them. `TOO_MANY_GUESSES`: the recordings leave more points to confirm than a run takes answers for (50), so `simulationQuestions` is empty and none can be confirmed. `DOCUMENTED_PROMPT_NOT_BUILT`: an agent prompt has no recordings and its prompt could not be built from your documents; `documentedNotBuilt` says which and why. Null when it may simulate, and for a project whose runs do not simulate.
 type ModelMigrationEstimateNotSimulatedReason string
 
 // ModelMigrationEstimateProblems defines model for ModelMigrationEstimate.Problems.
@@ -49617,13 +51696,16 @@ type ModelMigrationEstimateStagesStage string
 
 // ModelMigrationEstimateInput The choices to work out a cost for
 type ModelMigrationEstimateInput struct {
-	// Candidates One to six settings, each a different model or a different reasoning effort.
+	// Candidates One to 13 settings, each a different model or a different reasoning effort.
 	Candidates []ModelMigrationCandidateInput `json:"candidates"`
 
 	// CurrentModel The provider's name for the model in use, one the models list says `canBeCurrent`. Each prompt is compared with the model its requests were recorded on; this one stands in where they name none Roark knows.
 	//
 	// Example: gpt-4.1
 	CurrentModel string `json:"currentModel"`
+
+	// NamedModels The model each recorded name Roark does not know stands for: each name once, at most 50. A name left out runs as `currentModel` and is listed in the estimate's `unnamedRecordedNames`.
+	NamedModels *[]ModelMigrationNamedModelInput `json:"namedModels,omitempty"`
 
 	// PlatformAnswers What you know about the platform your agents run on. NOT_KNOWN is an answer: a finding that rests on it becomes an open question of the result.
 	PlatformAnswers ModelMigrationPlatformAnswersInput `json:"platformAnswers"`
@@ -49632,7 +51714,7 @@ type ModelMigrationEstimateInput struct {
 	ReplaySetId string `json:"replaySetId"`
 }
 
-// ModelMigrationModelOptions The models a migration can be started with. `canBeCurrent`: can be named as the model in use. `canBeTested`: can be a candidate. A model with either false is listed with its `blockedReason`. A reasoning effort with `needsResponsesApi` can only be asked for on the Responses API.
+// ModelMigrationModelOptions The models a migration can be started with. `canBeCurrent`: can be named as the model in use. `canBeTested`: can be a candidate. A model with either false is listed with its `blockedReason`. A reasoning effort with `needsResponsesApi` can only be asked for on the Responses API. A model whose `chatCompletionsTools` is `ONLY_WITHOUT_REASONING` calls tools on Chat Completions only at reasoning effort `none`, so a setting of it that reasons needs the Responses API when the file's requests have tools.
 type ModelMigrationModelOptions struct {
 	MaxSettingCount int `json:"maxSettingCount"`
 	Models          []struct {
@@ -49661,6 +51743,19 @@ type ModelMigrationModelOptionsModelsBlockedReason string
 // ModelMigrationModelOptionsModelsChatCompletionsTools defines model for ModelMigrationModelOptions.Models.ChatCompletionsTools.
 type ModelMigrationModelOptionsModelsChatCompletionsTools string
 
+// ModelMigrationNamedModelInput The model a recorded name stands for, when the file names no model Roark knows, such as a deployment name.
+type ModelMigrationNamedModelInput struct {
+	// Model The provider's name for the model it stands for, one the models list says `canBeCurrent`.
+	//
+	// Example: gpt-4.1
+	Model string `json:"model"`
+
+	// RecordedName A recorded name from the estimate's `unnamedRecordedNames`, as the file spells it.
+	//
+	// Example: quillmere-prod-deployment
+	RecordedName string `json:"recordedName"`
+}
+
 // ModelMigrationPlatformAnswersInput What you know about the platform your agents run on. NOT_KNOWN is an answer: a finding that rests on it becomes an open question of the result.
 type ModelMigrationPlatformAnswersInput struct {
 	// ApiFamilyMayChange May requests move between Chat Completions and Responses?
@@ -49687,7 +51782,7 @@ type ModelMigrationReplaySet struct {
 	// CreatedAt When the set was made (ISO 8601).
 	CreatedAt string `json:"createdAt"`
 
-	// Files For a zip: its files by what became of them. READ, NO_REQUESTS, NOT_READ (only .json, .jsonl and .ndjson are read), NOT_JSON, TOO_LARGE, OVER_LIMIT, UNSAFE_NAME, ENCRYPTED, UNSUPPORTED_COMPRESSION, NESTED_ZIP, DAMAGED. Empty for anything else.
+	// Files For a zip: its files by what became of them. READ, NO_REQUESTS, NOT_READ (only .json, .jsonl and .ndjson are read; in a call-trace package, only its manifest, the documents it names and its traces), NOT_JSON, TOO_LARGE, OVER_LIMIT, UNSAFE_NAME, ENCRYPTED, UNSUPPORTED_COMPRESSION, NESTED_ZIP, DAMAGED. Empty for anything else.
 	Files []struct {
 		FileCount int                                 `json:"fileCount"`
 		Outcome   ModelMigrationReplaySetFilesOutcome `json:"outcome"`
@@ -49715,6 +51810,7 @@ type ModelMigrationReplaySet struct {
 		BaselineModel        *string                                  `json:"baselineModel"`
 		BaselineRecordedName *string                                  `json:"baselineRecordedName"`
 		ConversationCount    int                                      `json:"conversationCount"`
+		Documented           bool                                     `json:"documented"`
 		Key                  string                                   `json:"key"`
 		Kind                 *ModelMigrationReplaySetPromptsKind      `json:"kind"`
 		Models               []string                                 `json:"models"`
@@ -49743,7 +51839,10 @@ type ModelMigrationReplaySet struct {
 	// RequestCount Requests in the file. Null until checked.
 	RequestCount *int `json:"requestCount"`
 
-	// Skipped Records that were not read as requests, by reason: NOT_UTF_8, TOO_LONG, NOT_JSON, NOT_A_REQUEST (`issues` says how), DUPLICATE_REQUEST_ID. A record is a line, or an item of a JSON array. Skipped records never refuse a set by themselves.
+	// Shapes The shapes the records were written in, each converted to recorded requests: RECORDED_REQUESTS (Roark's own), BATCH_FILES (batch API input lines with their answers from the output lines that share a custom_id), REQUEST_RESPONSE_PAIRS (logged requests with their answers), CALL_TRACE_PACKAGE (call traces whose system prompts and tools are in documents named by a manifest). Empty until checked.
+	Shapes []ModelMigrationReplaySetShapes `json:"shapes"`
+
+	// Skipped Records that were not read as requests, by reason: NOT_UTF_8, TOO_LONG, NOT_JSON, NOT_A_REQUEST (`issues` says how), DUPLICATE_REQUEST_ID, WARM_UP (made only to warm the provider's cache), INPUT_NOT_RECORDED (the export has the answer but not what was sent), PROMPT_NOT_IN_PACKAGE (a call trace names a system prompt its package does not document). A record is a line, an item of a JSON array, or a request of a call trace. Skipped records never refuse a set by themselves.
 	Skipped []struct {
 		Reason      ModelMigrationReplaySetSkippedReason `json:"reason"`
 		RecordCount int                                  `json:"recordCount"`
@@ -49799,6 +51898,9 @@ type ModelMigrationReplaySetPromptsKind string
 // ModelMigrationReplaySetRefusedReason NOTHING_USABLE: no record is a request that can be replayed. TOO_MANY_REQUESTS: more requests than one set holds. TOO_MANY_RECORDS: more records than a check reads, counting those that are not requests. EMPTY and INVALID_LINES are given only on sets checked before NOTHING_USABLE.
 type ModelMigrationReplaySetRefusedReason string
 
+// ModelMigrationReplaySetShapes defines model for ModelMigrationReplaySet.Shapes.
+type ModelMigrationReplaySetShapes string
+
 // ModelMigrationReplaySetSkippedReason defines model for ModelMigrationReplaySet.Skipped.Reason.
 type ModelMigrationReplaySetSkippedReason string
 
@@ -49839,15 +51941,40 @@ type ModelMigrationReplaySetUploadMethod string
 
 // ModelMigrationResult The result of a model migration
 type ModelMigrationResult struct {
+	// AnswersApplied The answers given on an earlier result that this one was run with.
+	AnswersApplied []struct {
+		AnswerId   string `json:"answerId"`
+		QuestionId string `json:"questionId"`
+	} `json:"answersApplied"`
+
+	// Brief The question the run answers, and what it ran to answer it. Null when the result does not carry it.
+	Brief *struct {
+		Question string `json:"question"`
+		Ran      []struct {
+			Figure    *string `json:"figure,omitempty"`
+			Statement string  `json:"statement"`
+		} `json:"ran"`
+	} `json:"brief"`
+
+	// CallerDetails Caller details replaced in the recordings before they were replayed. Null when they were replayed as they were.
+	CallerDetails *struct {
+		Kinds []struct {
+			Count int    `json:"count"`
+			Label string `json:"label"`
+		} `json:"kinds"`
+		ReplacedValueCount int `json:"replacedValueCount"`
+	} `json:"callerDetails"`
+
 	// Candidates Each setting compared, with its outcome.
 	Candidates []struct {
-		ChangeCount     *int                                  `json:"changeCount"`
-		Id              string                                `json:"id"`
-		Label           string                                `json:"label"`
-		Model           string                                `json:"model"`
-		Outcome         ModelMigrationResultCandidatesOutcome `json:"outcome"`
-		OutcomeLabel    string                                `json:"outcomeLabel"`
-		PlatformChanges []struct {
+		ChangeCount                  *int                                  `json:"changeCount"`
+		CostPer1000RequestsUsdMicros *int                                  `json:"costPer1000RequestsUsdMicros,omitempty"`
+		Id                           string                                `json:"id"`
+		Label                        string                                `json:"label"`
+		Model                        string                                `json:"model"`
+		Outcome                      ModelMigrationResultCandidatesOutcome `json:"outcome"`
+		OutcomeLabel                 string                                `json:"outcomeLabel"`
+		PlatformChanges              []struct {
 			Detail  string  `json:"detail"`
 			Summary *string `json:"summary,omitempty"`
 			Title   string  `json:"title"`
@@ -49863,6 +51990,48 @@ type ModelMigrationResult struct {
 			Settings              string   `json:"settings"`
 		} `json:"settingsByPrompt"`
 	} `json:"candidates"`
+
+	// Changes Prompt changes written in the run: those kept, in order, then those dropped, each with why.
+	Changes []struct {
+		AlsoPromptIds      []string `json:"alsoPromptIds"`
+		BrokenRequestCount int      `json:"brokenRequestCount"`
+		CandidateId        *string  `json:"candidateId,omitempty"`
+		Diff               []struct {
+			Kind ModelMigrationResultChangesDiffKind `json:"kind"`
+			Text string                              `json:"text"`
+		} `json:"diff"`
+		Effect *struct {
+			After   int    `json:"after"`
+			Before  int    `json:"before"`
+			CheckId string `json:"checkId"`
+			Of      int    `json:"of"`
+		} `json:"effect,omitempty"`
+		Example *struct {
+			After              string  `json:"after"`
+			Before             string  `json:"before"`
+			CaseId             *string `json:"caseId,omitempty"`
+			ConversationNumber *int    `json:"conversationNumber,omitempty"`
+			RequestId          *string `json:"requestId,omitempty"`
+			SyntheticSetId     *string `json:"syntheticSetId,omitempty"`
+			TurnNumber         *int    `json:"turnNumber,omitempty"`
+		} `json:"example,omitempty"`
+		FixedRequestCount int                               `json:"fixedRequestCount"`
+		Id                string                            `json:"id"`
+		Number            *int                              `json:"number"`
+		PartId            string                            `json:"partId"`
+		PromptId          string                            `json:"promptId"`
+		Reason            string                            `json:"reason"`
+		RequestIds        []string                          `json:"requestIds"`
+		Status            ModelMigrationResultChangesStatus `json:"status"`
+		Summary           *string                           `json:"summary,omitempty"`
+		SyntheticEffect   *struct {
+			After          int    `json:"after"`
+			Before         int    `json:"before"`
+			Of             int    `json:"of"`
+			SyntheticSetId string `json:"syntheticSetId"`
+		} `json:"syntheticEffect,omitempty"`
+		Title string `json:"title"`
+	} `json:"changes"`
 
 	// Comparison The model in use against itself and each setting, in total and per prompt. Null for a result that does not carry it.
 	Comparison *struct {
@@ -49881,12 +52050,13 @@ type ModelMigrationResult struct {
 			} `json:"current"`
 			PromptId string `json:"promptId"`
 			Settings []struct {
-				CandidateId    string                                              `json:"candidateId"`
-				CutByTestCount int                                                 `json:"cutByTestCount"`
-				Level          *ModelMigrationResultComparisonPromptsSettingsLevel `json:"level"`
-				NotRunCount    int                                                 `json:"notRunCount"`
-				Of             int                                                 `json:"of"`
-				Same           int                                                 `json:"same"`
+				CandidateId     string                                              `json:"candidateId"`
+				CutByTestCount  int                                                 `json:"cutByTestCount"`
+				Level           *ModelMigrationResultComparisonPromptsSettingsLevel `json:"level"`
+				NotRunCount     int                                                 `json:"notRunCount"`
+				NotSettledCount int                                                 `json:"notSettledCount"`
+				Of              int                                                 `json:"of"`
+				Same            int                                                 `json:"same"`
 			} `json:"settings"`
 		} `json:"prompts"`
 		Settings []struct {
@@ -49894,18 +52064,94 @@ type ModelMigrationResult struct {
 			CutByTestCount   int                                                     `json:"cutByTestCount"`
 			Level            *ModelMigrationResultComparisonSettingsLevel            `json:"level"`
 			NotRunCount      int                                                     `json:"notRunCount"`
+			NotSettledCount  int                                                     `json:"notSettledCount"`
 			Of               int                                                     `json:"of"`
 			Same             int                                                     `json:"same"`
 			WorstPromptLevel *ModelMigrationResultComparisonSettingsWorstPromptLevel `json:"worstPromptLevel"`
 		} `json:"settings"`
 	} `json:"comparison"`
+
+	// CoverageGaps What the run could not test, and why.
+	CoverageGaps []struct {
+		Detail string `json:"detail"`
+		Title  string `json:"title"`
+	} `json:"coverageGaps"`
+
+	// CurrentModel The model in use. `costPer1000RequestsUsdMicros`, here and on each candidate: what 1,000 of the recorded requests cost on it at the provider's list prices for its global endpoint, with the prompts as they are, in millionths of a dollar. Each request is costed the first time it was sent, and each prompt counts by how many requests it has. Absent where it was not measured. `costCoverage`: how many of the prompts the run sends (`ofPromptCount`) the figures rest on (`promptCount`), the ones the model in use has a cost on.
 	CurrentModel struct {
-		Label string `json:"label"`
-		Model string `json:"model"`
+		CostCoverage *struct {
+			OfPromptCount int `json:"ofPromptCount"`
+			PromptCount   int `json:"promptCount"`
+		} `json:"costCoverage,omitempty"`
+		CostPer1000RequestsUsdMicros *int   `json:"costPer1000RequestsUsdMicros,omitempty"`
+		Label                        string `json:"label"`
+		Model                        string `json:"model"`
 	} `json:"currentModel"`
+
+	// DecisionOutcomes The result for each combination of answers to the open questions that is already known.
+	DecisionOutcomes []struct {
+		ChangeIds    *[]string `json:"changeIds,omitempty"`
+		HighlightIds *[]string `json:"highlightIds,omitempty"`
+		PartVerdicts []struct {
+			PartId  string `json:"partId"`
+			Verdict struct {
+				Label   string                                                         `json:"label"`
+				Note    *string                                                        `json:"note,omitempty"`
+				Outcome ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome `json:"outcome"`
+			} `json:"verdict"`
+		} `json:"partVerdicts"`
+		SyntheticOverrides []struct {
+			CandidateId    *string                                                       `json:"candidateId"`
+			MetRunCount    int                                                           `json:"metRunCount"`
+			PromptSet      *string                                                       `json:"promptSet,omitempty"`
+			RunCount       int                                                           `json:"runCount"`
+			SyntheticSetId string                                                        `json:"syntheticSetId"`
+			Variant        ModelMigrationResultDecisionOutcomesSyntheticOverridesVariant `json:"variant"`
+		} `json:"syntheticOverrides"`
+		Takeaways *[]struct {
+			Evidence *struct {
+				Id   *string                                                   `json:"id,omitempty"`
+				Kind ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKind `json:"kind"`
+			} `json:"evidence,omitempty"`
+			Figure    *string                                            `json:"figure,omitempty"`
+			Group     ModelMigrationResultDecisionOutcomesTakeawaysGroup `json:"group"`
+			Statement string                                             `json:"statement"`
+		} `json:"takeaways,omitempty"`
+		Verdict struct {
+			Headline               string                                             `json:"headline"`
+			Indicative             bool                                               `json:"indicative"`
+			Outcome                ModelMigrationResultDecisionOutcomesVerdictOutcome `json:"outcome"`
+			RecommendedCandidateId *string                                            `json:"recommendedCandidateId"`
+			Summary                string                                             `json:"summary"`
+			SummaryLine            *string                                            `json:"summaryLine,omitempty"`
+		} `json:"verdict"`
+		When map[string]string `json:"when"`
+	} `json:"decisionOutcomes"`
 
 	// Evidence Null for an imported result, which says what it rests on in its own words.
 	Evidence *ModelMigrationResultEvidence `json:"evidence"`
+
+	// FinishedAt When the result was written (ISO 8601).
+	FinishedAt string `json:"finishedAt"`
+
+	// Highlights Findings worth reading first, each with the part, the setting and the requests it rests on.
+	Highlights []struct {
+		CandidateId *string                             `json:"candidateId,omitempty"`
+		Detail      string                              `json:"detail"`
+		Id          *string                             `json:"id,omitempty"`
+		Kind        *ModelMigrationResultHighlightsKind `json:"kind,omitempty"`
+		PartId      *string                             `json:"partId,omitempty"`
+		Requests    []struct {
+			ConversationNumber int     `json:"conversationNumber"`
+			Note               *string `json:"note,omitempty"`
+			PromptId           string  `json:"promptId"`
+			RequestId          string  `json:"requestId"`
+			Title              string  `json:"title"`
+			TurnNumber         *int    `json:"turnNumber"`
+		} `json:"requests"`
+		SyntheticSetIds []string `json:"syntheticSetIds"`
+		Title           string   `json:"title"`
+	} `json:"highlights"`
 
 	// LevelRule What a level means. OK: the same on every settled request. LOW: short by at most the larger of `shortByAtLeast` requests and `shortByAtMostShare` of them. BAD: short by more.
 	LevelRule *struct {
@@ -49913,19 +52159,34 @@ type ModelMigrationResult struct {
 		ShortByAtMostShare float64 `json:"shortByAtMostShare"`
 	} `json:"levelRule"`
 
-	// OpenQuestions What only you can decide, each with its possible answers and what follows from each. Answer them on the result page.
+	// NextSteps What to do next, each marked when it is to do before the move.
+	NextSteps []struct {
+		BeforeMove *bool  `json:"beforeMove,omitempty"`
+		Detail     string `json:"detail"`
+		Title      string `json:"title"`
+	} `json:"nextSteps"`
+
+	// OpenQuestions What only you can decide, each with its possible answers and what follows from each. Answer them on the result page or with POST /v1/model-migration/{migrationId}/question/{questionId}/answer.
 	OpenQuestions []struct {
 		Answers []struct {
 			Answer string                                         `json:"answer"`
 			Basis  *ModelMigrationResultOpenQuestionsAnswersBasis `json:"basis,omitempty"`
 			Change string                                         `json:"change"`
 			Id     *string                                        `json:"id,omitempty"`
-			Rerun  *struct {
+
+			// Rerun For an answer that needs new runs: what they would take and cost.
+			Rerun *struct {
 				Estimate struct {
 					Minutes      int `json:"minutes"`
 					RequestCount int `json:"requestCount"`
 					UsdMicros    int `json:"usdMicros"`
 				} `json:"estimate"`
+
+				// HighUsdMicros The most the re-run may cost. Send it as `confirmedRerunUsdMicros` to start the re-run with the answer. In millionths of a dollar.
+				HighUsdMicros float64 `json:"highUsdMicros"`
+
+				// LowUsdMicros What the re-run is expected to cost: what the conversations it plays again cost the first time. In millionths of a dollar.
+				LowUsdMicros float64 `json:"lowUsdMicros"`
 			} `json:"rerun,omitempty"`
 		} `json:"answers"`
 		Detail         string                                `json:"detail"`
@@ -49944,6 +52205,32 @@ type ModelMigrationResult struct {
 		} `json:"requests"`
 		SyntheticSetId *string `json:"syntheticSetId,omitempty"`
 	} `json:"openQuestions"`
+
+	// OtherRequestCounts The same counts for the other settings, when the result counts them one by one.
+	OtherRequestCounts []struct {
+		CandidateId string `json:"candidateId"`
+		Different   int    `json:"different"`
+		Fixed       int    `json:"fixed"`
+		NotRun      int    `json:"notRun"`
+		NotSettled  int    `json:"notSettled"`
+		Same        int    `json:"same"`
+		Total       int    `json:"total"`
+	} `json:"otherRequestCounts"`
+
+	// OutputLimit The limit on an answer's length: the limits the recordings carry, and per setting how many requests were tested with a higher one or cut by it. Null for a result that does not carry it.
+	OutputLimit *struct {
+		EngineTokens   int `json:"engineTokens"`
+		RecordedLimits []struct {
+			RequestCount int `json:"requestCount"`
+			Tokens       int `json:"tokens"`
+		} `json:"recordedLimits"`
+		Settings []struct {
+			CandidateId               string `json:"candidateId"`
+			CutByTestCount            int    `json:"cutByTestCount"`
+			EndedAtRecordedLimitCount int    `json:"endedAtRecordedLimitCount"`
+			RaisedRequestCount        int    `json:"raisedRequestCount"`
+		} `json:"settings"`
+	} `json:"outputLimit"`
 
 	// Parts Each part of the pipeline (an agent, the router, a kind of behaviour) with its verdict and, per check, how often each setting did the same as the model in use on the settled requests.
 	Parts []struct {
@@ -49973,6 +52260,7 @@ type ModelMigrationResult struct {
 		Id           string   `json:"id"`
 		Indicative   bool     `json:"indicative"`
 		Label        string   `json:"label"`
+		ProbeNote    *string  `json:"probeNote,omitempty"`
 		PromptIds    []string `json:"promptIds"`
 		RequestCount int      `json:"requestCount"`
 		SettledCount int      `json:"settledCount"`
@@ -49983,8 +52271,202 @@ type ModelMigrationResult struct {
 		} `json:"verdict"`
 	} `json:"parts"`
 
+	// Phase MEASURED: the settings were compared as they are. REWRITTEN: prompt changes were written and tested too.
+	Phase ModelMigrationResultPhase `json:"phase"`
+
+	// Prompts Each prompt in the recordings, with its kind, its request counts and its verdict.
+	Prompts []struct {
+		After                  *string                         `json:"after,omitempty"`
+		Before                 *string                         `json:"before,omitempty"`
+		ChangeCount            int                             `json:"changeCount"`
+		Description            *string                         `json:"description,omitempty"`
+		Id                     string                          `json:"id"`
+		Indicative             bool                            `json:"indicative"`
+		Kind                   ModelMigrationResultPromptsKind `json:"kind"`
+		Name                   string                          `json:"name"`
+		RequestCount           int                             `json:"requestCount"`
+		SettledCount           int                             `json:"settledCount"`
+		SharedByCount          *int                            `json:"sharedByCount,omitempty"`
+		SpeedIndicative        *bool                           `json:"speedIndicative,omitempty"`
+		SpeedTimedRequestCount *int                            `json:"speedTimedRequestCount,omitempty"`
+		Verdict                struct {
+			Label   string                                    `json:"label"`
+			Note    *string                                   `json:"note,omitempty"`
+			Outcome ModelMigrationResultPromptsVerdictOutcome `json:"outcome"`
+		} `json:"verdict"`
+	} `json:"prompts"`
+
+	// RequestCounts The recorded requests counted by status: the same, different, fixed by a change, not settled (the model in use did not repeat its recorded answer every time) and not run. For the setting `statusCandidateId` names; see there for when it is null.
+	RequestCounts struct {
+		Different  int `json:"different"`
+		Fixed      int `json:"fixed"`
+		NotRun     int `json:"notRun"`
+		NotSettled int `json:"notSettled"`
+		Same       int `json:"same"`
+		Total      int `json:"total"`
+	} `json:"requestCounts"`
+
 	// ResultVersion Names this result. It changes when the result is replaced.
 	ResultVersion string `json:"resultVersion"`
+
+	// Run How the comparison was made: runs per request, the time limit, the recordings and the method notes.
+	Run struct {
+		CandidateRunCount int     `json:"candidateRunCount"`
+		CandidateSettings *string `json:"candidateSettings,omitempty"`
+		ControlRunCount   int     `json:"controlRunCount"`
+		Judge             *struct {
+			Label    string  `json:"label"`
+			Model    string  `json:"model"`
+			Settings *string `json:"settings,omitempty"`
+		} `json:"judge,omitempty"`
+		MayChange   []ModelMigrationResultRunMayChange `json:"mayChange"`
+		MethodNotes *[]struct {
+			Detail string `json:"detail"`
+			Title  string `json:"title"`
+		} `json:"methodNotes,omitempty"`
+		Recordings struct {
+			ConversationCount int                                        `json:"conversationCount"`
+			FirstRecordedOn   *openapi_types.Date                        `json:"firstRecordedOn,omitempty"`
+			LastRecordedOn    *openapi_types.Date                        `json:"lastRecordedOn,omitempty"`
+			Modality          *ModelMigrationResultRunRecordingsModality `json:"modality,omitempty"`
+			RequestCount      int                                        `json:"requestCount"`
+			Source            ModelMigrationResultRunRecordingsSource    `json:"source"`
+		} `json:"recordings"`
+		SpeedBudgetRatio float64 `json:"speedBudgetRatio"`
+	} `json:"run"`
+
+	// Speed Each setting's time against the model in use's on the same requests, per measure, warm and cold. Null when nothing was timed.
+	Speed *struct {
+		BudgetRatio float64 `json:"budgetRatio"`
+		Measures    []struct {
+			CurrentColdSeconds *float64 `json:"currentColdSeconds"`
+			CurrentWarmSeconds *float64 `json:"currentWarmSeconds"`
+			Detail             *string  `json:"detail,omitempty"`
+			Id                 string   `json:"id"`
+			Label              string   `json:"label"`
+		} `json:"measures"`
+		Notes            []string `json:"notes"`
+		PrimaryMeasureId string   `json:"primaryMeasureId"`
+		Rows             []struct {
+			CachedInputShare *float64                                      `json:"cachedInputShare"`
+			CandidateId      *string                                       `json:"candidateId"`
+			OverBudget       bool                                          `json:"overBudget"`
+			RoundTrips       *float64                                      `json:"roundTrips"`
+			RoundTripsLevel  *ModelMigrationResultSpeedRowsRoundTripsLevel `json:"roundTripsLevel"`
+			Timings          []struct {
+				BaseColdSeconds *float64 `json:"baseColdSeconds,omitempty"`
+				BaseWarmSeconds *float64 `json:"baseWarmSeconds,omitempty"`
+				Cold            *struct {
+					Median float64 `json:"median"`
+					P10    float64 `json:"p10"`
+					P90    float64 `json:"p90"`
+				} `json:"cold"`
+				ColdTimedRequestCount *int                                       `json:"coldTimedRequestCount,omitempty"`
+				Level                 *ModelMigrationResultSpeedRowsTimingsLevel `json:"level"`
+				MeasureId             string                                     `json:"measureId"`
+				TimedRequestCount     *int                                       `json:"timedRequestCount,omitempty"`
+				Warm                  *struct {
+					Median float64 `json:"median"`
+					P10    float64 `json:"p10"`
+					P90    float64 `json:"p90"`
+				} `json:"warm"`
+			} `json:"timings"`
+			Variant ModelMigrationResultSpeedRowsVariant `json:"variant"`
+		} `json:"rows"`
+		Verdict struct {
+			Label   string                                  `json:"label"`
+			Note    *string                                 `json:"note,omitempty"`
+			Outcome ModelMigrationResultSpeedVerdictOutcome `json:"outcome"`
+		} `json:"verdict"`
+	} `json:"speed"`
+
+	// Spend What the run cost you, in total and per stage.
+	Spend struct {
+		// CapUsdMicros The spending cap. Null when the run had none. In millionths of a dollar.
+		CapUsdMicros *float64 `json:"capUsdMicros"`
+
+		// EstimatedSpentUsdMicros The part of `spentUsdMicros` charged at the most, for calls whose cost could not be known. In millionths of a dollar. Null when the result does not say.
+		EstimatedSpentUsdMicros *float64 `json:"estimatedSpentUsdMicros"`
+		ModelCallCount          int      `json:"modelCallCount"`
+
+		// SpentUsdMicros What the run cost you. In millionths of a dollar.
+		SpentUsdMicros float64 `json:"spentUsdMicros"`
+		Stages         []struct {
+			EstimatedSpentUsdMicros *float64 `json:"estimatedSpentUsdMicros"`
+			Label                   string   `json:"label"`
+			ModelCallCount          int      `json:"modelCallCount"`
+
+			// SpentUsdMicros What this stage cost you. In millionths of a dollar.
+			SpentUsdMicros float64 `json:"spentUsdMicros"`
+		} `json:"stages"`
+	} `json:"spend"`
+
+	// StartedAt When the run started. Null when the result does not say (ISO 8601).
+	StartedAt *string `json:"startedAt"`
+
+	// StartedByName Who started the run. Null when the result does not say.
+	StartedByName *string `json:"startedByName"`
+
+	// Status COMPLETED: every planned call was made. Otherwise the run stopped before that and the result was written from what it had: STOPPED_AT_SPEND_CAP at its spending cap, STOPPED_AT_TIME_LIMIT at its time limit, STOPPED_BY_MEMBER because a member stopped it. `statusNote` says how it stopped.
+	Status ModelMigrationResultStatus `json:"status"`
+
+	// StatusCandidateId The setting `requestCounts` is counted for. Null: the result names none. A run Roark made then counts a request as the same only when every setting was; an imported result may count one setting without saying which.
+	StatusCandidateId *string `json:"statusCandidateId"`
+
+	// StatusNote How a run that stopped short stopped. Null when it did not.
+	StatusNote *string `json:"statusNote"`
+
+	// SyntheticSets Made-up evidence beside the recorded requests, such as simulated conversations, each case with its outcome per setting. Never counted with the recorded requests.
+	SyntheticSets []struct {
+		BasedOn *struct {
+			ConversationNumber int     `json:"conversationNumber"`
+			Note               *string `json:"note,omitempty"`
+			PromptId           string  `json:"promptId"`
+			RequestId          string  `json:"requestId"`
+			Title              string  `json:"title"`
+			TurnNumber         *int    `json:"turnNumber"`
+		} `json:"basedOn,omitempty"`
+		Cases []struct {
+			Expected string  `json:"expected"`
+			Group    *string `json:"group,omitempty"`
+			Id       string  `json:"id"`
+			Title    string  `json:"title"`
+		} `json:"cases"`
+		Detail    string                                `json:"detail"`
+		Id        string                                `json:"id"`
+		Kind      ModelMigrationResultSyntheticSetsKind `json:"kind"`
+		PartIds   []string                              `json:"partIds"`
+		PromptIds []string                              `json:"promptIds"`
+		Results   []struct {
+			CandidateId *string `json:"candidateId"`
+			OtherModel  *struct {
+				Label    string  `json:"label"`
+				Model    string  `json:"model"`
+				Settings *string `json:"settings,omitempty"`
+			} `json:"otherModel,omitempty"`
+			Outcomes []struct {
+				CaseId      string  `json:"caseId"`
+				Did         *string `json:"did,omitempty"`
+				Met         *bool   `json:"met"`
+				MetRunCount *int    `json:"metRunCount,omitempty"`
+				RunCount    *int    `json:"runCount,omitempty"`
+			} `json:"outcomes"`
+			PromptSet *string                                         `json:"promptSet,omitempty"`
+			Variant   ModelMigrationResultSyntheticSetsResultsVariant `json:"variant"`
+		} `json:"results"`
+		Title string `json:"title"`
+	} `json:"syntheticSets"`
+
+	// Takeaways What you get from the move, in four groups: what stays comparable, what is better, the speed and what is worse. Each with the figure it rests on and where its evidence is.
+	Takeaways []struct {
+		Evidence *struct {
+			Id   *string                                   `json:"id,omitempty"`
+			Kind ModelMigrationResultTakeawaysEvidenceKind `json:"kind"`
+		} `json:"evidence,omitempty"`
+		Figure    *string                            `json:"figure,omitempty"`
+		Group     ModelMigrationResultTakeawaysGroup `json:"group"`
+		Statement string                             `json:"statement"`
+	} `json:"takeaways"`
 
 	// Verdict The verdict, its headline and its paragraph. `recommendedCandidateId` is null when the answer is to stay, and always for a result that rests on recorded requests only.
 	Verdict struct {
@@ -50003,6 +52485,12 @@ type ModelMigrationResultCandidatesOutcome string
 // ModelMigrationResultCandidatesRole defines model for ModelMigrationResult.Candidates.Role.
 type ModelMigrationResultCandidatesRole string
 
+// ModelMigrationResultChangesDiffKind defines model for ModelMigrationResult.Changes.Diff.Kind.
+type ModelMigrationResultChangesDiffKind string
+
+// ModelMigrationResultChangesStatus defines model for ModelMigrationResult.Changes.Status.
+type ModelMigrationResultChangesStatus string
+
 // ModelMigrationResultComparisonPromptsSettingsLevel defines model for ModelMigrationResult.Comparison.Prompts.Settings.Level.
 type ModelMigrationResultComparisonPromptsSettingsLevel string
 
@@ -50012,8 +52500,26 @@ type ModelMigrationResultComparisonSettingsLevel string
 // ModelMigrationResultComparisonSettingsWorstPromptLevel defines model for ModelMigrationResult.Comparison.Settings.WorstPromptLevel.
 type ModelMigrationResultComparisonSettingsWorstPromptLevel string
 
+// ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome defines model for ModelMigrationResult.DecisionOutcomes.PartVerdicts.Verdict.Outcome.
+type ModelMigrationResultDecisionOutcomesPartVerdictsVerdictOutcome string
+
+// ModelMigrationResultDecisionOutcomesSyntheticOverridesVariant defines model for ModelMigrationResult.DecisionOutcomes.SyntheticOverrides.Variant.
+type ModelMigrationResultDecisionOutcomesSyntheticOverridesVariant string
+
+// ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKind defines model for ModelMigrationResult.DecisionOutcomes.Takeaways.Evidence.Kind.
+type ModelMigrationResultDecisionOutcomesTakeawaysEvidenceKind string
+
+// ModelMigrationResultDecisionOutcomesTakeawaysGroup defines model for ModelMigrationResult.DecisionOutcomes.Takeaways.Group.
+type ModelMigrationResultDecisionOutcomesTakeawaysGroup string
+
+// ModelMigrationResultDecisionOutcomesVerdictOutcome defines model for ModelMigrationResult.DecisionOutcomes.Verdict.Outcome.
+type ModelMigrationResultDecisionOutcomesVerdictOutcome string
+
 // ModelMigrationResultEvidence Null for an imported result, which says what it rests on in its own words.
 type ModelMigrationResultEvidence string
+
+// ModelMigrationResultHighlightsKind defines model for ModelMigrationResult.Highlights.Kind.
+type ModelMigrationResultHighlightsKind string
 
 // ModelMigrationResultOpenQuestionsAnswersBasis defines model for ModelMigrationResult.OpenQuestions.Answers.Basis.
 type ModelMigrationResultOpenQuestionsAnswersBasis string
@@ -50033,11 +52539,62 @@ type ModelMigrationResultPartsChecksScoresVariant string
 // ModelMigrationResultPartsVerdictOutcome defines model for ModelMigrationResult.Parts.Verdict.Outcome.
 type ModelMigrationResultPartsVerdictOutcome string
 
+// ModelMigrationResultPhase MEASURED: the settings were compared as they are. REWRITTEN: prompt changes were written and tested too.
+type ModelMigrationResultPhase string
+
+// ModelMigrationResultPromptsKind defines model for ModelMigrationResult.Prompts.Kind.
+type ModelMigrationResultPromptsKind string
+
+// ModelMigrationResultPromptsVerdictOutcome defines model for ModelMigrationResult.Prompts.Verdict.Outcome.
+type ModelMigrationResultPromptsVerdictOutcome string
+
+// ModelMigrationResultRunMayChange defines model for ModelMigrationResult.Run.MayChange.
+type ModelMigrationResultRunMayChange string
+
+// ModelMigrationResultRunRecordingsModality defines model for ModelMigrationResult.Run.Recordings.Modality.
+type ModelMigrationResultRunRecordingsModality string
+
+// ModelMigrationResultRunRecordingsSource defines model for ModelMigrationResult.Run.Recordings.Source.
+type ModelMigrationResultRunRecordingsSource string
+
+// ModelMigrationResultSpeedRowsRoundTripsLevel defines model for ModelMigrationResult.Speed.Rows.RoundTripsLevel.
+type ModelMigrationResultSpeedRowsRoundTripsLevel string
+
+// ModelMigrationResultSpeedRowsTimingsLevel defines model for ModelMigrationResult.Speed.Rows.Timings.Level.
+type ModelMigrationResultSpeedRowsTimingsLevel string
+
+// ModelMigrationResultSpeedRowsVariant defines model for ModelMigrationResult.Speed.Rows.Variant.
+type ModelMigrationResultSpeedRowsVariant string
+
+// ModelMigrationResultSpeedVerdictOutcome defines model for ModelMigrationResult.Speed.Verdict.Outcome.
+type ModelMigrationResultSpeedVerdictOutcome string
+
+// ModelMigrationResultStatus COMPLETED: every planned call was made. Otherwise the run stopped before that and the result was written from what it had: STOPPED_AT_SPEND_CAP at its spending cap, STOPPED_AT_TIME_LIMIT at its time limit, STOPPED_BY_MEMBER because a member stopped it. `statusNote` says how it stopped.
+type ModelMigrationResultStatus string
+
+// ModelMigrationResultSyntheticSetsKind defines model for ModelMigrationResult.SyntheticSets.Kind.
+type ModelMigrationResultSyntheticSetsKind string
+
+// ModelMigrationResultSyntheticSetsResultsVariant defines model for ModelMigrationResult.SyntheticSets.Results.Variant.
+type ModelMigrationResultSyntheticSetsResultsVariant string
+
+// ModelMigrationResultTakeawaysEvidenceKind defines model for ModelMigrationResult.Takeaways.Evidence.Kind.
+type ModelMigrationResultTakeawaysEvidenceKind string
+
+// ModelMigrationResultTakeawaysGroup defines model for ModelMigrationResult.Takeaways.Group.
+type ModelMigrationResultTakeawaysGroup string
+
 // ModelMigrationResultVerdictOutcome defines model for ModelMigrationResult.Verdict.Outcome.
 type ModelMigrationResultVerdictOutcome string
 
 // ModelMigrationRun A run Roark makes: what was asked for, where it is and what it has spent.
 type ModelMigrationRun struct {
+	// AnswerRerunAnswers The answers whose re-run a confirmed cost starts now: send one with `confirmedRerunUsdMicros`. Empty while the run cannot take a re-run, or the project cannot start one from an answer.
+	AnswerRerunAnswers []struct {
+		AnswerId   string `json:"answerId"`
+		QuestionId string `json:"questionId"`
+	} `json:"answerRerunAnswers"`
+
 	// CanContinue Whether `POST /v1/model-migration/{migrationId}/continue` carries the run on.
 	CanContinue bool `json:"canContinue"`
 
@@ -50048,6 +52605,7 @@ type ModelMigrationRun struct {
 	Candidates []struct {
 		ApiFamily             *ModelMigrationRunCandidatesApiFamily    `json:"apiFamily"`
 		ApiFamilyNotConfirmed bool                                     `json:"apiFamilyNotConfirmed"`
+		HelperReasoningEffort *string                                  `json:"helperReasoningEffort,omitempty"`
 		Model                 string                                   `json:"model"`
 		NotRunReason          *ModelMigrationRunCandidatesNotRunReason `json:"notRunReason"`
 		ReasoningEffort       *string                                  `json:"reasoningEffort"`
@@ -50058,14 +52616,33 @@ type ModelMigrationRun struct {
 	// CannotFinishReason Why a stopped run cannot be finished with what it has yet. Continue it instead.
 	CannotFinishReason *ModelMigrationRunCannotFinishReason `json:"cannotFinishReason"`
 
-	// EstimateAtStart The totals of the estimate the run was started on, the range its estimate showed. For a run started with simulation on, they count its simulated conversations from their typical cost to their budget, both kept in `simulation`; that is null for a run started with simulation off, or whose prompts are known at the start not to simulate. A run that has it can still find its prompts cannot be simulated, and then spends none of it.
+	// EstimateAtStart The totals of the estimate the run was started on, the range its estimate showed. For a run started with simulation on, they count its simulated conversations from their typical cost to their budget, both kept in `simulation`; that is null for a run started with simulation off, or whose prompts are known at the start not to simulate. Of that budget, `simulation.gradingBudgetUsdMicros` is grading's share: writing and playing the conversations leave it for grading, so a run that reaches the budget still grades what it played. A run that has it can still find its prompts cannot be simulated, and then spends none of it. For a run started with prompt changes on, the high also counts proposing and testing prompt changes up to their budget, kept in `promptChanges` (never more than half the run's most to spend); that is null for a run started with prompt changes off, which proposes none.
 	EstimateAtStart *struct {
-		ChargeBps              *int `json:"chargeBps"`
-		ModelCostHighUsdMicros int  `json:"modelCostHighUsdMicros"`
-		ModelCostLowUsdMicros  int  `json:"modelCostLowUsdMicros"`
-		Simulation             *struct {
-			BudgetUsdMicros  int `json:"budgetUsdMicros"`
-			TypicalUsdMicros int `json:"typicalUsdMicros"`
+		ChargeBps *int `json:"chargeBps"`
+		Judge     *struct {
+			BudgetUsdMicros int     `json:"budgetUsdMicros"`
+			Model           string  `json:"model"`
+			ReasoningEffort *string `json:"reasoningEffort"`
+		} `json:"judge,omitempty"`
+		ModelCostHighUsdMicros int                                                 `json:"modelCostHighUsdMicros"`
+		ModelCostLowUsdMicros  int                                                 `json:"modelCostLowUsdMicros"`
+		NotSimulatedReason     *ModelMigrationRunEstimateAtStartNotSimulatedReason `json:"notSimulatedReason,omitempty"`
+		Probes                 *struct {
+			BudgetUsdMicros int `json:"budgetUsdMicros"`
+		} `json:"probes,omitempty"`
+		PromptChanges *struct {
+			BudgetUsdMicros      int  `json:"budgetUsdMicros"`
+			CheckBudgetUsdMicros *int `json:"checkBudgetUsdMicros"`
+		} `json:"promptChanges"`
+		Questions *struct {
+			HighUsdMicros int `json:"highUsdMicros"`
+			LowUsdMicros  int `json:"lowUsdMicros"`
+		} `json:"questions"`
+		RecordedHighUsdMicros *int `json:"recordedHighUsdMicros,omitempty"`
+		Simulation            *struct {
+			BudgetUsdMicros        int  `json:"budgetUsdMicros"`
+			GradingBudgetUsdMicros *int `json:"gradingBudgetUsdMicros,omitempty"`
+			TypicalUsdMicros       int  `json:"typicalUsdMicros"`
 		} `json:"simulation"`
 		TotalCallCount     int  `json:"totalCallCount"`
 		TotalHighUsdMicros *int `json:"totalHighUsdMicros"`
@@ -50099,6 +52676,7 @@ type ModelMigrationRun struct {
 	} `json:"plannedCalls"`
 	PlatformAnswers *struct {
 		ApiFamilyMayChange       ModelMigrationRunPlatformAnswersApiFamilyMayChange       `json:"apiFamilyMayChange"`
+		ConfirmedGuessIds        *[]string                                                `json:"confirmedGuessIds,omitempty"`
 		HandoverToSelf           ModelMigrationRunPlatformAnswersHandoverToSelf           `json:"handoverToSelf"`
 		ReasoningEffortPerPrompt ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt `json:"reasoningEffortPerPrompt"`
 		SilenceFallback          ModelMigrationRunPlatformAnswersSilenceFallback          `json:"silenceFallback"`
@@ -50116,7 +52694,7 @@ type ModelMigrationRun struct {
 	// ResultOnlyFrom Set when continue and finish only write the result from the answers the run has: no call, no charge, and the cap kept.
 	ResultOnlyFrom *ModelMigrationRunResultOnlyFrom `json:"resultOnlyFrom"`
 
-	// Sides The same calls per model and settings. The model in use has entries of its own. Roark's own scenario writer, simulated caller and grader are counted in stages and in the run's spend, not here.
+	// Sides The same calls per model and settings. The model in use has entries of its own. A setting with a second effort for router, guard, signal and filler prompts has an entry for each effort, and two settings that send the same model and effort share one. Roark's own scenario writer, simulated caller and grader are counted in stages and in the run's spend, not here.
 	Sides []struct {
 		ApiFamily ModelMigrationRunSidesApiFamily `json:"apiFamily"`
 
@@ -50192,8 +52770,14 @@ type ModelMigrationRun struct {
 		// CandidateIndex The setting's place in `candidates`, from 0. Null for the model in use.
 		CandidateIndex *int `json:"candidateIndex"`
 
-		// ErrorClass The provider's own code or type for the refusal. Never its message.
+		// ErrorClass The provider's own code or type for the refusal.
 		ErrorClass *string `json:"errorClass"`
+
+		// Message The provider's message about the refusal, with every value it quoted from the request but the parameter, and every link, taken out.
+		Message *string `json:"message"`
+
+		// Param The request parameter the provider names in its refusal.
+		Param *string `json:"param"`
 
 		// PromptIndex The prompt's place in `prompts`, from 0.
 		PromptIndex int                          `json:"promptIndex"`
@@ -50209,6 +52793,9 @@ type ModelMigrationRunCandidatesNotRunReason string
 
 // ModelMigrationRunCannotFinishReason Why a stopped run cannot be finished with what it has yet. Continue it instead.
 type ModelMigrationRunCannotFinishReason string
+
+// ModelMigrationRunEstimateAtStartNotSimulatedReason defines model for ModelMigrationRun.EstimateAtStart.NotSimulatedReason.
+type ModelMigrationRunEstimateAtStartNotSimulatedReason string
 
 // ModelMigrationRunFailureCode defines model for ModelMigrationRun.Failure.Code.
 type ModelMigrationRunFailureCode string
@@ -50251,6 +52838,54 @@ type ModelMigrationRunStagesStage string
 
 // ModelMigrationRunStopsReason defines model for ModelMigrationRun.Stops.Reason.
 type ModelMigrationRunStopsReason string
+
+// ModelMigrationSimulationQuestion defines model for ModelMigrationSimulationQuestion.
+type ModelMigrationSimulationQuestion struct {
+	// CallCount `HANDOVER`: the recorded calls of the tool made on its own, in an answer that called no other tool that may hand over. Null otherwise.
+	CallCount *int `json:"callCount"`
+
+	// ConversationCount `HANDOVER`: the recorded conversations those calls were made in. Null otherwise.
+	ConversationCount *int `json:"conversationCount"`
+
+	// Id The same for the same guess about the same recordings.
+	Id string `json:"id"`
+
+	// Kind `HANDOVER`: a tool whose name names no agent hands the caller from one agent prompt to another. `SIGNAL_RECORD`: a signal's note keeps a running record, rebuilt from tool calls only.
+	Kind ModelMigrationSimulationQuestionKind `json:"kind"`
+
+	// NoteCount `SIGNAL_RECORD`: the notes Roark read from your recordings. Null otherwise.
+	NoteCount *int `json:"noteCount"`
+
+	// PromptKey `HANDOVER`: the agent prompt that calls the tool. `SIGNAL_RECORD`: the signal prompt.
+	PromptKey string `json:"promptKey"`
+
+	// Question The question in words, with what the recordings show.
+	Question string `json:"question"`
+
+	// RebuiltNoteCount `SIGNAL_RECORD`: of the notes Roark read from your recordings, those the record rebuilt from tool calls only matched. Null otherwise.
+	RebuiltNoteCount *int `json:"rebuiltNoteCount"`
+
+	// ToPromptKey `HANDOVER`: the agent prompt that answered next after every recorded call. Null otherwise.
+	ToPromptKey *string `json:"toPromptKey"`
+
+	// ToolName `HANDOVER`: the tool. Null otherwise.
+	ToolName *string `json:"toolName"`
+}
+
+// ModelMigrationSimulationQuestionKind `HANDOVER`: a tool whose name names no agent hands the caller from one agent prompt to another. `SIGNAL_RECORD`: a signal's note keeps a running record, rebuilt from tool calls only.
+type ModelMigrationSimulationQuestionKind string
+
+// ModelMigrationSimulationQuestionAnswer defines model for ModelMigrationSimulationQuestionAnswer.
+type ModelMigrationSimulationQuestionAnswer struct {
+	// Answer `YES`: the guess is right, and the run simulates on it. `NO`: it is not, or you do not know.
+	Answer ModelMigrationSimulationQuestionAnswerAnswer `json:"answer"`
+
+	// QuestionId The `id` of a question in the estimate's `simulationQuestions`.
+	QuestionId string `json:"questionId"`
+}
+
+// ModelMigrationSimulationQuestionAnswerAnswer `YES`: the guess is right, and the run simulates on it. `NO`: it is not, or you do not know.
+type ModelMigrationSimulationQuestionAnswerAnswer string
 
 // ModelMigrationSpendCapInput A spending cap for a model migration
 type ModelMigrationSpendCapInput struct {
@@ -50357,7 +52992,7 @@ type OrgProject struct {
 	// Id Project id
 	Id string `json:"id"`
 
-	// IssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed high or critical problem opens an issue from one call at any setting.
+	// IssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed medium, high or critical problem opens an issue from one call at any setting. The counts apply to low-impact problems.
 	IssueSensitivity OrgProjectIssueSensitivity `json:"issueSensitivity"`
 	Name             string                     `json:"name"`
 	OrganizationId   string                     `json:"organizationId"`
@@ -50377,7 +53012,7 @@ type OrgProjectCategory string
 // OrgProjectDataStorageRegion defines model for OrgProject.DataStorageRegion.
 type OrgProjectDataStorageRegion string
 
-// OrgProjectIssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed high or critical problem opens an issue from one call at any setting.
+// OrgProjectIssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed medium, high or critical problem opens an issue from one call at any setting. The counts apply to low-impact problems.
 type OrgProjectIssueSensitivity string
 
 // OrgProjectRetentionMode defines model for OrgProject.RetentionMode.
@@ -53836,6 +56471,8 @@ type SimulationResourceGeneration struct {
 	DraftRunPlanId *openapi_types.UUID `json:"draftRunPlanId"`
 	ErrorMessage   *string             `json:"errorMessage"`
 	Explore        struct {
+		// CanCallAgent Whether Roark can place calls to the agent to explore it: it has a phone endpoint Roark can dial. False until the generation has read the agent.
+		CanCallAgent           bool `json:"canCallAgent"`
 		ConversationsUsed      int  `json:"conversationsUsed"`
 		Enabled                bool `json:"enabled"`
 		MaxConversationMinutes int  `json:"maxConversationMinutes"`
@@ -55957,7 +58594,7 @@ type SimulationToolMockResponseSource string
 
 // StartModelMigrationInput What starting a model migration needs. Nothing here has a default.
 type StartModelMigrationInput struct {
-	// Candidates One to six settings, each a different model or a different reasoning effort.
+	// Candidates One to 13 settings, each a different model or a different reasoning effort.
 	Candidates []ModelMigrationCandidateInput `json:"candidates"`
 
 	// CurrentModel The provider's name for the model in use, one the models list says `canBeCurrent`. Each prompt is compared with the model its requests were recorded on; this one stands in where they name none Roark knows.
@@ -55970,6 +58607,9 @@ type StartModelMigrationInput struct {
 	// Example: Move the payments agent
 	Name string `json:"name"`
 
+	// NamedModels The model each recorded name Roark does not know stands for: each name once, at most 50. A name left out runs as `currentModel` and is listed in the estimate's `unnamedRecordedNames`.
+	NamedModels *[]ModelMigrationNamedModelInput `json:"namedModels,omitempty"`
+
 	// NoCallerDetailsConfirmed You confirm that the recorded requests hold no caller details. They are sent to the models exactly as uploaded. Must be true: refused with `model_migration_caller_details_not_confirmed` otherwise.
 	NoCallerDetailsConfirmed bool `json:"noCallerDetailsConfirmed"`
 
@@ -55979,11 +58619,48 @@ type StartModelMigrationInput struct {
 	// ReplaySetId A set of recorded requests whose status is READY.
 	ReplaySetId string `json:"replaySetId"`
 
-	// SpendCapUsdMicros The most the migration may cost you, in millionths of a dollar: a whole number above zero and at most 10,000 dollars. The migration stops at it with what it has. Take it from the estimate: `totalHighUsdMicros` is the most the run can be charged.
+	// SimulationAnswers Your answers to the estimate's `simulationQuestions`, each at most once. A question not answered, or answered `NO`, leaves its guess untaken: a run that needs it plays no simulated conversations, and its verdicts rest on the recorded requests alone. An answer to a question the estimate does not ask is refused with `invalid_parameter` on `simulationAnswers`.
+	SimulationAnswers *[]ModelMigrationSimulationQuestionAnswer `json:"simulationAnswers,omitempty"`
+
+	// SpendCapUsdMicros The most the migration may cost you, in millionths of a dollar: a whole number above zero and at most 10,000 dollars. The migration stops at it with what it has. Take it from the estimate: `totalHighUsdMicros` is the top of the estimate, and `creditCap.capUsdMicros` the most your credit holds when that is less.
 	//
 	// Example: 120000000
 	SpendCapUsdMicros float64 `json:"spendCapUsdMicros"`
 }
+
+// StatedFact A business fact a change wrote into the agent, with the source it rests on.
+type StatedFact struct {
+	// Quote The words of the source that state it.
+	Quote  string           `json:"quote"`
+	Source StatedFactSource `json:"source"`
+
+	// Statement The fact as the change wrote it.
+	Statement string `json:"statement"`
+}
+
+// StatedFactSource defines model for StatedFactSource.
+type StatedFactSource struct {
+	// AnswerLogEntryId The worklog entry holding the customer's answer, for a fact they gave. Null otherwise.
+	AnswerLogEntryId *openapi_types.UUID `json:"answerLogEntryId"`
+
+	// AnsweredAt When the customer gave the answer (ISO 8601), for a fact they gave. Null otherwise.
+	AnsweredAt *string `json:"answeredAt"`
+
+	// Kind Where the fact came from: the agent's own prompt, a knowledge base document, a page of the business website, or the customer's answer to the job's question.
+	Kind StatedFactSourceKind `json:"kind"`
+
+	// KnowledgeBaseDocumentId The knowledge base document, for a fact read from one. Null otherwise.
+	KnowledgeBaseDocumentId *openapi_types.UUID `json:"knowledgeBaseDocumentId"`
+
+	// Label The page title, the knowledge base document name, or the question the customer answered.
+	Label string `json:"label"`
+
+	// Url The website page, for a fact read from the website. Null otherwise.
+	Url *string `json:"url"`
+}
+
+// StatedFactSourceKind Where the fact came from: the agent's own prompt, a knowledge base document, a page of the business website, or the customer's answer to the job's question.
+type StatedFactSourceKind string
 
 // ThresholdAlertInput defines model for ThresholdAlertInput.
 type ThresholdAlertInput struct {
@@ -57606,7 +60283,7 @@ type UpdateOrgProjectInput struct {
 	Category    *UpdateOrgProjectInputCategory `json:"category,omitempty"`
 	Description *string                        `json:"description,omitempty"`
 
-	// IssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed high or critical problem opens an issue from one call at any setting.
+	// IssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed medium, high or critical problem opens an issue from one call at any setting. The counts apply to low-impact problems.
 	IssueSensitivity *UpdateOrgProjectInputIssueSensitivity `json:"issueSensitivity,omitempty"`
 	Name             *string                                `json:"name,omitempty"`
 }
@@ -57614,7 +60291,7 @@ type UpdateOrgProjectInput struct {
 // UpdateOrgProjectInputCategory defines model for UpdateOrgProjectInput.Category.
 type UpdateOrgProjectInputCategory string
 
-// UpdateOrgProjectInputIssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed high or critical problem opens an issue from one call at any setting.
+// UpdateOrgProjectInputIssueSensitivity How many live calls must show the same problem before it opens an issue. NORMAL: 2 calls, or 0.5% of the calls reviewed in the last 24 hours if more. LOW: 3 calls or 1%. HIGH: 1 call or 0.25%. A confirmed medium, high or critical problem opens an issue from one call at any setting. The counts apply to low-impact problems.
 type UpdateOrgProjectInputIssueSensitivity string
 
 // UpdateOrgProjectMemberInput defines model for UpdateOrgProjectMemberInput.
@@ -58294,6 +60971,9 @@ type PostV1AgentJSONBody struct {
 	// Prompt The agent's system prompt.
 	Prompt *string `json:"prompt,omitempty"`
 
+	// SetUpTests Set up the agent's tests once it is created. Off by default. Roark reads the agent's prompt, description and website and writes flows, checks and a run plan, usually within a few minutes. It places no calls to the agent, so nothing is billed per minute. To have Roark call the agent to explore it afterwards, request a resource generation (POST /v1/simulation/generations/resources) with explore enabled. Setup needs the 'simulation:create' and 'metric:create' permissions and is left out for keys without them.
+	SetUpTests *bool `json:"setUpTests,omitempty"`
+
 	// WebsiteUrl The business's website. Simulation setup reads it.
 	WebsiteUrl *string `json:"websiteUrl,omitempty"`
 }
@@ -58336,7 +61016,7 @@ type PostV1AgentBuildJSONBody struct {
 	// Name Name of the agent
 	Name string `json:"name"`
 
-	// SkipTestSetup Leave the agent without generated tests. By default Roark sets them up as soon as the agent is live: it places up to 5 practice calls of up to 3 minutes to the agent, then runs its quick test once. Both are billed as simulations, provider costs included. Set it to true when you create agents in bulk. Setup needs the 'simulation:create' and 'metric:create' permissions and is left out for keys without them; the calls also need 'simulation:run'.
+	// SkipTestSetup Leave the agent without generated tests. By default Roark sets them up once the agent is live. Roark reads the agent's prompt, description and website and writes flows, checks and a run plan, usually within a few minutes. It places no calls to the agent, so nothing is billed per minute. To have Roark call the agent to explore it afterwards, request a resource generation (POST /v1/simulation/generations/resources) with explore enabled. Setup needs the 'simulation:create' and 'metric:create' permissions and is left out for keys without them. Set it to true when you build agents in bulk.
 	SkipTestSetup *bool `json:"skipTestSetup,omitempty"`
 
 	// Stt Optional transcriber the hosted agent hears with. Roark's default when omitted
@@ -61038,6 +63718,9 @@ type PostV1ModelMigrationReplaySetJSONRequestBody = CreateModelMigrationReplaySe
 
 // PostV1ModelMigrationByMigrationIdContinueJSONRequestBody defines body for PostV1ModelMigrationByMigrationIdContinue for application/json ContentType.
 type PostV1ModelMigrationByMigrationIdContinueJSONRequestBody = ModelMigrationSpendCapInput
+
+// PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerJSONRequestBody defines body for PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer for application/json ContentType.
+type PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerJSONRequestBody = AnswerModelMigrationQuestionInput
 
 // PutV1ModelMigrationByMigrationIdSpendCapJSONRequestBody defines body for PutV1ModelMigrationByMigrationIdSpendCap for application/json ContentType.
 type PutV1ModelMigrationByMigrationIdSpendCapJSONRequestBody = ModelMigrationSpendCapInput
@@ -75265,7 +77948,7 @@ type ClientInterface interface {
 
 	// PostV1AgentWithBody Create an agent
 	//
-	// Creates a new agent for the authenticated project.
+	// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -75274,7 +77957,7 @@ type ClientInterface interface {
 
 	// PostV1Agent Create an agent
 	//
-	// Creates a new agent for the authenticated project.
+	// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -75355,7 +78038,7 @@ type ClientInterface interface {
 
 	// PostV1AgentBuildWithBody Build a Roark-hosted agent
 	//
-	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -75364,7 +78047,7 @@ type ClientInterface interface {
 
 	// PostV1AgentBuild Build a Roark-hosted agent
 	//
-	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -75459,6 +78142,13 @@ type ClientInterface interface {
 	//
 	// Corresponds with PUT /v1/agent/{agentId} (the `PutV1AgentByAgentId` operationId).
 	PutV1AgentByAgentId(ctx context.Context, agentId string, body PutV1AgentByAgentIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1AgentByAgentIdAutoimproveSuite Get an agent's Autoimprove suite
+	//
+	// The test cases Roark runs before it offers an Autoimprove job, so a job cannot break what earlier jobs repaired: each case with its checks, its issue's severity and its last result, and the suite's latest changes with the reason for each. Roark keeps the suite; it cannot be changed through the API. Needs the `agent:read`, `issue:read`, `metric:read` and `simulation:read` permissions.
+	//
+	// Corresponds with GET /v1/agent/{agentId}/autoimprove-suite (the `GetV1AgentByAgentIdAutoimproveSuite` operationId).
+	GetV1AgentByAgentIdAutoimproveSuite(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PostV1AgentByAgentIdConversationsWithBody Start a conversation with an agent
 	//
@@ -75698,7 +78388,7 @@ type ClientInterface interface {
 	//
 	// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 	//
-	// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
+	// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it. With issueId and no objectiveMetricDefinitionId, the job starts with the defaults of a one-click issue fix: the issue's check (or one Roark writes from it), a 90% pass rate and at most 50 simulated calls. It is refused with 409 when the agent cannot take a fix now (code improvement_cannot_start) or a job is live for it (code improvement_fix_already_running), with the reason in the message.
 	//
 	// The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 	//
@@ -75713,7 +78403,7 @@ type ClientInterface interface {
 	//
 	// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 	//
-	// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
+	// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it. With issueId and no objectiveMetricDefinitionId, the job starts with the defaults of a one-click issue fix: the issue's check (or one Roark writes from it), a 90% pass rate and at most 50 simulated calls. It is refused with 409 when the agent cannot take a fix now (code improvement_cannot_start) or a job is live for it (code improvement_fix_already_running), with the reason in the message.
 	//
 	// The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 	//
@@ -77642,7 +80332,7 @@ type ClientInterface interface {
 	//
 	// What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
 	//
-	// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+	// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the top of the estimate, as the spending cap unless you want it to stop sooner. A run never spends more than its cap: one that reaches it stops as `STOPPED_AT_SPEND_CAP`, and carries on from where it stopped when the cap is raised.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -77653,7 +80343,7 @@ type ClientInterface interface {
 	//
 	// What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
 	//
-	// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+	// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the top of the estimate, as the spending cap unless you want it to stop sooner. A run never spends more than its cap: one that reaches it stops as `STOPPED_AT_SPEND_CAP`, and carries on from where it stopped when the cap is raised.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -77680,7 +80370,14 @@ type ClientInterface interface {
 	//
 	// Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
 	//
-	// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+	// The file is JSON Lines (one record a line), one JSON document (an array of records, or one record), or a zip of `.json`, `.jsonl` and `.ndjson` files. A record can be:
+	//
+	// - Roark's own recorded request: an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings.
+	// - A batch API input line. Its answer is the output line with the same `custom_id`; in a zip, input and output files pair by name, such as `input/b1.jsonl` and `output/b1.jsonl`.
+	// - A logged request with its answer beside it.
+	// - In a zip, a call-trace package: a `manifest.json` naming the documents that hold the system prompts and tools, with the traces of the calls.
+	//
+	// The set's `format` and `shapes` say how the file was read. The requests are sent to the models exactly as they are in the file, so it must hold no caller details.
 	//
 	// Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
 	//
@@ -77695,7 +80392,14 @@ type ClientInterface interface {
 	//
 	// Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
 	//
-	// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+	// The file is JSON Lines (one record a line), one JSON document (an array of records, or one record), or a zip of `.json`, `.jsonl` and `.ndjson` files. A record can be:
+	//
+	// - Roark's own recorded request: an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings.
+	// - A batch API input line. Its answer is the output line with the same `custom_id`; in a zip, input and output files pair by name, such as `input/b1.jsonl` and `output/b1.jsonl`.
+	// - A logged request with its answer beside it.
+	// - In a zip, a call-trace package: a `manifest.json` naming the documents that hold the system prompts and tools, with the traces of the calls.
+	//
+	// The set's `format` and `shapes` say how the file was read. The requests are sent to the models exactly as they are in the file, so it must hold no caller details.
 	//
 	// Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
 	//
@@ -77728,7 +80432,7 @@ type ClientInterface interface {
 	//
 	// While the status is PENDING or RUNNING, `run` says where it is: its `stage`, calls started and ended per stage and per model, what it has spent against `spendCapUsdMicros`, and the sides that stopped on a prompt (`stops`). Ask again every minute or so until it ends.
 	//
-	// Once COMPLETED, `result` has the verdict, each part of the pipeline with its figures, and the open questions only you can answer. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
+	// Once COMPLETED, `result` is the whole report the result page shows: the verdict and the question it answers, the takeaways and highlights, each part of the pipeline and each prompt with its figures, speed, simulated conversations, prompt changes, coverage gaps, next steps, method notes, spend, and the open questions only you can answer. The requests one by one are on the result page. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
 	//
 	// Corresponds with GET /v1/model-migration/{migrationId} (the `GetV1ModelMigrationByMigrationId` operationId).
 	GetV1ModelMigrationByMigrationId(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -77768,6 +80472,41 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /v1/model-migration/{migrationId}/finish (the `PostV1ModelMigrationByMigrationIdFinish` operationId).
 	PostV1ModelMigrationByMigrationIdFinish(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer Take back the answer to an open question of a model migration
+	//
+	// Takes back the current answer to one of `result.openQuestions`. It stays in `decisions.questions[].history`. Changes nothing when the question has no current answer. A re-run already started with the answer carries on.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Corresponds with DELETE /v1/model-migration/{migrationId}/question/{questionId}/answer (the `DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` operationId).
+	DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer(ctx context.Context, migrationId string, questionId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithBody Answer an open question of a model migration
+	//
+	// Saves an answer to one of `result.openQuestions` as the current one; the one before it stays in `decisions.questions[].history`. Send one of the question's `answers[].id`, or leave `answerId` out and say what instead in `note`. Send the `result.resultVersion` the answer was chosen on.
+	//
+	// An answer the result has measured changes `decisions.effectiveVerdict` at once. One that needs new runs waits on a re-run: without a cost Roark re-runs it by hand. For an answer in `run.answerRerunAnswers`, send its `rerun.highUsdMicros` as `confirmedRerunUsdMicros` to start the re-run now. Credit is held for it as for a start, it is charged like a run, and its result replaces this one when it finishes. Read the migration until its status is COMPLETED again, then check `result.resultVersion`: a new version is the result of the re-run. If it is unchanged and `decisions.questions[].answer.rerun.notKeptReason` is set, the result of the re-run was not kept and the earlier result stands.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/model-migration/{migrationId}/question/{questionId}/answer (the `PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` operationId).
+	PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithBody(ctx context.Context, migrationId string, questionId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer Answer an open question of a model migration
+	//
+	// Saves an answer to one of `result.openQuestions` as the current one; the one before it stays in `decisions.questions[].history`. Send one of the question's `answers[].id`, or leave `answerId` out and say what instead in `note`. Send the `result.resultVersion` the answer was chosen on.
+	//
+	// An answer the result has measured changes `decisions.effectiveVerdict` at once. One that needs new runs waits on a re-run: without a cost Roark re-runs it by hand. For an answer in `run.answerRerunAnswers`, send its `rerun.highUsdMicros` as `confirmedRerunUsdMicros` to start the re-run now. Credit is held for it as for a start, it is charged like a run, and its result replaces this one when it finishes. Read the migration until its status is COMPLETED again, then check `result.resultVersion`: a new version is the result of the re-run. If it is unchanged and `decisions.questions[].answer.rerun.notKeptReason` is set, the result of the re-run was not kept and the earlier result stands.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/model-migration/{migrationId}/question/{questionId}/answer (the `PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` operationId).
+	PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer(ctx context.Context, migrationId string, questionId string, body PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PutV1ModelMigrationByMigrationIdSpendCapWithBody Change the spending cap of a model migration
 	//
@@ -78185,7 +80924,7 @@ type ClientInterface interface {
 
 	// PostV1SimulationGenerationsResourcesWithBody Generate simulation resources
 	//
-	// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
+	// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. New agents get one by themselves, with no calls placed. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. The exception is the first run allowed to explore after generations that placed no calls: it calls the agent, then adds what the calls show. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -78194,7 +80933,7 @@ type ClientInterface interface {
 
 	// PostV1SimulationGenerationsResources Generate simulation resources
 	//
-	// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
+	// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. New agents get one by themselves, with no calls placed. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. The exception is the first run allowed to explore after generations that placed no calls: it calls the agent, then adds what the calls show. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -78920,7 +81659,7 @@ func (c *Client) GetV1Agent(ctx context.Context, params *GetV1AgentParams, reqEd
 
 // PostV1AgentWithBody Create an agent
 //
-// Creates a new agent for the authenticated project.
+// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 //
 // Takes any type of body and a specified content type.
 //
@@ -78939,7 +81678,7 @@ func (c *Client) PostV1AgentWithBody(ctx context.Context, contentType string, bo
 
 // PostV1Agent Create an agent
 //
-// Creates a new agent for the authenticated project.
+// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -79110,7 +81849,7 @@ func (c *Client) DeleteV1AgentConfigByKeyStaging(ctx context.Context, key string
 
 // PostV1AgentBuildWithBody Build a Roark-hosted agent
 //
-// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
 //
 // Takes any type of body and a specified content type.
 //
@@ -79129,7 +81868,7 @@ func (c *Client) PostV1AgentBuildWithBody(ctx context.Context, contentType strin
 
 // PostV1AgentBuild Build a Roark-hosted agent
 //
-// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -79335,6 +82074,23 @@ func (c *Client) PutV1AgentByAgentIdWithBody(ctx context.Context, agentId string
 // Corresponds with PUT /v1/agent/{agentId} (the `PutV1AgentByAgentId` operationId).
 func (c *Client) PutV1AgentByAgentId(ctx context.Context, agentId string, body PutV1AgentByAgentIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPutV1AgentByAgentIdRequest(c.Server, agentId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1AgentByAgentIdAutoimproveSuite Get an agent's Autoimprove suite
+//
+// The test cases Roark runs before it offers an Autoimprove job, so a job cannot break what earlier jobs repaired: each case with its checks, its issue's severity and its last result, and the suite's latest changes with the reason for each. Roark keeps the suite; it cannot be changed through the API. Needs the `agent:read`, `issue:read`, `metric:read` and `simulation:read` permissions.
+//
+// Corresponds with GET /v1/agent/{agentId}/autoimprove-suite (the `GetV1AgentByAgentIdAutoimproveSuite` operationId).
+func (c *Client) GetV1AgentByAgentIdAutoimproveSuite(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1AgentByAgentIdAutoimproveSuiteRequest(c.Server, agentId)
 	if err != nil {
 		return nil, err
 	}
@@ -79813,7 +82569,7 @@ func (c *Client) GetV1AutoimproveJob(ctx context.Context, reqEditors ...RequestE
 //
 // An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 //
-// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
+// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it. With issueId and no objectiveMetricDefinitionId, the job starts with the defaults of a one-click issue fix: the issue's check (or one Roark writes from it), a 90% pass rate and at most 50 simulated calls. It is refused with 409 when the agent cannot take a fix now (code improvement_cannot_start) or a job is live for it (code improvement_fix_already_running), with the reason in the message.
 //
 // The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 //
@@ -79838,7 +82594,7 @@ func (c *Client) PostV1AutoimproveJobWithBody(ctx context.Context, contentType s
 //
 // An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 //
-// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
+// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it. With issueId and no objectiveMetricDefinitionId, the job starts with the defaults of a one-click issue fix: the issue's check (or one Roark writes from it), a 90% pass rate and at most 50 simulated calls. It is refused with 409 when the agent cannot take a fix now (code improvement_cannot_start) or a job is live for it (code improvement_fix_already_running), with the reason in the message.
 //
 // The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 //
@@ -83967,7 +86723,7 @@ func (c *Client) PostV1ModelMigration(ctx context.Context, body PostV1ModelMigra
 //
 // What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
 //
-// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the top of the estimate, as the spending cap unless you want it to stop sooner. A run never spends more than its cap: one that reaches it stops as `STOPPED_AT_SPEND_CAP`, and carries on from where it stopped when the cap is raised.
 //
 // Takes any type of body and a specified content type.
 //
@@ -83988,7 +86744,7 @@ func (c *Client) PostV1ModelMigrationEstimateWithBody(ctx context.Context, conte
 //
 // What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
 //
-// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the top of the estimate, as the spending cap unless you want it to stop sooner. A run never spends more than its cap: one that reaches it stops as `STOPPED_AT_SPEND_CAP`, and carries on from where it stopped when the cap is raised.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -84045,7 +86801,14 @@ func (c *Client) GetV1ModelMigrationReplaySet(ctx context.Context, reqEditors ..
 //
 // Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
 //
-// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+// The file is JSON Lines (one record a line), one JSON document (an array of records, or one record), or a zip of `.json`, `.jsonl` and `.ndjson` files. A record can be:
+//
+// - Roark's own recorded request: an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings.
+// - A batch API input line. Its answer is the output line with the same `custom_id`; in a zip, input and output files pair by name, such as `input/b1.jsonl` and `output/b1.jsonl`.
+// - A logged request with its answer beside it.
+// - In a zip, a call-trace package: a `manifest.json` naming the documents that hold the system prompts and tools, with the traces of the calls.
+//
+// The set's `format` and `shapes` say how the file was read. The requests are sent to the models exactly as they are in the file, so it must hold no caller details.
 //
 // Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
 //
@@ -84070,7 +86833,14 @@ func (c *Client) PostV1ModelMigrationReplaySetWithBody(ctx context.Context, cont
 //
 // Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
 //
-// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+// The file is JSON Lines (one record a line), one JSON document (an array of records, or one record), or a zip of `.json`, `.jsonl` and `.ndjson` files. A record can be:
+//
+// - Roark's own recorded request: an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings.
+// - A batch API input line. Its answer is the output line with the same `custom_id`; in a zip, input and output files pair by name, such as `input/b1.jsonl` and `output/b1.jsonl`.
+// - A logged request with its answer beside it.
+// - In a zip, a call-trace package: a `manifest.json` naming the documents that hold the system prompts and tools, with the traces of the calls.
+//
+// The set's `format` and `shapes` say how the file was read. The requests are sent to the models exactly as they are in the file, so it must hold no caller details.
 //
 // Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
 //
@@ -84133,7 +86903,7 @@ func (c *Client) PostV1ModelMigrationReplaySetByReplaySetIdSubmit(ctx context.Co
 //
 // While the status is PENDING or RUNNING, `run` says where it is: its `stage`, calls started and ended per stage and per model, what it has spent against `spendCapUsdMicros`, and the sides that stopped on a prompt (`stops`). Ask again every minute or so until it ends.
 //
-// Once COMPLETED, `result` has the verdict, each part of the pipeline with its figures, and the open questions only you can answer. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
+// Once COMPLETED, `result` is the whole report the result page shows: the verdict and the question it answers, the takeaways and highlights, each part of the pipeline and each prompt with its figures, speed, simulated conversations, prompt changes, coverage gaps, next steps, method notes, spend, and the open questions only you can answer. The requests one by one are on the result page. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
 //
 // Corresponds with GET /v1/model-migration/{migrationId} (the `GetV1ModelMigrationByMigrationId` operationId).
 func (c *Client) GetV1ModelMigrationByMigrationId(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -84214,6 +86984,71 @@ func (c *Client) PostV1ModelMigrationByMigrationIdContinue(ctx context.Context, 
 // Corresponds with POST /v1/model-migration/{migrationId}/finish (the `PostV1ModelMigrationByMigrationIdFinish` operationId).
 func (c *Client) PostV1ModelMigrationByMigrationIdFinish(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPostV1ModelMigrationByMigrationIdFinishRequest(c.Server, migrationId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer Take back the answer to an open question of a model migration
+//
+// Takes back the current answer to one of `result.openQuestions`. It stays in `decisions.questions[].history`. Changes nothing when the question has no current answer. A re-run already started with the answer carries on.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Corresponds with DELETE /v1/model-migration/{migrationId}/question/{questionId}/answer (the `DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` operationId).
+func (c *Client) DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer(ctx context.Context, migrationId string, questionId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerRequest(c.Server, migrationId, questionId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithBody Answer an open question of a model migration
+//
+// Saves an answer to one of `result.openQuestions` as the current one; the one before it stays in `decisions.questions[].history`. Send one of the question's `answers[].id`, or leave `answerId` out and say what instead in `note`. Send the `result.resultVersion` the answer was chosen on.
+//
+// An answer the result has measured changes `decisions.effectiveVerdict` at once. One that needs new runs waits on a re-run: without a cost Roark re-runs it by hand. For an answer in `run.answerRerunAnswers`, send its `rerun.highUsdMicros` as `confirmedRerunUsdMicros` to start the re-run now. Credit is held for it as for a start, it is charged like a run, and its result replaces this one when it finishes. Read the migration until its status is COMPLETED again, then check `result.resultVersion`: a new version is the result of the re-run. If it is unchanged and `decisions.questions[].answer.rerun.notKeptReason` is set, the result of the re-run was not kept and the earlier result stands.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/model-migration/{migrationId}/question/{questionId}/answer (the `PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` operationId).
+func (c *Client) PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithBody(ctx context.Context, migrationId string, questionId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerRequestWithBody(c.Server, migrationId, questionId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer Answer an open question of a model migration
+//
+// Saves an answer to one of `result.openQuestions` as the current one; the one before it stays in `decisions.questions[].history`. Send one of the question's `answers[].id`, or leave `answerId` out and say what instead in `note`. Send the `result.resultVersion` the answer was chosen on.
+//
+// An answer the result has measured changes `decisions.effectiveVerdict` at once. One that needs new runs waits on a re-run: without a cost Roark re-runs it by hand. For an answer in `run.answerRerunAnswers`, send its `rerun.highUsdMicros` as `confirmedRerunUsdMicros` to start the re-run now. Credit is held for it as for a start, it is charged like a run, and its result replaces this one when it finishes. Read the migration until its status is COMPLETED again, then check `result.resultVersion`: a new version is the result of the re-run. If it is unchanged and `decisions.questions[].answer.rerun.notKeptReason` is set, the result of the re-run was not kept and the earlier result stands.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/model-migration/{migrationId}/question/{questionId}/answer (the `PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` operationId).
+func (c *Client) PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer(ctx context.Context, migrationId string, questionId string, body PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerRequest(c.Server, migrationId, questionId, body)
 	if err != nil {
 		return nil, err
 	}
@@ -85150,7 +87985,7 @@ func (c *Client) GetV1SimulationGenerationsResources(ctx context.Context, params
 
 // PostV1SimulationGenerationsResourcesWithBody Generate simulation resources
 //
-// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
+// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. New agents get one by themselves, with no calls placed. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. The exception is the first run allowed to explore after generations that placed no calls: it calls the agent, then adds what the calls show. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
 //
 // Takes any type of body and a specified content type.
 //
@@ -85169,7 +88004,7 @@ func (c *Client) PostV1SimulationGenerationsResourcesWithBody(ctx context.Contex
 
 // PostV1SimulationGenerationsResources Generate simulation resources
 //
-// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
+// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. New agents get one by themselves, with no calls placed. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. The exception is the first run allowed to explore after generations that placed no calls: it calls the agent, then adds what the calls show. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -87300,6 +90135,40 @@ func NewPutV1AgentByAgentIdRequestWithBody(server string, agentId string, conten
 	}
 
 	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewGetV1AgentByAgentIdAutoimproveSuiteRequest constructs an http.Request for the GetV1AgentByAgentIdAutoimproveSuite method
+func NewGetV1AgentByAgentIdAutoimproveSuiteRequest(server string, agentId openapi_types.UUID) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "agentId", agentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/agent/%s/autoimprove-suite", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
 
 	return req, nil
 }
@@ -96009,6 +98878,101 @@ func NewPostV1ModelMigrationByMigrationIdFinishRequest(server string, migrationI
 	return req, nil
 }
 
+// NewDeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerRequest constructs an http.Request for the DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer method
+func NewDeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerRequest(server string, migrationId string, questionId string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "migrationId", migrationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithOptions("simple", false, "questionId", questionId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/%s/question/%s/answer", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerRequest calls the generic PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer builder with application/json body
+func NewPostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerRequest(server string, migrationId string, questionId string, body PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerRequestWithBody(server, migrationId, questionId, "application/json", bodyReader)
+}
+
+// NewPostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerRequestWithBody constructs an http.Request for the PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer method, with any body, and a specified content type
+func NewPostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerRequestWithBody(server string, migrationId string, questionId string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "migrationId", migrationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithOptions("simple", false, "questionId", questionId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/%s/question/%s/answer", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewPutV1ModelMigrationByMigrationIdSpendCapRequest calls the generic PutV1ModelMigrationByMigrationIdSpendCap builder with application/json body
 func NewPutV1ModelMigrationByMigrationIdSpendCapRequest(server string, migrationId string, body PutV1ModelMigrationByMigrationIdSpendCapJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
@@ -100022,7 +102986,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentWithBodyWithResponse Create an agent
 	//
-	// Creates a new agent for the authenticated project.
+	// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -100031,7 +102995,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentWithResponse Create an agent
 	//
-	// Creates a new agent for the authenticated project.
+	// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -100120,7 +103084,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentBuildWithBodyWithResponse Build a Roark-hosted agent
 	//
-	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -100129,7 +103093,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentBuildWithResponse Build a Roark-hosted agent
 	//
-	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -100234,6 +103198,15 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with PUT /v1/agent/{agentId} (the `PutV1AgentByAgentId` operationId).
 	PutV1AgentByAgentIdWithResponse(ctx context.Context, agentId string, body PutV1AgentByAgentIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdResponse, error)
+
+	// GetV1AgentByAgentIdAutoimproveSuiteWithResponse Get an agent's Autoimprove suite
+	//
+	// The test cases Roark runs before it offers an Autoimprove job, so a job cannot break what earlier jobs repaired: each case with its checks, its issue's severity and its last result, and the suite's latest changes with the reason for each. Roark keeps the suite; it cannot be changed through the API. Needs the `agent:read`, `issue:read`, `metric:read` and `simulation:read` permissions.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/agent/{agentId}/autoimprove-suite (the `GetV1AgentByAgentIdAutoimproveSuite` operationId).
+	GetV1AgentByAgentIdAutoimproveSuiteWithResponse(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*GetV1AgentByAgentIdAutoimproveSuiteResponse, error)
 
 	// PostV1AgentByAgentIdConversationsWithBodyWithResponse Start a conversation with an agent
 	//
@@ -100491,7 +103464,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 	//
-	// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
+	// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it. With issueId and no objectiveMetricDefinitionId, the job starts with the defaults of a one-click issue fix: the issue's check (or one Roark writes from it), a 90% pass rate and at most 50 simulated calls. It is refused with 409 when the agent cannot take a fix now (code improvement_cannot_start) or a job is live for it (code improvement_fix_already_running), with the reason in the message.
 	//
 	// The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 	//
@@ -100506,7 +103479,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 	//
-	// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
+	// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it. With issueId and no objectiveMetricDefinitionId, the job starts with the defaults of a one-click issue fix: the issue's check (or one Roark writes from it), a 90% pass rate and at most 50 simulated calls. It is refused with 409 when the agent cannot take a fix now (code improvement_cannot_start) or a job is live for it (code improvement_fix_already_running), with the reason in the message.
 	//
 	// The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 	//
@@ -102621,7 +105594,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
 	//
-	// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+	// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the top of the estimate, as the spending cap unless you want it to stop sooner. A run never spends more than its cap: one that reaches it stops as `STOPPED_AT_SPEND_CAP`, and carries on from where it stopped when the cap is raised.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -102632,7 +105605,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
 	//
-	// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+	// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the top of the estimate, as the spending cap unless you want it to stop sooner. A run never spends more than its cap: one that reaches it stops as `STOPPED_AT_SPEND_CAP`, and carries on from where it stopped when the cap is raised.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -102663,7 +105636,14 @@ type ClientWithResponsesInterface interface {
 	//
 	// Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
 	//
-	// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+	// The file is JSON Lines (one record a line), one JSON document (an array of records, or one record), or a zip of `.json`, `.jsonl` and `.ndjson` files. A record can be:
+	//
+	// - Roark's own recorded request: an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings.
+	// - A batch API input line. Its answer is the output line with the same `custom_id`; in a zip, input and output files pair by name, such as `input/b1.jsonl` and `output/b1.jsonl`.
+	// - A logged request with its answer beside it.
+	// - In a zip, a call-trace package: a `manifest.json` naming the documents that hold the system prompts and tools, with the traces of the calls.
+	//
+	// The set's `format` and `shapes` say how the file was read. The requests are sent to the models exactly as they are in the file, so it must hold no caller details.
 	//
 	// Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
 	//
@@ -102678,7 +105658,14 @@ type ClientWithResponsesInterface interface {
 	//
 	// Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
 	//
-	// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+	// The file is JSON Lines (one record a line), one JSON document (an array of records, or one record), or a zip of `.json`, `.jsonl` and `.ndjson` files. A record can be:
+	//
+	// - Roark's own recorded request: an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings.
+	// - A batch API input line. Its answer is the output line with the same `custom_id`; in a zip, input and output files pair by name, such as `input/b1.jsonl` and `output/b1.jsonl`.
+	// - A logged request with its answer beside it.
+	// - In a zip, a call-trace package: a `manifest.json` naming the documents that hold the system prompts and tools, with the traces of the calls.
+	//
+	// The set's `format` and `shapes` say how the file was read. The requests are sent to the models exactly as they are in the file, so it must hold no caller details.
 	//
 	// Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
 	//
@@ -102715,7 +105702,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// While the status is PENDING or RUNNING, `run` says where it is: its `stage`, calls started and ended per stage and per model, what it has spent against `spendCapUsdMicros`, and the sides that stopped on a prompt (`stops`). Ask again every minute or so until it ends.
 	//
-	// Once COMPLETED, `result` has the verdict, each part of the pipeline with its figures, and the open questions only you can answer. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
+	// Once COMPLETED, `result` is the whole report the result page shows: the verdict and the question it answers, the takeaways and highlights, each part of the pipeline and each prompt with its figures, speed, simulated conversations, prompt changes, coverage gaps, next steps, method notes, spend, and the open questions only you can answer. The requests one by one are on the result page. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -102761,6 +105748,43 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with POST /v1/model-migration/{migrationId}/finish (the `PostV1ModelMigrationByMigrationIdFinish` operationId).
 	PostV1ModelMigrationByMigrationIdFinishWithResponse(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdFinishResponse, error)
+
+	// DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithResponse Take back the answer to an open question of a model migration
+	//
+	// Takes back the current answer to one of `result.openQuestions`. It stays in `decisions.questions[].history`. Changes nothing when the question has no current answer. A re-run already started with the answer carries on.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with DELETE /v1/model-migration/{migrationId}/question/{questionId}/answer (the `DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` operationId).
+	DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithResponse(ctx context.Context, migrationId string, questionId string, reqEditors ...RequestEditorFn) (*DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse, error)
+
+	// PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithBodyWithResponse Answer an open question of a model migration
+	//
+	// Saves an answer to one of `result.openQuestions` as the current one; the one before it stays in `decisions.questions[].history`. Send one of the question's `answers[].id`, or leave `answerId` out and say what instead in `note`. Send the `result.resultVersion` the answer was chosen on.
+	//
+	// An answer the result has measured changes `decisions.effectiveVerdict` at once. One that needs new runs waits on a re-run: without a cost Roark re-runs it by hand. For an answer in `run.answerRerunAnswers`, send its `rerun.highUsdMicros` as `confirmedRerunUsdMicros` to start the re-run now. Credit is held for it as for a start, it is charged like a run, and its result replaces this one when it finishes. Read the migration until its status is COMPLETED again, then check `result.resultVersion`: a new version is the result of the re-run. If it is unchanged and `decisions.questions[].answer.rerun.notKeptReason` is set, the result of the re-run was not kept and the earlier result stands.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration/{migrationId}/question/{questionId}/answer (the `PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` operationId).
+	PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithBodyWithResponse(ctx context.Context, migrationId string, questionId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse, error)
+
+	// PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithResponse Answer an open question of a model migration
+	//
+	// Saves an answer to one of `result.openQuestions` as the current one; the one before it stays in `decisions.questions[].history`. Send one of the question's `answers[].id`, or leave `answerId` out and say what instead in `note`. Send the `result.resultVersion` the answer was chosen on.
+	//
+	// An answer the result has measured changes `decisions.effectiveVerdict` at once. One that needs new runs waits on a re-run: without a cost Roark re-runs it by hand. For an answer in `run.answerRerunAnswers`, send its `rerun.highUsdMicros` as `confirmedRerunUsdMicros` to start the re-run now. Credit is held for it as for a start, it is charged like a run, and its result replaces this one when it finishes. Read the migration until its status is COMPLETED again, then check `result.resultVersion`: a new version is the result of the re-run. If it is unchanged and `decisions.questions[].answer.rerun.notKeptReason` is set, the result of the re-run was not kept and the earlier result stands.
+	//
+	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/model-migration/{migrationId}/question/{questionId}/answer (the `PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` operationId).
+	PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithResponse(ctx context.Context, migrationId string, questionId string, body PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse, error)
 
 	// PutV1ModelMigrationByMigrationIdSpendCapWithBodyWithResponse Change the spending cap of a model migration
 	//
@@ -103224,7 +106248,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1SimulationGenerationsResourcesWithBodyWithResponse Generate simulation resources
 	//
-	// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
+	// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. New agents get one by themselves, with no calls placed. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. The exception is the first run allowed to explore after generations that placed no calls: it calls the agent, then adds what the calls show. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -103233,7 +106257,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1SimulationGenerationsResourcesWithResponse Generate simulation resources
 	//
-	// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
+	// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. New agents get one by themselves, with no calls placed. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. The exception is the first run allowed to explore after generations that placed no calls: it calls the agent, then adds what the calls show. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -105752,6 +108776,86 @@ func (r PutV1AgentByAgentIdResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r PutV1AgentByAgentIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV1AgentByAgentIdAutoimproveSuiteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data AgentAutoimproveSuite `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1AgentByAgentIdAutoimproveSuiteResponse) GetJSON200() *struct {
+	Data AgentAutoimproveSuite `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1AgentByAgentIdAutoimproveSuiteResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1AgentByAgentIdAutoimproveSuiteResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1AgentByAgentIdAutoimproveSuiteResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r GetV1AgentByAgentIdAutoimproveSuiteResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1AgentByAgentIdAutoimproveSuiteResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1AgentByAgentIdAutoimproveSuiteResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1AgentByAgentIdAutoimproveSuiteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1AgentByAgentIdAutoimproveSuiteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1AgentByAgentIdAutoimproveSuiteResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -123529,7 +126633,7 @@ type GetV1ModelMigrationModelsResponse struct {
 	HTTPResponse *http.Response
 	// JSON200 the response for an HTTP 200 `application/json` response
 	JSON200 *struct {
-		// Data The models a migration can be started with. `canBeCurrent`: can be named as the model in use. `canBeTested`: can be a candidate. A model with either false is listed with its `blockedReason`. A reasoning effort with `needsResponsesApi` can only be asked for on the Responses API.
+		// Data The models a migration can be started with. `canBeCurrent`: can be named as the model in use. `canBeTested`: can be a candidate. A model with either false is listed with its `blockedReason`. A reasoning effort with `needsResponsesApi` can only be asked for on the Responses API. A model whose `chatCompletionsTools` is `ONLY_WITHOUT_REASONING` calls tools on Chat Completions only at reasoning effort `none`, so a setting of it that reasons needs the Responses API when the file's requests have tools.
 		Data ModelMigrationModelOptions `json:"data"`
 	}
 	// JSON401 the response for an HTTP 401 `application/json` response
@@ -123544,7 +126648,7 @@ type GetV1ModelMigrationModelsResponse struct {
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
 func (r GetV1ModelMigrationModelsResponse) GetJSON200() *struct {
-	// Data The models a migration can be started with. `canBeCurrent`: can be named as the model in use. `canBeTested`: can be a candidate. A model with either false is listed with its `blockedReason`. A reasoning effort with `needsResponsesApi` can only be asked for on the Responses API.
+	// Data The models a migration can be started with. `canBeCurrent`: can be named as the model in use. `canBeTested`: can be a candidate. A model with either false is listed with its `blockedReason`. A reasoning effort with `needsResponsesApi` can only be asked for on the Responses API. A model whose `chatCompletionsTools` is `ONLY_WITHOUT_REASONING` calls tools on Chat Completions only at reasoning effort `none`, so a setting of it that reasons needs the Responses API when the file's requests have tools.
 	Data ModelMigrationModelOptions `json:"data"`
 } {
 	return r.JSON200
@@ -124317,6 +127421,198 @@ func (r PostV1ModelMigrationByMigrationIdFinishResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r PostV1ModelMigrationByMigrationIdFinishResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data One model migration with its run and its result
+		Data ModelMigrationDetail `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON200() *struct {
+	// Data One model migration with its run and its result
+	Data ModelMigrationDetail `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data One model migration with its run and its result
+		Data ModelMigrationDetail `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON200() *struct {
+	// Data One model migration with its run and its result
+	Data ModelMigrationDetail `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON402() *ErrorResponse {
+	return r.JSON402
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -132319,7 +135615,7 @@ func (c *ClientWithResponses) GetV1AgentWithResponse(ctx context.Context, params
 
 // PostV1AgentWithBodyWithResponse Create an agent
 //
-// Creates a new agent for the authenticated project.
+// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -132334,7 +135630,7 @@ func (c *ClientWithResponses) PostV1AgentWithBodyWithResponse(ctx context.Contex
 
 // PostV1AgentWithResponse Create an agent
 //
-// Creates a new agent for the authenticated project.
+// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -132477,7 +135773,7 @@ func (c *ClientWithResponses) DeleteV1AgentConfigByKeyStagingWithResponse(ctx co
 
 // PostV1AgentBuildWithBodyWithResponse Build a Roark-hosted agent
 //
-// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -132492,7 +135788,7 @@ func (c *ClientWithResponses) PostV1AgentBuildWithBodyWithResponse(ctx context.C
 
 // PostV1AgentBuildWithResponse Build a Roark-hosted agent
 //
-// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background, with billed practice calls, unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -132668,6 +135964,21 @@ func (c *ClientWithResponses) PutV1AgentByAgentIdWithResponse(ctx context.Contex
 		return nil, err
 	}
 	return ParsePutV1AgentByAgentIdResponse(rsp)
+}
+
+// GetV1AgentByAgentIdAutoimproveSuiteWithResponse Get an agent's Autoimprove suite
+//
+// The test cases Roark runs before it offers an Autoimprove job, so a job cannot break what earlier jobs repaired: each case with its checks, its issue's severity and its last result, and the suite's latest changes with the reason for each. Roark keeps the suite; it cannot be changed through the API. Needs the `agent:read`, `issue:read`, `metric:read` and `simulation:read` permissions.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/agent/{agentId}/autoimprove-suite (the `GetV1AgentByAgentIdAutoimproveSuite` operationId).
+func (c *ClientWithResponses) GetV1AgentByAgentIdAutoimproveSuiteWithResponse(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*GetV1AgentByAgentIdAutoimproveSuiteResponse, error) {
+	rsp, err := c.GetV1AgentByAgentIdAutoimproveSuite(ctx, agentId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1AgentByAgentIdAutoimproveSuiteResponse(rsp)
 }
 
 // PostV1AgentByAgentIdConversationsWithBodyWithResponse Start a conversation with an agent
@@ -133064,7 +136375,7 @@ func (c *ClientWithResponses) GetV1AutoimproveJobWithResponse(ctx context.Contex
 //
 // An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 //
-// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
+// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it. With issueId and no objectiveMetricDefinitionId, the job starts with the defaults of a one-click issue fix: the issue's check (or one Roark writes from it), a 90% pass rate and at most 50 simulated calls. It is refused with 409 when the agent cannot take a fix now (code improvement_cannot_start) or a job is live for it (code improvement_fix_already_running), with the reason in the message.
 //
 // The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 //
@@ -133085,7 +136396,7 @@ func (c *ClientWithResponses) PostV1AutoimproveJobWithBodyWithResponse(ctx conte
 //
 // An agent on a provider (Vapi, Retell, or ElevenLabs) requires an active integration with agent config writes enabled. An agent hosted on Roark requires nothing else. One live job per agent: starting a second returns a conflict.
 //
-// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it.
+// Pass issueId to fix an issue. The issue must be in this project and its conversations with the agent; the job is then the issue's fix, and Roark starts no automatic fix for it. With issueId and no objectiveMetricDefinitionId, the job starts with the defaults of a one-click issue fix: the issue's check (or one Roark writes from it), a 90% pass rate and at most 50 simulated calls. It is refused with 409 when the agent cannot take a fix now (code improvement_cannot_start) or a job is live for it (code improvement_fix_already_running), with the reason in the message.
 //
 // The job runs asynchronously; poll GET /v1/autoimprove/job/{jobId} or watch it in the dashboard. When its status is NEEDS_INPUT, answer via the answer endpoint; when AWAITING_PROMOTE, promote or dismiss.
 //
@@ -136520,7 +139831,7 @@ func (c *ClientWithResponses) PostV1ModelMigrationWithResponse(ctx context.Conte
 //
 // What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
 //
-// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the top of the estimate, as the spending cap unless you want it to stop sooner. A run never spends more than its cap: one that reaches it stops as `STOPPED_AT_SPEND_CAP`, and carries on from where it stopped when the cap is raised.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -136537,7 +139848,7 @@ func (c *ClientWithResponses) PostV1ModelMigrationEstimateWithBodyWithResponse(c
 //
 // What a model migration would cost with these choices, and what would stop its start. Takes the same choices as a start, minus the name, the confirmation and the cap. Reads what the check of the set kept: no model is called and nothing is stored.
 //
-// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the most the run can be charged, as the spending cap unless you want it to stop sooner.
+// `problems` lists what stops a start; empty means it can start. Use `totalHighUsdMicros`, the top of the estimate, as the spending cap unless you want it to stop sooner. A run never spends more than its cap: one that reaches it stops as `STOPPED_AT_SPEND_CAP`, and carries on from where it stopped when the cap is raised.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -136586,7 +139897,14 @@ func (c *ClientWithResponses) GetV1ModelMigrationReplaySetWithResponse(ctx conte
 //
 // Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
 //
-// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+// The file is JSON Lines (one record a line), one JSON document (an array of records, or one record), or a zip of `.json`, `.jsonl` and `.ndjson` files. A record can be:
+//
+// - Roark's own recorded request: an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings.
+// - A batch API input line. Its answer is the output line with the same `custom_id`; in a zip, input and output files pair by name, such as `input/b1.jsonl` and `output/b1.jsonl`.
+// - A logged request with its answer beside it.
+// - In a zip, a call-trace package: a `manifest.json` naming the documents that hold the system prompts and tools, with the traces of the calls.
+//
+// The set's `format` and `shapes` say how the file was read. The requests are sent to the models exactly as they are in the file, so it must hold no caller details.
 //
 // Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
 //
@@ -136607,7 +139925,14 @@ func (c *ClientWithResponses) PostV1ModelMigrationReplaySetWithBodyWithResponse(
 //
 // Makes a set of recorded requests and returns a signed link to send its file to. A migration replays these requests on the models you compare.
 //
-// The file is newline-delimited JSON: one recorded request per line, each an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings. The requests are sent to the models exactly as uploaded, so the file must hold no caller details.
+// The file is JSON Lines (one record a line), one JSON document (an array of records, or one record), or a zip of `.json`, `.jsonl` and `.ndjson` files. A record can be:
+//
+// - Roark's own recorded request: an object with `conversationId` (the call or chat it was made on) and `request` (the body as it was sent to the model provider, `messages` for Chat Completions or `input` for Responses, with its `model`). Add `response` (the provider's whole answer, with its usage), `turn`, `kind`, `promptKey` and `timings` where you have them: a file without them is used with warnings.
+// - A batch API input line. Its answer is the output line with the same `custom_id`; in a zip, input and output files pair by name, such as `input/b1.jsonl` and `output/b1.jsonl`.
+// - A logged request with its answer beside it.
+// - In a zip, a call-trace package: a `manifest.json` naming the documents that hold the system prompts and tools, with the traces of the calls.
+//
+// The set's `format` and `shapes` say how the file was read. The requests are sent to the models exactly as they are in the file, so it must hold no caller details.
 //
 // Then: send the whole file as the body of one PUT to `upload.url`, with exactly the headers in `upload.headers`, before `upload.expiresAt` (15 minutes). Then call `POST /v1/model-migration/replay-set/{replaySetId}/submit`, and read the set until its status is READY or REFUSED.
 //
@@ -136662,7 +139987,7 @@ func (c *ClientWithResponses) PostV1ModelMigrationReplaySetByReplaySetIdSubmitWi
 //
 // While the status is PENDING or RUNNING, `run` says where it is: its `stage`, calls started and ended per stage and per model, what it has spent against `spendCapUsdMicros`, and the sides that stopped on a prompt (`stops`). Ask again every minute or so until it ends.
 //
-// Once COMPLETED, `result` has the verdict, each part of the pipeline with its figures, and the open questions only you can answer. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
+// Once COMPLETED, `result` is the whole report the result page shows: the verdict and the question it answers, the takeaways and highlights, each part of the pipeline and each prompt with its figures, speed, simulated conversations, prompt changes, coverage gaps, next steps, method notes, spend, and the open questions only you can answer. The requests one by one are on the result page. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -136737,6 +140062,61 @@ func (c *ClientWithResponses) PostV1ModelMigrationByMigrationIdFinishWithRespons
 		return nil, err
 	}
 	return ParsePostV1ModelMigrationByMigrationIdFinishResponse(rsp)
+}
+
+// DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithResponse Take back the answer to an open question of a model migration
+//
+// Takes back the current answer to one of `result.openQuestions`. It stays in `decisions.questions[].history`. Changes nothing when the question has no current answer. A re-run already started with the answer carries on.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/model-migration/{migrationId}/question/{questionId}/answer (the `DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` operationId).
+func (c *ClientWithResponses) DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithResponse(ctx context.Context, migrationId string, questionId string, reqEditors ...RequestEditorFn) (*DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse, error) {
+	rsp, err := c.DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer(ctx, migrationId, questionId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse(rsp)
+}
+
+// PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithBodyWithResponse Answer an open question of a model migration
+//
+// Saves an answer to one of `result.openQuestions` as the current one; the one before it stays in `decisions.questions[].history`. Send one of the question's `answers[].id`, or leave `answerId` out and say what instead in `note`. Send the `result.resultVersion` the answer was chosen on.
+//
+// An answer the result has measured changes `decisions.effectiveVerdict` at once. One that needs new runs waits on a re-run: without a cost Roark re-runs it by hand. For an answer in `run.answerRerunAnswers`, send its `rerun.highUsdMicros` as `confirmedRerunUsdMicros` to start the re-run now. Credit is held for it as for a start, it is charged like a run, and its result replaces this one when it finishes. Read the migration until its status is COMPLETED again, then check `result.resultVersion`: a new version is the result of the re-run. If it is unchanged and `decisions.questions[].answer.rerun.notKeptReason` is set, the result of the re-run was not kept and the earlier result stands.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration/{migrationId}/question/{questionId}/answer (the `PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithBodyWithResponse(ctx context.Context, migrationId string, questionId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse, error) {
+	rsp, err := c.PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithBody(ctx, migrationId, questionId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse(rsp)
+}
+
+// PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithResponse Answer an open question of a model migration
+//
+// Saves an answer to one of `result.openQuestions` as the current one; the one before it stays in `decisions.questions[].history`. Send one of the question's `answers[].id`, or leave `answerId` out and say what instead in `note`. Send the `result.resultVersion` the answer was chosen on.
+//
+// An answer the result has measured changes `decisions.effectiveVerdict` at once. One that needs new runs waits on a re-run: without a cost Roark re-runs it by hand. For an answer in `run.answerRerunAnswers`, send its `rerun.highUsdMicros` as `confirmedRerunUsdMicros` to start the re-run now. Credit is held for it as for a start, it is charged like a run, and its result replaces this one when it finishes. Read the migration until its status is COMPLETED again, then check `result.resultVersion`: a new version is the result of the re-run. If it is unchanged and `decisions.questions[].answer.rerun.notKeptReason` is set, the result of the re-run was not kept and the earlier result stands.
+//
+// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/model-migration/{migrationId}/question/{questionId}/answer (the `PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` operationId).
+func (c *ClientWithResponses) PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithResponse(ctx context.Context, migrationId string, questionId string, body PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse, error) {
+	rsp, err := c.PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer(ctx, migrationId, questionId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse(rsp)
 }
 
 // PutV1ModelMigrationByMigrationIdSpendCapWithBodyWithResponse Change the spending cap of a model migration
@@ -137507,7 +140887,7 @@ func (c *ClientWithResponses) GetV1SimulationGenerationsResourcesWithResponse(ct
 
 // PostV1SimulationGenerationsResourcesWithBodyWithResponse Generate simulation resources
 //
-// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
+// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. New agents get one by themselves, with no calls placed. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. The exception is the first run allowed to explore after generations that placed no calls: it calls the agent, then adds what the calls show. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -137522,7 +140902,7 @@ func (c *ClientWithResponses) PostV1SimulationGenerationsResourcesWithBodyWithRe
 
 // PostV1SimulationGenerationsResourcesWithResponse Generate simulation resources
 //
-// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
+// Works out what to test for an existing agent, then creates the customer flows, metrics and checks to simulate it, and a run plan that runs them. It does not create or change the agent. It also reads the agent's recent production calls and open issues. New agents get one by themselves, with no calls placed. Run it again and it builds on what earlier generations made, adding only what changed; when nothing has, it finishes straight away and says so. The exception is the first run allowed to explore after generations that placed no calls: it calls the agent, then adds what the calls show. Runs in the background: watch the `simulation.resource_generation.completed` webhook, or poll `GET /v1/simulation/generations/resources/{generationId}`. Takes one agent for now. Refused while another generation for the agent is running. Needs the 'simulation:create' and 'metric:create' permissions. Exploration also needs 'simulation:run', and is turned off for keys without it unless explore.enabled is set.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -139929,6 +143309,69 @@ func ParsePutV1AgentByAgentIdResponse(rsp *http.Response) (*PutV1AgentByAgentIdR
 			return nil, err
 		}
 		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1AgentByAgentIdAutoimproveSuiteResponse parses an HTTP response from a GetV1AgentByAgentIdAutoimproveSuiteWithResponse call
+func ParseGetV1AgentByAgentIdAutoimproveSuiteResponse(rsp *http.Response) (*GetV1AgentByAgentIdAutoimproveSuiteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1AgentByAgentIdAutoimproveSuiteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data AgentAutoimproveSuite `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
 		var dest ErrorResponse
@@ -152731,7 +156174,7 @@ func ParseGetV1ModelMigrationModelsResponse(rsp *http.Response) (*GetV1ModelMigr
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest struct {
-			// Data The models a migration can be started with. `canBeCurrent`: can be named as the model in use. `canBeTested`: can be a candidate. A model with either false is listed with its `blockedReason`. A reasoning effort with `needsResponsesApi` can only be asked for on the Responses API.
+			// Data The models a migration can be started with. `canBeCurrent`: can be named as the model in use. `canBeTested`: can be a candidate. A model with either false is listed with its `blockedReason`. A reasoning effort with `needsResponsesApi` can only be asked for on the Responses API. A model whose `chatCompletionsTools` is `ONLY_WITHOUT_REASONING` calls tools on Chat Completions only at reasoning effort `none`, so a setting of it that reasons needs the Responses API when the file's requests have tools.
 			Data ModelMigrationModelOptions `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -153312,6 +156755,162 @@ func ParsePostV1ModelMigrationByMigrationIdFinishResponse(rsp *http.Response) (*
 			return nil, err
 		}
 		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse parses an HTTP response from a DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithResponse call
+func ParseDeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse(rsp *http.Response) (*DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data One model migration with its run and its result
+			Data ModelMigrationDetail `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse parses an HTTP response from a PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerWithResponse call
+func ParsePostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse(rsp *http.Response) (*PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data One model migration with its run and its result
+			Data ModelMigrationDetail `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
 		var dest ErrorResponse

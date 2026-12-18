@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.36.0, 2026-12-18
+
+- Added `GetV1AgentByAgentIdAutoimproveSuite` and `GetV1AgentByAgentIdAutoimproveSuiteWithResponse` on the client, with the new types `AgentAutoimproveSuite`, `AutoimproveSuiteCase` and `AutoimproveSuiteChange` and their kind, severity, outcome and decided-by enums.
+- Added `PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` (plus `WithBody` and `WithResponse` variants) and `DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer` (plus `WithResponse`), with the new `AnswerModelMigrationQuestionInput` type.
+- Added `SavedTestsCasesChecked`, `SavedTestsCasesTotal` and `SavedTestsRetryRunPlanJobId` to `AutoimproveJob` and `AutoimproveJobDetail`.
+- Added `Facts` and `QuestionKind` (`AutoimproveLogEntryQuestionKind`, value `FACT`) to `AutoimproveLogEntry`. The struct is no longer comparable with `==`.
+- Changed `CreateAutoimproveJobInput.ObjectiveLabel` from `string` to `*string` and `ObjectiveMetricDefinitionId` from `uuid.UUID` to `*types.UUID`.
+- Changed the inline struct shapes of `ModelMigration.ComparedSettings` (new `HelperReasoningEffort`), `ModelMigrationDetail.ComparedSettings`, `ModelMigrationEstimate.Settings`, `ModelMigrationEstimate.UnknownRecordedNames`, `ModelMigrationReplaySet.Prompts`, `ModelMigrationResult` and `ModelMigrationRun` fields.
+- Changed the inline struct shapes of `IssueConversation.Cause`, `LiveReportDocument.Document`, `LiveReportDocumentDetail.Document` and `SimulationResourceGeneration.Explore`.
+
 ## v0.35.2, 2026-12-17
 
 - Regenerated the generated code (1 file changed, 6996 insertions(+), 388 deletions(-)).

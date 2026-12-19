@@ -34,6 +34,48 @@ func (e AgentCascadeModelConfigType) Valid() bool {
 	}
 }
 
+// Defines values for AgentConfigAutoimproveLocked.
+const (
+	AgentConfigAutoimproveLockedCALLSETTINGS AgentConfigAutoimproveLocked = "CALL_SETTINGS"
+	AgentConfigAutoimproveLockedLANGUAGE     AgentConfigAutoimproveLocked = "LANGUAGE"
+	AgentConfigAutoimproveLockedLLMMODEL     AgentConfigAutoimproveLocked = "LLM_MODEL"
+	AgentConfigAutoimproveLockedOTHER        AgentConfigAutoimproveLocked = "OTHER"
+	AgentConfigAutoimproveLockedPROMPT       AgentConfigAutoimproveLocked = "PROMPT"
+	AgentConfigAutoimproveLockedSUBAGENTS    AgentConfigAutoimproveLocked = "SUB_AGENTS"
+	AgentConfigAutoimproveLockedTOOLS        AgentConfigAutoimproveLocked = "TOOLS"
+	AgentConfigAutoimproveLockedTRANSCRIBER  AgentConfigAutoimproveLocked = "TRANSCRIBER"
+	AgentConfigAutoimproveLockedTURNTAKING   AgentConfigAutoimproveLocked = "TURN_TAKING"
+	AgentConfigAutoimproveLockedVOICE        AgentConfigAutoimproveLocked = "VOICE"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigAutoimproveLocked enum.
+func (e AgentConfigAutoimproveLocked) Valid() bool {
+	switch e {
+	case AgentConfigAutoimproveLockedCALLSETTINGS:
+		return true
+	case AgentConfigAutoimproveLockedLANGUAGE:
+		return true
+	case AgentConfigAutoimproveLockedLLMMODEL:
+		return true
+	case AgentConfigAutoimproveLockedOTHER:
+		return true
+	case AgentConfigAutoimproveLockedPROMPT:
+		return true
+	case AgentConfigAutoimproveLockedSUBAGENTS:
+		return true
+	case AgentConfigAutoimproveLockedTOOLS:
+		return true
+	case AgentConfigAutoimproveLockedTRANSCRIBER:
+		return true
+	case AgentConfigAutoimproveLockedTURNTAKING:
+		return true
+	case AgentConfigAutoimproveLockedVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentConfigEndpointsDirection.
 const (
 	AgentConfigEndpointsDirectionINCOMING            AgentConfigEndpointsDirection = "INCOMING"
@@ -4237,6 +4279,11 @@ func (e CallCostLineQuantityUnit) Valid() bool {
 // Defines values for CallCostLineSource.
 const (
 	CallCostLineSourceAIAGENT              CallCostLineSource = "AI_AGENT"
+	CallCostLineSourceBUILDLLM             CallCostLineSource = "BUILD_LLM"
+	CallCostLineSourceBUILDPLATFORMFEE     CallCostLineSource = "BUILD_PLATFORM_FEE"
+	CallCostLineSourceBUILDSTT             CallCostLineSource = "BUILD_STT"
+	CallCostLineSourceBUILDTELEPHONY       CallCostLineSource = "BUILD_TELEPHONY"
+	CallCostLineSourceBUILDTTS             CallCostLineSource = "BUILD_TTS"
 	CallCostLineSourceHOSTEDAGENTLLM       CallCostLineSource = "HOSTED_AGENT_LLM"
 	CallCostLineSourceHOSTEDAGENTSTT       CallCostLineSource = "HOSTED_AGENT_STT"
 	CallCostLineSourceHOSTEDAGENTTELEPHONY CallCostLineSource = "HOSTED_AGENT_TELEPHONY"
@@ -4258,6 +4305,16 @@ const (
 func (e CallCostLineSource) Valid() bool {
 	switch e {
 	case CallCostLineSourceAIAGENT:
+		return true
+	case CallCostLineSourceBUILDLLM:
+		return true
+	case CallCostLineSourceBUILDPLATFORMFEE:
+		return true
+	case CallCostLineSourceBUILDSTT:
+		return true
+	case CallCostLineSourceBUILDTELEPHONY:
+		return true
+	case CallCostLineSourceBUILDTTS:
 		return true
 	case CallCostLineSourceHOSTEDAGENTLLM:
 		return true
@@ -5176,6 +5233,11 @@ func (e ConversationStatus) Valid() bool {
 // Defines values for CostBreakdownItemSource.
 const (
 	CostBreakdownItemSourceAIAGENT              CostBreakdownItemSource = "AI_AGENT"
+	CostBreakdownItemSourceBUILDLLM             CostBreakdownItemSource = "BUILD_LLM"
+	CostBreakdownItemSourceBUILDPLATFORMFEE     CostBreakdownItemSource = "BUILD_PLATFORM_FEE"
+	CostBreakdownItemSourceBUILDSTT             CostBreakdownItemSource = "BUILD_STT"
+	CostBreakdownItemSourceBUILDTELEPHONY       CostBreakdownItemSource = "BUILD_TELEPHONY"
+	CostBreakdownItemSourceBUILDTTS             CostBreakdownItemSource = "BUILD_TTS"
 	CostBreakdownItemSourceHOSTEDAGENTLLM       CostBreakdownItemSource = "HOSTED_AGENT_LLM"
 	CostBreakdownItemSourceHOSTEDAGENTSTT       CostBreakdownItemSource = "HOSTED_AGENT_STT"
 	CostBreakdownItemSourceHOSTEDAGENTTELEPHONY CostBreakdownItemSource = "HOSTED_AGENT_TELEPHONY"
@@ -5197,6 +5259,16 @@ const (
 func (e CostBreakdownItemSource) Valid() bool {
 	switch e {
 	case CostBreakdownItemSourceAIAGENT:
+		return true
+	case CostBreakdownItemSourceBUILDLLM:
+		return true
+	case CostBreakdownItemSourceBUILDPLATFORMFEE:
+		return true
+	case CostBreakdownItemSourceBUILDSTT:
+		return true
+	case CostBreakdownItemSourceBUILDTELEPHONY:
+		return true
+	case CostBreakdownItemSourceBUILDTTS:
 		return true
 	case CostBreakdownItemSourceHOSTEDAGENTLLM:
 		return true
@@ -19117,6 +19189,30 @@ func (e ModelMigrationResultDecisionOutcomesVerdictOutcome) Valid() bool {
 	}
 }
 
+// Defines values for ModelMigrationResultDownloadsKind.
+const (
+	ModelMigrationResultDownloadsKindCHANGELIST  ModelMigrationResultDownloadsKind = "CHANGE_LIST"
+	ModelMigrationResultDownloadsKindPROMPTS     ModelMigrationResultDownloadsKind = "PROMPTS"
+	ModelMigrationResultDownloadsKindRERUNKIT    ModelMigrationResultDownloadsKind = "RERUN_KIT"
+	ModelMigrationResultDownloadsKindTRANSCRIPTS ModelMigrationResultDownloadsKind = "TRANSCRIPTS"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationResultDownloadsKind enum.
+func (e ModelMigrationResultDownloadsKind) Valid() bool {
+	switch e {
+	case ModelMigrationResultDownloadsKindCHANGELIST:
+		return true
+	case ModelMigrationResultDownloadsKindPROMPTS:
+		return true
+	case ModelMigrationResultDownloadsKindRERUNKIT:
+		return true
+	case ModelMigrationResultDownloadsKindTRANSCRIPTS:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ModelMigrationResultEvidence.
 const (
 	ModelMigrationResultEvidenceRECORDEDREQUESTSANDSIMULATION ModelMigrationResultEvidence = "RECORDED_REQUESTS_AND_SIMULATION"
@@ -19766,6 +19862,7 @@ func (e ModelMigrationRunEstimateAtStartNotSimulatedReason) Valid() bool {
 const (
 	ModelMigrationRunFailureCodeINTERNAL            ModelMigrationRunFailureCode = "INTERNAL"
 	ModelMigrationRunFailureCodeMODELACCESSREFUSED  ModelMigrationRunFailureCode = "MODEL_ACCESS_REFUSED"
+	ModelMigrationRunFailureCodePROVIDEROUTOFCREDIT ModelMigrationRunFailureCode = "PROVIDER_OUT_OF_CREDIT"
 	ModelMigrationRunFailureCodePROVIDERUNAVAILABLE ModelMigrationRunFailureCode = "PROVIDER_UNAVAILABLE"
 	ModelMigrationRunFailureCodeREQUESTREJECTED     ModelMigrationRunFailureCode = "REQUEST_REJECTED"
 	ModelMigrationRunFailureCodeRESULTNOTWRITTEN    ModelMigrationRunFailureCode = "RESULT_NOT_WRITTEN"
@@ -19778,6 +19875,8 @@ func (e ModelMigrationRunFailureCode) Valid() bool {
 	case ModelMigrationRunFailureCodeINTERNAL:
 		return true
 	case ModelMigrationRunFailureCodeMODELACCESSREFUSED:
+		return true
+	case ModelMigrationRunFailureCodePROVIDEROUTOFCREDIT:
 		return true
 	case ModelMigrationRunFailureCodePROVIDERUNAVAILABLE:
 		return true
@@ -29746,6 +29845,11 @@ func (e UpdateRunPlanInputExecutionMode) Valid() bool {
 // Defines values for UsageCostTypeSource.
 const (
 	UsageCostTypeSourceAIAGENT              UsageCostTypeSource = "AI_AGENT"
+	UsageCostTypeSourceBUILDLLM             UsageCostTypeSource = "BUILD_LLM"
+	UsageCostTypeSourceBUILDPLATFORMFEE     UsageCostTypeSource = "BUILD_PLATFORM_FEE"
+	UsageCostTypeSourceBUILDSTT             UsageCostTypeSource = "BUILD_STT"
+	UsageCostTypeSourceBUILDTELEPHONY       UsageCostTypeSource = "BUILD_TELEPHONY"
+	UsageCostTypeSourceBUILDTTS             UsageCostTypeSource = "BUILD_TTS"
 	UsageCostTypeSourceHOSTEDAGENTLLM       UsageCostTypeSource = "HOSTED_AGENT_LLM"
 	UsageCostTypeSourceHOSTEDAGENTSTT       UsageCostTypeSource = "HOSTED_AGENT_STT"
 	UsageCostTypeSourceHOSTEDAGENTTELEPHONY UsageCostTypeSource = "HOSTED_AGENT_TELEPHONY"
@@ -29767,6 +29871,16 @@ const (
 func (e UsageCostTypeSource) Valid() bool {
 	switch e {
 	case UsageCostTypeSourceAIAGENT:
+		return true
+	case UsageCostTypeSourceBUILDLLM:
+		return true
+	case UsageCostTypeSourceBUILDPLATFORMFEE:
+		return true
+	case UsageCostTypeSourceBUILDSTT:
+		return true
+	case UsageCostTypeSourceBUILDTELEPHONY:
+		return true
+	case UsageCostTypeSourceBUILDTTS:
 		return true
 	case UsageCostTypeSourceHOSTEDAGENTLLM:
 		return true
@@ -30652,6 +30766,48 @@ func (e WriteManagedConfigRequestChannel) Valid() bool {
 	}
 }
 
+// Defines values for GetV1Agent200JSONResponseBodyDataAutoimproveLocked.
+const (
+	GetV1Agent200JSONResponseBodyDataAutoimproveLockedCALLSETTINGS GetV1Agent200JSONResponseBodyDataAutoimproveLocked = "CALL_SETTINGS"
+	GetV1Agent200JSONResponseBodyDataAutoimproveLockedLANGUAGE     GetV1Agent200JSONResponseBodyDataAutoimproveLocked = "LANGUAGE"
+	GetV1Agent200JSONResponseBodyDataAutoimproveLockedLLMMODEL     GetV1Agent200JSONResponseBodyDataAutoimproveLocked = "LLM_MODEL"
+	GetV1Agent200JSONResponseBodyDataAutoimproveLockedOTHER        GetV1Agent200JSONResponseBodyDataAutoimproveLocked = "OTHER"
+	GetV1Agent200JSONResponseBodyDataAutoimproveLockedPROMPT       GetV1Agent200JSONResponseBodyDataAutoimproveLocked = "PROMPT"
+	GetV1Agent200JSONResponseBodyDataAutoimproveLockedSUBAGENTS    GetV1Agent200JSONResponseBodyDataAutoimproveLocked = "SUB_AGENTS"
+	GetV1Agent200JSONResponseBodyDataAutoimproveLockedTOOLS        GetV1Agent200JSONResponseBodyDataAutoimproveLocked = "TOOLS"
+	GetV1Agent200JSONResponseBodyDataAutoimproveLockedTRANSCRIBER  GetV1Agent200JSONResponseBodyDataAutoimproveLocked = "TRANSCRIBER"
+	GetV1Agent200JSONResponseBodyDataAutoimproveLockedTURNTAKING   GetV1Agent200JSONResponseBodyDataAutoimproveLocked = "TURN_TAKING"
+	GetV1Agent200JSONResponseBodyDataAutoimproveLockedVOICE        GetV1Agent200JSONResponseBodyDataAutoimproveLocked = "VOICE"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Agent200JSONResponseBodyDataAutoimproveLocked enum.
+func (e GetV1Agent200JSONResponseBodyDataAutoimproveLocked) Valid() bool {
+	switch e {
+	case GetV1Agent200JSONResponseBodyDataAutoimproveLockedCALLSETTINGS:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveLockedLANGUAGE:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveLockedLLMMODEL:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveLockedOTHER:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveLockedPROMPT:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveLockedSUBAGENTS:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveLockedTOOLS:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveLockedTRANSCRIBER:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveLockedTURNTAKING:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveLockedVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1Agent200JSONResponseBodyDataCapabilities.
 const (
 	GetV1Agent200JSONResponseBodyDataCapabilitiesACCOUNTMANAGEMENT    GetV1Agent200JSONResponseBodyDataCapabilities = "ACCOUNT_MANAGEMENT"
@@ -30862,6 +31018,48 @@ func (e PostV1AgentJSONBodyIndustry) Valid() bool {
 	case PostV1AgentJSONBodyIndustryTRAVELANDHOSPITALITY:
 		return true
 	case PostV1AgentJSONBodyIndustryUTILITIES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1Agent201JSONResponseBodyDataAutoimproveLocked.
+const (
+	PostV1Agent201JSONResponseBodyDataAutoimproveLockedCALLSETTINGS PostV1Agent201JSONResponseBodyDataAutoimproveLocked = "CALL_SETTINGS"
+	PostV1Agent201JSONResponseBodyDataAutoimproveLockedLANGUAGE     PostV1Agent201JSONResponseBodyDataAutoimproveLocked = "LANGUAGE"
+	PostV1Agent201JSONResponseBodyDataAutoimproveLockedLLMMODEL     PostV1Agent201JSONResponseBodyDataAutoimproveLocked = "LLM_MODEL"
+	PostV1Agent201JSONResponseBodyDataAutoimproveLockedOTHER        PostV1Agent201JSONResponseBodyDataAutoimproveLocked = "OTHER"
+	PostV1Agent201JSONResponseBodyDataAutoimproveLockedPROMPT       PostV1Agent201JSONResponseBodyDataAutoimproveLocked = "PROMPT"
+	PostV1Agent201JSONResponseBodyDataAutoimproveLockedSUBAGENTS    PostV1Agent201JSONResponseBodyDataAutoimproveLocked = "SUB_AGENTS"
+	PostV1Agent201JSONResponseBodyDataAutoimproveLockedTOOLS        PostV1Agent201JSONResponseBodyDataAutoimproveLocked = "TOOLS"
+	PostV1Agent201JSONResponseBodyDataAutoimproveLockedTRANSCRIBER  PostV1Agent201JSONResponseBodyDataAutoimproveLocked = "TRANSCRIBER"
+	PostV1Agent201JSONResponseBodyDataAutoimproveLockedTURNTAKING   PostV1Agent201JSONResponseBodyDataAutoimproveLocked = "TURN_TAKING"
+	PostV1Agent201JSONResponseBodyDataAutoimproveLockedVOICE        PostV1Agent201JSONResponseBodyDataAutoimproveLocked = "VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1Agent201JSONResponseBodyDataAutoimproveLocked enum.
+func (e PostV1Agent201JSONResponseBodyDataAutoimproveLocked) Valid() bool {
+	switch e {
+	case PostV1Agent201JSONResponseBodyDataAutoimproveLockedCALLSETTINGS:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveLockedLANGUAGE:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveLockedLLMMODEL:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveLockedOTHER:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveLockedPROMPT:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveLockedSUBAGENTS:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveLockedTOOLS:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveLockedTRANSCRIBER:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveLockedTURNTAKING:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveLockedVOICE:
 		return true
 	default:
 		return false
@@ -31207,6 +31405,48 @@ func (e PostV1AgentBuildJSONBodyTtsProvider) Valid() bool {
 	}
 }
 
+// Defines values for PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked.
+const (
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedCALLSETTINGS PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "CALL_SETTINGS"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedLANGUAGE     PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "LANGUAGE"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedLLMMODEL     PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "LLM_MODEL"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedOTHER        PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "OTHER"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedPROMPT       PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "PROMPT"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedSUBAGENTS    PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "SUB_AGENTS"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedTOOLS        PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "TOOLS"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedTRANSCRIBER  PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "TRANSCRIBER"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedTURNTAKING   PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "TURN_TAKING"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedVOICE        PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked enum.
+func (e PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked) Valid() bool {
+	switch e {
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedCALLSETTINGS:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedLANGUAGE:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedLLMMODEL:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedOTHER:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedPROMPT:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedSUBAGENTS:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedTOOLS:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedTRANSCRIBER:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedTURNTAKING:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1AgentBuild201JSONResponseBodyDataCapabilities.
 const (
 	PostV1AgentBuild201JSONResponseBodyDataCapabilitiesACCOUNTMANAGEMENT    PostV1AgentBuild201JSONResponseBodyDataCapabilities = "ACCOUNT_MANAGEMENT"
@@ -31330,6 +31570,48 @@ func (e DeleteV1AgentByAgentId200JSONResponseBodyDataDeleted) Valid() bool {
 	}
 }
 
+// Defines values for GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked.
+const (
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedCALLSETTINGS GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "CALL_SETTINGS"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedLANGUAGE     GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "LANGUAGE"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedLLMMODEL     GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "LLM_MODEL"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedOTHER        GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "OTHER"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedPROMPT       GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "PROMPT"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedSUBAGENTS    GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "SUB_AGENTS"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedTOOLS        GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "TOOLS"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedTRANSCRIBER  GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "TRANSCRIBER"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedTURNTAKING   GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "TURN_TAKING"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedVOICE        GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "VOICE"
+)
+
+// Valid indicates whether the value is a known member of the GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked enum.
+func (e GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked) Valid() bool {
+	switch e {
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedCALLSETTINGS:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedLANGUAGE:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedLLMMODEL:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedOTHER:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedPROMPT:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedSUBAGENTS:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedTOOLS:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedTRANSCRIBER:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedTURNTAKING:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1AgentByAgentId200JSONResponseBodyDataCapabilities.
 const (
 	GetV1AgentByAgentId200JSONResponseBodyDataCapabilitiesACCOUNTMANAGEMENT    GetV1AgentByAgentId200JSONResponseBodyDataCapabilities = "ACCOUNT_MANAGEMENT"
@@ -31438,6 +31720,48 @@ func (e GetV1AgentByAgentId200JSONResponseBodyDataIndustry) Valid() bool {
 	}
 }
 
+// Defines values for PutV1AgentByAgentIdJSONBodyAutoimproveLocked.
+const (
+	PutV1AgentByAgentIdJSONBodyAutoimproveLockedCALLSETTINGS PutV1AgentByAgentIdJSONBodyAutoimproveLocked = "CALL_SETTINGS"
+	PutV1AgentByAgentIdJSONBodyAutoimproveLockedLANGUAGE     PutV1AgentByAgentIdJSONBodyAutoimproveLocked = "LANGUAGE"
+	PutV1AgentByAgentIdJSONBodyAutoimproveLockedLLMMODEL     PutV1AgentByAgentIdJSONBodyAutoimproveLocked = "LLM_MODEL"
+	PutV1AgentByAgentIdJSONBodyAutoimproveLockedOTHER        PutV1AgentByAgentIdJSONBodyAutoimproveLocked = "OTHER"
+	PutV1AgentByAgentIdJSONBodyAutoimproveLockedPROMPT       PutV1AgentByAgentIdJSONBodyAutoimproveLocked = "PROMPT"
+	PutV1AgentByAgentIdJSONBodyAutoimproveLockedSUBAGENTS    PutV1AgentByAgentIdJSONBodyAutoimproveLocked = "SUB_AGENTS"
+	PutV1AgentByAgentIdJSONBodyAutoimproveLockedTOOLS        PutV1AgentByAgentIdJSONBodyAutoimproveLocked = "TOOLS"
+	PutV1AgentByAgentIdJSONBodyAutoimproveLockedTRANSCRIBER  PutV1AgentByAgentIdJSONBodyAutoimproveLocked = "TRANSCRIBER"
+	PutV1AgentByAgentIdJSONBodyAutoimproveLockedTURNTAKING   PutV1AgentByAgentIdJSONBodyAutoimproveLocked = "TURN_TAKING"
+	PutV1AgentByAgentIdJSONBodyAutoimproveLockedVOICE        PutV1AgentByAgentIdJSONBodyAutoimproveLocked = "VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodyAutoimproveLocked enum.
+func (e PutV1AgentByAgentIdJSONBodyAutoimproveLocked) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodyAutoimproveLockedCALLSETTINGS:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveLockedLANGUAGE:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveLockedLLMMODEL:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveLockedOTHER:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveLockedPROMPT:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveLockedSUBAGENTS:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveLockedTOOLS:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveLockedTRANSCRIBER:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveLockedTURNTAKING:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveLockedVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PutV1AgentByAgentIdJSONBodyCapabilities.
 const (
 	PutV1AgentByAgentIdJSONBodyCapabilitiesACCOUNTMANAGEMENT    PutV1AgentByAgentIdJSONBodyCapabilities = "ACCOUNT_MANAGEMENT"
@@ -31540,6 +31864,48 @@ func (e PutV1AgentByAgentIdJSONBodyIndustry) Valid() bool {
 	case PutV1AgentByAgentIdJSONBodyIndustryTRAVELANDHOSPITALITY:
 		return true
 	case PutV1AgentByAgentIdJSONBodyIndustryUTILITIES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked.
+const (
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedCALLSETTINGS PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "CALL_SETTINGS"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedLANGUAGE     PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "LANGUAGE"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedLLMMODEL     PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "LLM_MODEL"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedOTHER        PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "OTHER"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedPROMPT       PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "PROMPT"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedSUBAGENTS    PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "SUB_AGENTS"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedTOOLS        PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "TOOLS"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedTRANSCRIBER  PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "TRANSCRIBER"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedTURNTAKING   PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "TURN_TAKING"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedVOICE        PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked enum.
+func (e PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedCALLSETTINGS:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedLANGUAGE:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedLLMMODEL:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedOTHER:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedPROMPT:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedSUBAGENTS:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedTOOLS:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedTRANSCRIBER:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedTURNTAKING:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedVOICE:
 		return true
 	default:
 		return false
@@ -35278,6 +35644,30 @@ func (e GetV1MetricPoliciesParamsStatus) Valid() bool {
 	}
 }
 
+// Defines values for GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind.
+const (
+	GetV1ModelMigrationByMigrationIdDownloadByKindParamsKindCHANGELIST  GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind = "CHANGE_LIST"
+	GetV1ModelMigrationByMigrationIdDownloadByKindParamsKindPROMPTS     GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind = "PROMPTS"
+	GetV1ModelMigrationByMigrationIdDownloadByKindParamsKindRERUNKIT    GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind = "RERUN_KIT"
+	GetV1ModelMigrationByMigrationIdDownloadByKindParamsKindTRANSCRIPTS GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind = "TRANSCRIPTS"
+)
+
+// Valid indicates whether the value is a known member of the GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind enum.
+func (e GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind) Valid() bool {
+	switch e {
+	case GetV1ModelMigrationByMigrationIdDownloadByKindParamsKindCHANGELIST:
+		return true
+	case GetV1ModelMigrationByMigrationIdDownloadByKindParamsKindPROMPTS:
+		return true
+	case GetV1ModelMigrationByMigrationIdDownloadByKindParamsKindRERUNKIT:
+		return true
+	case GetV1ModelMigrationByMigrationIdDownloadByKindParamsKindTRANSCRIPTS:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1Persona200JSONResponseBodyDataAccent.
 const (
 	GetV1Persona200JSONResponseBodyDataAccentAU       GetV1Persona200JSONResponseBodyDataAccent = "AU"
@@ -38743,6 +39133,9 @@ type AgentCascadeModelConfigType string
 
 // AgentConfig defines model for AgentConfig.
 type AgentConfig struct {
+	Autoimprove *struct {
+		Locked []AgentConfigAutoimproveLocked `json:"locked"`
+	} `json:"autoimprove,omitempty"`
 	CustomId    *string `json:"customId,omitempty"`
 	Description *string `json:"description,omitempty"`
 	DisplayName *string `json:"displayName,omitempty"`
@@ -38776,6 +39169,9 @@ type AgentConfig struct {
 	} `json:"tts,omitempty"`
 	Voice *string `json:"voice,omitempty"`
 }
+
+// AgentConfigAutoimproveLocked defines model for AgentConfig.Autoimprove.Locked.
+type AgentConfigAutoimproveLocked string
 
 // AgentConfigEndpointsDirection defines model for AgentConfig.Endpoints.Direction.
 type AgentConfigEndpointsDirection string
@@ -42634,14 +43030,14 @@ type CostBreakdownItem struct {
 	// Quantity Units billed (see the line items for the unit).
 	Quantity float64 `json:"quantity"`
 
-	// Source The cost source, e.g. SIM_PLATFORM_FEE, SIM_LLM, METRIC.
+	// Source The cost source, e.g. SIM_PLATFORM_FEE, SIM_LLM, BUILD_PLATFORM_FEE, METRIC.
 	Source CostBreakdownItemSource `json:"source"`
 
 	// Surface SIMULATION or POST_CALL.
 	Surface CostBreakdownItemSurface `json:"surface"`
 }
 
-// CostBreakdownItemSource The cost source, e.g. SIM_PLATFORM_FEE, SIM_LLM, METRIC.
+// CostBreakdownItemSource The cost source, e.g. SIM_PLATFORM_FEE, SIM_LLM, BUILD_PLATFORM_FEE, METRIC.
 type CostBreakdownItemSource string
 
 // CostBreakdownItemSurface SIMULATION or POST_CALL.
@@ -48292,7 +48688,10 @@ type IssueConversation struct {
 	FirstObservedAt string `json:"firstObservedAt"`
 
 	// IsSimulated True when the conversation came from a Roark simulation
-	IsSimulated    bool   `json:"isSimulated"`
+	IsSimulated bool `json:"isSimulated"`
+
+	// IsTest True when the conversation is a test call or chat a person had with the agent from its page
+	IsTest         bool   `json:"isTest"`
 	LastObservedAt string `json:"lastObservedAt"`
 
 	// MetricValues What the issue holds against this conversation. For a trend alert, the alert's metric, worst first. For any other issue, the values its occurrences cite, such as a failing check's verdict.
@@ -51425,6 +51824,16 @@ type ModelMigrationDetailVerdict string
 // ModelMigrationDetailVerdictBasis RESULT: the verdict is the result's own. ANSWERS: it follows the answers given to the result's questions. WAITING_ON_RERUN: an answer needs a new run, so it is not known yet.
 type ModelMigrationDetailVerdictBasis string
 
+// ModelMigrationDownloadLink A link to one of a result's downloads
+type ModelMigrationDownloadLink struct {
+	// ExpiresAt When the link stops working, five minutes after it was made (ISO 8601).
+	ExpiresAt string `json:"expiresAt"`
+	FileName  string `json:"fileName"`
+
+	// Url The file. Needs no credential, and works until `expiresAt`.
+	Url string `json:"url"`
+}
+
 // ModelMigrationEstimate What a model migration would cost with these choices, and what stops its start. Worked out from the check of the set: no model is called.
 type ModelMigrationEstimate struct {
 	// ChargeBps Roark's charge on top of model cost, in hundredths of a percent.
@@ -52128,6 +52537,17 @@ type ModelMigrationResult struct {
 		When map[string]string `json:"when"`
 	} `json:"decisionOutcomes"`
 
+	// Downloads The files the result page offers to download, each with where to get its link.
+	Downloads []struct {
+		Description *string                           `json:"description"`
+		FileName    string                            `json:"fileName"`
+		Kind        ModelMigrationResultDownloadsKind `json:"kind"`
+		Label       string                            `json:"label"`
+
+		// Url GET it with your API key for a link to the file, as `GET /v1/model-migration/{migrationId}/download/{kind}` returns it.
+		Url string `json:"url"`
+	} `json:"downloads"`
+
 	// Evidence Null for an imported result, which says what it rests on in its own words.
 	Evidence *ModelMigrationResultEvidence `json:"evidence"`
 
@@ -52515,6 +52935,9 @@ type ModelMigrationResultDecisionOutcomesTakeawaysGroup string
 // ModelMigrationResultDecisionOutcomesVerdictOutcome defines model for ModelMigrationResult.DecisionOutcomes.Verdict.Outcome.
 type ModelMigrationResultDecisionOutcomesVerdictOutcome string
 
+// ModelMigrationResultDownloadsKind defines model for ModelMigrationResult.Downloads.Kind.
+type ModelMigrationResultDownloadsKind string
+
 // ModelMigrationResultEvidence Null for an imported result, which says what it rests on in its own words.
 type ModelMigrationResultEvidence string
 
@@ -52652,7 +53075,7 @@ type ModelMigrationRun struct {
 	// EstimatedSpentUsdMicros The part of spentUsdMicros that is an estimate. In millionths of a dollar.
 	EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
 
-	// Failure Set while the status is FAILED. MODEL_ACCESS_REFUSED: a provider refused Roark's access to a model. REQUEST_REJECTED: a model refuses the requests as sent. PROVIDER_UNAVAILABLE: calls kept failing after their retries. RESULT_NOT_WRITTEN: every call was made and the result could not be written; finish it. RUN_NOT_ENABLED: starting migrations was switched off for the project while it ran. INTERNAL: a fault of Roark's own.
+	// Failure Set while the status is FAILED. MODEL_ACCESS_REFUSED: a provider refused Roark's access to a model. REQUEST_REJECTED: a model refuses the requests as sent. PROVIDER_UNAVAILABLE: calls kept failing after their retries, or every setting failed the access check. PROVIDER_OUT_OF_CREDIT: the model provider stopped accepting requests for this run; the calls it refused were not charged, and the run can be continued once it is back. RESULT_NOT_WRITTEN: every call was made and the result could not be written; finish it. RUN_NOT_ENABLED: starting migrations was switched off for the project while it ran. INTERNAL: a fault of Roark's own.
 	Failure *struct {
 		CanContinue bool                         `json:"canContinue"`
 		Code        ModelMigrationRunFailureCode `json:"code"`
@@ -52731,7 +53154,7 @@ type ModelMigrationRun struct {
 	// Stage Where the run is. Null until it has begun its first stage.
 	Stage *ModelMigrationRunStage `json:"stage"`
 
-	// StageResults Per stage that has ended, what it found, as figures.
+	// StageResults Per stage that has ended, what it found, as figures. A speed stage gives each side's median time to its first token on agent turns, and how many timed requests that median is of. The time limit is judged on each request's time against the model in use's on the same request, so the result's speed figures can differ from a ratio of two of these medians.
 	StageResults []struct {
 		Figures []struct {
 			CandidateIndex *int                                    `json:"candidateIndex"`
@@ -60549,14 +60972,14 @@ type UsageCostType struct {
 	// AmountUsdMicros Billable spend for this type, in micro-dollars.
 	AmountUsdMicros int `json:"amountUsdMicros"`
 
-	// Source The cost source, e.g. SIM_PLATFORM_FEE, SIM_LLM, SIM_TTS, SIM_STT, SIM_TELEPHONY, METRIC, or TRANSCRIPTION. These are the granular sources behind the Billing screen categories (SIM_* roll up into "Simulation").
+	// Source The cost source, e.g. SIM_PLATFORM_FEE, SIM_LLM, SIM_TTS, SIM_STT, SIM_TELEPHONY, BUILD_PLATFORM_FEE, BUILD_LLM, BUILD_TTS, BUILD_STT, BUILD_TELEPHONY, METRIC, or TRANSCRIPTION. These are the granular sources behind the Billing screen categories (SIM_* roll up into "Simulation", BUILD_* into "Build": calls to agents built on Roark).
 	Source UsageCostTypeSource `json:"source"`
 
 	// Surface Whether this cost came from a SIMULATION or a production call (POST_CALL).
 	Surface UsageCostTypeSurface `json:"surface"`
 }
 
-// UsageCostTypeSource The cost source, e.g. SIM_PLATFORM_FEE, SIM_LLM, SIM_TTS, SIM_STT, SIM_TELEPHONY, METRIC, or TRANSCRIPTION. These are the granular sources behind the Billing screen categories (SIM_* roll up into "Simulation").
+// UsageCostTypeSource The cost source, e.g. SIM_PLATFORM_FEE, SIM_LLM, SIM_TTS, SIM_STT, SIM_TELEPHONY, BUILD_PLATFORM_FEE, BUILD_LLM, BUILD_TTS, BUILD_STT, BUILD_TELEPHONY, METRIC, or TRANSCRIPTION. These are the granular sources behind the Billing screen categories (SIM_* roll up into "Simulation", BUILD_* into "Build": calls to agents built on Roark).
 type UsageCostTypeSource string
 
 // UsageCostTypeSurface Whether this cost came from a SIMULATION or a production call (POST_CALL).
@@ -60939,6 +61362,9 @@ type GetV1AgentParams struct {
 	SearchText *string `form:"searchText,omitempty" json:"searchText,omitempty"`
 }
 
+// GetV1Agent200JSONResponseBodyDataAutoimproveLocked defines parameters for GetV1Agent.
+type GetV1Agent200JSONResponseBodyDataAutoimproveLocked string
+
 // GetV1Agent200JSONResponseBodyDataCapabilities defines parameters for GetV1Agent.
 type GetV1Agent200JSONResponseBodyDataCapabilities string
 
@@ -60983,6 +61409,9 @@ type PostV1AgentJSONBodyCapabilities string
 
 // PostV1AgentJSONBodyIndustry defines parameters for PostV1Agent.
 type PostV1AgentJSONBodyIndustry string
+
+// PostV1Agent201JSONResponseBodyDataAutoimproveLocked defines parameters for PostV1Agent.
+type PostV1Agent201JSONResponseBodyDataAutoimproveLocked string
 
 // PostV1Agent201JSONResponseBodyDataCapabilities defines parameters for PostV1Agent.
 type PostV1Agent201JSONResponseBodyDataCapabilities string
@@ -61062,6 +61491,9 @@ type PostV1AgentBuildJSONBodySttProvider string
 // PostV1AgentBuildJSONBodyTtsProvider defines parameters for PostV1AgentBuild.
 type PostV1AgentBuildJSONBodyTtsProvider string
 
+// PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked defines parameters for PostV1AgentBuild.
+type PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked string
+
 // PostV1AgentBuild201JSONResponseBodyDataCapabilities defines parameters for PostV1AgentBuild.
 type PostV1AgentBuild201JSONResponseBodyDataCapabilities string
 
@@ -61079,6 +61511,9 @@ type GetV1AgentEndpointParams struct {
 // DeleteV1AgentByAgentId200JSONResponseBodyDataDeleted defines parameters for DeleteV1AgentByAgentId.
 type DeleteV1AgentByAgentId200JSONResponseBodyDataDeleted bool
 
+// GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked defines parameters for GetV1AgentByAgentId.
+type GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked string
+
 // GetV1AgentByAgentId200JSONResponseBodyDataCapabilities defines parameters for GetV1AgentByAgentId.
 type GetV1AgentByAgentId200JSONResponseBodyDataCapabilities string
 
@@ -61087,6 +61522,12 @@ type GetV1AgentByAgentId200JSONResponseBodyDataIndustry string
 
 // PutV1AgentByAgentIdJSONBody defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBody struct {
+	// Autoimprove What Roarky may change on the agent when it improves it by itself. Omit it to leave the agent as it is.
+	Autoimprove *struct {
+		// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Replaces the agent's list: send every part you keep, and [] to let Roarky change everything.
+		Locked []PutV1AgentByAgentIdJSONBodyAutoimproveLocked `json:"locked"`
+	} `json:"autoimprove,omitempty"`
+
 	// Capabilities What the agent handles. Simulation setup tests each one.
 	Capabilities *[]PutV1AgentByAgentIdJSONBodyCapabilities `json:"capabilities,omitempty"`
 
@@ -61106,11 +61547,17 @@ type PutV1AgentByAgentIdJSONBody struct {
 	WebsiteUrl *string `json:"websiteUrl,omitempty"`
 }
 
+// PutV1AgentByAgentIdJSONBodyAutoimproveLocked defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyAutoimproveLocked string
+
 // PutV1AgentByAgentIdJSONBodyCapabilities defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodyCapabilities string
 
 // PutV1AgentByAgentIdJSONBodyIndustry defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodyIndustry string
+
+// PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked string
 
 // PutV1AgentByAgentId200JSONResponseBodyDataCapabilities defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentId200JSONResponseBodyDataCapabilities string
@@ -62897,6 +63344,9 @@ type GetV1ModelMigrationParams struct {
 	Limit *int                `form:"limit,omitempty" json:"limit,omitempty"`
 	After *openapi_types.UUID `form:"after,omitempty" json:"after,omitempty"`
 }
+
+// GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind defines parameters for GetV1ModelMigrationByMigrationIdDownloadByKind.
+type GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind string
 
 // GetV1OrgProjectParams defines parameters for GetV1OrgProject.
 type GetV1OrgProjectParams struct {
@@ -78127,7 +78577,7 @@ type ClientInterface interface {
 
 	// PutV1AgentByAgentIdWithBody Update an agent
 	//
-	// Updates an existing agent by its ID.
+	// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -78136,7 +78586,7 @@ type ClientInterface interface {
 
 	// PutV1AgentByAgentId Update an agent
 	//
-	// Updates an existing agent by its ID.
+	// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -80466,6 +80916,15 @@ type ClientInterface interface {
 	// Corresponds with POST /v1/model-migration/{migrationId}/continue (the `PostV1ModelMigrationByMigrationIdContinue` operationId).
 	PostV1ModelMigrationByMigrationIdContinue(ctx context.Context, migrationId string, body PostV1ModelMigrationByMigrationIdContinueJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// GetV1ModelMigrationByMigrationIdDownloadByKind Get a link to a model migration result's download
+	//
+	// A link to one of the files the result offers, as `result.downloads` lists them: the rewritten prompts, the list of prompt changes, the kit to run it again, or the simulated conversations. Each download's `url` is this route.
+	//
+	// The link needs no credential and works for five minutes, so ask for it when the file is wanted.
+	//
+	// Corresponds with GET /v1/model-migration/{migrationId}/download/{kind} (the `GetV1ModelMigrationByMigrationIdDownloadByKind` operationId).
+	GetV1ModelMigrationByMigrationIdDownloadByKind(ctx context.Context, migrationId string, kind GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// PostV1ModelMigrationByMigrationIdFinish Finish a model migration with what it has
 	//
 	// Writes the result of a stopped migration from what it has done, when `run.canFinish` is true, and makes no more calls: it charges nothing. The migration ends COMPLETED; a setting that did not answer every request is shown as not run. Read it until its status is COMPLETED.
@@ -82048,7 +82507,7 @@ func (c *Client) GetV1AgentByAgentId(ctx context.Context, agentId string, reqEdi
 
 // PutV1AgentByAgentIdWithBody Update an agent
 //
-// Updates an existing agent by its ID.
+// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
 //
 // Takes any type of body and a specified content type.
 //
@@ -82067,7 +82526,7 @@ func (c *Client) PutV1AgentByAgentIdWithBody(ctx context.Context, agentId string
 
 // PutV1AgentByAgentId Update an agent
 //
-// Updates an existing agent by its ID.
+// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -86967,6 +87426,25 @@ func (c *Client) PostV1ModelMigrationByMigrationIdContinueWithBody(ctx context.C
 // Corresponds with POST /v1/model-migration/{migrationId}/continue (the `PostV1ModelMigrationByMigrationIdContinue` operationId).
 func (c *Client) PostV1ModelMigrationByMigrationIdContinue(ctx context.Context, migrationId string, body PostV1ModelMigrationByMigrationIdContinueJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPostV1ModelMigrationByMigrationIdContinueRequest(c.Server, migrationId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1ModelMigrationByMigrationIdDownloadByKind Get a link to a model migration result's download
+//
+// A link to one of the files the result offers, as `result.downloads` lists them: the rewritten prompts, the list of prompt changes, the kit to run it again, or the simulated conversations. Each download's `url` is this route.
+//
+// The link needs no credential and works for five minutes, so ask for it when the file is wanted.
+//
+// Corresponds with GET /v1/model-migration/{migrationId}/download/{kind} (the `GetV1ModelMigrationByMigrationIdDownloadByKind` operationId).
+func (c *Client) GetV1ModelMigrationByMigrationIdDownloadByKind(ctx context.Context, migrationId string, kind GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1ModelMigrationByMigrationIdDownloadByKindRequest(c.Server, migrationId, kind)
 	if err != nil {
 		return nil, err
 	}
@@ -98844,6 +99322,47 @@ func NewPostV1ModelMigrationByMigrationIdContinueRequestWithBody(server string, 
 	return req, nil
 }
 
+// NewGetV1ModelMigrationByMigrationIdDownloadByKindRequest constructs an http.Request for the GetV1ModelMigrationByMigrationIdDownloadByKind method
+func NewGetV1ModelMigrationByMigrationIdDownloadByKindRequest(server string, migrationId string, kind GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "migrationId", migrationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithOptions("simple", false, "kind", kind, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model-migration/%s/download/%s", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewPostV1ModelMigrationByMigrationIdFinishRequest constructs an http.Request for the PostV1ModelMigrationByMigrationIdFinish method
 func NewPostV1ModelMigrationByMigrationIdFinishRequest(server string, migrationId string) (*http.Request, error) {
 	var err error
@@ -103183,7 +103702,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentByAgentIdWithBodyWithResponse Update an agent
 	//
-	// Updates an existing agent by its ID.
+	// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -103192,7 +103711,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentByAgentIdWithResponse Update an agent
 	//
-	// Updates an existing agent by its ID.
+	// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -105740,6 +106259,17 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with POST /v1/model-migration/{migrationId}/continue (the `PostV1ModelMigrationByMigrationIdContinue` operationId).
 	PostV1ModelMigrationByMigrationIdContinueWithResponse(ctx context.Context, migrationId string, body PostV1ModelMigrationByMigrationIdContinueJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ModelMigrationByMigrationIdContinueResponse, error)
 
+	// GetV1ModelMigrationByMigrationIdDownloadByKindWithResponse Get a link to a model migration result's download
+	//
+	// A link to one of the files the result offers, as `result.downloads` lists them: the rewritten prompts, the list of prompt changes, the kit to run it again, or the simulated conversations. Each download's `url` is this route.
+	//
+	// The link needs no credential and works for five minutes, so ask for it when the file is wanted.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/model-migration/{migrationId}/download/{kind} (the `GetV1ModelMigrationByMigrationIdDownloadByKind` operationId).
+	GetV1ModelMigrationByMigrationIdDownloadByKindWithResponse(ctx context.Context, migrationId string, kind GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind, reqEditors ...RequestEditorFn) (*GetV1ModelMigrationByMigrationIdDownloadByKindResponse, error)
+
 	// PostV1ModelMigrationByMigrationIdFinishWithResponse Finish a model migration with what it has
 	//
 	// Writes the result of a stopped migration from what it has done, when `run.canFinish` is true, and makes no more calls: it charges nothing. The migration ends COMPLETED; a setting that did not answer every request is shown as not run. Read it until its status is COMPLETED.
@@ -107088,6 +107618,12 @@ type GetV1AgentResponse struct {
 	// JSON200 the response for an HTTP 200 `application/json` response
 	JSON200 *struct {
 		Data []struct {
+			// Autoimprove What Roarky may change on the agent when it improves it by itself.
+			Autoimprove struct {
+				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+				Locked []GetV1Agent200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+			} `json:"autoimprove"`
+
 			// Capabilities What the agent handles. Null until it has been said.
 			Capabilities *[]GetV1Agent200JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -107141,6 +107677,12 @@ type GetV1AgentResponse struct {
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
 func (r GetV1AgentResponse) GetJSON200() *struct {
 	Data []struct {
+		// Autoimprove What Roarky may change on the agent when it improves it by itself.
+		Autoimprove struct {
+			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+			Locked []GetV1Agent200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+		} `json:"autoimprove"`
+
 		// Capabilities What the agent handles. Null until it has been said.
 		Capabilities *[]GetV1Agent200JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -107233,6 +107775,12 @@ type PostV1AgentResponse struct {
 	// JSON201 the response for an HTTP 201 `application/json` response
 	JSON201 *struct {
 		Data struct {
+			// Autoimprove What Roarky may change on the agent when it improves it by itself.
+			Autoimprove struct {
+				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+				Locked []PostV1Agent201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+			} `json:"autoimprove"`
+
 			// Capabilities What the agent handles. Null until it has been said.
 			Capabilities *[]PostV1Agent201JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -107282,6 +107830,12 @@ type PostV1AgentResponse struct {
 // GetJSON201 returns the response for an HTTP 201 `application/json` response
 func (r PostV1AgentResponse) GetJSON201() *struct {
 	Data struct {
+		// Autoimprove What Roarky may change on the agent when it improves it by itself.
+		Autoimprove struct {
+			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+			Locked []PostV1Agent201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+		} `json:"autoimprove"`
+
 		// Capabilities What the agent handles. Null until it has been said.
 		Capabilities *[]PostV1Agent201JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -107900,6 +108454,12 @@ type PostV1AgentBuildResponse struct {
 	// JSON201 the response for an HTTP 201 `application/json` response
 	JSON201 *struct {
 		Data struct {
+			// Autoimprove What Roarky may change on the agent when it improves it by itself.
+			Autoimprove struct {
+				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+				Locked []PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+			} `json:"autoimprove"`
+
 			// Capabilities What the agent handles. Null until it has been said.
 			Capabilities *[]PostV1AgentBuild201JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -107947,6 +108507,12 @@ type PostV1AgentBuildResponse struct {
 // GetJSON201 returns the response for an HTTP 201 `application/json` response
 func (r PostV1AgentBuildResponse) GetJSON201() *struct {
 	Data struct {
+		// Autoimprove What Roarky may change on the agent when it improves it by itself.
+		Autoimprove struct {
+			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+			Locked []PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+		} `json:"autoimprove"`
+
 		// Capabilities What the agent handles. Null until it has been said.
 		Capabilities *[]PostV1AgentBuild201JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -108517,6 +109083,12 @@ type GetV1AgentByAgentIdResponse struct {
 	// JSON200 the response for an HTTP 200 `application/json` response
 	JSON200 *struct {
 		Data struct {
+			// Autoimprove What Roarky may change on the agent when it improves it by itself.
+			Autoimprove struct {
+				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+				Locked []GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+			} `json:"autoimprove"`
+
 			// Capabilities What the agent handles. Null until it has been said.
 			Capabilities *[]GetV1AgentByAgentId200JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -108562,6 +109134,12 @@ type GetV1AgentByAgentIdResponse struct {
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
 func (r GetV1AgentByAgentIdResponse) GetJSON200() *struct {
 	Data struct {
+		// Autoimprove What Roarky may change on the agent when it improves it by itself.
+		Autoimprove struct {
+			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+			Locked []GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+		} `json:"autoimprove"`
+
 		// Capabilities What the agent handles. Null until it has been said.
 		Capabilities *[]GetV1AgentByAgentId200JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -108649,6 +109227,12 @@ type PutV1AgentByAgentIdResponse struct {
 	// JSON200 the response for an HTTP 200 `application/json` response
 	JSON200 *struct {
 		Data struct {
+			// Autoimprove What Roarky may change on the agent when it improves it by itself.
+			Autoimprove struct {
+				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+				Locked []PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+			} `json:"autoimprove"`
+
 			// Capabilities What the agent handles. Null until it has been said.
 			Capabilities *[]PutV1AgentByAgentId200JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -108696,6 +109280,12 @@ type PutV1AgentByAgentIdResponse struct {
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
 func (r PutV1AgentByAgentIdResponse) GetJSON200() *struct {
 	Data struct {
+		// Autoimprove What Roarky may change on the agent when it improves it by itself.
+		Autoimprove struct {
+			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+			Locked []PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+		} `json:"autoimprove"`
+
 		// Capabilities What the agent handles. Null until it has been said.
 		Capabilities *[]PutV1AgentByAgentId200JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -113109,6 +113699,11 @@ type GetV1ChatResponse struct {
 			// Example: 550e8400-e29b-41d4-a716-446655440000
 			Id openapi_types.UUID `json:"id"`
 
+			// IsTest True when the chat is a test a person had with the agent from its page in Roark
+			//
+			// Example: false
+			IsTest bool `json:"isTest"`
+
 			// OrganizationId ID of the organization this chat belongs to
 			//
 			// Example: 770e8400-e29b-41d4-a716-446655440002
@@ -113224,6 +113819,11 @@ func (r GetV1ChatResponse) GetJSON200() *struct {
 		//
 		// Example: 550e8400-e29b-41d4-a716-446655440000
 		Id openapi_types.UUID `json:"id"`
+
+		// IsTest True when the chat is a test a person had with the agent from its page in Roark
+		//
+		// Example: false
+		IsTest bool `json:"isTest"`
 
 		// OrganizationId ID of the organization this chat belongs to
 		//
@@ -113381,6 +113981,11 @@ type PostV1ChatResponse struct {
 			// Example: 550e8400-e29b-41d4-a716-446655440000
 			Id openapi_types.UUID `json:"id"`
 
+			// IsTest True when the chat is a test a person had with the agent from its page in Roark
+			//
+			// Example: false
+			IsTest bool `json:"isTest"`
+
 			// OrganizationId ID of the organization this chat belongs to
 			//
 			// Example: 770e8400-e29b-41d4-a716-446655440002
@@ -113495,6 +114100,11 @@ func (r PostV1ChatResponse) GetJSON200() *struct {
 		//
 		// Example: 550e8400-e29b-41d4-a716-446655440000
 		Id openapi_types.UUID `json:"id"`
+
+		// IsTest True when the chat is a test a person had with the agent from its page in Roark
+		//
+		// Example: false
+		IsTest bool `json:"isTest"`
 
 		// OrganizationId ID of the organization this chat belongs to
 		//
@@ -113662,6 +114272,11 @@ type GetV1ChatByIdResponse struct {
 			// Example: 550e8400-e29b-41d4-a716-446655440000
 			Id openapi_types.UUID `json:"id"`
 
+			// IsTest True when the chat is a test a person had with the agent from its page in Roark
+			//
+			// Example: false
+			IsTest bool `json:"isTest"`
+
 			// OrganizationId ID of the organization this chat belongs to
 			//
 			// Example: 770e8400-e29b-41d4-a716-446655440002
@@ -113774,6 +114389,11 @@ func (r GetV1ChatByIdResponse) GetJSON200() *struct {
 		//
 		// Example: 550e8400-e29b-41d4-a716-446655440000
 		Id openapi_types.UUID `json:"id"`
+
+		// IsTest True when the chat is a test a person had with the agent from its page in Roark
+		//
+		// Example: false
+		IsTest bool `json:"isTest"`
 
 		// OrganizationId ID of the organization this chat belongs to
 		//
@@ -127331,6 +127951,95 @@ func (r PostV1ModelMigrationByMigrationIdContinueResponse) ContentType() string 
 	return ""
 }
 
+type GetV1ModelMigrationByMigrationIdDownloadByKindResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data A link to one of a result's downloads
+		Data ModelMigrationDownloadLink `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) GetJSON200() *struct {
+	// Data A link to one of a result's downloads
+	Data ModelMigrationDownloadLink `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type PostV1ModelMigrationByMigrationIdFinishResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -135938,7 +136647,7 @@ func (c *ClientWithResponses) GetV1AgentByAgentIdWithResponse(ctx context.Contex
 
 // PutV1AgentByAgentIdWithBodyWithResponse Update an agent
 //
-// Updates an existing agent by its ID.
+// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -135953,7 +136662,7 @@ func (c *ClientWithResponses) PutV1AgentByAgentIdWithBodyWithResponse(ctx contex
 
 // PutV1AgentByAgentIdWithResponse Update an agent
 //
-// Updates an existing agent by its ID.
+// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -140049,6 +140758,23 @@ func (c *ClientWithResponses) PostV1ModelMigrationByMigrationIdContinueWithRespo
 	return ParsePostV1ModelMigrationByMigrationIdContinueResponse(rsp)
 }
 
+// GetV1ModelMigrationByMigrationIdDownloadByKindWithResponse Get a link to a model migration result's download
+//
+// A link to one of the files the result offers, as `result.downloads` lists them: the rewritten prompts, the list of prompt changes, the kit to run it again, or the simulated conversations. Each download's `url` is this route.
+//
+// The link needs no credential and works for five minutes, so ask for it when the file is wanted.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/model-migration/{migrationId}/download/{kind} (the `GetV1ModelMigrationByMigrationIdDownloadByKind` operationId).
+func (c *ClientWithResponses) GetV1ModelMigrationByMigrationIdDownloadByKindWithResponse(ctx context.Context, migrationId string, kind GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind, reqEditors ...RequestEditorFn) (*GetV1ModelMigrationByMigrationIdDownloadByKindResponse, error) {
+	rsp, err := c.GetV1ModelMigrationByMigrationIdDownloadByKind(ctx, migrationId, kind, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1ModelMigrationByMigrationIdDownloadByKindResponse(rsp)
+}
+
 // PostV1ModelMigrationByMigrationIdFinishWithResponse Finish a model migration with what it has
 //
 // Writes the result of a stopped migration from what it has done, when `run.canFinish` is true, and makes no more calls: it charges nothing. The migration ends COMPLETED; a setting that did not answer every request is shown as not run. Read it until its status is COMPLETED.
@@ -142133,6 +142859,12 @@ func ParseGetV1AgentResponse(rsp *http.Response) (*GetV1AgentResponse, error) {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest struct {
 			Data []struct {
+				// Autoimprove What Roarky may change on the agent when it improves it by itself.
+				Autoimprove struct {
+					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+					Locked []GetV1Agent200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+				} `json:"autoimprove"`
+
 				// Capabilities What the agent handles. Null until it has been said.
 				Capabilities *[]GetV1Agent200JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -142218,6 +142950,12 @@ func ParsePostV1AgentResponse(rsp *http.Response) (*PostV1AgentResponse, error) 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
 		var dest struct {
 			Data struct {
+				// Autoimprove What Roarky may change on the agent when it improves it by itself.
+				Autoimprove struct {
+					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+					Locked []PostV1Agent201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+				} `json:"autoimprove"`
+
 				// Capabilities What the agent handles. Null until it has been said.
 				Capabilities *[]PostV1Agent201JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -142730,6 +143468,12 @@ func ParsePostV1AgentBuildResponse(rsp *http.Response) (*PostV1AgentBuildRespons
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
 		var dest struct {
 			Data struct {
+				// Autoimprove What Roarky may change on the agent when it improves it by itself.
+				Autoimprove struct {
+					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+					Locked []PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+				} `json:"autoimprove"`
+
 				// Capabilities What the agent handles. Null until it has been said.
 				Capabilities *[]PostV1AgentBuild201JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -143175,6 +143919,12 @@ func ParseGetV1AgentByAgentIdResponse(rsp *http.Response) (*GetV1AgentByAgentIdR
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest struct {
 			Data struct {
+				// Autoimprove What Roarky may change on the agent when it improves it by itself.
+				Autoimprove struct {
+					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+					Locked []GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+				} `json:"autoimprove"`
+
 				// Capabilities What the agent handles. Null until it has been said.
 				Capabilities *[]GetV1AgentByAgentId200JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -143257,6 +144007,12 @@ func ParsePutV1AgentByAgentIdResponse(rsp *http.Response) (*PutV1AgentByAgentIdR
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest struct {
 			Data struct {
+				// Autoimprove What Roarky may change on the agent when it improves it by itself.
+				Autoimprove struct {
+					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+					Locked []PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
+				} `json:"autoimprove"`
+
 				// Capabilities What the agent handles. Null until it has been said.
 				Capabilities *[]PutV1AgentByAgentId200JSONResponseBodyDataCapabilities `json:"capabilities"`
 
@@ -146514,6 +147270,11 @@ func ParseGetV1ChatResponse(rsp *http.Response) (*GetV1ChatResponse, error) {
 				// Example: 550e8400-e29b-41d4-a716-446655440000
 				Id openapi_types.UUID `json:"id"`
 
+				// IsTest True when the chat is a test a person had with the agent from its page in Roark
+				//
+				// Example: false
+				IsTest bool `json:"isTest"`
+
 				// OrganizationId ID of the organization this chat belongs to
 				//
 				// Example: 770e8400-e29b-41d4-a716-446655440002
@@ -146662,6 +147423,11 @@ func ParsePostV1ChatResponse(rsp *http.Response) (*PostV1ChatResponse, error) {
 				//
 				// Example: 550e8400-e29b-41d4-a716-446655440000
 				Id openapi_types.UUID `json:"id"`
+
+				// IsTest True when the chat is a test a person had with the agent from its page in Roark
+				//
+				// Example: false
+				IsTest bool `json:"isTest"`
 
 				// OrganizationId ID of the organization this chat belongs to
 				//
@@ -146829,6 +147595,11 @@ func ParseGetV1ChatByIdResponse(rsp *http.Response) (*GetV1ChatByIdResponse, err
 				//
 				// Example: 550e8400-e29b-41d4-a716-446655440000
 				Id openapi_types.UUID `json:"id"`
+
+				// IsTest True when the chat is a test a person had with the agent from its page in Roark
+				//
+				// Example: false
+				IsTest bool `json:"isTest"`
 
 				// OrganizationId ID of the organization this chat belongs to
 				//
@@ -156698,6 +157469,77 @@ func ParsePostV1ModelMigrationByMigrationIdContinueResponse(rsp *http.Response) 
 			return nil, err
 		}
 		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1ModelMigrationByMigrationIdDownloadByKindResponse parses an HTTP response from a GetV1ModelMigrationByMigrationIdDownloadByKindWithResponse call
+func ParseGetV1ModelMigrationByMigrationIdDownloadByKindResponse(rsp *http.Response) (*GetV1ModelMigrationByMigrationIdDownloadByKindResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1ModelMigrationByMigrationIdDownloadByKindResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data A link to one of a result's downloads
+			Data ModelMigrationDownloadLink `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse

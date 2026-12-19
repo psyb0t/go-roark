@@ -2,6 +2,15 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.37.0, 2026-12-19
+
+- Added `GetV1ModelMigrationByMigrationIdDownloadByKind` and `GetV1ModelMigrationByMigrationIdDownloadByKindWithResponse` on the client, with `GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind` (`CHANGE_LIST`, `PROMPTS`, `RERUN_KIT`, `TRANSCRIPTS`). Both are also added to `ClientInterface` and `ClientWithResponsesInterface`, so custom implementations of those interfaces must add them.
+- Added `ModelMigrationResult.Downloads` with the new `ModelMigrationDownloadLink` and `ModelMigrationResultDownloadsKind` types.
+- Added `Autoimprove` with a `Locked` list to `AgentConfig` and to the agent create, get, update and build responses, with the new `AgentConfigAutoimproveLocked` enum (`CALL_SETTINGS`, `LANGUAGE`, `LLM_MODEL`, `OTHER`, `PROMPT`, `SUBAGENTS`, `TOOLS`, `TRANSCRIBER`, `TURN_TAKING`, `VOICE`).
+- Added the `BUILD_LLM`, `BUILD_PLATFORM_FEE`, `BUILD_STT`, `BUILD_TELEPHONY` and `BUILD_TTS` sources to `CallCostLineSource` and `CostBreakdownItemSource`.
+- Added `IssueConversation.IsTest` and `ModelMigrationRunFailureCodePROVIDEROUTOFCREDIT`.
+- Changed the inline struct shapes of `JSON200` and `JSON201` on `GetV1AgentResponse`, `GetV1AgentByAgentIdResponse`, `PostV1AgentResponse`, `PostV1AgentBuildResponse`, `PutV1AgentByAgentIdResponse`, `GetV1ChatResponse`, `GetV1ChatByIdResponse` and `PostV1ChatResponse`, and on their `GetJSON200` and `GetJSON201` methods.
+
 ## v0.36.0, 2026-12-18
 
 - Added `GetV1AgentByAgentIdAutoimproveSuite` and `GetV1AgentByAgentIdAutoimproveSuiteWithResponse` on the client, with the new types `AgentAutoimproveSuite`, `AutoimproveSuiteCase` and `AutoimproveSuiteChange` and their kind, severity, outcome and decided-by enums.

@@ -3562,6 +3562,129 @@ func (e AppendToolInvocationsRequestToolInvocationsParameters0Type) Valid() bool
 	}
 }
 
+// Defines values for AutoOptimizationCapabilities.
+const (
+	AutoOptimizationCapabilitiesADDFLOWS    AutoOptimizationCapabilities = "ADD_FLOWS"
+	AutoOptimizationCapabilitiesADDMETRICS  AutoOptimizationCapabilities = "ADD_METRICS"
+	AutoOptimizationCapabilitiesEDITFLOWS   AutoOptimizationCapabilities = "EDIT_FLOWS"
+	AutoOptimizationCapabilitiesEDITMETRICS AutoOptimizationCapabilities = "EDIT_METRICS"
+)
+
+// Valid indicates whether the value is a known member of the AutoOptimizationCapabilities enum.
+func (e AutoOptimizationCapabilities) Valid() bool {
+	switch e {
+	case AutoOptimizationCapabilitiesADDFLOWS:
+		return true
+	case AutoOptimizationCapabilitiesADDMETRICS:
+		return true
+	case AutoOptimizationCapabilitiesEDITFLOWS:
+		return true
+	case AutoOptimizationCapabilitiesEDITMETRICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoOptimizationEndReason.
+const (
+	AutoOptimizationEndReasonBLOCKED     AutoOptimizationEndReason = "BLOCKED"
+	AutoOptimizationEndReasonRESULTSHELD AutoOptimizationEndReason = "RESULTS_HELD"
+	AutoOptimizationEndReasonROUNDLIMIT  AutoOptimizationEndReason = "ROUND_LIMIT"
+	AutoOptimizationEndReasonSPENDLIMIT  AutoOptimizationEndReason = "SPEND_LIMIT"
+)
+
+// Valid indicates whether the value is a known member of the AutoOptimizationEndReason enum.
+func (e AutoOptimizationEndReason) Valid() bool {
+	switch e {
+	case AutoOptimizationEndReasonBLOCKED:
+		return true
+	case AutoOptimizationEndReasonRESULTSHELD:
+		return true
+	case AutoOptimizationEndReasonROUNDLIMIT:
+		return true
+	case AutoOptimizationEndReasonSPENDLIMIT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoOptimizationStatus.
+const (
+	AutoOptimizationStatusCANCELLED  AutoOptimizationStatus = "CANCELLED"
+	AutoOptimizationStatusCOMPLETED  AutoOptimizationStatus = "COMPLETED"
+	AutoOptimizationStatusFAILED     AutoOptimizationStatus = "FAILED"
+	AutoOptimizationStatusNEEDSINPUT AutoOptimizationStatus = "NEEDS_INPUT"
+	AutoOptimizationStatusRUNNING    AutoOptimizationStatus = "RUNNING"
+)
+
+// Valid indicates whether the value is a known member of the AutoOptimizationStatus enum.
+func (e AutoOptimizationStatus) Valid() bool {
+	switch e {
+	case AutoOptimizationStatusCANCELLED:
+		return true
+	case AutoOptimizationStatusCOMPLETED:
+		return true
+	case AutoOptimizationStatusFAILED:
+		return true
+	case AutoOptimizationStatusNEEDSINPUT:
+		return true
+	case AutoOptimizationStatusRUNNING:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoOptimizationRoundKind.
+const (
+	AutoOptimizationRoundKindFINAL    AutoOptimizationRoundKind = "FINAL"
+	AutoOptimizationRoundKindFOLLOWUP AutoOptimizationRoundKind = "FOLLOW_UP"
+	AutoOptimizationRoundKindOPENING  AutoOptimizationRoundKind = "OPENING"
+)
+
+// Valid indicates whether the value is a known member of the AutoOptimizationRoundKind enum.
+func (e AutoOptimizationRoundKind) Valid() bool {
+	switch e {
+	case AutoOptimizationRoundKindFINAL:
+		return true
+	case AutoOptimizationRoundKindFOLLOWUP:
+		return true
+	case AutoOptimizationRoundKindOPENING:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoOptimizationRoundStatus.
+const (
+	AutoOptimizationRoundStatusCOMPLETED AutoOptimizationRoundStatus = "COMPLETED"
+	AutoOptimizationRoundStatusFAILED    AutoOptimizationRoundStatus = "FAILED"
+	AutoOptimizationRoundStatusPLANNED   AutoOptimizationRoundStatus = "PLANNED"
+	AutoOptimizationRoundStatusRUNNING   AutoOptimizationRoundStatus = "RUNNING"
+	AutoOptimizationRoundStatusSTOPPED   AutoOptimizationRoundStatus = "STOPPED"
+)
+
+// Valid indicates whether the value is a known member of the AutoOptimizationRoundStatus enum.
+func (e AutoOptimizationRoundStatus) Valid() bool {
+	switch e {
+	case AutoOptimizationRoundStatusCOMPLETED:
+		return true
+	case AutoOptimizationRoundStatusFAILED:
+		return true
+	case AutoOptimizationRoundStatusPLANNED:
+		return true
+	case AutoOptimizationRoundStatusRUNNING:
+		return true
+	case AutoOptimizationRoundStatusSTOPPED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AutoimproveJobDismissReason.
 const (
 	AutoimproveJobDismissReasonFIXISWRONG      AutoimproveJobDismissReason = "FIX_IS_WRONG"
@@ -18148,6 +18271,21 @@ func (e ModelMigrationEstimateCreditCapStagesStage) Valid() bool {
 	}
 }
 
+// Defines values for ModelMigrationEstimateCreditNotShownReason.
+const (
+	ModelMigrationEstimateCreditNotShownReasonBILLINGREADREQUIRED ModelMigrationEstimateCreditNotShownReason = "BILLING_READ_REQUIRED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationEstimateCreditNotShownReason enum.
+func (e ModelMigrationEstimateCreditNotShownReason) Valid() bool {
+	switch e {
+	case ModelMigrationEstimateCreditNotShownReasonBILLINGREADREQUIRED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ModelMigrationEstimateDocumentedNotBuiltMissing.
 const (
 	ModelMigrationEstimateDocumentedNotBuiltMissingPROMPTTEXT ModelMigrationEstimateDocumentedNotBuiltMissing = "PROMPT_TEXT"
@@ -18493,6 +18631,27 @@ func (e ModelMigrationPlatformAnswersInputApiFamilyMayChange) Valid() bool {
 	case ModelMigrationPlatformAnswersInputApiFamilyMayChangeNOTKNOWN:
 		return true
 	case ModelMigrationPlatformAnswersInputApiFamilyMayChangeYES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationPlatformAnswersInputHandoverToSelf.
+const (
+	ModelMigrationPlatformAnswersInputHandoverToSelfCARRIESON ModelMigrationPlatformAnswersInputHandoverToSelf = "CARRIES_ON"
+	ModelMigrationPlatformAnswersInputHandoverToSelfNOTKNOWN  ModelMigrationPlatformAnswersInputHandoverToSelf = "NOT_KNOWN"
+	ModelMigrationPlatformAnswersInputHandoverToSelfREFUSED   ModelMigrationPlatformAnswersInputHandoverToSelf = "REFUSED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationPlatformAnswersInputHandoverToSelf enum.
+func (e ModelMigrationPlatformAnswersInputHandoverToSelf) Valid() bool {
+	switch e {
+	case ModelMigrationPlatformAnswersInputHandoverToSelfCARRIESON:
+		return true
+	case ModelMigrationPlatformAnswersInputHandoverToSelfNOTKNOWN:
+		return true
+	case ModelMigrationPlatformAnswersInputHandoverToSelfREFUSED:
 		return true
 	default:
 		return false
@@ -19891,6 +20050,51 @@ func (e ModelMigrationRunFailureCode) Valid() bool {
 	}
 }
 
+// Defines values for ModelMigrationRunFailureResultCauseCause.
+const (
+	ModelMigrationRunFailureResultCauseCauseOTHER              ModelMigrationRunFailureResultCauseCause = "OTHER"
+	ModelMigrationRunFailureResultCauseCauseRESULTCHECKFAILED  ModelMigrationRunFailureResultCauseCause = "RESULT_CHECK_FAILED"
+	ModelMigrationRunFailureResultCauseCauseRUNFILESMISSING    ModelMigrationRunFailureResultCauseCause = "RUN_FILES_MISSING"
+	ModelMigrationRunFailureResultCauseCauseSCORESMISSING      ModelMigrationRunFailureResultCauseCause = "SCORES_MISSING"
+	ModelMigrationRunFailureResultCauseCauseSTORAGEUNAVAILABLE ModelMigrationRunFailureResultCauseCause = "STORAGE_UNAVAILABLE"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunFailureResultCauseCause enum.
+func (e ModelMigrationRunFailureResultCauseCause) Valid() bool {
+	switch e {
+	case ModelMigrationRunFailureResultCauseCauseOTHER:
+		return true
+	case ModelMigrationRunFailureResultCauseCauseRESULTCHECKFAILED:
+		return true
+	case ModelMigrationRunFailureResultCauseCauseRUNFILESMISSING:
+		return true
+	case ModelMigrationRunFailureResultCauseCauseSCORESMISSING:
+		return true
+	case ModelMigrationRunFailureResultCauseCauseSTORAGEUNAVAILABLE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunFailureResultCauseStage.
+const (
+	ModelMigrationRunFailureResultCauseStageSCORING       ModelMigrationRunFailureResultCauseStage = "SCORING"
+	ModelMigrationRunFailureResultCauseStageWRITINGRESULT ModelMigrationRunFailureResultCauseStage = "WRITING_RESULT"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunFailureResultCauseStage enum.
+func (e ModelMigrationRunFailureResultCauseStage) Valid() bool {
+	switch e {
+	case ModelMigrationRunFailureResultCauseStageSCORING:
+		return true
+	case ModelMigrationRunFailureResultCauseStageWRITINGRESULT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ModelMigrationRunPlatformAnswersApiFamilyMayChange.
 const (
 	ModelMigrationRunPlatformAnswersApiFamilyMayChangeNO       ModelMigrationRunPlatformAnswersApiFamilyMayChange = "NO"
@@ -20110,6 +20314,51 @@ func (e ModelMigrationRunStage) Valid() bool {
 	}
 }
 
+// Defines values for ModelMigrationRunStageResultsDropsReason.
+const (
+	ModelMigrationRunStageResultsDropsReasonDRYRUNNOAGENTTURN    ModelMigrationRunStageResultsDropsReason = "DRY_RUN_NO_AGENT_TURN"
+	ModelMigrationRunStageResultsDropsReasonDRYRUNNOTFINISHED    ModelMigrationRunStageResultsDropsReason = "DRY_RUN_NOT_FINISHED"
+	ModelMigrationRunStageResultsDropsReasonDRYRUNNOTPLAYED      ModelMigrationRunStageResultsDropsReason = "DRY_RUN_NOT_PLAYED"
+	ModelMigrationRunStageResultsDropsReasonMISSINGFIXTURE       ModelMigrationRunStageResultsDropsReason = "MISSING_FIXTURE"
+	ModelMigrationRunStageResultsDropsReasonNOTASCENARIO         ModelMigrationRunStageResultsDropsReason = "NOT_A_SCENARIO"
+	ModelMigrationRunStageResultsDropsReasonNOTHINGTOGRADE       ModelMigrationRunStageResultsDropsReason = "NOTHING_TO_GRADE"
+	ModelMigrationRunStageResultsDropsReasonOVERPROMPTLIMIT      ModelMigrationRunStageResultsDropsReason = "OVER_PROMPT_LIMIT"
+	ModelMigrationRunStageResultsDropsReasonREPAIRNOTANSWERED    ModelMigrationRunStageResultsDropsReason = "REPAIR_NOT_ANSWERED"
+	ModelMigrationRunStageResultsDropsReasonREPAIRUNUSABLE       ModelMigrationRunStageResultsDropsReason = "REPAIR_UNUSABLE"
+	ModelMigrationRunStageResultsDropsReasonREPEATSCALLERDETAIL  ModelMigrationRunStageResultsDropsReason = "REPEATS_CALLER_DETAIL"
+	ModelMigrationRunStageResultsDropsReasonSTARTAGENTNOTREACHED ModelMigrationRunStageResultsDropsReason = "START_AGENT_NOT_REACHED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunStageResultsDropsReason enum.
+func (e ModelMigrationRunStageResultsDropsReason) Valid() bool {
+	switch e {
+	case ModelMigrationRunStageResultsDropsReasonDRYRUNNOAGENTTURN:
+		return true
+	case ModelMigrationRunStageResultsDropsReasonDRYRUNNOTFINISHED:
+		return true
+	case ModelMigrationRunStageResultsDropsReasonDRYRUNNOTPLAYED:
+		return true
+	case ModelMigrationRunStageResultsDropsReasonMISSINGFIXTURE:
+		return true
+	case ModelMigrationRunStageResultsDropsReasonNOTASCENARIO:
+		return true
+	case ModelMigrationRunStageResultsDropsReasonNOTHINGTOGRADE:
+		return true
+	case ModelMigrationRunStageResultsDropsReasonOVERPROMPTLIMIT:
+		return true
+	case ModelMigrationRunStageResultsDropsReasonREPAIRNOTANSWERED:
+		return true
+	case ModelMigrationRunStageResultsDropsReasonREPAIRUNUSABLE:
+		return true
+	case ModelMigrationRunStageResultsDropsReasonREPEATSCALLERDETAIL:
+		return true
+	case ModelMigrationRunStageResultsDropsReasonSTARTAGENTNOTREACHED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ModelMigrationRunStageResultsFiguresKey.
 const (
 	ModelMigrationRunStageResultsFiguresKeyCHANGESDROPPED           ModelMigrationRunStageResultsFiguresKey = "CHANGES_DROPPED"
@@ -20319,16 +20568,25 @@ func (e ModelMigrationRunStopsReason) Valid() bool {
 
 // Defines values for ModelMigrationSimulationQuestionKind.
 const (
-	ModelMigrationSimulationQuestionKindHANDOVER     ModelMigrationSimulationQuestionKind = "HANDOVER"
-	ModelMigrationSimulationQuestionKindSIGNALRECORD ModelMigrationSimulationQuestionKind = "SIGNAL_RECORD"
+	ModelMigrationSimulationQuestionKindENDINGTOOL        ModelMigrationSimulationQuestionKind = "ENDING_TOOL"
+	ModelMigrationSimulationQuestionKindHANDOVER          ModelMigrationSimulationQuestionKind = "HANDOVER"
+	ModelMigrationSimulationQuestionKindROUTE             ModelMigrationSimulationQuestionKind = "ROUTE"
+	ModelMigrationSimulationQuestionKindSIGNALRECORD      ModelMigrationSimulationQuestionKind = "SIGNAL_RECORD"
+	ModelMigrationSimulationQuestionKindSIGNALRECORDTOOLS ModelMigrationSimulationQuestionKind = "SIGNAL_RECORD_TOOLS"
 )
 
 // Valid indicates whether the value is a known member of the ModelMigrationSimulationQuestionKind enum.
 func (e ModelMigrationSimulationQuestionKind) Valid() bool {
 	switch e {
+	case ModelMigrationSimulationQuestionKindENDINGTOOL:
+		return true
 	case ModelMigrationSimulationQuestionKindHANDOVER:
 		return true
+	case ModelMigrationSimulationQuestionKindROUTE:
+		return true
 	case ModelMigrationSimulationQuestionKindSIGNALRECORD:
+		return true
+	case ModelMigrationSimulationQuestionKindSIGNALRECORDTOOLS:
 		return true
 	default:
 		return false
@@ -27193,6 +27451,141 @@ func (e SimulationToolMockResponseSource) Valid() bool {
 	case SimulationToolMockResponseSourceGENERATED:
 		return true
 	case SimulationToolMockResponseSourceMISSINGFIXTURE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for StartAutoOptimizationFromConfigCapabilities.
+const (
+	StartAutoOptimizationFromConfigCapabilitiesADDFLOWS    StartAutoOptimizationFromConfigCapabilities = "ADD_FLOWS"
+	StartAutoOptimizationFromConfigCapabilitiesADDMETRICS  StartAutoOptimizationFromConfigCapabilities = "ADD_METRICS"
+	StartAutoOptimizationFromConfigCapabilitiesEDITFLOWS   StartAutoOptimizationFromConfigCapabilities = "EDIT_FLOWS"
+	StartAutoOptimizationFromConfigCapabilitiesEDITMETRICS StartAutoOptimizationFromConfigCapabilities = "EDIT_METRICS"
+)
+
+// Valid indicates whether the value is a known member of the StartAutoOptimizationFromConfigCapabilities enum.
+func (e StartAutoOptimizationFromConfigCapabilities) Valid() bool {
+	switch e {
+	case StartAutoOptimizationFromConfigCapabilitiesADDFLOWS:
+		return true
+	case StartAutoOptimizationFromConfigCapabilitiesADDMETRICS:
+		return true
+	case StartAutoOptimizationFromConfigCapabilitiesEDITFLOWS:
+		return true
+	case StartAutoOptimizationFromConfigCapabilitiesEDITMETRICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for StartAutoOptimizationFromConfigKeyCapabilities.
+const (
+	StartAutoOptimizationFromConfigKeyCapabilitiesADDFLOWS    StartAutoOptimizationFromConfigKeyCapabilities = "ADD_FLOWS"
+	StartAutoOptimizationFromConfigKeyCapabilitiesADDMETRICS  StartAutoOptimizationFromConfigKeyCapabilities = "ADD_METRICS"
+	StartAutoOptimizationFromConfigKeyCapabilitiesEDITFLOWS   StartAutoOptimizationFromConfigKeyCapabilities = "EDIT_FLOWS"
+	StartAutoOptimizationFromConfigKeyCapabilitiesEDITMETRICS StartAutoOptimizationFromConfigKeyCapabilities = "EDIT_METRICS"
+)
+
+// Valid indicates whether the value is a known member of the StartAutoOptimizationFromConfigKeyCapabilities enum.
+func (e StartAutoOptimizationFromConfigKeyCapabilities) Valid() bool {
+	switch e {
+	case StartAutoOptimizationFromConfigKeyCapabilitiesADDFLOWS:
+		return true
+	case StartAutoOptimizationFromConfigKeyCapabilitiesADDMETRICS:
+		return true
+	case StartAutoOptimizationFromConfigKeyCapabilitiesEDITFLOWS:
+		return true
+	case StartAutoOptimizationFromConfigKeyCapabilitiesEDITMETRICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for StartAutoOptimizationFromPlanIdCapabilities.
+const (
+	StartAutoOptimizationFromPlanIdCapabilitiesADDFLOWS    StartAutoOptimizationFromPlanIdCapabilities = "ADD_FLOWS"
+	StartAutoOptimizationFromPlanIdCapabilitiesADDMETRICS  StartAutoOptimizationFromPlanIdCapabilities = "ADD_METRICS"
+	StartAutoOptimizationFromPlanIdCapabilitiesEDITFLOWS   StartAutoOptimizationFromPlanIdCapabilities = "EDIT_FLOWS"
+	StartAutoOptimizationFromPlanIdCapabilitiesEDITMETRICS StartAutoOptimizationFromPlanIdCapabilities = "EDIT_METRICS"
+)
+
+// Valid indicates whether the value is a known member of the StartAutoOptimizationFromPlanIdCapabilities enum.
+func (e StartAutoOptimizationFromPlanIdCapabilities) Valid() bool {
+	switch e {
+	case StartAutoOptimizationFromPlanIdCapabilitiesADDFLOWS:
+		return true
+	case StartAutoOptimizationFromPlanIdCapabilitiesADDMETRICS:
+		return true
+	case StartAutoOptimizationFromPlanIdCapabilitiesEDITFLOWS:
+		return true
+	case StartAutoOptimizationFromPlanIdCapabilitiesEDITMETRICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for StartAutoOptimizationFromTemplateCapabilities.
+const (
+	StartAutoOptimizationFromTemplateCapabilitiesADDFLOWS    StartAutoOptimizationFromTemplateCapabilities = "ADD_FLOWS"
+	StartAutoOptimizationFromTemplateCapabilitiesADDMETRICS  StartAutoOptimizationFromTemplateCapabilities = "ADD_METRICS"
+	StartAutoOptimizationFromTemplateCapabilitiesEDITFLOWS   StartAutoOptimizationFromTemplateCapabilities = "EDIT_FLOWS"
+	StartAutoOptimizationFromTemplateCapabilitiesEDITMETRICS StartAutoOptimizationFromTemplateCapabilities = "EDIT_METRICS"
+)
+
+// Valid indicates whether the value is a known member of the StartAutoOptimizationFromTemplateCapabilities enum.
+func (e StartAutoOptimizationFromTemplateCapabilities) Valid() bool {
+	switch e {
+	case StartAutoOptimizationFromTemplateCapabilitiesADDFLOWS:
+		return true
+	case StartAutoOptimizationFromTemplateCapabilitiesADDMETRICS:
+		return true
+	case StartAutoOptimizationFromTemplateCapabilitiesEDITFLOWS:
+		return true
+	case StartAutoOptimizationFromTemplateCapabilitiesEDITMETRICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for StartAutoOptimizationFromTemplateDirection.
+const (
+	StartAutoOptimizationFromTemplateDirectionINBOUND  StartAutoOptimizationFromTemplateDirection = "INBOUND"
+	StartAutoOptimizationFromTemplateDirectionOUTBOUND StartAutoOptimizationFromTemplateDirection = "OUTBOUND"
+)
+
+// Valid indicates whether the value is a known member of the StartAutoOptimizationFromTemplateDirection enum.
+func (e StartAutoOptimizationFromTemplateDirection) Valid() bool {
+	switch e {
+	case StartAutoOptimizationFromTemplateDirectionINBOUND:
+		return true
+	case StartAutoOptimizationFromTemplateDirectionOUTBOUND:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for StartAutoOptimizationFromTemplateExecutionMode.
+const (
+	StartAutoOptimizationFromTemplateExecutionModePARALLEL              StartAutoOptimizationFromTemplateExecutionMode = "PARALLEL"
+	StartAutoOptimizationFromTemplateExecutionModeSEQUENTIALPROJECT     StartAutoOptimizationFromTemplateExecutionMode = "SEQUENTIAL_PROJECT"
+	StartAutoOptimizationFromTemplateExecutionModeSEQUENTIALSAMERUNPLAN StartAutoOptimizationFromTemplateExecutionMode = "SEQUENTIAL_SAME_RUN_PLAN"
+)
+
+// Valid indicates whether the value is a known member of the StartAutoOptimizationFromTemplateExecutionMode enum.
+func (e StartAutoOptimizationFromTemplateExecutionMode) Valid() bool {
+	switch e {
+	case StartAutoOptimizationFromTemplateExecutionModePARALLEL:
+		return true
+	case StartAutoOptimizationFromTemplateExecutionModeSEQUENTIALPROJECT:
+		return true
+	case StartAutoOptimizationFromTemplateExecutionModeSEQUENTIALSAMERUNPLAN:
 		return true
 	default:
 		return false
@@ -39034,6 +39427,33 @@ func (e GetV1PhoneNumberEndUserParamsCountry) Valid() bool {
 	}
 }
 
+// Defines values for GetV1SimulationAutoOptimizationParamsStatus.
+const (
+	GetV1SimulationAutoOptimizationParamsStatusCANCELLED  GetV1SimulationAutoOptimizationParamsStatus = "CANCELLED"
+	GetV1SimulationAutoOptimizationParamsStatusCOMPLETED  GetV1SimulationAutoOptimizationParamsStatus = "COMPLETED"
+	GetV1SimulationAutoOptimizationParamsStatusFAILED     GetV1SimulationAutoOptimizationParamsStatus = "FAILED"
+	GetV1SimulationAutoOptimizationParamsStatusNEEDSINPUT GetV1SimulationAutoOptimizationParamsStatus = "NEEDS_INPUT"
+	GetV1SimulationAutoOptimizationParamsStatusRUNNING    GetV1SimulationAutoOptimizationParamsStatus = "RUNNING"
+)
+
+// Valid indicates whether the value is a known member of the GetV1SimulationAutoOptimizationParamsStatus enum.
+func (e GetV1SimulationAutoOptimizationParamsStatus) Valid() bool {
+	switch e {
+	case GetV1SimulationAutoOptimizationParamsStatusCANCELLED:
+		return true
+	case GetV1SimulationAutoOptimizationParamsStatusCOMPLETED:
+		return true
+	case GetV1SimulationAutoOptimizationParamsStatusFAILED:
+		return true
+	case GetV1SimulationAutoOptimizationParamsStatusNEEDSINPUT:
+		return true
+	case GetV1SimulationAutoOptimizationParamsStatusRUNNING:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1SimulationPlanJobsParamsStatus.
 const (
 	GetV1SimulationPlanJobsParamsStatusCANCELLED           GetV1SimulationPlanJobsParamsStatus = "CANCELLED"
@@ -41416,6 +41836,124 @@ type AppendToolInvocationsResponse struct {
 	// Skipped Number of tool invocations skipped because an identical one (same tool and timing) already existed on the call
 	Skipped int `json:"skipped"`
 }
+
+// AutoOptimization A simulation run in rounds: after each round it confirms what the agent got wrong, sharpens the tests within what it may change, and runs again, until a round finds nothing new or a limit is reached.
+type AutoOptimization struct {
+	// Capabilities What it may change between rounds.
+	Capabilities []AutoOptimizationCapabilities `json:"capabilities"`
+
+	// ConcludedAt When it ended, ISO 8601.
+	ConcludedAt *string `json:"concludedAt"`
+
+	// CountedTowardCapUsdMicros What is held against the cap so far, in millionths of a dollar: each round is counted at its price when it starts, so this runs ahead of `spentUsdMicros`. Null when the key does not have the `billing:read` permission.
+	CountedTowardCapUsdMicros *int `json:"countedTowardCapUsdMicros"`
+
+	// CreatedAt ISO 8601.
+	CreatedAt string `json:"createdAt"`
+
+	// EndReason Why it completed: RESULTS_HELD (a round found nothing new), ROUND_LIMIT, SPEND_LIMIT, or BLOCKED (it could not go on without a change only you can make). Null until it completes.
+	EndReason *AutoOptimizationEndReason `json:"endReason"`
+
+	// ErrorMessage Why it failed. Set when FAILED.
+	ErrorMessage *string            `json:"errorMessage"`
+	Id           openapi_types.UUID `json:"id"`
+	MaxRounds    int                `json:"maxRounds"`
+
+	// Questions The questions it asked, in order.
+	Questions []AutoOptimizationQuestion `json:"questions"`
+
+	// Rounds Its rounds, in order.
+	Rounds []AutoOptimizationRound `json:"rounds"`
+
+	// SimulationRunGroupId Its final report, read with GET /v1/simulation/run-group/{groupId}. Written once it has ended with two or more rounds reported.
+	SimulationRunGroupId *openapi_types.UUID `json:"simulationRunGroupId"`
+
+	// SimulationRunPlanId The plan it was started on. Its rounds run on a copy, so this plan is left as it is.
+	SimulationRunPlanId *openapi_types.UUID `json:"simulationRunPlanId"`
+
+	// SpendCapUsdMicros The most it may spend, in millionths of a dollar.
+	SpendCapUsdMicros int `json:"spendCapUsdMicros"`
+
+	// SpentUsdMicros What it has been charged so far, in millionths of a dollar. Null when it cannot be read, or when the key does not have the `billing:read` permission.
+	SpentUsdMicros *int `json:"spentUsdMicros"`
+
+	// Status RUNNING, or NEEDS_INPUT while it waits on a question (it takes the default after 5 minutes). It ends COMPLETED, CANCELLED or FAILED.
+	Status AutoOptimizationStatus `json:"status"`
+
+	// StatusLine What it is doing now, in a few words.
+	StatusLine *string `json:"statusLine"`
+}
+
+// AutoOptimizationCapabilities defines model for AutoOptimization.Capabilities.
+type AutoOptimizationCapabilities string
+
+// AutoOptimizationEndReason Why it completed: RESULTS_HELD (a round found nothing new), ROUND_LIMIT, SPEND_LIMIT, or BLOCKED (it could not go on without a change only you can make). Null until it completes.
+type AutoOptimizationEndReason string
+
+// AutoOptimizationStatus RUNNING, or NEEDS_INPUT while it waits on a question (it takes the default after 5 minutes). It ends COMPLETED, CANCELLED or FAILED.
+type AutoOptimizationStatus string
+
+// AutoOptimizationQuestion A question the auto-optimization asked.
+type AutoOptimizationQuestion struct {
+	Answer *string `json:"answer"`
+
+	// AnsweredAt ISO 8601.
+	AnsweredAt *string `json:"answeredAt"`
+
+	// DefaultOption The answer it takes when nobody answers.
+	DefaultOption string             `json:"defaultOption"`
+	Id            openapi_types.UUID `json:"id"`
+
+	// Options The answers it offers.
+	Options []string `json:"options"`
+
+	// PausedUntil When it stops waiting and takes the default, ISO 8601. Null for a question it did not pause for.
+	PausedUntil *string `json:"pausedUntil"`
+	Text        string  `json:"text"`
+
+	// WasDefault Whether the answer is the default it took.
+	WasDefault *bool `json:"wasDefault"`
+}
+
+// AutoOptimizationRound One round of an auto-optimization.
+type AutoOptimizationRound struct {
+	// Aim What the round is for, in a few words.
+	Aim string `json:"aim"`
+
+	// ConversationCount How many conversations it placed.
+	ConversationCount *int `json:"conversationCount"`
+
+	// EstimatedCostUsdMicros What its conversations were priced at when it started, in millionths of a dollar. Null when the key does not have the `billing:read` permission.
+	EstimatedCostUsdMicros *int               `json:"estimatedCostUsdMicros"`
+	Id                     openapi_types.UUID `json:"id"`
+
+	// Kind OPENING: the simulation as started. FOLLOW_UP: tests chosen from what the rounds before it found. FINAL: the whole simulation again, to confirm.
+	Kind AutoOptimizationRoundKind `json:"kind"`
+
+	// Number Its place in the auto-optimization, from 1.
+	Number int `json:"number"`
+
+	// PassedConversationCount How many of them passed every check. Null until the round has been graded.
+	PassedConversationCount *int `json:"passedConversationCount"`
+
+	// SimulationRunPlanJobIds Its runs, oldest first. Read each with GET /v1/simulation/plan/job/{jobId} and its results with GET /v1/simulation/plan/job/{jobId}/results.
+	SimulationRunPlanJobIds []openapi_types.UUID `json:"simulationRunPlanJobIds"`
+
+	// SpentUsdMicros What it has been charged so far, in millionths of a dollar. Null when it cannot be read, or when the key does not have the `billing:read` permission.
+	SpentUsdMicros *int `json:"spentUsdMicros"`
+
+	// Status STOPPED: the auto-optimization was cancelled while this round ran.
+	Status AutoOptimizationRoundStatus `json:"status"`
+
+	// Summary What the round showed. Null until it has ended.
+	Summary *string `json:"summary"`
+}
+
+// AutoOptimizationRoundKind OPENING: the simulation as started. FOLLOW_UP: tests chosen from what the rounds before it found. FINAL: the whole simulation again, to confirm.
+type AutoOptimizationRoundKind string
+
+// AutoOptimizationRoundStatus STOPPED: the auto-optimization was cancelled while this round ran.
+type AutoOptimizationRoundStatus string
 
 // AutoimproveJob One Autoimprove job: Roark autonomously improving one agent toward one objective metric. Roark only ever changes a staging copy: a shadow clone by default, or a copy of the agent's own settings for an agent hosted on Roark. Production changes only when verified changes are promoted, or when you roll that promotion back.
 type AutoimproveJob struct {
@@ -49068,6 +49606,21 @@ type ListAgentVersionsResponse struct {
 	} `json:"pagination"`
 }
 
+// ListAutoOptimizationsResponse A page of auto-optimizations, newest first
+type ListAutoOptimizationsResponse struct {
+	Data       []AutoOptimization `json:"data"`
+	Pagination struct {
+		// HasMore Whether there are more items to fetch
+		HasMore bool `json:"hasMore"`
+
+		// NextCursor Cursor for the next page of items
+		NextCursor *string `json:"nextCursor"`
+
+		// Total Total number of items
+		Total float64 `json:"total"`
+	} `json:"pagination"`
+}
+
 // ListMetricDefinitionsResponse Cursor-paginated metric definitions available in the project
 type ListMetricDefinitionsResponse struct {
 	Data       []MetricDefinitionResponse `json:"data"`
@@ -51497,7 +52050,7 @@ type ModelMigration struct {
 	CurrentModel      string `json:"currentModel"`
 	CurrentModelLabel string `json:"currentModelLabel"`
 
-	// Evidence What the result rests on. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended. Null while there is no result, and for an imported one.
+	// Evidence What the verdict rests on, which is not always all that ran. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended; simulated conversations may still have been played and graded, and when they were, the verdict summary says why none could be counted. RECORDED_REQUESTS_AND_SIMULATION: simulated conversations count too. Null while there is no result, and for an imported one.
 	Evidence *ModelMigrationEvidence `json:"evidence"`
 
 	// FinishedAt When it ended. Null while it has not (ISO 8601).
@@ -51537,7 +52090,7 @@ type ModelMigration struct {
 	VerdictBasis ModelMigrationVerdictBasis `json:"verdictBasis"`
 }
 
-// ModelMigrationEvidence What the result rests on. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended. Null while there is no result, and for an imported one.
+// ModelMigrationEvidence What the verdict rests on, which is not always all that ran. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended; simulated conversations may still have been played and graded, and when they were, the verdict summary says why none could be counted. RECORDED_REQUESTS_AND_SIMULATION: simulated conversations count too. Null while there is no result, and for an imported one.
 type ModelMigrationEvidence string
 
 // ModelMigrationSource ROARK: a run Roark made. IMPORTED: a result Roark brought in from a run made elsewhere.
@@ -51568,6 +52121,14 @@ type ModelMigrationCandidateInput struct {
 	//
 	// Example: low
 	ReasoningEffort *string `json:"reasoningEffort,omitempty"`
+}
+
+// ModelMigrationContinueInput How to carry on a model migration
+type ModelMigrationContinueInput struct {
+	// SpendCapUsdMicros The cap in millionths of a dollar: a whole number above zero and at most 10,000 dollars. Needed unless `run.resultOnlyFrom` is set: a run that only writes its result makes no call and keeps its cap, and ignores one sent.
+	//
+	// Example: 150000000
+	SpendCapUsdMicros *float64 `json:"spendCapUsdMicros,omitempty"`
 }
 
 // ModelMigrationDecisions The answers given to a result's open questions, and what they make of it
@@ -51763,7 +52324,7 @@ type ModelMigrationDetail struct {
 	// Decisions The answers given to the result's open questions. Null while there is no result.
 	Decisions *ModelMigrationDecisions `json:"decisions"`
 
-	// Evidence What the result rests on. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended. Null while there is no result, and for an imported one.
+	// Evidence What the verdict rests on, which is not always all that ran. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended; simulated conversations may still have been played and graded, and when they were, the verdict summary says why none could be counted. RECORDED_REQUESTS_AND_SIMULATION: simulated conversations count too. Null while there is no result, and for an imported one.
 	Evidence *ModelMigrationDetailEvidence `json:"evidence"`
 
 	// FinishedAt When it ended. Null while it has not (ISO 8601).
@@ -51809,7 +52370,7 @@ type ModelMigrationDetail struct {
 	VerdictBasis ModelMigrationDetailVerdictBasis `json:"verdictBasis"`
 }
 
-// ModelMigrationDetailEvidence What the result rests on. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended. Null while there is no result, and for an imported one.
+// ModelMigrationDetailEvidence What the verdict rests on, which is not always all that ran. RECORDED_REQUESTS_ONLY: replayed recorded requests, and no model is recommended; simulated conversations may still have been played and graded, and when they were, the verdict summary says why none could be counted. RECORDED_REQUESTS_AND_SIMULATION: simulated conversations count too. Null while there is no result, and for an imported one.
 type ModelMigrationDetailEvidence string
 
 // ModelMigrationDetailSource ROARK: a run Roark made. IMPORTED: a result Roark brought in from a run made elsewhere.
@@ -51848,10 +52409,10 @@ type ModelMigrationEstimate struct {
 	// ChargeSet False while Roark's charge is not set: a start is refused.
 	ChargeSet bool `json:"chargeSet"`
 
-	// CreditBalanceUsdMicros The organization's spendable credit. Null for a key without `billing:read`. In millionths of a dollar.
+	// CreditBalanceUsdMicros The organization's spendable credit. Null for a key without `billing:read`; `creditNotShownReason` then says so. In millionths of a dollar.
 	CreditBalanceUsdMicros *float64 `json:"creditBalanceUsdMicros"`
 
-	// CreditCap Set when `totalHighUsdMicros` is more than the organization's spendable credit. Start holds the whole cap against credit, so a run started with a cap above the credit is refused with `model_migration_insufficient_credits`. This is the credit as the cap, with what it is likely to cover. Null while the credit holds the top of the estimate, and for a key without `billing:read`.
+	// CreditCap Set when `totalHighUsdMicros` is more than the organization's spendable credit. Start holds the whole cap against credit, so a run started with a cap above the credit is refused with `model_migration_insufficient_credits`. This is the credit as the cap, with what it is likely to cover. Null while the credit holds the top of the estimate, and while `creditBalanceUsdMicros` is null (`creditNotShownReason` says why).
 	CreditCap *struct {
 		// CapUsdMicros The organization's spendable credit, offered as the run's `spendCapUsdMicros`. In millionths of a dollar.
 		CapUsdMicros float64 `json:"capUsdMicros"`
@@ -51863,6 +52424,12 @@ type ModelMigrationEstimate struct {
 			Stage    ModelMigrationEstimateCreditCapStagesStage    `json:"stage"`
 		} `json:"stages"`
 	} `json:"creditCap"`
+
+	// CreditCoversCap Whether the organization's spendable credit holds `totalHighUsdMicros`, the top of the estimate and the cap to start with. It does not answer for a lower cap you choose: false means only that the top is more than the credit. Start holds the whole cap against credit, so a run started with a cap the credit does not hold is refused with `model_migration_insufficient_credits`. A yes or no with no amount, for a credential that may start a run (`agent:update`, acting as a person) or has `billing:read`; the balance itself, `creditBalanceUsdMicros`, needs `billing:read`. Null for any other credential, and while Roark's charge is not set (`chargeSet` false).
+	CreditCoversCap *bool `json:"creditCoversCap"`
+
+	// CreditNotShownReason Why `creditBalanceUsdMicros` and `creditCap` are null. `BILLING_READ_REQUIRED`: this credential does not have `billing:read`, which `GET /v1/usage` also needs; a key that has it sees the balance and the cap it holds. Null when they are not withheld.
+	CreditNotShownReason *ModelMigrationEstimateCreditNotShownReason `json:"creditNotShownReason"`
 
 	// DocumentedNotBuilt Set when `notSimulatedReason` is `DOCUMENTED_PROMPT_NOT_BUILT`: the agent prompt that could not be built and the one reason. Null otherwise.
 	DocumentedNotBuilt *struct {
@@ -51915,6 +52482,9 @@ type ModelMigrationEstimate struct {
 
 		// SpeedRequestCount Requests per prompt timed for speed, at most.
 		SpeedRequestCount int `json:"speedRequestCount"`
+
+		// SpeedWarmPassCount Times each timed request is sent warm to every side. A request's time is the middle of its warm timings, so one slow answer does not decide the time limit.
+		SpeedWarmPassCount int `json:"speedWarmPassCount"`
 	} `json:"passes"`
 
 	// Probes The run's probes, counted in `stages` and the totals from nothing to their budget: made-up requests written on one recorded turn where a setting differs on only a few recorded requests, each run three times on the model in use and on every setting. Their budget is fixed at the start. A run that finds no such difference spends nothing on them. Null for a project whose runs write no probes, or when they cannot be priced.
@@ -51951,6 +52521,9 @@ type ModelMigrationEstimate struct {
 		Model        string `json:"model"`
 		RequestCount int    `json:"requestCount"`
 	} `json:"recordedModels"`
+
+	// ReplaySetCheckOutOfDate The set was checked by an earlier version of the check and could not be checked again: its file is gone, or a migration has used it. What this estimate counts may be out of date; upload the file again for a current check.
+	ReplaySetCheckOutOfDate bool `json:"replaySetCheckOutOfDate"`
 
 	// Settings Each candidate, in the order given.
 	Settings []struct {
@@ -52014,7 +52587,7 @@ type ModelMigrationEstimate struct {
 		TypicalUsdMicros *float64 `json:"typicalUsdMicros"`
 	} `json:"simulation"`
 
-	// SimulationQuestions Best guesses about the recordings that a run simulates on only once you confirm them: nothing in the recordings says otherwise, but they show it too few times to be sure. Answer them in `simulationAnswers` when you start. Empty when the run would not simulate, and for a project whose runs do not simulate.
+	// SimulationQuestions Best guesses about the recordings that a run simulates on only once you confirm them: nothing in the recordings says otherwise, but they show it too few times to be sure. Left unconfirmed, a `HANDOVER` or `SIGNAL_RECORD` guess means the run plays no simulated conversations; a `SIGNAL_RECORD_TOOLS`, `ENDING_TOOL` or `ROUTE` guess is left out and the run plays on without it. Answer them in `simulationAnswers` when you start. Empty when the run would not simulate, and for a project whose runs do not simulate.
 	SimulationQuestions []ModelMigrationSimulationQuestion `json:"simulationQuestions"`
 
 	// SimulationUnchecked True when `simulation` is set but checking the set for simulated conversations did not finish, so the estimate cannot say whether a run plays them: the run decides when it starts, and its result says if it played none. False otherwise, and for a project whose runs do not simulate.
@@ -52075,6 +52648,9 @@ type ModelMigrationEstimateCreditCapStagesCoverage string
 
 // ModelMigrationEstimateCreditCapStagesStage defines model for ModelMigrationEstimate.CreditCap.Stages.Stage.
 type ModelMigrationEstimateCreditCapStagesStage string
+
+// ModelMigrationEstimateCreditNotShownReason Why `creditBalanceUsdMicros` and `creditCap` are null. `BILLING_READ_REQUIRED`: this credential does not have `billing:read`, which `GET /v1/usage` also needs; a key that has it sees the balance and the cap it holds. Null when they are not withheld.
+type ModelMigrationEstimateCreditNotShownReason string
 
 // ModelMigrationEstimateDocumentedNotBuiltMissing `PROMPT_TEXT`: its prompt is not in your documents. `VALUES`: its prompt needs values that none of your recorded requests gives.
 type ModelMigrationEstimateDocumentedNotBuiltMissing string
@@ -52170,6 +52746,9 @@ type ModelMigrationPlatformAnswersInput struct {
 	// ApiFamilyMayChange May requests move between Chat Completions and Responses?
 	ApiFamilyMayChange ModelMigrationPlatformAnswersInputApiFamilyMayChange `json:"apiFamilyMayChange"`
 
+	// HandoverToSelf What your platform does when an agent hands the conversation over to the agent already speaking. CARRIES_ON: the agent is told and carries on. REFUSED: the hand-over is refused. Only simulated conversations use it. Left out or NOT_KNOWN: a setting whose simulated conversations had one is held back, and the result asks you. The estimate ignores it.
+	HandoverToSelf *ModelMigrationPlatformAnswersInputHandoverToSelf `json:"handoverToSelf,omitempty"`
+
 	// ReasoningEffortPerPrompt Can reasoning effort be set for each prompt on its own?
 	ReasoningEffortPerPrompt ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt `json:"reasoningEffortPerPrompt"`
 }
@@ -52177,12 +52756,18 @@ type ModelMigrationPlatformAnswersInput struct {
 // ModelMigrationPlatformAnswersInputApiFamilyMayChange May requests move between Chat Completions and Responses?
 type ModelMigrationPlatformAnswersInputApiFamilyMayChange string
 
+// ModelMigrationPlatformAnswersInputHandoverToSelf What your platform does when an agent hands the conversation over to the agent already speaking. CARRIES_ON: the agent is told and carries on. REFUSED: the hand-over is refused. Only simulated conversations use it. Left out or NOT_KNOWN: a setting whose simulated conversations had one is held back, and the result asks you. The estimate ignores it.
+type ModelMigrationPlatformAnswersInputHandoverToSelf string
+
 // ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt Can reasoning effort be set for each prompt on its own?
 type ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt string
 
 // ModelMigrationReplaySet A file of recorded requests and what a check of it found
 type ModelMigrationReplaySet struct {
 	ByteCount int `json:"byteCount"`
+
+	// CheckOutOfDate A READY set checked by an earlier version of the check: what it found may differ from what the check finds today. An estimate or a start checks it again from the same file while that file is kept and no migration has used it (it is then CHECKING for a minute or so). Otherwise, upload it again for a current check.
+	CheckOutOfDate bool `json:"checkOutOfDate"`
 
 	// CheckedAt When the check ended (ISO 8601).
 	CheckedAt         *string `json:"checkedAt"`
@@ -52548,7 +53133,7 @@ type ModelMigrationResult struct {
 		Url string `json:"url"`
 	} `json:"downloads"`
 
-	// Evidence Null for an imported result, which says what it rests on in its own words.
+	// Evidence What the verdict rests on, which is not always all that ran: under RECORDED_REQUESTS_ONLY, simulated conversations may still have been played and graded, and `verdict.summary` then says why none could be counted. Null for an imported result, which says what it rests on in its own words.
 	Evidence *ModelMigrationResultEvidence `json:"evidence"`
 
 	// FinishedAt When the result was written (ISO 8601).
@@ -52691,7 +53276,7 @@ type ModelMigrationResult struct {
 		} `json:"verdict"`
 	} `json:"parts"`
 
-	// Phase MEASURED: the settings were compared as they are. REWRITTEN: prompt changes were written and tested too.
+	// Phase MEASURED: the settings were compared as they are. REWRITTEN: prompt changes were written and tested too, and at least one was kept. Roark tries prompt changes on every run of a project where they are on, without being asked, and the settings are still also compared as they are.
 	Phase ModelMigrationResultPhase `json:"phase"`
 
 	// Prompts Each prompt in the recordings, with its kind, its request counts and its verdict.
@@ -52805,13 +53390,14 @@ type ModelMigrationResult struct {
 		// CapUsdMicros The spending cap. Null when the run had none. In millionths of a dollar.
 		CapUsdMicros *float64 `json:"capUsdMicros"`
 
-		// EstimatedSpentUsdMicros The part of `spentUsdMicros` charged at the most, for calls whose cost could not be known. In millionths of a dollar. Null when the result does not say.
+		// EstimatedSpentUsdMicros Not the total: the estimated part of `spentUsdMicros`, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), charged at the most they could have cost. `spentUsdMicros` is the total and already includes it. In millionths of a dollar. Null when the result does not say.
 		EstimatedSpentUsdMicros *float64 `json:"estimatedSpentUsdMicros"`
 		ModelCallCount          int      `json:"modelCallCount"`
 
 		// SpentUsdMicros What the run cost you. In millionths of a dollar.
 		SpentUsdMicros float64 `json:"spentUsdMicros"`
 		Stages         []struct {
+			// EstimatedSpentUsdMicros Not the total: the estimated part of this stage's `spentUsdMicros`, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), charged at the most they could have cost. Null when the result does not say.
 			EstimatedSpentUsdMicros *float64 `json:"estimatedSpentUsdMicros"`
 			Label                   string   `json:"label"`
 			ModelCallCount          int      `json:"modelCallCount"`
@@ -52938,7 +53524,7 @@ type ModelMigrationResultDecisionOutcomesVerdictOutcome string
 // ModelMigrationResultDownloadsKind defines model for ModelMigrationResult.Downloads.Kind.
 type ModelMigrationResultDownloadsKind string
 
-// ModelMigrationResultEvidence Null for an imported result, which says what it rests on in its own words.
+// ModelMigrationResultEvidence What the verdict rests on, which is not always all that ran: under RECORDED_REQUESTS_ONLY, simulated conversations may still have been played and graded, and `verdict.summary` then says why none could be counted. Null for an imported result, which says what it rests on in its own words.
 type ModelMigrationResultEvidence string
 
 // ModelMigrationResultHighlightsKind defines model for ModelMigrationResult.Highlights.Kind.
@@ -52962,7 +53548,7 @@ type ModelMigrationResultPartsChecksScoresVariant string
 // ModelMigrationResultPartsVerdictOutcome defines model for ModelMigrationResult.Parts.Verdict.Outcome.
 type ModelMigrationResultPartsVerdictOutcome string
 
-// ModelMigrationResultPhase MEASURED: the settings were compared as they are. REWRITTEN: prompt changes were written and tested too.
+// ModelMigrationResultPhase MEASURED: the settings were compared as they are. REWRITTEN: prompt changes were written and tested too, and at least one was kept. Roark tries prompt changes on every run of a project where they are on, without being asked, and the settings are still also compared as they are.
 type ModelMigrationResultPhase string
 
 // ModelMigrationResultPromptsKind defines model for ModelMigrationResult.Prompts.Kind.
@@ -53072,14 +53658,38 @@ type ModelMigrationRun struct {
 		TotalLowUsdMicros  *int `json:"totalLowUsdMicros"`
 	} `json:"estimateAtStart"`
 
-	// EstimatedSpentUsdMicros The part of spentUsdMicros that is an estimate. In millionths of a dollar.
+	// EstimatedSpentUsdMicros Not an estimate of the spend: the part of spentUsdMicros charged at a guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), each charged at the most it could have cost. 0 when every call reported its cost. spentUsdMicros is the total and already includes it. In millionths of a dollar.
 	EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
 
 	// Failure Set while the status is FAILED. MODEL_ACCESS_REFUSED: a provider refused Roark's access to a model. REQUEST_REJECTED: a model refuses the requests as sent. PROVIDER_UNAVAILABLE: calls kept failing after their retries, or every setting failed the access check. PROVIDER_OUT_OF_CREDIT: the model provider stopped accepting requests for this run; the calls it refused were not charged, and the run can be continued once it is back. RESULT_NOT_WRITTEN: every call was made and the result could not be written; finish it. RUN_NOT_ENABLED: starting migrations was switched off for the project while it ran. INTERNAL: a fault of Roark's own.
 	Failure *struct {
 		CanContinue bool                         `json:"canContinue"`
 		Code        ModelMigrationRunFailureCode `json:"code"`
+
+		// ResultCause For `RESULT_NOT_WRITTEN`: why scoring the answers or writing the result failed. Null for any other code, and when it is not known.
+		ResultCause *struct {
+			// At When it failed, as an ISO 8601 time.
+			At string `json:"at"`
+
+			// Cause `RESULT_CHECK_FAILED`: the result it built does not pass its own check; `issues` say where. `SCORES_MISSING`: a prompt's scores were not where scoring kept them. `RUN_FILES_MISSING`: the run's plan, its index of requests or its set of recorded requests is gone. `STORAGE_UNAVAILABLE`: the database or the file store did not answer; continuing it usually writes the result. `OTHER`: any other fault of our own.
+			Cause ModelMigrationRunFailureResultCauseCause `json:"cause"`
+
+			// IssueCount `RESULT_CHECK_FAILED`: how many problems the check found. 0 otherwise.
+			IssueCount int `json:"issueCount"`
+
+			// Issues `RESULT_CHECK_FAILED`: the first 20 problems, as the file and the place in it. Never what the file says. Empty otherwise.
+			Issues []struct {
+				File string `json:"file"`
+				Path string `json:"path"`
+			} `json:"issues"`
+
+			// Stage `SCORING`: scoring each answer against its recording. `WRITING_RESULT`: writing the result.
+			Stage ModelMigrationRunFailureResultCauseStage `json:"stage"`
+		} `json:"resultCause"`
 	} `json:"failure"`
+
+	// FinishRequestedAt Set while RUNNING when a member asked it to finish before the model in use had answered every request: it writes its result as soon as that stage ends (ISO 8601).
+	FinishRequestedAt *string `json:"finishRequestedAt"`
 
 	// NoCallerDetailsConfirmedAt When it was confirmed that the recorded requests hold no caller details (ISO 8601).
 	NoCallerDetailsConfirmedAt *string `json:"noCallerDetailsConfirmedAt"`
@@ -53127,7 +53737,7 @@ type ModelMigrationRun struct {
 		// EndedCallCount Calls that have ended, answered or not.
 		EndedCallCount int `json:"endedCallCount"`
 
-		// EstimatedSpentUsdMicros The part of spentUsdMicros that is an estimate: calls whose cost could not be known, charged at the most they could have cost. In millionths of a dollar.
+		// EstimatedSpentUsdMicros Not an estimate of the spend: the part of spentUsdMicros charged at a guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), each charged at the most it could have cost. 0 when every call reported its cost. spentUsdMicros is the total and already includes it. In millionths of a dollar.
 		EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
 
 		// FailedCallCount Calls that still had an error after their retries.
@@ -53156,15 +53766,30 @@ type ModelMigrationRun struct {
 
 	// StageResults Per stage that has ended, what it found, as figures. A speed stage gives each side's median time to its first token on agent turns, and how many timed requests that median is of. The time limit is judged on each request's time against the model in use's on the same request, so the result's speed figures can differ from a ratio of two of these medians.
 	StageResults []struct {
+		// Drops Scenario writing only: per agent prompt, the scenarios Roark wrote and dropped, by reason. Absent in other stages, and on a run written before drops were kept.
+		Drops *[]struct {
+			// Count Scenarios dropped for this reason.
+			Count int `json:"count"`
+
+			// Detail A code that says more, such as how a play ended or why a request got no answer.
+			Detail *string `json:"detail"`
+
+			// PromptKey The agent prompt the scenarios were written for.
+			PromptKey string `json:"promptKey"`
+
+			// Reason `NOT_A_SCENARIO`: not the shape asked for, or longer than a scenario may be. `NOTHING_TO_GRADE`: no tool check and no expectation. `REPEATS_CALLER_DETAIL`: it repeated a caller detail from the recorded conversations. `OVER_PROMPT_LIMIT`: it came after the scenarios asked for per agent prompt. `DRY_RUN_NOT_PLAYED`: its play on the model in use could not be kept after a retry. `DRY_RUN_NOT_FINISHED`: a request of that play got no answer. `DRY_RUN_NO_AGENT_TURN`: that play ended before any agent spoke. `MISSING_FIXTURE`: that play still met a tool call with no answer after it was repaired. `REPAIR_NOT_ANSWERED`: the request to repair it got no answer. `REPAIR_UNUSABLE`: its repaired version did not read as a scenario.
+			Reason ModelMigrationRunStageResultsDropsReason `json:"reason"`
+		} `json:"drops,omitempty"`
 		Figures []struct {
 			CandidateIndex *int                                    `json:"candidateIndex"`
 			Key            ModelMigrationRunStageResultsFiguresKey `json:"key"`
 			Value          float64                                 `json:"value"`
 		} `json:"figures"`
 		NotRun []struct {
-			CandidateIndex *int   `json:"candidateIndex"`
-			Reason         string `json:"reason"`
-			RequestCount   int    `json:"requestCount"`
+			CandidateIndex *int    `json:"candidateIndex"`
+			PromptKey      *string `json:"promptKey,omitempty"`
+			Reason         string  `json:"reason"`
+			RequestCount   int     `json:"requestCount"`
 		} `json:"notRun"`
 		Stage ModelMigrationRunStageResultsStage `json:"stage"`
 	} `json:"stageResults"`
@@ -53177,7 +53802,7 @@ type ModelMigrationRun struct {
 		// EndedCallCount Calls that have ended, answered or not.
 		EndedCallCount int `json:"endedCallCount"`
 
-		// EstimatedSpentUsdMicros The part of spentUsdMicros that is an estimate: calls whose cost could not be known, charged at the most they could have cost. In millionths of a dollar.
+		// EstimatedSpentUsdMicros Not an estimate of the spend: the part of spentUsdMicros charged at a guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), each charged at the most it could have cost. 0 when every call reported its cost. spentUsdMicros is the total and already includes it. In millionths of a dollar.
 		EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
 
 		// FailedCallCount Calls that still had an error after their retries.
@@ -53203,8 +53828,11 @@ type ModelMigrationRun struct {
 		Param *string `json:"param"`
 
 		// PromptIndex The prompt's place in `prompts`, from 0.
-		PromptIndex int                          `json:"promptIndex"`
-		Reason      ModelMigrationRunStopsReason `json:"reason"`
+		PromptIndex int `json:"promptIndex"`
+
+		// PromptKey The prompt's key, as `prompts` has it.
+		PromptKey string                       `json:"promptKey"`
+		Reason    ModelMigrationRunStopsReason `json:"reason"`
 	} `json:"stops"`
 }
 
@@ -53222,6 +53850,12 @@ type ModelMigrationRunEstimateAtStartNotSimulatedReason string
 
 // ModelMigrationRunFailureCode defines model for ModelMigrationRun.Failure.Code.
 type ModelMigrationRunFailureCode string
+
+// ModelMigrationRunFailureResultCauseCause `RESULT_CHECK_FAILED`: the result it built does not pass its own check; `issues` say where. `SCORES_MISSING`: a prompt's scores were not where scoring kept them. `RUN_FILES_MISSING`: the run's plan, its index of requests or its set of recorded requests is gone. `STORAGE_UNAVAILABLE`: the database or the file store did not answer; continuing it usually writes the result. `OTHER`: any other fault of our own.
+type ModelMigrationRunFailureResultCauseCause string
+
+// ModelMigrationRunFailureResultCauseStage `SCORING`: scoring each answer against its recording. `WRITING_RESULT`: writing the result.
+type ModelMigrationRunFailureResultCauseStage string
 
 // ModelMigrationRunPlatformAnswersApiFamilyMayChange defines model for ModelMigrationRun.PlatformAnswers.ApiFamilyMayChange.
 type ModelMigrationRunPlatformAnswersApiFamilyMayChange string
@@ -53250,6 +53884,9 @@ type ModelMigrationRunSidesApiFamily string
 // ModelMigrationRunStage Where the run is. Null until it has begun its first stage.
 type ModelMigrationRunStage string
 
+// ModelMigrationRunStageResultsDropsReason `NOT_A_SCENARIO`: not the shape asked for, or longer than a scenario may be. `NOTHING_TO_GRADE`: no tool check and no expectation. `REPEATS_CALLER_DETAIL`: it repeated a caller detail from the recorded conversations. `OVER_PROMPT_LIMIT`: it came after the scenarios asked for per agent prompt. `DRY_RUN_NOT_PLAYED`: its play on the model in use could not be kept after a retry. `DRY_RUN_NOT_FINISHED`: a request of that play got no answer. `DRY_RUN_NO_AGENT_TURN`: that play ended before any agent spoke. `MISSING_FIXTURE`: that play still met a tool call with no answer after it was repaired. `REPAIR_NOT_ANSWERED`: the request to repair it got no answer. `REPAIR_UNUSABLE`: its repaired version did not read as a scenario.
+type ModelMigrationRunStageResultsDropsReason string
+
 // ModelMigrationRunStageResultsFiguresKey defines model for ModelMigrationRun.StageResults.Figures.Key.
 type ModelMigrationRunStageResultsFiguresKey string
 
@@ -53264,22 +53901,25 @@ type ModelMigrationRunStopsReason string
 
 // ModelMigrationSimulationQuestion defines model for ModelMigrationSimulationQuestion.
 type ModelMigrationSimulationQuestion struct {
-	// CallCount `HANDOVER`: the recorded calls of the tool made on its own, in an answer that called no other tool that may hand over. Null otherwise.
+	// CallCount `HANDOVER`: the recorded calls of the tool made on its own, in an answer that called no other tool that may hand over. `ENDING_TOOL`: the recorded calls of the tool, after none of which the conversation went on. `ROUTE`: the recorded times the router gave the answer. Null otherwise.
 	CallCount *int `json:"callCount"`
 
-	// ConversationCount `HANDOVER`: the recorded conversations those calls were made in. Null otherwise.
+	// ConversationCount `HANDOVER`: the recorded conversations those calls were made in. `ROUTE`: the recorded conversations the router gave the answer in. Null otherwise.
 	ConversationCount *int `json:"conversationCount"`
 
 	// Id The same for the same guess about the same recordings.
 	Id string `json:"id"`
 
-	// Kind `HANDOVER`: a tool whose name names no agent hands the caller from one agent prompt to another. `SIGNAL_RECORD`: a signal's note keeps a running record, rebuilt from tool calls only.
+	// Kind `HANDOVER`: a tool whose name names no agent hands the caller from one agent prompt to another. `SIGNAL_RECORD`: a signal's note keeps a running record, rebuilt from tool calls only. `SIGNAL_RECORD_TOOLS`: whether a signal's note includes what the agent sends to tools no note in your recordings came after. `ENDING_TOOL`: whether a tool ends the call that your recordings only ever call beside another tool as the call ends. `ROUTE`: whether a router answer that names no agent hands the caller to the agent your recordings show answering after it.
 	Kind ModelMigrationSimulationQuestionKind `json:"kind"`
 
 	// NoteCount `SIGNAL_RECORD`: the notes Roark read from your recordings. Null otherwise.
 	NoteCount *int `json:"noteCount"`
 
-	// PromptKey `HANDOVER`: the agent prompt that calls the tool. `SIGNAL_RECORD`: the signal prompt.
+	// OtherToolNames `SIGNAL_RECORD_TOOLS`: the tools Roark guesses the signal's note leaves out. Null otherwise.
+	OtherToolNames *[]string `json:"otherToolNames"`
+
+	// PromptKey `HANDOVER`: the agent prompt that calls the tool. `SIGNAL_RECORD` and `SIGNAL_RECORD_TOOLS`: the signal prompt. `ENDING_TOOL`: the first agent prompt that calls the tool. `ROUTE`: the router prompt.
 	PromptKey string `json:"promptKey"`
 
 	// Question The question in words, with what the recordings show.
@@ -53288,14 +53928,20 @@ type ModelMigrationSimulationQuestion struct {
 	// RebuiltNoteCount `SIGNAL_RECORD`: of the notes Roark read from your recordings, those the record rebuilt from tool calls only matched. Null otherwise.
 	RebuiltNoteCount *int `json:"rebuiltNoteCount"`
 
-	// ToPromptKey `HANDOVER`: the agent prompt that answered next after every recorded call. Null otherwise.
+	// RouterAnswer `ROUTE`: the router answer, as its map names it. Null otherwise.
+	RouterAnswer *string `json:"routerAnswer"`
+
+	// ToPromptKey `HANDOVER`: the agent prompt that answered next after every recorded call. `ROUTE`: the agent prompt that answered the caller after every recorded time the router gave the answer. Null otherwise.
 	ToPromptKey *string `json:"toPromptKey"`
 
-	// ToolName `HANDOVER`: the tool. Null otherwise.
+	// ToolName `HANDOVER` and `ENDING_TOOL`: the tool. Null otherwise.
 	ToolName *string `json:"toolName"`
+
+	// ToolNames `SIGNAL_RECORD_TOOLS`: the tools Roark guesses the signal's note includes what the agent sent to, because each takes the same details as a tool it includes. Null otherwise.
+	ToolNames *[]string `json:"toolNames"`
 }
 
-// ModelMigrationSimulationQuestionKind `HANDOVER`: a tool whose name names no agent hands the caller from one agent prompt to another. `SIGNAL_RECORD`: a signal's note keeps a running record, rebuilt from tool calls only.
+// ModelMigrationSimulationQuestionKind `HANDOVER`: a tool whose name names no agent hands the caller from one agent prompt to another. `SIGNAL_RECORD`: a signal's note keeps a running record, rebuilt from tool calls only. `SIGNAL_RECORD_TOOLS`: whether a signal's note includes what the agent sends to tools no note in your recordings came after. `ENDING_TOOL`: whether a tool ends the call that your recordings only ever call beside another tool as the call ends. `ROUTE`: whether a router answer that names no agent hands the caller to the agent your recordings show answering after it.
 type ModelMigrationSimulationQuestionKind string
 
 // ModelMigrationSimulationQuestionAnswer defines model for ModelMigrationSimulationQuestionAnswer.
@@ -59015,6 +59661,329 @@ type SimulationToolMockResponse struct {
 // SimulationToolMockResponseSource GENERATED = the scenario-aware model answered; FIXTURE = a pinned deterministic response you configured answered; MISSING_FIXTURE = the run plan answers tools from fixtures only and none matched this call, so `result` is an error. Return it to the agent like any other result.
 type SimulationToolMockResponseSource string
 
+// StartAutoOptimizationFromConfig Describe a simulation and auto-optimize it, optionally keeping the configuration as a plan.
+//
+// Example: {"maxRounds":4,"plan":{"agentEndpoints":[{"id":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}],"direction":"OUTBOUND","flows":[{"edgeCases":"ALL","happyPath":true,"id":"550e8400-e29b-41d4-a716-446655440000"}],"maxSimulationDurationSeconds":300,"metrics":[{"slug":"customer_satisfaction"}]},"spendCapUsdMicros":50000000}
+type StartAutoOptimizationFromConfig struct {
+	// Capabilities What it may change between rounds. ADD_METRICS adds checks to the plan it runs (needs `metric:create`), EDIT_METRICS rewrites the rule of a check in place, everywhere the check is used (needs `metric:update`). ADD_FLOWS and EDIT_FLOWS (need `simulation:create` and `simulation:update`) are accepted and kept, but it does not change flows yet, so with only those it changes nothing. Left out, it gets every capability your key's permissions cover. Naming one your key lacks the permission for is refused. An empty array lets it change nothing: it only reruns.
+	//
+	// Example: ["ADD_METRICS","EDIT_METRICS"]
+	Capabilities *[]StartAutoOptimizationFromConfigCapabilities `json:"capabilities,omitempty"`
+
+	// MaxRounds The most rounds it runs, the first included. 1 to 12.
+	//
+	// Example: 4
+	MaxRounds int `json:"maxRounds"`
+
+	// Plan The simulation to run: what to call, who calls it, and what to measure.
+	Plan InlineRunPlanConfig `json:"plan"`
+
+	// SaveAsPlan Keeps this configuration as a run plan, listed by GET /v1/simulation/plan and re-runnable
+	// with `planId`. Requires `plan.name`, since a plan you meant to keep should not be filed
+	// under a generated one.
+	//
+	// Omitted or false gives a one-off. The run still needs a plan to execute, so one is created
+	// either way, but it is hidden: it carries this run and nothing else.
+	SaveAsPlan *bool `json:"saveAsPlan,omitempty"`
+
+	// SpendCapUsdMicros The most it may spend on its conversations and its own analysis, in millionths of a dollar: a whole number from 10,000 (one cent) to 2,000,000,000 (2,000 dollars). It starts no round that would take it past the cap, and is refused at the start when one round of the simulation already costs more.
+	//
+	// Example: 50000000
+	SpendCapUsdMicros int `json:"spendCapUsdMicros"`
+}
+
+// StartAutoOptimizationFromConfigCapabilities defines model for StartAutoOptimizationFromConfig.Capabilities.
+type StartAutoOptimizationFromConfigCapabilities string
+
+// StartAutoOptimizationFromConfigKey Auto-optimize a config-managed plan by its config name.
+//
+// Example: {"maxRounds":4,"planConfigKey":"simulationPlan/nightly-screener-suite","spendCapUsdMicros":50000000}
+type StartAutoOptimizationFromConfigKey struct {
+	// Capabilities What it may change between rounds. ADD_METRICS adds checks to the plan it runs (needs `metric:create`), EDIT_METRICS rewrites the rule of a check in place, everywhere the check is used (needs `metric:update`). ADD_FLOWS and EDIT_FLOWS (need `simulation:create` and `simulation:update`) are accepted and kept, but it does not change flows yet, so with only those it changes nothing. Left out, it gets every capability your key's permissions cover. Naming one your key lacks the permission for is refused. An empty array lets it change nothing: it only reruns.
+	//
+	// Example: ["ADD_METRICS","EDIT_METRICS"]
+	Capabilities *[]StartAutoOptimizationFromConfigKeyCapabilities `json:"capabilities,omitempty"`
+
+	// MaxRounds The most rounds it runs, the first included. 1 to 12.
+	//
+	// Example: 4
+	MaxRounds int `json:"maxRounds"`
+
+	// PlanConfigKey The config key of a plan to run, as applied from config as code (`simulationPlan/<name>`). Runs a config-managed plan by name, with no id lookup. Unique per project.
+	//
+	// Example: simulationPlan/nightly-screener-suite
+	PlanConfigKey string `json:"planConfigKey"`
+
+	// SpendCapUsdMicros The most it may spend on its conversations and its own analysis, in millionths of a dollar: a whole number from 10,000 (one cent) to 2,000,000,000 (2,000 dollars). It starts no round that would take it past the cap, and is refused at the start when one round of the simulation already costs more.
+	//
+	// Example: 50000000
+	SpendCapUsdMicros int `json:"spendCapUsdMicros"`
+}
+
+// StartAutoOptimizationFromConfigKeyCapabilities defines model for StartAutoOptimizationFromConfigKey.Capabilities.
+type StartAutoOptimizationFromConfigKeyCapabilities string
+
+// StartAutoOptimizationFromPlanId Auto-optimize a plan that already exists.
+//
+// Example: {"maxRounds":4,"planId":"3a1d5e7c-9b2f-4a6d-8c31-5f7e9d0a2b4c","spendCapUsdMicros":50000000}
+type StartAutoOptimizationFromPlanId struct {
+	// Capabilities What it may change between rounds. ADD_METRICS adds checks to the plan it runs (needs `metric:create`), EDIT_METRICS rewrites the rule of a check in place, everywhere the check is used (needs `metric:update`). ADD_FLOWS and EDIT_FLOWS (need `simulation:create` and `simulation:update`) are accepted and kept, but it does not change flows yet, so with only those it changes nothing. Left out, it gets every capability your key's permissions cover. Naming one your key lacks the permission for is refused. An empty array lets it change nothing: it only reruns.
+	//
+	// Example: ["ADD_METRICS","EDIT_METRICS"]
+	Capabilities *[]StartAutoOptimizationFromPlanIdCapabilities `json:"capabilities,omitempty"`
+
+	// MaxRounds The most rounds it runs, the first included. 1 to 12.
+	//
+	// Example: 4
+	MaxRounds int `json:"maxRounds"`
+
+	// PlanId The run plan to run, saved or hidden. Rename or unhide it with `PUT /v1/simulation/plan/{planId}`.
+	PlanId openapi_types.UUID `json:"planId"`
+
+	// SpendCapUsdMicros The most it may spend on its conversations and its own analysis, in millionths of a dollar: a whole number from 10,000 (one cent) to 2,000,000,000 (2,000 dollars). It starts no round that would take it past the cap, and is refused at the start when one round of the simulation already costs more.
+	//
+	// Example: 50000000
+	SpendCapUsdMicros int `json:"spendCapUsdMicros"`
+}
+
+// StartAutoOptimizationFromPlanIdCapabilities defines model for StartAutoOptimizationFromPlanId.Capabilities.
+type StartAutoOptimizationFromPlanIdCapabilities string
+
+// StartAutoOptimizationFromTemplate Auto-optimize one of the built-in templates against your agent.
+//
+// Example: {"agentEndpoints":[{"id":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}],"direction":"OUTBOUND","maxRounds":2,"spendCapUsdMicros":20000000,"template":"health-check"}
+type StartAutoOptimizationFromTemplate struct {
+	// AdditionalMetrics Metrics to collect on top of the template's own, referenced by `id` or `slug` like a plan's `metrics`. The template's metrics and checks always run; naming one of them here again keeps it once, with the success criteria you set on it.
+	//
+	// Example: [{"slug":"call_ended_prematurely"}]
+	AdditionalMetrics *[]RunPlanMetricRef `json:"additionalMetrics,omitempty"`
+
+	// AgentEndpoints The agent endpoints to call. No template can know these.
+	AgentEndpoints []struct {
+		Id openapi_types.UUID `json:"id"`
+	} `json:"agentEndpoints"`
+
+	// CallsPerSecond The most simulations a run starts per second (0.01-10), fractional allowed: 0.2 starts one every 5 seconds. Omitted or `null` starts them as fast as `maxConcurrentJobs` allows. The concurrency limit still applies on top, so a run holds the rate only while calls last under `maxConcurrentJobs` / `callsPerSecond` seconds. A run reports the rate it achieved as `dialRate.achievedCallsPerSecond`. A rate above the project's concurrency limit / 30 is refused with 400: that limit could only hold it with calls under 30 seconds.
+	//
+	// Example: 0.5
+	CallsPerSecond *float64 `json:"callsPerSecond,omitempty"`
+
+	// Capabilities What it may change between rounds. ADD_METRICS adds checks to the plan it runs (needs `metric:create`), EDIT_METRICS rewrites the rule of a check in place, everywhere the check is used (needs `metric:update`). ADD_FLOWS and EDIT_FLOWS (need `simulation:create` and `simulation:update`) are accepted and kept, but it does not change flows yet, so with only those it changes nothing. Left out, it gets every capability your key's permissions cover. Naming one your key lacks the permission for is refused. An empty array lets it change nothing: it only reruns.
+	//
+	// Example: ["ADD_METRICS","EDIT_METRICS"]
+	Capabilities *[]StartAutoOptimizationFromTemplateCapabilities `json:"capabilities,omitempty"`
+
+	// CodeSwitching For `multilingual`: callers who mix each language with English, in place of native speakers.
+	CodeSwitching *bool `json:"codeSwitching,omitempty"`
+
+	// ComparisonBaseline The sweep's reference value, shown first in the results. Defaults to the template's own
+	// baseline, as returned by GET /v1/simulation/template. Whether a value did significantly worse
+	// does not depend on it: that is decided against every other value combined.
+	//
+	// Send it with `comparisonValues` and it must be one of them, or the request is rejected:
+	// anchoring every difference to an arm the run never made would measure it against nothing.
+	// Leave it out and the template's own baseline is used, and quietly dropped if your
+	// narrowing excluded it, since that one you did not choose.
+	//
+	// Example: US
+	ComparisonBaseline *string `json:"comparisonBaseline,omitempty"`
+
+	// ComparisonValues The arms of the sweep to run, for a template that sweeps one (GET /v1/simulation/template
+	// returns `sweep.property` for those that do). This is what the run costs: the flow is called
+	// once per arm, so ten arms is ten times the calls of one.
+	//
+	// Omit it to run every value the property has, plain, which for `accent-handling` is more than
+	// twenty. Send a subset to narrow it, for example the three accents you actually serve. An
+	// object entry pins something on that arm only, such as a noise level per bed on
+	// `background-noise-robustness`: `{ "value": "OFFICE", "backgroundNoiseVolume": 0.6 }` plays
+	// OFFICE at 60% while the other beds keep the default. See `POST /v1/simulation/plan`.
+	//
+	// Example: ["US","GB","IN"]
+	ComparisonValues *[]StartAutoOptimizationFromTemplate_ComparisonValues_Item `json:"comparisonValues,omitempty"`
+
+	// Direction Direction of the simulation (INBOUND or OUTBOUND)
+	//
+	// Example: INBOUND
+	Direction StartAutoOptimizationFromTemplateDirection `json:"direction"`
+
+	// EndCallPhrases Phrases that trigger end of call. Empty array disables the feature.
+	//
+	// Example: ["goodbye"]
+	EndCallPhrases *[]string `json:"endCallPhrases,omitempty"`
+
+	// EndCallReasons Semantic conditions that trigger end of call. The LLM evaluates the conversation against these conditions. Defaults to the template's `defaultEndCallReasons`, as returned by GET /v1/simulation/template. Pass an empty array to run with none.
+	//
+	// Example: ["Order has been confirmed by the agent"]
+	EndCallReasons *[]string `json:"endCallReasons,omitempty"`
+
+	// EnrichWithLiveConversation Merge the customer's own recording of the real call into each simulation, so metrics can be
+	// scored against the live leg as well as the simulated one. This is the API equivalent of the
+	// dashboard's live-enrichment toggle.
+	//
+	// With this on, the run provisions a phone number and holds each call open for up to 15 minutes
+	// waiting for a matching call to be posted to POST /v1/call. A call matches on the provisioned
+	// number (`roarkPhoneNumber` on the job) with a start time inside the simulation window. If
+	// nothing arrives, the simulation still completes and any `LIVE`-sourced metric produces no value.
+	//
+	// Required by any metric whose `requiresLiveConversation` is true: without it that metric is
+	// silently skipped.
+	//
+	// Example: false
+	EnrichWithLiveConversation *bool `json:"enrichWithLiveConversation,omitempty"`
+
+	// EnvironmentId For `question-answer-check`: the environment the calls run in.
+	EnvironmentId *openapi_types.UUID `json:"environmentId,omitempty"`
+
+	// ExecutionMode Execution mode (PARALLEL or SEQUENTIAL)
+	//
+	// Example: PARALLEL
+	ExecutionMode *StartAutoOptimizationFromTemplateExecutionMode `json:"executionMode,omitempty"`
+
+	// FlowSequences Flow sequences to run: flows one simulated customer goes through in order, in the same shape a run plan takes them. Only on templates whose `flowSequences` is not null in GET /v1/simulation/template. Required, with at least one sequence, on `memory-across-conversations`, whose Memory Accuracy grades each conversation after the first against the earlier ones. That template takes no `flows`.
+	FlowSequences *[]RunPlanFlowSequence `json:"flowSequences,omitempty"`
+
+	// Flows The flows to run, in the same shape a run plan takes them.
+	//
+	// Required when the template lists no flows of its own: it presets what to measure, and this
+	// says what to measure it on. Optional when it does, where these REPLACE the ones it would
+	// have run, so you can narrow a suite to the cases you care about. Either way,
+	// GET /v1/simulation/template lists the flows and variant ids each template covers.
+	//
+	// On a template that sweeps a property, every value runs exactly what you select here: the
+	// happy path, the edge cases you name, or `edgeCases: "ALL"`. Each selected case is a call per
+	// value per iteration, so naming three edge cases triples the run.
+	//
+	// Example: [{"edgeCases":[{"slug":"data-embedded-injection"}],"slug":"sf-prompt-injection"},{"happyPath":true,"id":"3a1d5e7c-9b2f-4a6d-8c31-5f7e9d0a2b4c"}]
+	Flows *[]RunPlanFlowSelection `json:"flows,omitempty"`
+
+	// IterationCount Runs per test case (1-10000). Defaults to 1, or to 6 for a template that sweeps a property. A sweep needs at least 5 calls per value (test cases per value times iterations) to compare its values, and a lower count is refused with 400.
+	//
+	// Example: 6
+	IterationCount *int `json:"iterationCount,omitempty"`
+
+	// KnowledgeBaseDocumentIds For `knowledge-base-grounding`: the knowledge base documents to ground against. Left out, the whole project knowledge base.
+	KnowledgeBaseDocumentIds *[]openapi_types.UUID `json:"knowledgeBaseDocumentIds,omitempty"`
+
+	// Languages For `multilingual`: the languages to test, as persona language codes. Every flow runs once per language, placed by that language’s caller.
+	//
+	// Example: ["es","fr"]
+	Languages *[]string `json:"languages,omitempty"`
+
+	// MaxConcurrentJobs Maximum number of concurrent simulation jobs
+	//
+	// Example: 5
+	MaxConcurrentJobs *int `json:"maxConcurrentJobs,omitempty"`
+
+	// MaxInvalidatedRetries How many more times to run a test case when an attempt is invalidated (0-3). 0 turns retries off.
+	// An attempt is invalidated when it cannot be scored: your agent never responded, a strict flow went off script at a step that invalidates the call,
+	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
+	//
+	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
+	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
+	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
+	// decides a step as soon as its call ends.
+	//
+	// Defaults to 0.
+	//
+	// Example: 2
+	MaxInvalidatedRetries *int `json:"maxInvalidatedRetries,omitempty"`
+
+	// MaxNoResponseRetries Deprecated: use `maxInvalidatedRetries`, which retries every invalidated attempt, not only those your agent never responded on. Still accepted (0-10) and read as `maxInvalidatedRetries`, capped at 3; ignored when `maxInvalidatedRetries` is given.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
+	MaxNoResponseRetries *int `json:"maxNoResponseRetries,omitempty"`
+
+	// MaxRounds The most rounds it runs, the first included. 1 to 12.
+	//
+	// Example: 4
+	MaxRounds int `json:"maxRounds"`
+
+	// MaxSimulationDurationSeconds Defaults to the template's `defaultMaxSimulationDurationSeconds`, as returned by GET /v1/simulation/template.
+	MaxSimulationDurationSeconds *int `json:"maxSimulationDurationSeconds,omitempty"`
+
+	// Name What to call this. Defaults to the template's name and the date, and required with `saveAsPlan`.
+	Name *string `json:"name,omitempty"`
+
+	// NoResponseRetryBackoffSeconds Seconds the retry of an attempt your agent never responded on waits before it dials (30-600). Any other retry starts straight away. Only used when `maxInvalidatedRetries` is above 0.
+	//
+	// Example: 90
+	NoResponseRetryBackoffSeconds *int `json:"noResponseRetryBackoffSeconds,omitempty"`
+
+	// PersonaId For `question-answer-check`: the persona that asks the questions.
+	PersonaId *openapi_types.UUID `json:"personaId,omitempty"`
+
+	// Questions For the `question-answer-check` template: the questions to ask and the answer expected for each. Every question runs as its own graded call.
+	Questions *[]struct {
+		// Ask The question the caller asks the agent.
+		//
+		// Example: What are your holiday hours?
+		Ask string `json:"ask"`
+
+		// Expect The answer the agent must give, judged against the transcript.
+		//
+		// Example: We're closed on public holidays.
+		Expect string `json:"expect"`
+	} `json:"questions,omitempty"`
+
+	// RampUpSeconds Seconds over which the rate climbs linearly from 0 to `callsPerSecond` (0-3600). Omitted, `null` or 0 starts at the full rate. Only used with `callsPerSecond`.
+	//
+	// Example: 60
+	RampUpSeconds *int `json:"rampUpSeconds,omitempty"`
+
+	// SaveAsPlan Keeps the resolved configuration as a run plan, listed by GET /v1/simulation/plan and re-runnable with `planId`. Requires `name`.
+	SaveAsPlan *bool `json:"saveAsPlan,omitempty"`
+
+	// ScreeningExpectedResponses For `call-screening`: what the agent should say when a screener asks who is calling and why.
+	ScreeningExpectedResponses *string `json:"screeningExpectedResponses,omitempty"`
+
+	// SilenceTimeoutSeconds Timeout in seconds for silence detection
+	//
+	// Example: 30
+	SilenceTimeoutSeconds *int `json:"silenceTimeoutSeconds,omitempty"`
+
+	// SpendCapUsdMicros The most it may spend on its conversations and its own analysis, in millionths of a dollar: a whole number from 10,000 (one cent) to 2,000,000,000 (2,000 dollars). It starts no round that would take it past the cap, and is refused at the start when one round of the simulation already costs more.
+	//
+	// Example: 50000000
+	SpendCapUsdMicros int `json:"spendCapUsdMicros"`
+
+	// Template The template to run, as listed by GET /v1/simulation/template.
+	//
+	// Example: health-check
+	Template string `json:"template"`
+
+	// ToolDefinitionIds For `tool-call-accuracy`: the tools to grade, by tool definition id. Left out, every tool the agent has is graded.
+	ToolDefinitionIds *[]openapi_types.UUID `json:"toolDefinitionIds,omitempty"`
+
+	// VoicemailExpectedScript For `voicemail-testing`: the message the agent should leave.
+	VoicemailExpectedScript *string `json:"voicemailExpectedScript,omitempty"`
+}
+
+// StartAutoOptimizationFromTemplateCapabilities defines model for StartAutoOptimizationFromTemplate.Capabilities.
+type StartAutoOptimizationFromTemplateCapabilities string
+
+// StartAutoOptimizationFromTemplateComparisonValues0 A value of `comparisonProperty`, run as its plain arm.
+type StartAutoOptimizationFromTemplateComparisonValues0 = string
+
+// StartAutoOptimizationFromTemplate_ComparisonValues_Item defines model for StartAutoOptimizationFromTemplate.comparisonValues.Item.
+type StartAutoOptimizationFromTemplate_ComparisonValues_Item struct {
+	union json.RawMessage
+}
+
+// StartAutoOptimizationFromTemplateDirection Direction of the simulation (INBOUND or OUTBOUND)
+//
+// Example: INBOUND
+type StartAutoOptimizationFromTemplateDirection string
+
+// StartAutoOptimizationFromTemplateExecutionMode Execution mode (PARALLEL or SEQUENTIAL)
+//
+// Example: PARALLEL
+type StartAutoOptimizationFromTemplateExecutionMode string
+
+// StartAutoOptimizationInput The simulation to auto-optimize, named as for POST /v1/simulation/run, and the limits it works within.
+type StartAutoOptimizationInput struct {
+	union json.RawMessage
+}
+
 // StartModelMigrationInput What starting a model migration needs. Nothing here has a default.
 type StartModelMigrationInput struct {
 	// Candidates One to 13 settings, each a different model or a different reasoning effort.
@@ -63834,6 +64803,17 @@ type GetV1PhoneNumberEndUserParams struct {
 // GetV1PhoneNumberEndUserParamsCountry defines parameters for GetV1PhoneNumberEndUser.
 type GetV1PhoneNumberEndUserParamsCountry string
 
+// GetV1SimulationAutoOptimizationParams defines parameters for GetV1SimulationAutoOptimization.
+type GetV1SimulationAutoOptimizationParams struct {
+	SimulationRunPlanJobId *openapi_types.UUID                          `form:"simulationRunPlanJobId,omitempty" json:"simulationRunPlanJobId,omitempty"`
+	Status                 *GetV1SimulationAutoOptimizationParamsStatus `form:"status,omitempty" json:"status,omitempty"`
+	Limit                  *int                                         `form:"limit,omitempty" json:"limit,omitempty"`
+	After                  *openapi_types.UUID                          `form:"after,omitempty" json:"after,omitempty"`
+}
+
+// GetV1SimulationAutoOptimizationParamsStatus defines parameters for GetV1SimulationAutoOptimization.
+type GetV1SimulationAutoOptimizationParamsStatus string
+
 // GetV1SimulationEnvironmentParams defines parameters for GetV1SimulationEnvironment.
 type GetV1SimulationEnvironmentParams struct {
 	Limit *int    `form:"limit,omitempty" json:"limit,omitempty"`
@@ -64167,7 +65147,7 @@ type PostV1ModelMigrationEstimateJSONRequestBody = ModelMigrationEstimateInput
 type PostV1ModelMigrationReplaySetJSONRequestBody = CreateModelMigrationReplaySetInput
 
 // PostV1ModelMigrationByMigrationIdContinueJSONRequestBody defines body for PostV1ModelMigrationByMigrationIdContinue for application/json ContentType.
-type PostV1ModelMigrationByMigrationIdContinueJSONRequestBody = ModelMigrationSpendCapInput
+type PostV1ModelMigrationByMigrationIdContinueJSONRequestBody = ModelMigrationContinueInput
 
 // PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerJSONRequestBody defines body for PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswer for application/json ContentType.
 type PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerJSONRequestBody = AnswerModelMigrationQuestionInput
@@ -64207,6 +65187,9 @@ type PostV1PhoneNumberEndUserDocumentUploadJSONRequestBody = CreateEndUserDocume
 
 // PutV1PhoneNumberByPhoneNumberIdJSONRequestBody defines body for PutV1PhoneNumberByPhoneNumberId for application/json ContentType.
 type PutV1PhoneNumberByPhoneNumberIdJSONRequestBody = UpdatePhoneNumberInput
+
+// PostV1SimulationAutoOptimizationJSONRequestBody defines body for PostV1SimulationAutoOptimization for application/json ContentType.
+type PostV1SimulationAutoOptimizationJSONRequestBody = StartAutoOptimizationInput
 
 // PostV1SimulationEnvironmentJSONRequestBody defines body for PostV1SimulationEnvironment for application/json ContentType.
 type PostV1SimulationEnvironmentJSONRequestBody = CreateEnvironmentInput
@@ -74876,6 +75859,182 @@ func (t *SimulationToolArgumentMatch_AdditionalProperties) UnmarshalJSON(b []byt
 	return err
 }
 
+// AsStartAutoOptimizationFromTemplateComparisonValues0 returns the union data inside the StartAutoOptimizationFromTemplate_ComparisonValues_Item as a StartAutoOptimizationFromTemplateComparisonValues0
+func (t StartAutoOptimizationFromTemplate_ComparisonValues_Item) AsStartAutoOptimizationFromTemplateComparisonValues0() (StartAutoOptimizationFromTemplateComparisonValues0, error) {
+	var body StartAutoOptimizationFromTemplateComparisonValues0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromStartAutoOptimizationFromTemplateComparisonValues0 overwrites any union data inside the StartAutoOptimizationFromTemplate_ComparisonValues_Item as the provided StartAutoOptimizationFromTemplateComparisonValues0
+func (t *StartAutoOptimizationFromTemplate_ComparisonValues_Item) FromStartAutoOptimizationFromTemplateComparisonValues0(v StartAutoOptimizationFromTemplateComparisonValues0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeStartAutoOptimizationFromTemplateComparisonValues0 performs a merge with any union data inside the StartAutoOptimizationFromTemplate_ComparisonValues_Item, using the provided StartAutoOptimizationFromTemplateComparisonValues0
+func (t *StartAutoOptimizationFromTemplate_ComparisonValues_Item) MergeStartAutoOptimizationFromTemplateComparisonValues0(v StartAutoOptimizationFromTemplateComparisonValues0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsComparisonArm returns the union data inside the StartAutoOptimizationFromTemplate_ComparisonValues_Item as a ComparisonArm
+func (t StartAutoOptimizationFromTemplate_ComparisonValues_Item) AsComparisonArm() (ComparisonArm, error) {
+	var body ComparisonArm
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromComparisonArm overwrites any union data inside the StartAutoOptimizationFromTemplate_ComparisonValues_Item as the provided ComparisonArm
+func (t *StartAutoOptimizationFromTemplate_ComparisonValues_Item) FromComparisonArm(v ComparisonArm) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeComparisonArm performs a merge with any union data inside the StartAutoOptimizationFromTemplate_ComparisonValues_Item, using the provided ComparisonArm
+func (t *StartAutoOptimizationFromTemplate_ComparisonValues_Item) MergeComparisonArm(v ComparisonArm) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t StartAutoOptimizationFromTemplate_ComparisonValues_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *StartAutoOptimizationFromTemplate_ComparisonValues_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsStartAutoOptimizationFromConfig returns the union data inside the StartAutoOptimizationInput as a StartAutoOptimizationFromConfig
+func (t StartAutoOptimizationInput) AsStartAutoOptimizationFromConfig() (StartAutoOptimizationFromConfig, error) {
+	var body StartAutoOptimizationFromConfig
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromStartAutoOptimizationFromConfig overwrites any union data inside the StartAutoOptimizationInput as the provided StartAutoOptimizationFromConfig
+func (t *StartAutoOptimizationInput) FromStartAutoOptimizationFromConfig(v StartAutoOptimizationFromConfig) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeStartAutoOptimizationFromConfig performs a merge with any union data inside the StartAutoOptimizationInput, using the provided StartAutoOptimizationFromConfig
+func (t *StartAutoOptimizationInput) MergeStartAutoOptimizationFromConfig(v StartAutoOptimizationFromConfig) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsStartAutoOptimizationFromPlanId returns the union data inside the StartAutoOptimizationInput as a StartAutoOptimizationFromPlanId
+func (t StartAutoOptimizationInput) AsStartAutoOptimizationFromPlanId() (StartAutoOptimizationFromPlanId, error) {
+	var body StartAutoOptimizationFromPlanId
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromStartAutoOptimizationFromPlanId overwrites any union data inside the StartAutoOptimizationInput as the provided StartAutoOptimizationFromPlanId
+func (t *StartAutoOptimizationInput) FromStartAutoOptimizationFromPlanId(v StartAutoOptimizationFromPlanId) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeStartAutoOptimizationFromPlanId performs a merge with any union data inside the StartAutoOptimizationInput, using the provided StartAutoOptimizationFromPlanId
+func (t *StartAutoOptimizationInput) MergeStartAutoOptimizationFromPlanId(v StartAutoOptimizationFromPlanId) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsStartAutoOptimizationFromConfigKey returns the union data inside the StartAutoOptimizationInput as a StartAutoOptimizationFromConfigKey
+func (t StartAutoOptimizationInput) AsStartAutoOptimizationFromConfigKey() (StartAutoOptimizationFromConfigKey, error) {
+	var body StartAutoOptimizationFromConfigKey
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromStartAutoOptimizationFromConfigKey overwrites any union data inside the StartAutoOptimizationInput as the provided StartAutoOptimizationFromConfigKey
+func (t *StartAutoOptimizationInput) FromStartAutoOptimizationFromConfigKey(v StartAutoOptimizationFromConfigKey) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeStartAutoOptimizationFromConfigKey performs a merge with any union data inside the StartAutoOptimizationInput, using the provided StartAutoOptimizationFromConfigKey
+func (t *StartAutoOptimizationInput) MergeStartAutoOptimizationFromConfigKey(v StartAutoOptimizationFromConfigKey) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsStartAutoOptimizationFromTemplate returns the union data inside the StartAutoOptimizationInput as a StartAutoOptimizationFromTemplate
+func (t StartAutoOptimizationInput) AsStartAutoOptimizationFromTemplate() (StartAutoOptimizationFromTemplate, error) {
+	var body StartAutoOptimizationFromTemplate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromStartAutoOptimizationFromTemplate overwrites any union data inside the StartAutoOptimizationInput as the provided StartAutoOptimizationFromTemplate
+func (t *StartAutoOptimizationInput) FromStartAutoOptimizationFromTemplate(v StartAutoOptimizationFromTemplate) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeStartAutoOptimizationFromTemplate performs a merge with any union data inside the StartAutoOptimizationInput, using the provided StartAutoOptimizationFromTemplate
+func (t *StartAutoOptimizationInput) MergeStartAutoOptimizationFromTemplate(v StartAutoOptimizationFromTemplate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t StartAutoOptimizationInput) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *StartAutoOptimizationInput) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsThresholdMetricConfigValue0 returns the union data inside the ThresholdMetricConfig_Value as a ThresholdMetricConfigValue0
 func (t ThresholdMetricConfig_Value) AsThresholdMetricConfigValue0() (ThresholdMetricConfigValue0, error) {
 	var body ThresholdMetricConfigValue0
@@ -80898,6 +82057,8 @@ type ClientInterface interface {
 	//
 	// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
 	//
+	// When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
+	//
 	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
 	//
 	// Takes any type of body and a specified content type.
@@ -80908,6 +82069,8 @@ type ClientInterface interface {
 	// PostV1ModelMigrationByMigrationIdContinue Continue a model migration
 	//
 	// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+	//
+	// When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
 	//
 	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
 	//
@@ -80928,6 +82091,8 @@ type ClientInterface interface {
 	// PostV1ModelMigrationByMigrationIdFinish Finish a model migration with what it has
 	//
 	// Writes the result of a stopped migration from what it has done, when `run.canFinish` is true, and makes no more calls: it charges nothing. The migration ends COMPLETED; a setting that did not answer every request is shown as not run. Read it until its status is COMPLETED.
+	//
+	// A RUNNING migration is finished as soon as it can be. Once the model in use has answered every request, it stops sending at once and writes its result, as one a member stopped. Before that, it keeps running until the model in use has answered (spending under its cap meanwhile) and `run.finishRequestedAt` says it was asked; it then writes its result, or stops as CANCELLED when no setting has answered every request.
 	//
 	// Corresponds with POST /v1/model-migration/{migrationId}/finish (the `PostV1ModelMigrationByMigrationIdFinish` operationId).
 	PostV1ModelMigrationByMigrationIdFinish(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -81316,6 +82481,73 @@ type ClientInterface interface {
 	//
 	// Corresponds with GET /v1/simulation/audio-clip (the `GetV1SimulationAudioClip` operationId).
 	GetV1SimulationAudioClip(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1SimulationAutoOptimization List auto-optimizations
+	//
+	// Returns the project's auto-optimizations, newest first, a page at a time: pass the previous page's `nextCursor` as `after` for the next one. With `simulationRunPlanJobId`, returns the one that run is a round of, or an empty list when the run is an ordinary one. Every filter given applies.
+	//
+	// Corresponds with GET /v1/simulation/auto-optimization (the `GetV1SimulationAutoOptimization` operationId).
+	GetV1SimulationAutoOptimization(ctx context.Context, params *GetV1SimulationAutoOptimizationParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1SimulationAutoOptimizationWithBody Auto-optimize a simulation
+	//
+	// Runs a simulation in rounds. The first round is the whole simulation. After each round it
+	// confirms what the agent got wrong, sharpens the tests within the `capabilities` it was given,
+	// and runs again, until a round finds nothing new, `maxRounds` is reached, or the next round would
+	// pass `spendCapUsdMicros`. The plan you name is left as it is: the rounds run on a copy of it.
+	//
+	// Name the simulation as for POST /v1/simulation/run: `planId`, `planConfigKey`, `plan` or
+	// `template`. Run values are not taken, so a plan whose variables have no values is refused.
+	//
+	// Returns at once, before the first round has started. Poll
+	// GET /v1/simulation/auto-optimization/{autoOptimizationId} until `status` is COMPLETED,
+	// CANCELLED or FAILED; each round's runs are listed under `rounds`. Running out of credit is not
+	// refused here: the auto-optimization starts, then fails with `errorMessage` saying why.
+	//
+	// Needs `simulation:run`, and `simulation:create` with `plan` or `template`. Send an
+	// `Idempotency-Key` header to retry safely.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/simulation/auto-optimization (the `PostV1SimulationAutoOptimization` operationId).
+	PostV1SimulationAutoOptimizationWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1SimulationAutoOptimization Auto-optimize a simulation
+	//
+	// Runs a simulation in rounds. The first round is the whole simulation. After each round it
+	// confirms what the agent got wrong, sharpens the tests within the `capabilities` it was given,
+	// and runs again, until a round finds nothing new, `maxRounds` is reached, or the next round would
+	// pass `spendCapUsdMicros`. The plan you name is left as it is: the rounds run on a copy of it.
+	//
+	// Name the simulation as for POST /v1/simulation/run: `planId`, `planConfigKey`, `plan` or
+	// `template`. Run values are not taken, so a plan whose variables have no values is refused.
+	//
+	// Returns at once, before the first round has started. Poll
+	// GET /v1/simulation/auto-optimization/{autoOptimizationId} until `status` is COMPLETED,
+	// CANCELLED or FAILED; each round's runs are listed under `rounds`. Running out of credit is not
+	// refused here: the auto-optimization starts, then fails with `errorMessage` saying why.
+	//
+	// Needs `simulation:run`, and `simulation:create` with `plan` or `template`. Send an
+	// `Idempotency-Key` header to retry safely.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/simulation/auto-optimization (the `PostV1SimulationAutoOptimization` operationId).
+	PostV1SimulationAutoOptimization(ctx context.Context, body PostV1SimulationAutoOptimizationJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1SimulationAutoOptimizationByAutoOptimizationId Get an auto-optimization
+	//
+	// Returns an auto-optimization with its rounds and the questions it asked. Poll it until `status` is COMPLETED, CANCELLED or FAILED. Read a round's results from its runs in `rounds[].simulationRunPlanJobIds`, and the final report from `simulationRunGroupId`.
+	//
+	// Corresponds with GET /v1/simulation/auto-optimization/{autoOptimizationId} (the `GetV1SimulationAutoOptimizationByAutoOptimizationId` operationId).
+	GetV1SimulationAutoOptimizationByAutoOptimizationId(ctx context.Context, autoOptimizationId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1SimulationAutoOptimizationByAutoOptimizationIdCancel Cancel an auto-optimization
+	//
+	// Stops an auto-optimization. Its status is CANCELLED at once; the round in flight is cancelled moments later and shows STOPPED. Rounds that already finished keep their results, and a final report is still written when two or more rounds were reported. Safe to call more than once: one that has already ended is returned as it ended.
+	//
+	// Corresponds with POST /v1/simulation/auto-optimization/{autoOptimizationId}/cancel (the `PostV1SimulationAutoOptimizationByAutoOptimizationIdCancel` operationId).
+	PostV1SimulationAutoOptimizationByAutoOptimizationIdCancel(ctx context.Context, autoOptimizationId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1SimulationEnvironment List environments
 	//
@@ -87398,6 +88630,8 @@ func (c *Client) PostV1ModelMigrationByMigrationIdCancel(ctx context.Context, mi
 //
 // Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
 //
+// When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
+//
 // Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
 //
 // Takes any type of body and a specified content type.
@@ -87418,6 +88652,8 @@ func (c *Client) PostV1ModelMigrationByMigrationIdContinueWithBody(ctx context.C
 // PostV1ModelMigrationByMigrationIdContinue Continue a model migration
 //
 // Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+//
+// When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
 //
 // Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
 //
@@ -87458,6 +88694,8 @@ func (c *Client) GetV1ModelMigrationByMigrationIdDownloadByKind(ctx context.Cont
 // PostV1ModelMigrationByMigrationIdFinish Finish a model migration with what it has
 //
 // Writes the result of a stopped migration from what it has done, when `run.canFinish` is true, and makes no more calls: it charges nothing. The migration ends COMPLETED; a setting that did not answer every request is shown as not run. Read it until its status is COMPLETED.
+//
+// A RUNNING migration is finished as soon as it can be. Once the model in use has answered every request, it stops sending at once and writes its result, as one a member stopped. Before that, it keeps running until the model in use has answered (spending under its cap meanwhile) and `run.finishRequestedAt` says it was asked; it then writes its result, or stops as CANCELLED when no setting has answered every request.
 //
 // Corresponds with POST /v1/model-migration/{migrationId}/finish (the `PostV1ModelMigrationByMigrationIdFinish` operationId).
 func (c *Client) PostV1ModelMigrationByMigrationIdFinish(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -88307,6 +89545,123 @@ func (c *Client) GetV1Projects(ctx context.Context, reqEditors ...RequestEditorF
 // Corresponds with GET /v1/simulation/audio-clip (the `GetV1SimulationAudioClip` operationId).
 func (c *Client) GetV1SimulationAudioClip(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1SimulationAudioClipRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1SimulationAutoOptimization List auto-optimizations
+//
+// Returns the project's auto-optimizations, newest first, a page at a time: pass the previous page's `nextCursor` as `after` for the next one. With `simulationRunPlanJobId`, returns the one that run is a round of, or an empty list when the run is an ordinary one. Every filter given applies.
+//
+// Corresponds with GET /v1/simulation/auto-optimization (the `GetV1SimulationAutoOptimization` operationId).
+func (c *Client) GetV1SimulationAutoOptimization(ctx context.Context, params *GetV1SimulationAutoOptimizationParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1SimulationAutoOptimizationRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1SimulationAutoOptimizationWithBody Auto-optimize a simulation
+//
+// Runs a simulation in rounds. The first round is the whole simulation. After each round it
+// confirms what the agent got wrong, sharpens the tests within the `capabilities` it was given,
+// and runs again, until a round finds nothing new, `maxRounds` is reached, or the next round would
+// pass `spendCapUsdMicros`. The plan you name is left as it is: the rounds run on a copy of it.
+//
+// Name the simulation as for POST /v1/simulation/run: `planId`, `planConfigKey`, `plan` or
+// `template`. Run values are not taken, so a plan whose variables have no values is refused.
+//
+// Returns at once, before the first round has started. Poll
+// GET /v1/simulation/auto-optimization/{autoOptimizationId} until `status` is COMPLETED,
+// CANCELLED or FAILED; each round's runs are listed under `rounds`. Running out of credit is not
+// refused here: the auto-optimization starts, then fails with `errorMessage` saying why.
+//
+// Needs `simulation:run`, and `simulation:create` with `plan` or `template`. Send an
+// `Idempotency-Key` header to retry safely.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/simulation/auto-optimization (the `PostV1SimulationAutoOptimization` operationId).
+func (c *Client) PostV1SimulationAutoOptimizationWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1SimulationAutoOptimizationRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1SimulationAutoOptimization Auto-optimize a simulation
+//
+// Runs a simulation in rounds. The first round is the whole simulation. After each round it
+// confirms what the agent got wrong, sharpens the tests within the `capabilities` it was given,
+// and runs again, until a round finds nothing new, `maxRounds` is reached, or the next round would
+// pass `spendCapUsdMicros`. The plan you name is left as it is: the rounds run on a copy of it.
+//
+// Name the simulation as for POST /v1/simulation/run: `planId`, `planConfigKey`, `plan` or
+// `template`. Run values are not taken, so a plan whose variables have no values is refused.
+//
+// Returns at once, before the first round has started. Poll
+// GET /v1/simulation/auto-optimization/{autoOptimizationId} until `status` is COMPLETED,
+// CANCELLED or FAILED; each round's runs are listed under `rounds`. Running out of credit is not
+// refused here: the auto-optimization starts, then fails with `errorMessage` saying why.
+//
+// Needs `simulation:run`, and `simulation:create` with `plan` or `template`. Send an
+// `Idempotency-Key` header to retry safely.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/simulation/auto-optimization (the `PostV1SimulationAutoOptimization` operationId).
+func (c *Client) PostV1SimulationAutoOptimization(ctx context.Context, body PostV1SimulationAutoOptimizationJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1SimulationAutoOptimizationRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1SimulationAutoOptimizationByAutoOptimizationId Get an auto-optimization
+//
+// Returns an auto-optimization with its rounds and the questions it asked. Poll it until `status` is COMPLETED, CANCELLED or FAILED. Read a round's results from its runs in `rounds[].simulationRunPlanJobIds`, and the final report from `simulationRunGroupId`.
+//
+// Corresponds with GET /v1/simulation/auto-optimization/{autoOptimizationId} (the `GetV1SimulationAutoOptimizationByAutoOptimizationId` operationId).
+func (c *Client) GetV1SimulationAutoOptimizationByAutoOptimizationId(ctx context.Context, autoOptimizationId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1SimulationAutoOptimizationByAutoOptimizationIdRequest(c.Server, autoOptimizationId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1SimulationAutoOptimizationByAutoOptimizationIdCancel Cancel an auto-optimization
+//
+// Stops an auto-optimization. Its status is CANCELLED at once; the round in flight is cancelled moments later and shows STOPPED. Rounds that already finished keep their results, and a final report is still written when two or more rounds were reported. Safe to call more than once: one that has already ended is returned as it ended.
+//
+// Corresponds with POST /v1/simulation/auto-optimization/{autoOptimizationId}/cancel (the `PostV1SimulationAutoOptimizationByAutoOptimizationIdCancel` operationId).
+func (c *Client) PostV1SimulationAutoOptimizationByAutoOptimizationIdCancel(ctx context.Context, autoOptimizationId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1SimulationAutoOptimizationByAutoOptimizationIdCancelRequest(c.Server, autoOptimizationId)
 	if err != nil {
 		return nil, err
 	}
@@ -100867,6 +102222,204 @@ func NewGetV1SimulationAudioClipRequest(server string) (*http.Request, error) {
 	return req, nil
 }
 
+// NewGetV1SimulationAutoOptimizationRequest constructs an http.Request for the GetV1SimulationAutoOptimization method
+func NewGetV1SimulationAutoOptimizationRequest(server string, params *GetV1SimulationAutoOptimizationParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/simulation/auto-optimization")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.SimulationRunPlanJobId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "simulationRunPlanJobId", *params.SimulationRunPlanJobId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: "uuid"}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Status != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "status", *params.Status, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Limit != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.After != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "after", *params.After, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: "uuid"}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPostV1SimulationAutoOptimizationRequest calls the generic PostV1SimulationAutoOptimization builder with application/json body
+func NewPostV1SimulationAutoOptimizationRequest(server string, body PostV1SimulationAutoOptimizationJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1SimulationAutoOptimizationRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewPostV1SimulationAutoOptimizationRequestWithBody constructs an http.Request for the PostV1SimulationAutoOptimization method, with any body, and a specified content type
+func NewPostV1SimulationAutoOptimizationRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/simulation/auto-optimization")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewGetV1SimulationAutoOptimizationByAutoOptimizationIdRequest constructs an http.Request for the GetV1SimulationAutoOptimizationByAutoOptimizationId method
+func NewGetV1SimulationAutoOptimizationByAutoOptimizationIdRequest(server string, autoOptimizationId openapi_types.UUID) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "autoOptimizationId", autoOptimizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/simulation/auto-optimization/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPostV1SimulationAutoOptimizationByAutoOptimizationIdCancelRequest constructs an http.Request for the PostV1SimulationAutoOptimizationByAutoOptimizationIdCancel method
+func NewPostV1SimulationAutoOptimizationByAutoOptimizationIdCancelRequest(server string, autoOptimizationId openapi_types.UUID) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "autoOptimizationId", autoOptimizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/simulation/auto-optimization/%s/cancel", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewGetV1SimulationEnvironmentRequest constructs an http.Request for the GetV1SimulationEnvironment method
 func NewGetV1SimulationEnvironmentRequest(server string, params *GetV1SimulationEnvironmentParams) (*http.Request, error) {
 	var err error
@@ -106241,6 +107794,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
 	//
+	// When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
+	//
 	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
@@ -106251,6 +107806,8 @@ type ClientWithResponsesInterface interface {
 	// PostV1ModelMigrationByMigrationIdContinueWithResponse Continue a model migration
 	//
 	// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+	//
+	// When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
 	//
 	// Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
 	//
@@ -106273,6 +107830,8 @@ type ClientWithResponsesInterface interface {
 	// PostV1ModelMigrationByMigrationIdFinishWithResponse Finish a model migration with what it has
 	//
 	// Writes the result of a stopped migration from what it has done, when `run.canFinish` is true, and makes no more calls: it charges nothing. The migration ends COMPLETED; a setting that did not answer every request is shown as not run. Read it until its status is COMPLETED.
+	//
+	// A RUNNING migration is finished as soon as it can be. Once the model in use has answered every request, it stops sending at once and writes its result, as one a member stopped. Before that, it keeps running until the model in use has answered (spending under its cap meanwhile) and `run.finishRequestedAt` says it was asked; it then writes its result, or stops as CANCELLED when no setting has answered every request.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -106703,6 +108262,79 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with GET /v1/simulation/audio-clip (the `GetV1SimulationAudioClip` operationId).
 	GetV1SimulationAudioClipWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1SimulationAudioClipResponse, error)
+
+	// GetV1SimulationAutoOptimizationWithResponse List auto-optimizations
+	//
+	// Returns the project's auto-optimizations, newest first, a page at a time: pass the previous page's `nextCursor` as `after` for the next one. With `simulationRunPlanJobId`, returns the one that run is a round of, or an empty list when the run is an ordinary one. Every filter given applies.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/simulation/auto-optimization (the `GetV1SimulationAutoOptimization` operationId).
+	GetV1SimulationAutoOptimizationWithResponse(ctx context.Context, params *GetV1SimulationAutoOptimizationParams, reqEditors ...RequestEditorFn) (*GetV1SimulationAutoOptimizationResponse, error)
+
+	// PostV1SimulationAutoOptimizationWithBodyWithResponse Auto-optimize a simulation
+	//
+	// Runs a simulation in rounds. The first round is the whole simulation. After each round it
+	// confirms what the agent got wrong, sharpens the tests within the `capabilities` it was given,
+	// and runs again, until a round finds nothing new, `maxRounds` is reached, or the next round would
+	// pass `spendCapUsdMicros`. The plan you name is left as it is: the rounds run on a copy of it.
+	//
+	// Name the simulation as for POST /v1/simulation/run: `planId`, `planConfigKey`, `plan` or
+	// `template`. Run values are not taken, so a plan whose variables have no values is refused.
+	//
+	// Returns at once, before the first round has started. Poll
+	// GET /v1/simulation/auto-optimization/{autoOptimizationId} until `status` is COMPLETED,
+	// CANCELLED or FAILED; each round's runs are listed under `rounds`. Running out of credit is not
+	// refused here: the auto-optimization starts, then fails with `errorMessage` saying why.
+	//
+	// Needs `simulation:run`, and `simulation:create` with `plan` or `template`. Send an
+	// `Idempotency-Key` header to retry safely.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/simulation/auto-optimization (the `PostV1SimulationAutoOptimization` operationId).
+	PostV1SimulationAutoOptimizationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1SimulationAutoOptimizationResponse, error)
+
+	// PostV1SimulationAutoOptimizationWithResponse Auto-optimize a simulation
+	//
+	// Runs a simulation in rounds. The first round is the whole simulation. After each round it
+	// confirms what the agent got wrong, sharpens the tests within the `capabilities` it was given,
+	// and runs again, until a round finds nothing new, `maxRounds` is reached, or the next round would
+	// pass `spendCapUsdMicros`. The plan you name is left as it is: the rounds run on a copy of it.
+	//
+	// Name the simulation as for POST /v1/simulation/run: `planId`, `planConfigKey`, `plan` or
+	// `template`. Run values are not taken, so a plan whose variables have no values is refused.
+	//
+	// Returns at once, before the first round has started. Poll
+	// GET /v1/simulation/auto-optimization/{autoOptimizationId} until `status` is COMPLETED,
+	// CANCELLED or FAILED; each round's runs are listed under `rounds`. Running out of credit is not
+	// refused here: the auto-optimization starts, then fails with `errorMessage` saying why.
+	//
+	// Needs `simulation:run`, and `simulation:create` with `plan` or `template`. Send an
+	// `Idempotency-Key` header to retry safely.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/simulation/auto-optimization (the `PostV1SimulationAutoOptimization` operationId).
+	PostV1SimulationAutoOptimizationWithResponse(ctx context.Context, body PostV1SimulationAutoOptimizationJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1SimulationAutoOptimizationResponse, error)
+
+	// GetV1SimulationAutoOptimizationByAutoOptimizationIdWithResponse Get an auto-optimization
+	//
+	// Returns an auto-optimization with its rounds and the questions it asked. Poll it until `status` is COMPLETED, CANCELLED or FAILED. Read a round's results from its runs in `rounds[].simulationRunPlanJobIds`, and the final report from `simulationRunGroupId`.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/simulation/auto-optimization/{autoOptimizationId} (the `GetV1SimulationAutoOptimizationByAutoOptimizationId` operationId).
+	GetV1SimulationAutoOptimizationByAutoOptimizationIdWithResponse(ctx context.Context, autoOptimizationId openapi_types.UUID, reqEditors ...RequestEditorFn) (*GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse, error)
+
+	// PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelWithResponse Cancel an auto-optimization
+	//
+	// Stops an auto-optimization. Its status is CANCELLED at once; the round in flight is cancelled moments later and shows STOPPED. Rounds that already finished keep their results, and a final report is still written when two or more rounds were reported. Safe to call more than once: one that has already ended is returned as it ended.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/simulation/auto-optimization/{autoOptimizationId}/cancel (the `PostV1SimulationAutoOptimizationByAutoOptimizationIdCancel` operationId).
+	PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelWithResponse(ctx context.Context, autoOptimizationId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse, error)
 
 	// GetV1SimulationEnvironmentWithResponse List environments
 	//
@@ -126988,6 +128620,8 @@ type GetV1ModelMigrationResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -127018,6 +128652,11 @@ func (r GetV1ModelMigrationResponse) GetJSON429() *ErrorResponse {
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r GetV1ModelMigrationResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r GetV1ModelMigrationResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -127073,6 +128712,8 @@ type PostV1ModelMigrationResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON201 returns the response for an HTTP 201 `application/json` response
@@ -127121,6 +128762,11 @@ func (r PostV1ModelMigrationResponse) GetJSON429() *ErrorResponse {
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r PostV1ModelMigrationResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r PostV1ModelMigrationResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -127174,6 +128820,8 @@ type PostV1ModelMigrationEstimateResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -127217,6 +128865,11 @@ func (r PostV1ModelMigrationEstimateResponse) GetJSON429() *ErrorResponse {
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r PostV1ModelMigrationEstimateResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r PostV1ModelMigrationEstimateResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -127264,6 +128917,8 @@ type GetV1ModelMigrationModelsResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -127292,6 +128947,11 @@ func (r GetV1ModelMigrationModelsResponse) GetJSON429() *ErrorResponse {
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r GetV1ModelMigrationModelsResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r GetV1ModelMigrationModelsResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -127338,6 +128998,8 @@ type GetV1ModelMigrationReplaySetResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -127365,6 +129027,11 @@ func (r GetV1ModelMigrationReplaySetResponse) GetJSON429() *ErrorResponse {
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r GetV1ModelMigrationReplaySetResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r GetV1ModelMigrationReplaySetResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -127416,6 +129083,8 @@ type PostV1ModelMigrationReplaySetResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON201 returns the response for an HTTP 201 `application/json` response
@@ -127454,6 +129123,11 @@ func (r PostV1ModelMigrationReplaySetResponse) GetJSON429() *ErrorResponse {
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r PostV1ModelMigrationReplaySetResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r PostV1ModelMigrationReplaySetResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -127505,6 +129179,8 @@ type GetV1ModelMigrationReplaySetByReplaySetIdResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -127543,6 +129219,11 @@ func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) GetJSON429() *ErrorRe
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r GetV1ModelMigrationReplaySetByReplaySetIdResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -127596,6 +129277,8 @@ type PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -127639,6 +129322,11 @@ func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) GetJSON429() *
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r PostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -127690,6 +129378,8 @@ type GetV1ModelMigrationByMigrationIdResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -127728,6 +129418,11 @@ func (r GetV1ModelMigrationByMigrationIdResponse) GetJSON429() *ErrorResponse {
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r GetV1ModelMigrationByMigrationIdResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -127779,6 +129474,8 @@ type PostV1ModelMigrationByMigrationIdCancelResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -127817,6 +129514,11 @@ func (r PostV1ModelMigrationByMigrationIdCancelResponse) GetJSON429() *ErrorResp
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r PostV1ModelMigrationByMigrationIdCancelResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdCancelResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -127872,6 +129574,8 @@ type PostV1ModelMigrationByMigrationIdContinueResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -127920,6 +129624,11 @@ func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetJSON429() *ErrorRe
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdContinueResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -127971,6 +129680,8 @@ type GetV1ModelMigrationByMigrationIdDownloadByKindResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -128009,6 +129720,11 @@ func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) GetJSON429() *Er
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r GetV1ModelMigrationByMigrationIdDownloadByKindResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -128062,6 +129778,8 @@ type PostV1ModelMigrationByMigrationIdFinishResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -128105,6 +129823,11 @@ func (r PostV1ModelMigrationByMigrationIdFinishResponse) GetJSON429() *ErrorResp
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r PostV1ModelMigrationByMigrationIdFinishResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdFinishResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -128156,6 +129879,8 @@ type DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse struc
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -128194,6 +129919,11 @@ func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) G
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r DeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -128249,6 +129979,8 @@ type PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse struct 
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -128297,6 +130029,11 @@ func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) Get
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r PostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -128352,6 +130089,8 @@ type PutV1ModelMigrationByMigrationIdSpendCapResponse struct {
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
+	// JSON503 the response for an HTTP 503 `application/json` response
+	JSON503 *ErrorResponse
 }
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
@@ -128400,6 +130139,11 @@ func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetJSON429() *ErrorRes
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
 func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetJSON500() *ErrorResponse {
 	return r.JSON500
+}
+
+// GetJSON503 returns the response for an HTTP 503 `application/json` response
+func (r PutV1ModelMigrationByMigrationIdSpendCapResponse) GetJSON503() *ErrorResponse {
+	return r.JSON503
 }
 
 // GetBody returns the raw response body bytes
@@ -131438,6 +133182,363 @@ func (r GetV1SimulationAudioClipResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r GetV1SimulationAudioClipResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV1SimulationAutoOptimizationResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListAutoOptimizationsResponse
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1SimulationAutoOptimizationResponse) GetJSON200() *ListAutoOptimizationsResponse {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1SimulationAutoOptimizationResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1SimulationAutoOptimizationResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1SimulationAutoOptimizationResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV1SimulationAutoOptimizationResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1SimulationAutoOptimizationResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1SimulationAutoOptimizationResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1SimulationAutoOptimizationResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1SimulationAutoOptimizationResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1SimulationAutoOptimizationResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1SimulationAutoOptimizationResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON202 the response for an HTTP 202 `application/json` response
+	JSON202 *struct {
+		// Data A simulation run in rounds: after each round it confirms what the agent got wrong, sharpens the tests within what it may change, and runs again, until a round finds nothing new or a limit is reached.
+		Data AutoOptimization `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON202 returns the response for an HTTP 202 `application/json` response
+func (r PostV1SimulationAutoOptimizationResponse) GetJSON202() *struct {
+	// Data A simulation run in rounds: after each round it confirms what the agent got wrong, sharpens the tests within what it may change, and runs again, until a round finds nothing new or a limit is reached.
+	Data AutoOptimization `json:"data"`
+} {
+	return r.JSON202
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1SimulationAutoOptimizationResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1SimulationAutoOptimizationResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r PostV1SimulationAutoOptimizationResponse) GetJSON402() *ErrorResponse {
+	return r.JSON402
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1SimulationAutoOptimizationResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1SimulationAutoOptimizationResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1SimulationAutoOptimizationResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1SimulationAutoOptimizationResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1SimulationAutoOptimizationResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1SimulationAutoOptimizationResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1SimulationAutoOptimizationResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1SimulationAutoOptimizationResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1SimulationAutoOptimizationResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data A simulation run in rounds: after each round it confirms what the agent got wrong, sharpens the tests within what it may change, and runs again, until a round finds nothing new or a limit is reached.
+		Data AutoOptimization `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse) GetJSON200() *struct {
+	// Data A simulation run in rounds: after each round it confirms what the agent got wrong, sharpens the tests within what it may change, and runs again, until a round finds nothing new or a limit is reached.
+	Data AutoOptimization `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data A simulation run in rounds: after each round it confirms what the agent got wrong, sharpens the tests within what it may change, and runs again, until a round finds nothing new or a limit is reached.
+		Data AutoOptimization `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse) GetJSON200() *struct {
+	// Data A simulation run in rounds: after each round it confirms what the agent got wrong, sharpens the tests within what it may change, and runs again, until a round finds nothing new or a limit is reached.
+	Data AutoOptimization `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -140728,6 +142829,8 @@ func (c *ClientWithResponses) PostV1ModelMigrationByMigrationIdCancelWithRespons
 //
 // Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
 //
+// When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
+//
 // Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
@@ -140744,6 +142847,8 @@ func (c *ClientWithResponses) PostV1ModelMigrationByMigrationIdContinueWithBodyW
 // PostV1ModelMigrationByMigrationIdContinueWithResponse Continue a model migration
 //
 // Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+//
+// When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
 //
 // Needs a credential that acts as a person: a personal API key with write access, made in Settings, or the key an MCP connector received when someone signed it in. Any other project API key is refused with `model_migration_personal_credential_required`, and so is a person who may no longer change agents in the project.
 //
@@ -140778,6 +142883,8 @@ func (c *ClientWithResponses) GetV1ModelMigrationByMigrationIdDownloadByKindWith
 // PostV1ModelMigrationByMigrationIdFinishWithResponse Finish a model migration with what it has
 //
 // Writes the result of a stopped migration from what it has done, when `run.canFinish` is true, and makes no more calls: it charges nothing. The migration ends COMPLETED; a setting that did not answer every request is shown as not run. Read it until its status is COMPLETED.
+//
+// A RUNNING migration is finished as soon as it can be. Once the model in use has answered every request, it stops sending at once and writes its result, as one a member stopped. Before that, it keeps running until the model in use has answered (spending under its cap meanwhile) and `run.finishRequestedAt` says it was asked; it then writes its result, or stops as CANCELLED when no setting has answered every request.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -141489,6 +143596,109 @@ func (c *ClientWithResponses) GetV1SimulationAudioClipWithResponse(ctx context.C
 		return nil, err
 	}
 	return ParseGetV1SimulationAudioClipResponse(rsp)
+}
+
+// GetV1SimulationAutoOptimizationWithResponse List auto-optimizations
+//
+// Returns the project's auto-optimizations, newest first, a page at a time: pass the previous page's `nextCursor` as `after` for the next one. With `simulationRunPlanJobId`, returns the one that run is a round of, or an empty list when the run is an ordinary one. Every filter given applies.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/simulation/auto-optimization (the `GetV1SimulationAutoOptimization` operationId).
+func (c *ClientWithResponses) GetV1SimulationAutoOptimizationWithResponse(ctx context.Context, params *GetV1SimulationAutoOptimizationParams, reqEditors ...RequestEditorFn) (*GetV1SimulationAutoOptimizationResponse, error) {
+	rsp, err := c.GetV1SimulationAutoOptimization(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1SimulationAutoOptimizationResponse(rsp)
+}
+
+// PostV1SimulationAutoOptimizationWithBodyWithResponse Auto-optimize a simulation
+//
+// Runs a simulation in rounds. The first round is the whole simulation. After each round it
+// confirms what the agent got wrong, sharpens the tests within the `capabilities` it was given,
+// and runs again, until a round finds nothing new, `maxRounds` is reached, or the next round would
+// pass `spendCapUsdMicros`. The plan you name is left as it is: the rounds run on a copy of it.
+//
+// Name the simulation as for POST /v1/simulation/run: `planId`, `planConfigKey`, `plan` or
+// `template`. Run values are not taken, so a plan whose variables have no values is refused.
+//
+// Returns at once, before the first round has started. Poll
+// GET /v1/simulation/auto-optimization/{autoOptimizationId} until `status` is COMPLETED,
+// CANCELLED or FAILED; each round's runs are listed under `rounds`. Running out of credit is not
+// refused here: the auto-optimization starts, then fails with `errorMessage` saying why.
+//
+// Needs `simulation:run`, and `simulation:create` with `plan` or `template`. Send an
+// `Idempotency-Key` header to retry safely.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/simulation/auto-optimization (the `PostV1SimulationAutoOptimization` operationId).
+func (c *ClientWithResponses) PostV1SimulationAutoOptimizationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1SimulationAutoOptimizationResponse, error) {
+	rsp, err := c.PostV1SimulationAutoOptimizationWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1SimulationAutoOptimizationResponse(rsp)
+}
+
+// PostV1SimulationAutoOptimizationWithResponse Auto-optimize a simulation
+//
+// Runs a simulation in rounds. The first round is the whole simulation. After each round it
+// confirms what the agent got wrong, sharpens the tests within the `capabilities` it was given,
+// and runs again, until a round finds nothing new, `maxRounds` is reached, or the next round would
+// pass `spendCapUsdMicros`. The plan you name is left as it is: the rounds run on a copy of it.
+//
+// Name the simulation as for POST /v1/simulation/run: `planId`, `planConfigKey`, `plan` or
+// `template`. Run values are not taken, so a plan whose variables have no values is refused.
+//
+// Returns at once, before the first round has started. Poll
+// GET /v1/simulation/auto-optimization/{autoOptimizationId} until `status` is COMPLETED,
+// CANCELLED or FAILED; each round's runs are listed under `rounds`. Running out of credit is not
+// refused here: the auto-optimization starts, then fails with `errorMessage` saying why.
+//
+// Needs `simulation:run`, and `simulation:create` with `plan` or `template`. Send an
+// `Idempotency-Key` header to retry safely.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/simulation/auto-optimization (the `PostV1SimulationAutoOptimization` operationId).
+func (c *ClientWithResponses) PostV1SimulationAutoOptimizationWithResponse(ctx context.Context, body PostV1SimulationAutoOptimizationJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1SimulationAutoOptimizationResponse, error) {
+	rsp, err := c.PostV1SimulationAutoOptimization(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1SimulationAutoOptimizationResponse(rsp)
+}
+
+// GetV1SimulationAutoOptimizationByAutoOptimizationIdWithResponse Get an auto-optimization
+//
+// Returns an auto-optimization with its rounds and the questions it asked. Poll it until `status` is COMPLETED, CANCELLED or FAILED. Read a round's results from its runs in `rounds[].simulationRunPlanJobIds`, and the final report from `simulationRunGroupId`.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/simulation/auto-optimization/{autoOptimizationId} (the `GetV1SimulationAutoOptimizationByAutoOptimizationId` operationId).
+func (c *ClientWithResponses) GetV1SimulationAutoOptimizationByAutoOptimizationIdWithResponse(ctx context.Context, autoOptimizationId openapi_types.UUID, reqEditors ...RequestEditorFn) (*GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse, error) {
+	rsp, err := c.GetV1SimulationAutoOptimizationByAutoOptimizationId(ctx, autoOptimizationId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1SimulationAutoOptimizationByAutoOptimizationIdResponse(rsp)
+}
+
+// PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelWithResponse Cancel an auto-optimization
+//
+// Stops an auto-optimization. Its status is CANCELLED at once; the round in flight is cancelled moments later and shows STOPPED. Rounds that already finished keep their results, and a final report is still written when two or more rounds were reported. Safe to call more than once: one that has already ended is returned as it ended.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/simulation/auto-optimization/{autoOptimizationId}/cancel (the `PostV1SimulationAutoOptimizationByAutoOptimizationIdCancel` operationId).
+func (c *ClientWithResponses) PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelWithResponse(ctx context.Context, autoOptimizationId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse, error) {
+	rsp, err := c.PostV1SimulationAutoOptimizationByAutoOptimizationIdCancel(ctx, autoOptimizationId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse(rsp)
 }
 
 // GetV1SimulationEnvironmentWithResponse List environments
@@ -156761,6 +158971,13 @@ func ParseGetV1ModelMigrationResponse(rsp *http.Response) (*GetV1ModelMigrationR
 		}
 		response.JSON500 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
+
 	}
 
 	return response, nil
@@ -156846,6 +159063,13 @@ func ParsePostV1ModelMigrationResponse(rsp *http.Response) (*PostV1ModelMigratio
 		}
 		response.JSON500 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
+
 	}
 
 	return response, nil
@@ -156924,6 +159148,13 @@ func ParsePostV1ModelMigrationEstimateResponse(rsp *http.Response) (*PostV1Model
 		}
 		response.JSON500 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
+
 	}
 
 	return response, nil
@@ -156981,6 +159212,13 @@ func ParseGetV1ModelMigrationModelsResponse(rsp *http.Response) (*GetV1ModelMigr
 		}
 		response.JSON500 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
+
 	}
 
 	return response, nil
@@ -157036,6 +159274,13 @@ func ParseGetV1ModelMigrationReplaySetResponse(rsp *http.Response) (*GetV1ModelM
 			return nil, err
 		}
 		response.JSON500 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
 
 	}
 
@@ -157108,6 +159353,13 @@ func ParsePostV1ModelMigrationReplaySetResponse(rsp *http.Response) (*PostV1Mode
 		}
 		response.JSON500 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
+
 	}
 
 	return response, nil
@@ -157178,6 +159430,13 @@ func ParseGetV1ModelMigrationReplaySetByReplaySetIdResponse(rsp *http.Response) 
 			return nil, err
 		}
 		response.JSON500 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
 
 	}
 
@@ -157257,6 +159516,13 @@ func ParsePostV1ModelMigrationReplaySetByReplaySetIdSubmitResponse(rsp *http.Res
 		}
 		response.JSON500 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
+
 	}
 
 	return response, nil
@@ -157328,6 +159594,13 @@ func ParseGetV1ModelMigrationByMigrationIdResponse(rsp *http.Response) (*GetV1Mo
 		}
 		response.JSON500 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
+
 	}
 
 	return response, nil
@@ -157398,6 +159671,13 @@ func ParsePostV1ModelMigrationByMigrationIdCancelResponse(rsp *http.Response) (*
 			return nil, err
 		}
 		response.JSON500 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
 
 	}
 
@@ -157484,6 +159764,13 @@ func ParsePostV1ModelMigrationByMigrationIdContinueResponse(rsp *http.Response) 
 		}
 		response.JSON500 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
+
 	}
 
 	return response, nil
@@ -157554,6 +159841,13 @@ func ParseGetV1ModelMigrationByMigrationIdDownloadByKindResponse(rsp *http.Respo
 			return nil, err
 		}
 		response.JSON500 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
 
 	}
 
@@ -157633,6 +159927,13 @@ func ParsePostV1ModelMigrationByMigrationIdFinishResponse(rsp *http.Response) (*
 		}
 		response.JSON500 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
+
 	}
 
 	return response, nil
@@ -157703,6 +160004,13 @@ func ParseDeleteV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse(
 			return nil, err
 		}
 		response.JSON500 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
 
 	}
 
@@ -157789,6 +160097,13 @@ func ParsePostV1ModelMigrationByMigrationIdQuestionByQuestionIdAnswerResponse(rs
 		}
 		response.JSON500 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
+
 	}
 
 	return response, nil
@@ -157873,6 +160188,13 @@ func ParsePutV1ModelMigrationByMigrationIdSpendCapResponse(rsp *http.Response) (
 			return nil, err
 		}
 		response.JSON500 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON503 = &dest
 
 	}
 
@@ -159975,6 +162297,294 @@ func ParseGetV1SimulationAudioClipResponse(rsp *http.Response) (*GetV1Simulation
 			return nil, err
 		}
 		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1SimulationAutoOptimizationResponse parses an HTTP response from a GetV1SimulationAutoOptimizationWithResponse call
+func ParseGetV1SimulationAutoOptimizationResponse(rsp *http.Response) (*GetV1SimulationAutoOptimizationResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1SimulationAutoOptimizationResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListAutoOptimizationsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1SimulationAutoOptimizationResponse parses an HTTP response from a PostV1SimulationAutoOptimizationWithResponse call
+func ParsePostV1SimulationAutoOptimizationResponse(rsp *http.Response) (*PostV1SimulationAutoOptimizationResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1SimulationAutoOptimizationResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 202:
+		var dest struct {
+			// Data A simulation run in rounds: after each round it confirms what the agent got wrong, sharpens the tests within what it may change, and runs again, until a round finds nothing new or a limit is reached.
+			Data AutoOptimization `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON202 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1SimulationAutoOptimizationByAutoOptimizationIdResponse parses an HTTP response from a GetV1SimulationAutoOptimizationByAutoOptimizationIdWithResponse call
+func ParseGetV1SimulationAutoOptimizationByAutoOptimizationIdResponse(rsp *http.Response) (*GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1SimulationAutoOptimizationByAutoOptimizationIdResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data A simulation run in rounds: after each round it confirms what the agent got wrong, sharpens the tests within what it may change, and runs again, until a round finds nothing new or a limit is reached.
+			Data AutoOptimization `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse parses an HTTP response from a PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelWithResponse call
+func ParsePostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse(rsp *http.Response) (*PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1SimulationAutoOptimizationByAutoOptimizationIdCancelResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data A simulation run in rounds: after each round it confirms what the agent got wrong, sharpens the tests within what it may change, and runs again, until a round finds nothing new or a limit is reached.
+			Data AutoOptimization `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse

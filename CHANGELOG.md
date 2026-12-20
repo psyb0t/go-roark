@@ -2,6 +2,17 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.38.0, 2026-12-20
+
+- Added auto optimization on the client: `PostV1SimulationAutoOptimization` (plus `WithBody` and `WithResponse` variants), `GetV1SimulationAutoOptimization`, `GetV1SimulationAutoOptimizationByAutoOptimizationId` and `PostV1SimulationAutoOptimizationByAutoOptimizationIdCancel`, each with a `WithResponse` variant. All are also added to `ClientInterface` and `ClientWithResponsesInterface`, so custom implementations of those interfaces must add them.
+- Added the auto optimization types `AutoOptimization`, `AutoOptimizationRound`, `AutoOptimizationQuestion`, `ListAutoOptimizationsResponse`, `StartAutoOptimizationInput`, the `StartAutoOptimizationFromConfig`, `StartAutoOptimizationFromPlanId` and `StartAutoOptimizationFromTemplate` variants, `GetV1SimulationAutoOptimizationParams` and their status, round kind, end reason and capabilities enums.
+- Changed `PostV1ModelMigrationByMigrationIdContinueJSONRequestBody` from `ModelMigrationSpendCapInput` to the new `ModelMigrationContinueInput`, which has an optional `SpendCapUsdMicros`. Callers of `PostV1ModelMigrationByMigrationIdContinue`, `PostV1ModelMigrationByMigrationIdContinueWithResponse` and `NewPostV1ModelMigrationByMigrationIdContinueRequest` must pass the new type.
+- Added `JSON503` and `GetJSON503` to the model migration response types, for example `PostV1ModelMigrationResponse`, `GetV1ModelMigrationResponse` and `PostV1ModelMigrationByMigrationIdFinishResponse`.
+- Added `ModelMigrationEstimate.CreditCoversCap`, `ModelMigrationEstimate.CreditNotShownReason` (`BILLING_READ_REQUIRED`) and `ModelMigrationEstimate.ReplaySetCheckOutOfDate`.
+- Added `ModelMigrationReplaySet.CheckOutOfDate`, `ModelMigrationRun.FinishRequestedAt` and `ModelMigrationPlatformAnswersInput.HandoverToSelf` (`CARRIES_ON`, `NOT_KNOWN`, `REFUSED`).
+- Added `ModelMigrationSimulationQuestion.ToolNames`, `OtherToolNames` and `RouterAnswer`, with the kinds `ENDING_TOOL`, `ROUTE` and `SIGNAL_RECORD_TOOLS`.
+- Changed the inline struct shapes of `ModelMigrationEstimate.Passes`, `ModelMigrationRun.Failure`, `ModelMigrationRun.StageResults` and `ModelMigrationRun.Stops`. `Failure` has a new `ResultCause` with `ModelMigrationRunFailureResultCauseCause` and `ModelMigrationRunFailureResultCauseStage` values, and `StageResults` has new drop reasons in `ModelMigrationRunStageResultsDropsReason`.
+
 ## v0.37.0, 2026-12-19
 
 - Added `GetV1ModelMigrationByMigrationIdDownloadByKind` and `GetV1ModelMigrationByMigrationIdDownloadByKindWithResponse` on the client, with `GetV1ModelMigrationByMigrationIdDownloadByKindParamsKind` (`CHANGE_LIST`, `PROMPTS`, `RERUN_KIT`, `TRANSCRIPTS`). Both are also added to `ClientInterface` and `ClientWithResponsesInterface`, so custom implementations of those interfaces must add them.

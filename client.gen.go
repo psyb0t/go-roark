@@ -19984,6 +19984,57 @@ func (e ModelMigrationRunCannotFinishReason) Valid() bool {
 	}
 }
 
+// Defines values for ModelMigrationRunCatchingUpTo.
+const (
+	ModelMigrationRunCatchingUpToACCESSCHECK        ModelMigrationRunCatchingUpTo = "ACCESS_CHECK"
+	ModelMigrationRunCatchingUpToCONTROLANDSWEEP    ModelMigrationRunCatchingUpTo = "CONTROL_AND_SWEEP"
+	ModelMigrationRunCatchingUpToJUDGING            ModelMigrationRunCatchingUpTo = "JUDGING"
+	ModelMigrationRunCatchingUpToPROBES             ModelMigrationRunCatchingUpTo = "PROBES"
+	ModelMigrationRunCatchingUpToPROMPTCHANGES      ModelMigrationRunCatchingUpTo = "PROMPT_CHANGES"
+	ModelMigrationRunCatchingUpToPROMPTQUESTIONS    ModelMigrationRunCatchingUpTo = "PROMPT_QUESTIONS"
+	ModelMigrationRunCatchingUpToSCENARIOGENERATION ModelMigrationRunCatchingUpTo = "SCENARIO_GENERATION"
+	ModelMigrationRunCatchingUpToSCORING            ModelMigrationRunCatchingUpTo = "SCORING"
+	ModelMigrationRunCatchingUpToSIMULATION         ModelMigrationRunCatchingUpTo = "SIMULATION"
+	ModelMigrationRunCatchingUpToSIMULATIONGRADING  ModelMigrationRunCatchingUpTo = "SIMULATION_GRADING"
+	ModelMigrationRunCatchingUpToSPEEDCOLD          ModelMigrationRunCatchingUpTo = "SPEED_COLD"
+	ModelMigrationRunCatchingUpToSPEEDWARM          ModelMigrationRunCatchingUpTo = "SPEED_WARM"
+	ModelMigrationRunCatchingUpToWRITINGRESULT      ModelMigrationRunCatchingUpTo = "WRITING_RESULT"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunCatchingUpTo enum.
+func (e ModelMigrationRunCatchingUpTo) Valid() bool {
+	switch e {
+	case ModelMigrationRunCatchingUpToACCESSCHECK:
+		return true
+	case ModelMigrationRunCatchingUpToCONTROLANDSWEEP:
+		return true
+	case ModelMigrationRunCatchingUpToJUDGING:
+		return true
+	case ModelMigrationRunCatchingUpToPROBES:
+		return true
+	case ModelMigrationRunCatchingUpToPROMPTCHANGES:
+		return true
+	case ModelMigrationRunCatchingUpToPROMPTQUESTIONS:
+		return true
+	case ModelMigrationRunCatchingUpToSCENARIOGENERATION:
+		return true
+	case ModelMigrationRunCatchingUpToSCORING:
+		return true
+	case ModelMigrationRunCatchingUpToSIMULATION:
+		return true
+	case ModelMigrationRunCatchingUpToSIMULATIONGRADING:
+		return true
+	case ModelMigrationRunCatchingUpToSPEEDCOLD:
+		return true
+	case ModelMigrationRunCatchingUpToSPEEDWARM:
+		return true
+	case ModelMigrationRunCatchingUpToWRITINGRESULT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ModelMigrationRunEstimateAtStartNotSimulatedReason.
 const (
 	ModelMigrationRunEstimateAtStartNotSimulatedReasonAGENTSNOTHANDEDOVER      ModelMigrationRunEstimateAtStartNotSimulatedReason = "AGENTS_NOT_HANDED_OVER"
@@ -20560,6 +20611,135 @@ func (e ModelMigrationRunStopsReason) Valid() bool {
 	case ModelMigrationRunStopsReasonNOOUTPUTLIMIT:
 		return true
 	case ModelMigrationRunStopsReasonREJECTEDBYMODEL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunTimeLimitStopDoneStages.
+const (
+	ModelMigrationRunTimeLimitStopDoneStagesACCESSCHECK        ModelMigrationRunTimeLimitStopDoneStages = "ACCESS_CHECK"
+	ModelMigrationRunTimeLimitStopDoneStagesCONTROLANDSWEEP    ModelMigrationRunTimeLimitStopDoneStages = "CONTROL_AND_SWEEP"
+	ModelMigrationRunTimeLimitStopDoneStagesJUDGING            ModelMigrationRunTimeLimitStopDoneStages = "JUDGING"
+	ModelMigrationRunTimeLimitStopDoneStagesPROBES             ModelMigrationRunTimeLimitStopDoneStages = "PROBES"
+	ModelMigrationRunTimeLimitStopDoneStagesPROMPTCHANGES      ModelMigrationRunTimeLimitStopDoneStages = "PROMPT_CHANGES"
+	ModelMigrationRunTimeLimitStopDoneStagesPROMPTQUESTIONS    ModelMigrationRunTimeLimitStopDoneStages = "PROMPT_QUESTIONS"
+	ModelMigrationRunTimeLimitStopDoneStagesSCENARIOGENERATION ModelMigrationRunTimeLimitStopDoneStages = "SCENARIO_GENERATION"
+	ModelMigrationRunTimeLimitStopDoneStagesSCORING            ModelMigrationRunTimeLimitStopDoneStages = "SCORING"
+	ModelMigrationRunTimeLimitStopDoneStagesSIMULATION         ModelMigrationRunTimeLimitStopDoneStages = "SIMULATION"
+	ModelMigrationRunTimeLimitStopDoneStagesSIMULATIONGRADING  ModelMigrationRunTimeLimitStopDoneStages = "SIMULATION_GRADING"
+	ModelMigrationRunTimeLimitStopDoneStagesSPEEDCOLD          ModelMigrationRunTimeLimitStopDoneStages = "SPEED_COLD"
+	ModelMigrationRunTimeLimitStopDoneStagesSPEEDWARM          ModelMigrationRunTimeLimitStopDoneStages = "SPEED_WARM"
+	ModelMigrationRunTimeLimitStopDoneStagesWRITINGRESULT      ModelMigrationRunTimeLimitStopDoneStages = "WRITING_RESULT"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunTimeLimitStopDoneStages enum.
+func (e ModelMigrationRunTimeLimitStopDoneStages) Valid() bool {
+	switch e {
+	case ModelMigrationRunTimeLimitStopDoneStagesACCESSCHECK:
+		return true
+	case ModelMigrationRunTimeLimitStopDoneStagesCONTROLANDSWEEP:
+		return true
+	case ModelMigrationRunTimeLimitStopDoneStagesJUDGING:
+		return true
+	case ModelMigrationRunTimeLimitStopDoneStagesPROBES:
+		return true
+	case ModelMigrationRunTimeLimitStopDoneStagesPROMPTCHANGES:
+		return true
+	case ModelMigrationRunTimeLimitStopDoneStagesPROMPTQUESTIONS:
+		return true
+	case ModelMigrationRunTimeLimitStopDoneStagesSCENARIOGENERATION:
+		return true
+	case ModelMigrationRunTimeLimitStopDoneStagesSCORING:
+		return true
+	case ModelMigrationRunTimeLimitStopDoneStagesSIMULATION:
+		return true
+	case ModelMigrationRunTimeLimitStopDoneStagesSIMULATIONGRADING:
+		return true
+	case ModelMigrationRunTimeLimitStopDoneStagesSPEEDCOLD:
+		return true
+	case ModelMigrationRunTimeLimitStopDoneStagesSPEEDWARM:
+		return true
+	case ModelMigrationRunTimeLimitStopDoneStagesWRITINGRESULT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunTimeLimitStopReason.
+const (
+	ModelMigrationRunTimeLimitStopReasonBILLINGNOTSETTLED  ModelMigrationRunTimeLimitStopReason = "BILLING_NOT_SETTLED"
+	ModelMigrationRunTimeLimitStopReasonCONTINUEDMOSTTIMES ModelMigrationRunTimeLimitStopReason = "CONTINUED_MOST_TIMES"
+	ModelMigrationRunTimeLimitStopReasonCREDITNOTHELD      ModelMigrationRunTimeLimitStopReason = "CREDIT_NOT_HELD"
+	ModelMigrationRunTimeLimitStopReasonFINISHREQUESTED    ModelMigrationRunTimeLimitStopReason = "FINISH_REQUESTED"
+	ModelMigrationRunTimeLimitStopReasonRUNSPAUSED         ModelMigrationRunTimeLimitStopReason = "RUNS_PAUSED"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunTimeLimitStopReason enum.
+func (e ModelMigrationRunTimeLimitStopReason) Valid() bool {
+	switch e {
+	case ModelMigrationRunTimeLimitStopReasonBILLINGNOTSETTLED:
+		return true
+	case ModelMigrationRunTimeLimitStopReasonCONTINUEDMOSTTIMES:
+		return true
+	case ModelMigrationRunTimeLimitStopReasonCREDITNOTHELD:
+		return true
+	case ModelMigrationRunTimeLimitStopReasonFINISHREQUESTED:
+		return true
+	case ModelMigrationRunTimeLimitStopReasonRUNSPAUSED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ModelMigrationRunTimeLimitStopStoppedIn.
+const (
+	ModelMigrationRunTimeLimitStopStoppedInACCESSCHECK        ModelMigrationRunTimeLimitStopStoppedIn = "ACCESS_CHECK"
+	ModelMigrationRunTimeLimitStopStoppedInCONTROLANDSWEEP    ModelMigrationRunTimeLimitStopStoppedIn = "CONTROL_AND_SWEEP"
+	ModelMigrationRunTimeLimitStopStoppedInJUDGING            ModelMigrationRunTimeLimitStopStoppedIn = "JUDGING"
+	ModelMigrationRunTimeLimitStopStoppedInPROBES             ModelMigrationRunTimeLimitStopStoppedIn = "PROBES"
+	ModelMigrationRunTimeLimitStopStoppedInPROMPTCHANGES      ModelMigrationRunTimeLimitStopStoppedIn = "PROMPT_CHANGES"
+	ModelMigrationRunTimeLimitStopStoppedInPROMPTQUESTIONS    ModelMigrationRunTimeLimitStopStoppedIn = "PROMPT_QUESTIONS"
+	ModelMigrationRunTimeLimitStopStoppedInSCENARIOGENERATION ModelMigrationRunTimeLimitStopStoppedIn = "SCENARIO_GENERATION"
+	ModelMigrationRunTimeLimitStopStoppedInSCORING            ModelMigrationRunTimeLimitStopStoppedIn = "SCORING"
+	ModelMigrationRunTimeLimitStopStoppedInSIMULATION         ModelMigrationRunTimeLimitStopStoppedIn = "SIMULATION"
+	ModelMigrationRunTimeLimitStopStoppedInSIMULATIONGRADING  ModelMigrationRunTimeLimitStopStoppedIn = "SIMULATION_GRADING"
+	ModelMigrationRunTimeLimitStopStoppedInSPEEDCOLD          ModelMigrationRunTimeLimitStopStoppedIn = "SPEED_COLD"
+	ModelMigrationRunTimeLimitStopStoppedInSPEEDWARM          ModelMigrationRunTimeLimitStopStoppedIn = "SPEED_WARM"
+	ModelMigrationRunTimeLimitStopStoppedInWRITINGRESULT      ModelMigrationRunTimeLimitStopStoppedIn = "WRITING_RESULT"
+)
+
+// Valid indicates whether the value is a known member of the ModelMigrationRunTimeLimitStopStoppedIn enum.
+func (e ModelMigrationRunTimeLimitStopStoppedIn) Valid() bool {
+	switch e {
+	case ModelMigrationRunTimeLimitStopStoppedInACCESSCHECK:
+		return true
+	case ModelMigrationRunTimeLimitStopStoppedInCONTROLANDSWEEP:
+		return true
+	case ModelMigrationRunTimeLimitStopStoppedInJUDGING:
+		return true
+	case ModelMigrationRunTimeLimitStopStoppedInPROBES:
+		return true
+	case ModelMigrationRunTimeLimitStopStoppedInPROMPTCHANGES:
+		return true
+	case ModelMigrationRunTimeLimitStopStoppedInPROMPTQUESTIONS:
+		return true
+	case ModelMigrationRunTimeLimitStopStoppedInSCENARIOGENERATION:
+		return true
+	case ModelMigrationRunTimeLimitStopStoppedInSCORING:
+		return true
+	case ModelMigrationRunTimeLimitStopStoppedInSIMULATION:
+		return true
+	case ModelMigrationRunTimeLimitStopStoppedInSIMULATIONGRADING:
+		return true
+	case ModelMigrationRunTimeLimitStopStoppedInSPEEDCOLD:
+		return true
+	case ModelMigrationRunTimeLimitStopStoppedInSPEEDWARM:
+		return true
+	case ModelMigrationRunTimeLimitStopStoppedInWRITINGRESULT:
 		return true
 	default:
 		return false
@@ -41145,9 +41325,11 @@ type AgentVersionSubAgent struct {
 	// Name How the agent refers to this speaker.
 	Name *string `json:"name"`
 
-	// SystemPrompt The speaker's prompt.
-	SystemPrompt *string            `json:"systemPrompt"`
-	Tools        []AgentVersionTool `json:"tools"`
+	// SystemPrompt The speaker's prompt. Actions go in it as tokens: `#{press_keys:1w2#}` presses keys on the keypad (`w` waits), `#{caller_keys:1}` is the caller pressing keys, `#{end_call}` ends the call, `#{tool:<toolDefinitionId>}` calls a bound tool, and `@{agent:<key>}` hands off to a sub-agent.
+	SystemPrompt *string `json:"systemPrompt"`
+
+	// Tools The custom, calendar and MCP tools the speaker can call. Built-in tools are not bound here: write a `#{press_keys:...}` action in the prompt for the keypad, set `endDetectionReasons` to end calls, and use `handoffs` to hand off. A bound dtmf, end_call or handoff tool is refused.
+	Tools []AgentVersionTool `json:"tools"`
 }
 
 // AgentVersionTool defines model for AgentVersionTool.
@@ -41986,11 +42168,14 @@ type AutoimproveJob struct {
 	Id                openapi_types.UUID    `json:"id"`
 	InitiatedByUserId *openapi_types.UUID   `json:"initiatedByUserId"`
 	IssueId           *openapi_types.UUID   `json:"issueId"`
-	IterationCount    int                   `json:"iterationCount"`
-	MaxIterations     int                   `json:"maxIterations"`
-	MaxSimCalls       int                   `json:"maxSimCalls"`
-	ObjectiveId       *openapi_types.UUID   `json:"objectiveId"`
-	ObjectiveLabel    string                `json:"objectiveLabel"`
+
+	// IssueReopenedAt When rolling the job back also reopened the issue it had resolved (ISO 8601). Null when the issue stayed as it was. Roark does not start another job for a reopened issue by itself.
+	IssueReopenedAt *string             `json:"issueReopenedAt"`
+	IterationCount  int                 `json:"iterationCount"`
+	MaxIterations   int                 `json:"maxIterations"`
+	MaxSimCalls     int                 `json:"maxSimCalls"`
+	ObjectiveId     *openapi_types.UUID `json:"objectiveId"`
+	ObjectiveLabel  string              `json:"objectiveLabel"`
 
 	// ObjectiveMetricDefinitionId The metric the job moves. Null while the job has yet to create one, for an objective no metric measures.
 	ObjectiveMetricDefinitionId *openapi_types.UUID `json:"objectiveMetricDefinitionId"`
@@ -42097,7 +42282,10 @@ type AutoimproveJobDetail struct {
 	Id                openapi_types.UUID    `json:"id"`
 	InitiatedByUserId *openapi_types.UUID   `json:"initiatedByUserId"`
 	IssueId           *openapi_types.UUID   `json:"issueId"`
-	IterationCount    int                   `json:"iterationCount"`
+
+	// IssueReopenedAt When rolling the job back also reopened the issue it had resolved (ISO 8601). Null when the issue stayed as it was. Roark does not start another job for a reopened issue by itself.
+	IssueReopenedAt *string `json:"issueReopenedAt"`
+	IterationCount  int     `json:"iterationCount"`
 
 	// LogEntries The full worklog, oldest first.
 	LogEntries     []AutoimproveLogEntry `json:"logEntries"`
@@ -42206,11 +42394,11 @@ type AutoimproveJobEffect struct {
 	// StartedAt When the watch started: when the fix went live (ISO 8601).
 	StartedAt string `json:"startedAt"`
 
-	// State The issue is resolved when the fix goes live (FIX_APPLIED). WATCHING: still checking live calls and chats. HELD: the issue stopped where at least 5 repeats were expected, or fell by 90 percent, after at least 24 hours live; the fix is confirmed on the issue (FIX_HELD). HELD_FEW_CALLS: too few conversations to tell after 30 days, but nothing repeated and the saved test passes; the fix is confirmed on the issue (FIX_HELD). CAME_BACK: the issue repeated or reopened within 30 days; the issue was reopened as a regression. When the fix is rolled back, or a version without it goes live, the watch stops where it was and the issue the fix resolved stays resolved; it reopens as a regression if the problem comes back.
+	// State The issue is resolved when the fix goes live (FIX_APPLIED). WATCHING: still checking live calls and chats. HELD: the issue stopped where at least 5 repeats were expected, or fell by 90 percent, after at least 24 hours live; the fix is confirmed on the issue (FIX_HELD). HELD_FEW_CALLS: too few conversations to tell after 30 days, but nothing repeated and the saved test passes; the fix is confirmed on the issue (FIX_HELD). CAME_BACK: the issue repeated or reopened within 30 days; the issue was reopened as a regression. When the fix is rolled back, or a version without it goes live, the watch stops where it was and the issue the fix resolved stays resolved, unless the rollback asked to reopen it; a resolved issue reopens as a regression if the problem comes back.
 	State AutoimproveJobEffectState `json:"state"`
 }
 
-// AutoimproveJobEffectState The issue is resolved when the fix goes live (FIX_APPLIED). WATCHING: still checking live calls and chats. HELD: the issue stopped where at least 5 repeats were expected, or fell by 90 percent, after at least 24 hours live; the fix is confirmed on the issue (FIX_HELD). HELD_FEW_CALLS: too few conversations to tell after 30 days, but nothing repeated and the saved test passes; the fix is confirmed on the issue (FIX_HELD). CAME_BACK: the issue repeated or reopened within 30 days; the issue was reopened as a regression. When the fix is rolled back, or a version without it goes live, the watch stops where it was and the issue the fix resolved stays resolved; it reopens as a regression if the problem comes back.
+// AutoimproveJobEffectState The issue is resolved when the fix goes live (FIX_APPLIED). WATCHING: still checking live calls and chats. HELD: the issue stopped where at least 5 repeats were expected, or fell by 90 percent, after at least 24 hours live; the fix is confirmed on the issue (FIX_HELD). HELD_FEW_CALLS: too few conversations to tell after 30 days, but nothing repeated and the saved test passes; the fix is confirmed on the issue (FIX_HELD). CAME_BACK: the issue repeated or reopened within 30 days; the issue was reopened as a regression. When the fix is rolled back, or a version without it goes live, the watch stops where it was and the issue the fix resolved stays resolved, unless the rollback asked to reopen it; a resolved issue reopens as a regression if the problem comes back.
 type AutoimproveJobEffectState string
 
 // AutoimproveLogEntry One entry in the job's worklog: what Roark did or observed at that step. VALIDATION entries carry the batch's trial count and pass-rate movement; QUESTION entries carry the quick-reply options Roark is waiting on, and questionKind FACT when Roark asks for a fact about the business that no source states (answer it in your own words: the answer goes into the agent's prompt through the job's next change); CHANGE entries carry the facts they wrote.
@@ -44857,6 +45045,11 @@ type CreateThresholdInput struct {
 	//
 	// Example: customer_satisfaction
 	MetricId *string `json:"metricId,omitempty"`
+
+	// OpensIssues Whether a live call that fails this threshold opens or joins an issue even when no alert watches it. Defaults to true.
+	//
+	// Example: true
+	OpensIssues *bool `json:"opensIssues,omitempty"`
 
 	// Operator Comparison operator
 	//
@@ -49032,8 +49225,11 @@ type Issue struct {
 	Cause *IssueCause `json:"cause"`
 
 	// Check For an issue opened by a failing check: the check that failed. Otherwise null.
-	Check     *IssueCheck `json:"check"`
-	CreatedAt string      `json:"createdAt"`
+	Check *IssueCheck `json:"check"`
+
+	// Checks The checks the issue's calls and chats failed, most calls first. Empty for issues not grouped by cause, and for issues no check has been counted on yet.
+	Checks    []IssueCheckCount `json:"checks"`
+	CreatedAt string            `json:"createdAt"`
 
 	// EventCount How many times this issue has been observed.
 	EventCount int `json:"eventCount"`
@@ -49154,6 +49350,18 @@ type IssueCheck struct {
 	//
 	// Example: Passes at 5 s or less
 	Rule *string `json:"rule"`
+}
+
+// IssueCheckCount A check the issue's calls or chats failed
+type IssueCheckCount struct {
+	// ConversationCount How many of the issue's calls and chats failed this check
+	ConversationCount int `json:"conversationCount"`
+
+	// MetricId The check, by its metric ID
+	MetricId string `json:"metricId"`
+
+	// Name The check and its limit in words, such as "Agent Longest Pause (5 s or less)"
+	Name *string `json:"name"`
 }
 
 // IssueConversation defines model for IssueConversation.
@@ -49326,6 +49534,9 @@ type IssueDetail struct {
 	// Check For an issue opened by a failing check: the check that failed. Otherwise null.
 	Check *IssueCheck `json:"check"`
 
+	// Checks The checks the issue's calls and chats failed, most calls first. Empty for issues not grouped by cause, and for issues no check has been counted on yet.
+	Checks []IssueCheckCount `json:"checks"`
+
 	// Conversations Calls and chats attached to the issue, each listed once (the newest 500). Conversations whose own value pushed the alert toward firing come first, worst first.
 	Conversations []IssueConversation `json:"conversations"`
 	CreatedAt     string              `json:"createdAt"`
@@ -49420,6 +49631,18 @@ type IssueOpenedWebhook struct {
 		// AlertId Alert configuration that produced the issue, or null for non-alert sources
 		AlertId *openapi_types.UUID `json:"alertId"`
 
+		// Checks The checks behind the issue, when the project tracks them
+		Checks *[]struct {
+			// ConversationCount How many of the issue's conversations failed the check
+			ConversationCount int `json:"conversationCount"`
+
+			// MetricId The check, by its metric ID
+			MetricId string `json:"metricId"`
+
+			// Name The check's current name
+			Name string `json:"name"`
+		} `json:"checks,omitempty"`
+
 		// GroupKey Group key identifying the issue dimension (per the alert config); null for non-alert sources
 		GroupKey *string `json:"groupKey"`
 
@@ -49429,8 +49652,14 @@ type IssueOpenedWebhook struct {
 		// OpenedAt When the issue was first opened
 		OpenedAt time.Time `json:"openedAt"`
 
+		// PreviousResolvedAt When a reopened issue had resolved. Absent unless `reopened` is true
+		PreviousResolvedAt *time.Time `json:"previousResolvedAt,omitempty"`
+
 		// ProjectId Project the issue belongs to
 		ProjectId openapi_types.UUID `json:"projectId"`
+
+		// Reopened True when the issue opened again after it had resolved. Absent otherwise
+		Reopened *bool `json:"reopened,omitempty"`
 
 		// Severity Issue severity, or null when the producer did not set one
 		Severity *IssueOpenedWebhookDataSeverity `json:"severity"`
@@ -49512,6 +49741,18 @@ type IssueResolvedWebhook struct {
 		// AlertId Alert configuration that produced the issue, or null for non-alert sources
 		AlertId *openapi_types.UUID `json:"alertId"`
 
+		// Checks The checks behind the issue, when the project tracks them
+		Checks *[]struct {
+			// ConversationCount How many of the issue's conversations failed the check
+			ConversationCount int `json:"conversationCount"`
+
+			// MetricId The check, by its metric ID
+			MetricId string `json:"metricId"`
+
+			// Name The check's current name
+			Name string `json:"name"`
+		} `json:"checks,omitempty"`
+
 		// GroupKey Group key identifying the issue dimension (per the alert config); null for non-alert sources
 		GroupKey *string `json:"groupKey"`
 
@@ -49521,8 +49762,14 @@ type IssueResolvedWebhook struct {
 		// OpenedAt When the issue was first opened
 		OpenedAt time.Time `json:"openedAt"`
 
+		// PreviousResolvedAt When a reopened issue had resolved. Absent unless `reopened` is true
+		PreviousResolvedAt *time.Time `json:"previousResolvedAt,omitempty"`
+
 		// ProjectId Project the issue belongs to
 		ProjectId openapi_types.UUID `json:"projectId"`
+
+		// Reopened True when the issue opened again after it had resolved. Absent otherwise
+		Reopened *bool `json:"reopened,omitempty"`
 
 		// ResolvedAt When the issue was resolved
 		ResolvedAt time.Time `json:"resolvedAt"`
@@ -52077,7 +52324,7 @@ type ModelMigration struct {
 	// Source ROARK: a run Roark made. IMPORTED: a result Roark brought in from a run made elsewhere.
 	Source ModelMigrationSource `json:"source"`
 
-	// Status PENDING and RUNNING: under way, ask again. STOPPED_AT_SPEND_CAP and STOPPED_AT_TIME_LIMIT: stopped with what it has; continue or finish it. CANCELLED: stopped by a person. COMPLETED: it has a result. FAILED: see `run.failure`.
+	// Status PENDING and RUNNING: under way, ask again. A run goes on by itself after each 9-hour stretch, with the same cap. STOPPED_AT_SPEND_CAP and STOPPED_AT_TIME_LIMIT: stopped with what it has; continue or finish it. For STOPPED_AT_TIME_LIMIT, `run.timeLimitStop` says why, what is done and what continuing costs at most. CANCELLED: stopped by a person. COMPLETED: it has a result. FAILED: see `run.failure`.
 	Status ModelMigrationStatus `json:"status"`
 
 	// UpdatedAt When it last changed (ISO 8601).
@@ -52096,7 +52343,7 @@ type ModelMigrationEvidence string
 // ModelMigrationSource ROARK: a run Roark made. IMPORTED: a result Roark brought in from a run made elsewhere.
 type ModelMigrationSource string
 
-// ModelMigrationStatus PENDING and RUNNING: under way, ask again. STOPPED_AT_SPEND_CAP and STOPPED_AT_TIME_LIMIT: stopped with what it has; continue or finish it. CANCELLED: stopped by a person. COMPLETED: it has a result. FAILED: see `run.failure`.
+// ModelMigrationStatus PENDING and RUNNING: under way, ask again. A run goes on by itself after each 9-hour stretch, with the same cap. STOPPED_AT_SPEND_CAP and STOPPED_AT_TIME_LIMIT: stopped with what it has; continue or finish it. For STOPPED_AT_TIME_LIMIT, `run.timeLimitStop` says why, what is done and what continuing costs at most. CANCELLED: stopped by a person. COMPLETED: it has a result. FAILED: see `run.failure`.
 type ModelMigrationStatus string
 
 // ModelMigrationVerdict Null while there is no result.
@@ -52357,7 +52604,7 @@ type ModelMigrationDetail struct {
 	// Source ROARK: a run Roark made. IMPORTED: a result Roark brought in from a run made elsewhere.
 	Source ModelMigrationDetailSource `json:"source"`
 
-	// Status PENDING and RUNNING: under way, ask again. STOPPED_AT_SPEND_CAP and STOPPED_AT_TIME_LIMIT: stopped with what it has; continue or finish it. CANCELLED: stopped by a person. COMPLETED: it has a result. FAILED: see `run.failure`.
+	// Status PENDING and RUNNING: under way, ask again. A run goes on by itself after each 9-hour stretch, with the same cap. STOPPED_AT_SPEND_CAP and STOPPED_AT_TIME_LIMIT: stopped with what it has; continue or finish it. For STOPPED_AT_TIME_LIMIT, `run.timeLimitStop` says why, what is done and what continuing costs at most. CANCELLED: stopped by a person. COMPLETED: it has a result. FAILED: see `run.failure`.
 	Status ModelMigrationDetailStatus `json:"status"`
 
 	// UpdatedAt When it last changed (ISO 8601).
@@ -52376,7 +52623,7 @@ type ModelMigrationDetailEvidence string
 // ModelMigrationDetailSource ROARK: a run Roark made. IMPORTED: a result Roark brought in from a run made elsewhere.
 type ModelMigrationDetailSource string
 
-// ModelMigrationDetailStatus PENDING and RUNNING: under way, ask again. STOPPED_AT_SPEND_CAP and STOPPED_AT_TIME_LIMIT: stopped with what it has; continue or finish it. CANCELLED: stopped by a person. COMPLETED: it has a result. FAILED: see `run.failure`.
+// ModelMigrationDetailStatus PENDING and RUNNING: under way, ask again. A run goes on by itself after each 9-hour stretch, with the same cap. STOPPED_AT_SPEND_CAP and STOPPED_AT_TIME_LIMIT: stopped with what it has; continue or finish it. For STOPPED_AT_TIME_LIMIT, `run.timeLimitStop` says why, what is done and what continuing costs at most. CANCELLED: stopped by a person. COMPLETED: it has a result. FAILED: see `run.failure`.
 type ModelMigrationDetailStatus string
 
 // ModelMigrationDetailVerdict Null while there is no result.
@@ -52428,7 +52675,7 @@ type ModelMigrationEstimate struct {
 	// CreditCoversCap Whether the organization's spendable credit holds `totalHighUsdMicros`, the top of the estimate and the cap to start with. It does not answer for a lower cap you choose: false means only that the top is more than the credit. Start holds the whole cap against credit, so a run started with a cap the credit does not hold is refused with `model_migration_insufficient_credits`. A yes or no with no amount, for a credential that may start a run (`agent:update`, acting as a person) or has `billing:read`; the balance itself, `creditBalanceUsdMicros`, needs `billing:read`. Null for any other credential, and while Roark's charge is not set (`chargeSet` false).
 	CreditCoversCap *bool `json:"creditCoversCap"`
 
-	// CreditNotShownReason Why `creditBalanceUsdMicros` and `creditCap` are null. `BILLING_READ_REQUIRED`: this credential does not have `billing:read`, which `GET /v1/usage` also needs; a key that has it sees the balance and the cap it holds. Null when they are not withheld.
+	// CreditNotShownReason Why `creditBalanceUsdMicros` and `creditCap` are null. `BILLING_READ_REQUIRED`: this credential does not have `billing:read`, which `GET /v1/usage` also needs; a key that has it sees the balance and the cap it holds. Without it, `creditCoversCap` still says whether the credit holds the top of the estimate, for a credential that may start a run. To see the balance, use a key with `billing:read`, or open Billing in the Roark app. Null when they are not withheld.
 	CreditNotShownReason *ModelMigrationEstimateCreditNotShownReason `json:"creditNotShownReason"`
 
 	// DocumentedNotBuilt Set when `notSimulatedReason` is `DOCUMENTED_PROMPT_NOT_BUILT`: the agent prompt that could not be built and the one reason. Null otherwise.
@@ -52442,6 +52689,12 @@ type ModelMigrationEstimate struct {
 		// Values `VALUES`: the values its prompt needs, at most five. Empty otherwise.
 		Values []string `json:"values"`
 	} `json:"documentedNotBuilt"`
+
+	// Duration Roughly how long a run with these choices takes, from the calls each included stage makes. A guide, not a limit: simulation and the stages counted at their most vary from run to run. Null when the estimate counts no call.
+	Duration *ModelMigrationEstimateDuration `json:"duration"`
+
+	// HandoverToSelfPromptKeys The agent prompts a simulation plays with a hand-over tool that can name the agent already speaking. When it is not empty, ask what your platform does when an agent hands the conversation over to itself, and send the answer on start as `platformAnswers.handoverToSelf`. Left out, simulated conversations that hand over to the same agent hold their setting back, and the result asks you. Empty when the run would not simulate, and for a set checked before this was read.
+	HandoverToSelfPromptKeys []string `json:"handoverToSelfPromptKeys"`
 
 	// ModelCostHighUsdMicros Model cost of the whole run, high. In millionths of a dollar.
 	ModelCostHighUsdMicros float64 `json:"modelCostHighUsdMicros"`
@@ -52649,7 +52902,7 @@ type ModelMigrationEstimateCreditCapStagesCoverage string
 // ModelMigrationEstimateCreditCapStagesStage defines model for ModelMigrationEstimate.CreditCap.Stages.Stage.
 type ModelMigrationEstimateCreditCapStagesStage string
 
-// ModelMigrationEstimateCreditNotShownReason Why `creditBalanceUsdMicros` and `creditCap` are null. `BILLING_READ_REQUIRED`: this credential does not have `billing:read`, which `GET /v1/usage` also needs; a key that has it sees the balance and the cap it holds. Null when they are not withheld.
+// ModelMigrationEstimateCreditNotShownReason Why `creditBalanceUsdMicros` and `creditCap` are null. `BILLING_READ_REQUIRED`: this credential does not have `billing:read`, which `GET /v1/usage` also needs; a key that has it sees the balance and the cap it holds. Without it, `creditCoversCap` still says whether the credit holds the top of the estimate, for a credential that may start a run. To see the balance, use a key with `billing:read`, or open Billing in the Roark app. Null when they are not withheld.
 type ModelMigrationEstimateCreditNotShownReason string
 
 // ModelMigrationEstimateDocumentedNotBuiltMissing `PROMPT_TEXT`: its prompt is not in your documents. `VALUES`: its prompt needs values that none of your recorded requests gives.
@@ -52678,6 +52931,18 @@ type ModelMigrationEstimateSettingsProblem string
 
 // ModelMigrationEstimateStagesStage defines model for ModelMigrationEstimate.Stages.Stage.
 type ModelMigrationEstimateStagesStage string
+
+// ModelMigrationEstimateDuration Roughly how long a run with these choices takes, from the calls each included stage makes. A guide, not a limit: simulation and the stages counted at their most vary from run to run. Null when the estimate counts no call.
+type ModelMigrationEstimateDuration struct {
+	// HighSeconds The longer end of how long a run of this size takes.
+	HighSeconds int `json:"highSeconds"`
+
+	// LowSeconds The shorter end of how long a run of this size takes.
+	LowSeconds int `json:"lowSeconds"`
+
+	// SegmentSeconds How long one stretch of a run lasts (9 hours). A longer run goes on by itself after each stretch, with the same cap, up to 3 times; see `run.timeLimitStop`.
+	SegmentSeconds int `json:"segmentSeconds"`
+}
 
 // ModelMigrationEstimateInput The choices to work out a cost for
 type ModelMigrationEstimateInput struct {
@@ -52746,7 +53011,7 @@ type ModelMigrationPlatformAnswersInput struct {
 	// ApiFamilyMayChange May requests move between Chat Completions and Responses?
 	ApiFamilyMayChange ModelMigrationPlatformAnswersInputApiFamilyMayChange `json:"apiFamilyMayChange"`
 
-	// HandoverToSelf What your platform does when an agent hands the conversation over to the agent already speaking. CARRIES_ON: the agent is told and carries on. REFUSED: the hand-over is refused. Only simulated conversations use it. Left out or NOT_KNOWN: a setting whose simulated conversations had one is held back, and the result asks you. The estimate ignores it.
+	// HandoverToSelf What your platform does when an agent hands the conversation over to the agent already speaking. CARRIES_ON: the agent is told and carries on. REFUSED: the hand-over is refused. Only simulated conversations use it. Left out or NOT_KNOWN: a setting whose simulated conversations had one is held back, and the result asks you. The estimate says in `handoverToSelfPromptKeys` when the file has such a hand-over, and ignores this answer.
 	HandoverToSelf *ModelMigrationPlatformAnswersInputHandoverToSelf `json:"handoverToSelf,omitempty"`
 
 	// ReasoningEffortPerPrompt Can reasoning effort be set for each prompt on its own?
@@ -52756,7 +53021,7 @@ type ModelMigrationPlatformAnswersInput struct {
 // ModelMigrationPlatformAnswersInputApiFamilyMayChange May requests move between Chat Completions and Responses?
 type ModelMigrationPlatformAnswersInputApiFamilyMayChange string
 
-// ModelMigrationPlatformAnswersInputHandoverToSelf What your platform does when an agent hands the conversation over to the agent already speaking. CARRIES_ON: the agent is told and carries on. REFUSED: the hand-over is refused. Only simulated conversations use it. Left out or NOT_KNOWN: a setting whose simulated conversations had one is held back, and the result asks you. The estimate ignores it.
+// ModelMigrationPlatformAnswersInputHandoverToSelf What your platform does when an agent hands the conversation over to the agent already speaking. CARRIES_ON: the agent is told and carries on. REFUSED: the hand-over is refused. Only simulated conversations use it. Left out or NOT_KNOWN: a setting whose simulated conversations had one is held back, and the result asks you. The estimate says in `handoverToSelfPromptKeys` when the file has such a hand-over, and ignores this answer.
 type ModelMigrationPlatformAnswersInputHandoverToSelf string
 
 // ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt Can reasoning effort be set for each prompt on its own?
@@ -52764,6 +53029,14 @@ type ModelMigrationPlatformAnswersInputReasoningEffortPerPrompt string
 
 // ModelMigrationReplaySet A file of recorded requests and what a check of it found
 type ModelMigrationReplaySet struct {
+	// AwaitingUpload Set while the status is AWAITING_UPLOAD: the set is checked only once `POST /v1/model-migration/replay-set/{replaySetId}/submit` is called, even after its file has arrived. Null for any other status.
+	AwaitingUpload *struct {
+		// FileReceived Whether a file of the declared size has reached the upload link. Null in a list, which does not look, and when storage could not be checked.
+		FileReceived *bool `json:"fileReceived"`
+
+		// NextStep What the set still needs, in words, to show as it is.
+		NextStep string `json:"nextStep"`
+	} `json:"awaitingUpload"`
 	ByteCount int `json:"byteCount"`
 
 	// CheckOutOfDate A READY set checked by an earlier version of the check: what it found may differ from what the check finds today. An estimate or a start checks it again from the same file while that file is kept and no migration has used it (it is then CHECKING for a minute or so). Otherwise, upload it again for a current check.
@@ -52842,7 +53115,7 @@ type ModelMigrationReplaySet struct {
 		RecordCount int                                  `json:"recordCount"`
 	} `json:"skipped"`
 
-	// Status AWAITING_UPLOAD: waiting for the file and the submit. CHECKING: being read, which can wait its turn; ask again. READY: it can be used. REFUSED: it cannot; make a new set and upload again.
+	// Status AWAITING_UPLOAD: waiting for the file and the submit; `awaitingUpload` says which. CHECKING: being read, which can wait its turn; ask again. READY: it can be used. REFUSED: it cannot; make a new set and upload again.
 	Status ModelMigrationReplaySetStatus `json:"status"`
 
 	// SubmittedAt When the file was submitted (ISO 8601).
@@ -52898,7 +53171,7 @@ type ModelMigrationReplaySetShapes string
 // ModelMigrationReplaySetSkippedReason defines model for ModelMigrationReplaySet.Skipped.Reason.
 type ModelMigrationReplaySetSkippedReason string
 
-// ModelMigrationReplaySetStatus AWAITING_UPLOAD: waiting for the file and the submit. CHECKING: being read, which can wait its turn; ask again. READY: it can be used. REFUSED: it cannot; make a new set and upload again.
+// ModelMigrationReplaySetStatus AWAITING_UPLOAD: waiting for the file and the submit; `awaitingUpload` says which. CHECKING: being read, which can wait its turn; ask again. READY: it can be used. REFUSED: it cannot; make a new set and upload again.
 type ModelMigrationReplaySetStatus string
 
 // ModelMigrationReplaySetTokenCheckUncheckedReason defines model for ModelMigrationReplaySet.TokenCheck.Unchecked.Reason.
@@ -53390,14 +53663,14 @@ type ModelMigrationResult struct {
 		// CapUsdMicros The spending cap. Null when the run had none. In millionths of a dollar.
 		CapUsdMicros *float64 `json:"capUsdMicros"`
 
-		// EstimatedSpentUsdMicros Not the total: the estimated part of `spentUsdMicros`, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), charged at the most they could have cost. `spentUsdMicros` is the total and already includes it. In millionths of a dollar. Null when the result does not say.
+		// EstimatedSpentUsdMicros Usually 0, as it should be: not the total and not a forecast, but the part of `spentUsdMicros` Roark had to guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), charged at the most they could have cost. `spentUsdMicros` is the total and already includes it. In millionths of a dollar. Null when the result does not say.
 		EstimatedSpentUsdMicros *float64 `json:"estimatedSpentUsdMicros"`
 		ModelCallCount          int      `json:"modelCallCount"`
 
 		// SpentUsdMicros What the run cost you. In millionths of a dollar.
 		SpentUsdMicros float64 `json:"spentUsdMicros"`
 		Stages         []struct {
-			// EstimatedSpentUsdMicros Not the total: the estimated part of this stage's `spentUsdMicros`, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), charged at the most they could have cost. Null when the result does not say.
+			// EstimatedSpentUsdMicros Usually 0, as it should be: the part of this stage's `spentUsdMicros` Roark had to guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), charged at the most they could have cost. Null when the result does not say.
 			EstimatedSpentUsdMicros *float64 `json:"estimatedSpentUsdMicros"`
 			Label                   string   `json:"label"`
 			ModelCallCount          int      `json:"modelCallCount"`
@@ -53413,13 +53686,13 @@ type ModelMigrationResult struct {
 	// StartedByName Who started the run. Null when the result does not say.
 	StartedByName *string `json:"startedByName"`
 
-	// Status COMPLETED: every planned call was made. Otherwise the run stopped before that and the result was written from what it had: STOPPED_AT_SPEND_CAP at its spending cap, STOPPED_AT_TIME_LIMIT at its time limit, STOPPED_BY_MEMBER because a member stopped it. `statusNote` says how it stopped.
+	// Status COMPLETED: every planned call was made. Otherwise the run stopped before that and the result was written from what it had: STOPPED_AT_SPEND_CAP at its spending cap, STOPPED_AT_TIME_LIMIT at its time limit, STOPPED_BY_MEMBER because a member stopped it. `statusNote` says how it stopped, and whether it was continued.
 	Status ModelMigrationResultStatus `json:"status"`
 
 	// StatusCandidateId The setting `requestCounts` is counted for. Null: the result names none. A run Roark made then counts a request as the same only when every setting was; an imported result may count one setting without saying which.
 	StatusCandidateId *string `json:"statusCandidateId"`
 
-	// StatusNote How a run that stopped short stopped. Null when it did not.
+	// StatusNote How a run that stopped short stopped, and whether it went on past a stop: carried itself on at its time limit, or was continued by a member. Null when it did neither.
 	StatusNote *string `json:"statusNote"`
 
 	// SyntheticSets Made-up evidence beside the recorded requests, such as simulated conversations, each case with its outcome per setting. Never counted with the recorded requests.
@@ -53578,7 +53851,7 @@ type ModelMigrationResultSpeedRowsVariant string
 // ModelMigrationResultSpeedVerdictOutcome defines model for ModelMigrationResult.Speed.Verdict.Outcome.
 type ModelMigrationResultSpeedVerdictOutcome string
 
-// ModelMigrationResultStatus COMPLETED: every planned call was made. Otherwise the run stopped before that and the result was written from what it had: STOPPED_AT_SPEND_CAP at its spending cap, STOPPED_AT_TIME_LIMIT at its time limit, STOPPED_BY_MEMBER because a member stopped it. `statusNote` says how it stopped.
+// ModelMigrationResultStatus COMPLETED: every planned call was made. Otherwise the run stopped before that and the result was written from what it had: STOPPED_AT_SPEND_CAP at its spending cap, STOPPED_AT_TIME_LIMIT at its time limit, STOPPED_BY_MEMBER because a member stopped it. `statusNote` says how it stopped, and whether it was continued.
 type ModelMigrationResultStatus string
 
 // ModelMigrationResultSyntheticSetsKind defines model for ModelMigrationResult.SyntheticSets.Kind.
@@ -53625,6 +53898,9 @@ type ModelMigrationRun struct {
 	// CannotFinishReason Why a stopped run cannot be finished with what it has yet. Continue it instead.
 	CannotFinishReason *ModelMigrationRunCannotFinishReason `json:"cannotFinishReason"`
 
+	// CatchingUpTo Set after a continue while the run goes back through the stages it had already been through, up to the stage it was in when it was continued: the stage named here. Those stages send again only the calls that had not answered, so `stage` can read an earlier stage for some minutes while nothing starts over. Null otherwise.
+	CatchingUpTo *ModelMigrationRunCatchingUpTo `json:"catchingUpTo"`
+
 	// EstimateAtStart The totals of the estimate the run was started on, the range its estimate showed. For a run started with simulation on, they count its simulated conversations from their typical cost to their budget, both kept in `simulation`; that is null for a run started with simulation off, or whose prompts are known at the start not to simulate. Of that budget, `simulation.gradingBudgetUsdMicros` is grading's share: writing and playing the conversations leave it for grading, so a run that reaches the budget still grades what it played. A run that has it can still find its prompts cannot be simulated, and then spends none of it. For a run started with prompt changes on, the high also counts proposing and testing prompt changes up to their budget, kept in `promptChanges` (never more than half the run's most to spend); that is null for a run started with prompt changes off, which proposes none.
 	EstimateAtStart *struct {
 		ChargeBps *int `json:"chargeBps"`
@@ -53658,7 +53934,7 @@ type ModelMigrationRun struct {
 		TotalLowUsdMicros  *int `json:"totalLowUsdMicros"`
 	} `json:"estimateAtStart"`
 
-	// EstimatedSpentUsdMicros Not an estimate of the spend: the part of spentUsdMicros charged at a guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), each charged at the most it could have cost. 0 when every call reported its cost. spentUsdMicros is the total and already includes it. In millionths of a dollar.
+	// EstimatedSpentUsdMicros Usually 0, as it should be: not a forecast of the spend, but the part of spentUsdMicros Roark had to guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), each charged at the most it could have cost. spentUsdMicros is the total and already includes it. The forecast is `estimateAtStart`. In millionths of a dollar.
 	EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
 
 	// Failure Set while the status is FAILED. MODEL_ACCESS_REFUSED: a provider refused Roark's access to a model. REQUEST_REJECTED: a model refuses the requests as sent. PROVIDER_UNAVAILABLE: calls kept failing after their retries, or every setting failed the access check. PROVIDER_OUT_OF_CREDIT: the model provider stopped accepting requests for this run; the calls it refused were not charged, and the run can be continued once it is back. RESULT_NOT_WRITTEN: every call was made and the result could not be written; finish it. RUN_NOT_ENABLED: starting migrations was switched off for the project while it ran. INTERNAL: a fault of Roark's own.
@@ -53737,7 +54013,7 @@ type ModelMigrationRun struct {
 		// EndedCallCount Calls that have ended, answered or not.
 		EndedCallCount int `json:"endedCallCount"`
 
-		// EstimatedSpentUsdMicros Not an estimate of the spend: the part of spentUsdMicros charged at a guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), each charged at the most it could have cost. 0 when every call reported its cost. spentUsdMicros is the total and already includes it. In millionths of a dollar.
+		// EstimatedSpentUsdMicros Usually 0, as it should be: not a forecast of the spend, but the part of spentUsdMicros Roark had to guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), each charged at the most it could have cost. spentUsdMicros is the total and already includes it. In millionths of a dollar.
 		EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
 
 		// FailedCallCount Calls that still had an error after their retries.
@@ -53802,7 +54078,7 @@ type ModelMigrationRun struct {
 		// EndedCallCount Calls that have ended, answered or not.
 		EndedCallCount int `json:"endedCallCount"`
 
-		// EstimatedSpentUsdMicros Not an estimate of the spend: the part of spentUsdMicros charged at a guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), each charged at the most it could have cost. 0 when every call reported its cost. spentUsdMicros is the total and already includes it. In millionths of a dollar.
+		// EstimatedSpentUsdMicros Usually 0, as it should be: not a forecast of the spend, but the part of spentUsdMicros Roark had to guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), each charged at the most it could have cost. spentUsdMicros is the total and already includes it. In millionths of a dollar.
 		EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
 
 		// FailedCallCount Calls that still had an error after their retries.
@@ -53834,6 +54110,33 @@ type ModelMigrationRun struct {
 		PromptKey string                       `json:"promptKey"`
 		Reason    ModelMigrationRunStopsReason `json:"reason"`
 	} `json:"stops"`
+
+	// TimeLimitStop Set while the status is STOPPED_AT_TIME_LIMIT. A run goes on by itself after each 9-hour stretch, with the same cap; `reason` says why this one stopped instead. Continue it, or finish it with what it has.
+	TimeLimitStop *struct {
+		// AutomaticContinueCount How many times the run has gone on by itself after a stretch.
+		AutomaticContinueCount int `json:"automaticContinueCount"`
+
+		// AutomaticContinuesMax The most times a run goes on by itself before it stops for you.
+		AutomaticContinuesMax int `json:"automaticContinuesMax"`
+
+		// ContinueAtMostUsdMicros The most continuing with the same cap costs: the cap less what the run has spent. Null for a run with no cap. In millionths of a dollar.
+		ContinueAtMostUsdMicros *float64 `json:"continueAtMostUsdMicros"`
+
+		// DoneStages The stages it finished, in the order it ran them. What they found is kept.
+		DoneStages []ModelMigrationRunTimeLimitStopDoneStages `json:"doneStages"`
+
+		// Message All of this in plain words, to show as it is: where and why it stopped, what is done, what continuing costs at most, and what finishing now gives.
+		Message string `json:"message"`
+
+		// Reason Why it did not go on by itself. CONTINUED_MOST_TIMES: it had already gone on by itself `automaticContinuesMax` times. FINISH_REQUESTED: a member asked it to finish. RUNS_PAUSED: Roark paused runs for maintenance. CREDIT_NOT_HELD: the credit for the rest of its cap could not be held. BILLING_NOT_SETTLED: what it had spent could not be charged yet. Null when no reason was kept: a run from before runs went on by themselves, a re-run, a run with nothing left under its cap, or one whose carry-on did not complete.
+		Reason *ModelMigrationRunTimeLimitStopReason `json:"reason"`
+
+		// SegmentHours How long one stretch of a run lasts: 9 hours.
+		SegmentHours int `json:"segmentHours"`
+
+		// StoppedIn The stage it stopped in.
+		StoppedIn *ModelMigrationRunTimeLimitStopStoppedIn `json:"stoppedIn"`
+	} `json:"timeLimitStop"`
 }
 
 // ModelMigrationRunCandidatesApiFamily defines model for ModelMigrationRun.Candidates.ApiFamily.
@@ -53844,6 +54147,9 @@ type ModelMigrationRunCandidatesNotRunReason string
 
 // ModelMigrationRunCannotFinishReason Why a stopped run cannot be finished with what it has yet. Continue it instead.
 type ModelMigrationRunCannotFinishReason string
+
+// ModelMigrationRunCatchingUpTo Set after a continue while the run goes back through the stages it had already been through, up to the stage it was in when it was continued: the stage named here. Those stages send again only the calls that had not answered, so `stage` can read an earlier stage for some minutes while nothing starts over. Null otherwise.
+type ModelMigrationRunCatchingUpTo string
 
 // ModelMigrationRunEstimateAtStartNotSimulatedReason defines model for ModelMigrationRun.EstimateAtStart.NotSimulatedReason.
 type ModelMigrationRunEstimateAtStartNotSimulatedReason string
@@ -53898,6 +54204,15 @@ type ModelMigrationRunStagesStage string
 
 // ModelMigrationRunStopsReason defines model for ModelMigrationRun.Stops.Reason.
 type ModelMigrationRunStopsReason string
+
+// ModelMigrationRunTimeLimitStopDoneStages defines model for ModelMigrationRun.TimeLimitStop.DoneStages.
+type ModelMigrationRunTimeLimitStopDoneStages string
+
+// ModelMigrationRunTimeLimitStopReason Why it did not go on by itself. CONTINUED_MOST_TIMES: it had already gone on by itself `automaticContinuesMax` times. FINISH_REQUESTED: a member asked it to finish. RUNS_PAUSED: Roark paused runs for maintenance. CREDIT_NOT_HELD: the credit for the rest of its cap could not be held. BILLING_NOT_SETTLED: what it had spent could not be charged yet. Null when no reason was kept: a run from before runs went on by themselves, a re-run, a run with nothing left under its cap, or one whose carry-on did not complete.
+type ModelMigrationRunTimeLimitStopReason string
+
+// ModelMigrationRunTimeLimitStopStoppedIn The stage it stopped in.
+type ModelMigrationRunTimeLimitStopStoppedIn string
 
 // ModelMigrationSimulationQuestion defines model for ModelMigrationSimulationQuestion.
 type ModelMigrationSimulationQuestion struct {
@@ -55154,6 +55469,14 @@ type RetellCallUploadCreate struct {
 type RetellCallUploadResponse struct {
 	// CallId ID of the uploaded call
 	CallId string `json:"callId"`
+}
+
+// RollBackAutoimproveJobInput defines model for RollBackAutoimproveJobInput.
+type RollBackAutoimproveJobInput struct {
+	// ReopenIssue Also reopen the issue the job resolved, in the same step. The issue is reopened, not counted as a regression, and Roark does not start another job for it by itself: start the next one yourself. Ignored when the job's issue is not resolved by this job (already open, resolved another way, or none). Defaults to false.
+	//
+	// Example: true
+	ReopenIssue *bool `json:"reopenIssue,omitempty"`
 }
 
 // RollbackAgentVersionInput defines model for RollbackAgentVersionInput.
@@ -60075,6 +60398,7 @@ type ThresholdMetricConfig struct {
 	FalseLabel            *string                                     `json:"falseLabel,omitempty"`
 	Kind                  ThresholdMetricConfigKind                   `json:"kind"`
 	Name                  string                                      `json:"name"`
+	OpensIssues           *bool                                       `json:"opensIssues,omitempty"`
 	Operator              ThresholdMetricConfigOperator               `json:"operator"`
 	SourceMetric          string                                      `json:"sourceMetric"`
 	SourceParticipantRole *ThresholdMetricConfigSourceParticipantRole `json:"sourceParticipantRole,omitempty"`
@@ -60120,7 +60444,12 @@ type ThresholdMetricDetails struct {
 	// DisplayName The threshold’s name in words, without its comparison: `Agent Longest Pause` for a threshold whose `name` is `Agent Longest Pause <= 5000 (Agent)`. The metric’s `name` is unchanged. Null when the source metric no longer exists.
 	//
 	// Example: Agent Longest Pause
-	DisplayName *string                        `json:"displayName"`
+	DisplayName *string `json:"displayName"`
+
+	// OpensIssues Whether a live call that fails this threshold opens or joins an issue in this project even when no alert watches it. True unless turned off, except Roark’s Speech Pace thresholds, which start false. Change it with `opensIssues` on PUT /v1/metric/definitions/{idOrSlug}.
+	//
+	// Example: true
+	OpensIssues bool                           `json:"opensIssues"`
 	Operator    ThresholdMetricDetailsOperator `json:"operator"`
 
 	// Rule What passes, in words, with the limit in the unit a person says: `thresholdValue` `5000` on a metric measured in milliseconds reads `Passes at 5 s or less`. Null when `displayName` is null.
@@ -60569,10 +60898,10 @@ type ToolResponse struct {
 	// Runtime Null for a tool that is only graded
 	Runtime *ToolRuntime `json:"runtime"`
 
-	// Source SYSTEM for a built-in tool every project can attach
+	// Source SYSTEM for a built-in tool. Calls record them, but an agent hosted on Roark is never given one as a tool: it presses keys where its prompt has a `#{press_keys:...}` action, ends the call by its end detection reasons, and hands off through its handoffs.
 	Source ToolResponseSource `json:"source"`
 
-	// SystemKey The stable key of a built-in tool, such as dtmf
+	// SystemKey The stable key of a built-in tool, such as dtmf (the keypad) or end_call
 	SystemKey *string `json:"systemKey"`
 	UpdatedAt string  `json:"updatedAt"`
 
@@ -60580,7 +60909,7 @@ type ToolResponse struct {
 	Version *int `json:"version"`
 }
 
-// ToolResponseSource SYSTEM for a built-in tool every project can attach
+// ToolResponseSource SYSTEM for a built-in tool. Calls record them, but an agent hosted on Roark is never given one as a tool: it presses keys where its prompt has a `#{press_keys:...}` action, ends the call by its end detection reasons, and hands off through its handoffs.
 type ToolResponseSource string
 
 // ToolRuntime What a hosted agent sends and says when it calls the tool
@@ -60646,7 +60975,7 @@ type UpdateAgentDraftInput struct {
 	// ExpectedRevision The draft's revision when you read it. When sent, the edit is refused if the draft changed since; when omitted, it applies on top of the latest edit.
 	ExpectedRevision *int `json:"expectedRevision,omitempty"`
 
-	// Settings The settings to change. Omitted settings stay as they are; null clears one to the runtime default. subAgents replaces every speaker, model configs included, and must include `main`; in a model config, omitted fields use the runtime default.
+	// Settings The settings to change. Omitted settings stay as they are; null clears one to the runtime default. subAgents replaces every speaker, model configs included, and must include `main`; in a model config, omitted fields use the runtime default. A speaker's actions go in its `systemPrompt` as tokens: `#{press_keys:1w2#}` presses keys on the keypad (`w` waits), `#{caller_keys:1}` is the caller pressing keys, `#{end_call}` ends the call, `#{tool:<toolDefinitionId>}` calls a bound tool, and `@{agent:<key>}` hands off. A speaker's `tools` are custom, calendar and MCP tools only: binding the built-in dtmf, end_call or handoff tool stops the draft from publishing.
 	Settings struct {
 		BackgroundNoise              *UpdateAgentDraftInputSettingsBackgroundNoise  `json:"backgroundNoise,omitempty"`
 		BackgroundNoiseUrl           *string                                        `json:"backgroundNoiseUrl,omitempty"`
@@ -61512,6 +61841,11 @@ type UpdateMetricDefinitionInput struct {
 
 	// Name New name (only for metrics whose name is editable)
 	Name *string `json:"name,omitempty"`
+
+	// OpensIssues Whether a live call that fails this threshold opens or joins an issue in this project even when no alert watches it (THRESHOLD only). Applies to this project alone, so Roark’s own thresholds take it too. Omit to leave it unchanged.
+	//
+	// Example: false
+	OpensIssues *bool `json:"opensIssues,omitempty"`
 
 	// Operator New comparison (THRESHOLD only). Changes the threshold everywhere it is used: every collector, run plan, flow and alert on it grades against the new rule from now on. Values already recorded stay as they are. A threshold name that was generated from its rule is rewritten; a name you gave it is kept. Refused with 403 for a Roark threshold or one managed in config as code, and 409 when another threshold in the project already has the new rule.
 	//
@@ -64959,6 +65293,9 @@ type PostV1AutoimproveJobByJobIdDismissJSONRequestBody = DismissAutoimproveJobIn
 
 // PostV1AutoimproveJobByJobIdGuidanceJSONRequestBody defines body for PostV1AutoimproveJobByJobIdGuidance for application/json ContentType.
 type PostV1AutoimproveJobByJobIdGuidanceJSONRequestBody = AutoimproveTextInput
+
+// PostV1AutoimproveJobByJobIdRollbackJSONRequestBody defines body for PostV1AutoimproveJobByJobIdRollback for application/json ContentType.
+type PostV1AutoimproveJobByJobIdRollbackJSONRequestBody = RollBackAutoimproveJobInput
 
 // PostV1CallJSONRequestBody defines body for PostV1Call for application/json ContentType.
 type PostV1CallJSONRequestBody = CallCreate
@@ -80104,14 +80441,31 @@ type ClientInterface interface {
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/promote (the `PostV1AutoimproveJobByJobIdPromote` operationId).
 	PostV1AutoimproveJobByJobIdPromote(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// PostV1AutoimproveJobByJobIdRollbackWithBody Roll back a promoted Autoimprove job
+	//
+	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
+	//
+	// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+	//
+	// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/autoimprove/job/{jobId}/rollback (the `PostV1AutoimproveJobByJobIdRollback` operationId).
+	PostV1AutoimproveJobByJobIdRollbackWithBody(ctx context.Context, jobId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// PostV1AutoimproveJobByJobIdRollback Roll back a promoted Autoimprove job
 	//
 	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 	//
 	// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
 	//
+	// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
+	//
+	// Takes a body of the `application/json` content type.
+	//
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/rollback (the `PostV1AutoimproveJobByJobIdRollback` operationId).
-	PostV1AutoimproveJobByJobIdRollback(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
+	PostV1AutoimproveJobByJobIdRollback(ctx context.Context, jobId openapi_types.UUID, body PostV1AutoimproveJobByJobIdRollbackJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1BenchmarkLeaderboard Get the benchmark leaderboard
 	//
@@ -81644,7 +81998,7 @@ type ClientInterface interface {
 
 	// PutV1MetricDefinitionsByIdOrSlugWithBody Update a metric definition
 	//
-	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.  `opensIssues` is the exception: whether a live call that fails a threshold opens issues is a setting of your project, not of the definition, so it takes no new version and Roark’s own thresholds accept it.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -81653,7 +82007,7 @@ type ClientInterface interface {
 
 	// PutV1MetricDefinitionsByIdOrSlug Update a metric definition
 	//
-	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.  `opensIssues` is the exception: whether a live call that fails a threshold opens issues is a setting of your project, not of the definition, so it takes no new version and Roark’s own thresholds accept it.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -82041,7 +82395,7 @@ type ClientInterface interface {
 	//
 	// While the status is PENDING or RUNNING, `run` says where it is: its `stage`, calls started and ended per stage and per model, what it has spent against `spendCapUsdMicros`, and the sides that stopped on a prompt (`stops`). Ask again every minute or so until it ends.
 	//
-	// Once COMPLETED, `result` is the whole report the result page shows: the verdict and the question it answers, the takeaways and highlights, each part of the pipeline and each prompt with its figures, speed, simulated conversations, prompt changes, coverage gaps, next steps, method notes, spend, and the open questions only you can answer. The requests one by one are on the result page. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
+	// Once COMPLETED, `result` is the whole report the result page shows: the verdict and the question it answers, the takeaways and highlights, each part of the pipeline and each prompt with its figures, speed, simulated conversations, prompt changes, coverage gaps, next steps, method notes, spend, and the open questions only you can answer. The requests one by one are on the result page. A run goes on by itself after each 9-hour stretch, with the same cap. A run that stopped at its cap or at its time limit can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`); for the time limit, `run.timeLimitStop` says why it stopped, what is done and what continuing costs at most. An imported result has `run` null.
 	//
 	// Corresponds with GET /v1/model-migration/{migrationId} (the `GetV1ModelMigrationByMigrationId` operationId).
 	GetV1ModelMigrationByMigrationId(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -82055,7 +82409,7 @@ type ClientInterface interface {
 
 	// PostV1ModelMigrationByMigrationIdContinueWithBody Continue a model migration
 	//
-	// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+	// Carries on a migration that stopped at its spending cap or at its time limit, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept: calls that had answered are not sent again, only calls the provider had failed. Send the cap: the same, or higher to carry on one that stopped at its cap.
 	//
 	// When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
 	//
@@ -82068,7 +82422,7 @@ type ClientInterface interface {
 
 	// PostV1ModelMigrationByMigrationIdContinue Continue a model migration
 	//
-	// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+	// Carries on a migration that stopped at its spending cap or at its time limit, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept: calls that had answered are not sent again, only calls the provider had failed. Send the cap: the same, or higher to carry on one that stopped at its cap.
 	//
 	// When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
 	//
@@ -84477,15 +84831,42 @@ func (c *Client) PostV1AutoimproveJobByJobIdPromote(ctx context.Context, jobId o
 	return c.Client.Do(req)
 }
 
+// PostV1AutoimproveJobByJobIdRollbackWithBody Roll back a promoted Autoimprove job
+//
+// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
+//
+// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+//
+// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/autoimprove/job/{jobId}/rollback (the `PostV1AutoimproveJobByJobIdRollback` operationId).
+func (c *Client) PostV1AutoimproveJobByJobIdRollbackWithBody(ctx context.Context, jobId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1AutoimproveJobByJobIdRollbackRequestWithBody(c.Server, jobId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // PostV1AutoimproveJobByJobIdRollback Roll back a promoted Autoimprove job
 //
 // Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 //
 // Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
 //
+// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
+//
+// Takes a body of the `application/json` content type.
+//
 // Corresponds with POST /v1/autoimprove/job/{jobId}/rollback (the `PostV1AutoimproveJobByJobIdRollback` operationId).
-func (c *Client) PostV1AutoimproveJobByJobIdRollback(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewPostV1AutoimproveJobByJobIdRollbackRequest(c.Server, jobId)
+func (c *Client) PostV1AutoimproveJobByJobIdRollback(ctx context.Context, jobId openapi_types.UUID, body PostV1AutoimproveJobByJobIdRollbackJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1AutoimproveJobByJobIdRollbackRequest(c.Server, jobId, body)
 	if err != nil {
 		return nil, err
 	}
@@ -87817,7 +88198,7 @@ func (c *Client) GetV1MetricDefinitionsByIdOrSlug(ctx context.Context, idOrSlug 
 
 // PutV1MetricDefinitionsByIdOrSlugWithBody Update a metric definition
 //
-// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.  `opensIssues` is the exception: whether a live call that fails a threshold opens issues is a setting of your project, not of the definition, so it takes no new version and Roark’s own thresholds accept it.
 //
 // Takes any type of body and a specified content type.
 //
@@ -87836,7 +88217,7 @@ func (c *Client) PutV1MetricDefinitionsByIdOrSlugWithBody(ctx context.Context, i
 
 // PutV1MetricDefinitionsByIdOrSlug Update a metric definition
 //
-// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.  `opensIssues` is the exception: whether a live call that fails a threshold opens issues is a setting of your project, not of the definition, so it takes no new version and Roark’s own thresholds accept it.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -88594,7 +88975,7 @@ func (c *Client) PostV1ModelMigrationReplaySetByReplaySetIdSubmit(ctx context.Co
 //
 // While the status is PENDING or RUNNING, `run` says where it is: its `stage`, calls started and ended per stage and per model, what it has spent against `spendCapUsdMicros`, and the sides that stopped on a prompt (`stops`). Ask again every minute or so until it ends.
 //
-// Once COMPLETED, `result` is the whole report the result page shows: the verdict and the question it answers, the takeaways and highlights, each part of the pipeline and each prompt with its figures, speed, simulated conversations, prompt changes, coverage gaps, next steps, method notes, spend, and the open questions only you can answer. The requests one by one are on the result page. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
+// Once COMPLETED, `result` is the whole report the result page shows: the verdict and the question it answers, the takeaways and highlights, each part of the pipeline and each prompt with its figures, speed, simulated conversations, prompt changes, coverage gaps, next steps, method notes, spend, and the open questions only you can answer. The requests one by one are on the result page. A run goes on by itself after each 9-hour stretch, with the same cap. A run that stopped at its cap or at its time limit can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`); for the time limit, `run.timeLimitStop` says why it stopped, what is done and what continuing costs at most. An imported result has `run` null.
 //
 // Corresponds with GET /v1/model-migration/{migrationId} (the `GetV1ModelMigrationByMigrationId` operationId).
 func (c *Client) GetV1ModelMigrationByMigrationId(ctx context.Context, migrationId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -88628,7 +89009,7 @@ func (c *Client) PostV1ModelMigrationByMigrationIdCancel(ctx context.Context, mi
 
 // PostV1ModelMigrationByMigrationIdContinueWithBody Continue a model migration
 //
-// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+// Carries on a migration that stopped at its spending cap or at its time limit, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept: calls that had answered are not sent again, only calls the provider had failed. Send the cap: the same, or higher to carry on one that stopped at its cap.
 //
 // When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
 //
@@ -88651,7 +89032,7 @@ func (c *Client) PostV1ModelMigrationByMigrationIdContinueWithBody(ctx context.C
 
 // PostV1ModelMigrationByMigrationIdContinue Continue a model migration
 //
-// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+// Carries on a migration that stopped at its spending cap or at its time limit, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept: calls that had answered are not sent again, only calls the provider had failed. Send the cap: the same, or higher to carry on one that stopped at its cap.
 //
 // When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
 //
@@ -93002,8 +93383,19 @@ func NewPostV1AutoimproveJobByJobIdPromoteRequest(server string, jobId openapi_t
 	return req, nil
 }
 
-// NewPostV1AutoimproveJobByJobIdRollbackRequest constructs an http.Request for the PostV1AutoimproveJobByJobIdRollback method
-func NewPostV1AutoimproveJobByJobIdRollbackRequest(server string, jobId openapi_types.UUID) (*http.Request, error) {
+// NewPostV1AutoimproveJobByJobIdRollbackRequest calls the generic PostV1AutoimproveJobByJobIdRollback builder with application/json body
+func NewPostV1AutoimproveJobByJobIdRollbackRequest(server string, jobId openapi_types.UUID, body PostV1AutoimproveJobByJobIdRollbackJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1AutoimproveJobByJobIdRollbackRequestWithBody(server, jobId, "application/json", bodyReader)
+}
+
+// NewPostV1AutoimproveJobByJobIdRollbackRequestWithBody constructs an http.Request for the PostV1AutoimproveJobByJobIdRollback method, with any body, and a specified content type
+func NewPostV1AutoimproveJobByJobIdRollbackRequestWithBody(server string, jobId openapi_types.UUID, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
@@ -93028,10 +93420,12 @@ func NewPostV1AutoimproveJobByJobIdRollbackRequest(server string, jobId openapi_
 		return nil, err
 	}
 
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
 	if err != nil {
 		return nil, err
 	}
+
+	req.Header.Add("Content-Type", contentType)
 
 	return req, nil
 }
@@ -105649,16 +106043,31 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/promote (the `PostV1AutoimproveJobByJobIdPromote` operationId).
 	PostV1AutoimproveJobByJobIdPromoteWithResponse(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdPromoteResponse, error)
 
+	// PostV1AutoimproveJobByJobIdRollbackWithBodyWithResponse Roll back a promoted Autoimprove job
+	//
+	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
+	//
+	// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+	//
+	// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/autoimprove/job/{jobId}/rollback (the `PostV1AutoimproveJobByJobIdRollback` operationId).
+	PostV1AutoimproveJobByJobIdRollbackWithBodyWithResponse(ctx context.Context, jobId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdRollbackResponse, error)
+
 	// PostV1AutoimproveJobByJobIdRollbackWithResponse Roll back a promoted Autoimprove job
 	//
 	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 	//
 	// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
 	//
-	// Returns a wrapper object for the known response body format(s).
+	// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/rollback (the `PostV1AutoimproveJobByJobIdRollback` operationId).
-	PostV1AutoimproveJobByJobIdRollbackWithResponse(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdRollbackResponse, error)
+	PostV1AutoimproveJobByJobIdRollbackWithResponse(ctx context.Context, jobId openapi_types.UUID, body PostV1AutoimproveJobByJobIdRollbackJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdRollbackResponse, error)
 
 	// GetV1BenchmarkLeaderboardWithResponse Get the benchmark leaderboard
 	//
@@ -107349,7 +107758,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1MetricDefinitionsByIdOrSlugWithBodyWithResponse Update a metric definition
 	//
-	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.  `opensIssues` is the exception: whether a live call that fails a threshold opens issues is a setting of your project, not of the definition, so it takes no new version and Roark’s own thresholds accept it.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -107358,7 +107767,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1MetricDefinitionsByIdOrSlugWithResponse Update a metric definition
 	//
-	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+	// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.  `opensIssues` is the exception: whether a live call that fails a threshold opens issues is a setting of your project, not of the definition, so it takes no new version and Roark’s own thresholds accept it.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -107774,7 +108183,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// While the status is PENDING or RUNNING, `run` says where it is: its `stage`, calls started and ended per stage and per model, what it has spent against `spendCapUsdMicros`, and the sides that stopped on a prompt (`stops`). Ask again every minute or so until it ends.
 	//
-	// Once COMPLETED, `result` is the whole report the result page shows: the verdict and the question it answers, the takeaways and highlights, each part of the pipeline and each prompt with its figures, speed, simulated conversations, prompt changes, coverage gaps, next steps, method notes, spend, and the open questions only you can answer. The requests one by one are on the result page. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
+	// Once COMPLETED, `result` is the whole report the result page shows: the verdict and the question it answers, the takeaways and highlights, each part of the pipeline and each prompt with its figures, speed, simulated conversations, prompt changes, coverage gaps, next steps, method notes, spend, and the open questions only you can answer. The requests one by one are on the result page. A run goes on by itself after each 9-hour stretch, with the same cap. A run that stopped at its cap or at its time limit can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`); for the time limit, `run.timeLimitStop` says why it stopped, what is done and what continuing costs at most. An imported result has `run` null.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -107792,7 +108201,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1ModelMigrationByMigrationIdContinueWithBodyWithResponse Continue a model migration
 	//
-	// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+	// Carries on a migration that stopped at its spending cap or at its time limit, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept: calls that had answered are not sent again, only calls the provider had failed. Send the cap: the same, or higher to carry on one that stopped at its cap.
 	//
 	// When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
 	//
@@ -107805,7 +108214,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1ModelMigrationByMigrationIdContinueWithResponse Continue a model migration
 	//
-	// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+	// Carries on a migration that stopped at its spending cap or at its time limit, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept: calls that had answered are not sent again, only calls the provider had failed. Send the cap: the same, or higher to carry on one that stopped at its cap.
 	//
 	// When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
 	//
@@ -139364,17 +139773,38 @@ func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdPromoteWithResponse(ctx
 	return ParsePostV1AutoimproveJobByJobIdPromoteResponse(rsp)
 }
 
+// PostV1AutoimproveJobByJobIdRollbackWithBodyWithResponse Roll back a promoted Autoimprove job
+//
+// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
+//
+// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+//
+// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/autoimprove/job/{jobId}/rollback (the `PostV1AutoimproveJobByJobIdRollback` operationId).
+func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdRollbackWithBodyWithResponse(ctx context.Context, jobId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdRollbackResponse, error) {
+	rsp, err := c.PostV1AutoimproveJobByJobIdRollbackWithBody(ctx, jobId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1AutoimproveJobByJobIdRollbackResponse(rsp)
+}
+
 // PostV1AutoimproveJobByJobIdRollbackWithResponse Roll back a promoted Autoimprove job
 //
 // Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 //
 // Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
 //
-// Returns a wrapper object for the known response body format(s).
+// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
 // Corresponds with POST /v1/autoimprove/job/{jobId}/rollback (the `PostV1AutoimproveJobByJobIdRollback` operationId).
-func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdRollbackWithResponse(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdRollbackResponse, error) {
-	rsp, err := c.PostV1AutoimproveJobByJobIdRollback(ctx, jobId, reqEditors...)
+func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdRollbackWithResponse(ctx context.Context, jobId openapi_types.UUID, body PostV1AutoimproveJobByJobIdRollbackJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdRollbackResponse, error) {
+	rsp, err := c.PostV1AutoimproveJobByJobIdRollback(ctx, jobId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -142144,7 +142574,7 @@ func (c *ClientWithResponses) GetV1MetricDefinitionsByIdOrSlugWithResponse(ctx c
 
 // PutV1MetricDefinitionsByIdOrSlugWithBodyWithResponse Update a metric definition
 //
-// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.  `opensIssues` is the exception: whether a live call that fails a threshold opens issues is a setting of your project, not of the definition, so it takes no new version and Roark’s own thresholds accept it.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -142159,7 +142589,7 @@ func (c *ClientWithResponses) PutV1MetricDefinitionsByIdOrSlugWithBodyWithRespon
 
 // PutV1MetricDefinitionsByIdOrSlugWithResponse Update a metric definition
 //
-// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.
+// Update the editable subset of a custom metric definition, addressed by its UUID or its stable `slug`. Only the supplied fields are changed; omitted fields are left unchanged. Every update creates a new immutable version; the response carries the advanced `versionId`. Immutable fields (scope, outputType, calcType, …) are rejected, and which fields are editable depends on the metric (e.g. derived metrics only allow `name`). A threshold also takes a new `operator` and `thresholdValue`: the threshold keeps its id, and everything that uses it grades against the new limit from then on.  Roark's own metrics are rejected here: this endpoint edits the shared definition, which every workspace sees. To change one for your workspace alone, edit its variant with PUT /v1/metric/definitions/{idOrSlug}/variants/{variantId}, which forks it for you and leaves every other workspace on the original.  `opensIssues` is the exception: whether a live call that fails a threshold opens issues is a setting of your project, not of the definition, so it takes no new version and Roark’s own thresholds accept it.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -142797,7 +143227,7 @@ func (c *ClientWithResponses) PostV1ModelMigrationReplaySetByReplaySetIdSubmitWi
 //
 // While the status is PENDING or RUNNING, `run` says where it is: its `stage`, calls started and ended per stage and per model, what it has spent against `spendCapUsdMicros`, and the sides that stopped on a prompt (`stops`). Ask again every minute or so until it ends.
 //
-// Once COMPLETED, `result` is the whole report the result page shows: the verdict and the question it answers, the takeaways and highlights, each part of the pipeline and each prompt with its figures, speed, simulated conversations, prompt changes, coverage gaps, next steps, method notes, spend, and the open questions only you can answer. The requests one by one are on the result page. A run that stopped at its cap or after 9 hours can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`). An imported result has `run` null.
+// Once COMPLETED, `result` is the whole report the result page shows: the verdict and the question it answers, the takeaways and highlights, each part of the pipeline and each prompt with its figures, speed, simulated conversations, prompt changes, coverage gaps, next steps, method notes, spend, and the open questions only you can answer. The requests one by one are on the result page. A run goes on by itself after each 9-hour stretch, with the same cap. A run that stopped at its cap or at its time limit can be continued (`run.canContinue`) or finished with what it has (`run.canFinish`); for the time limit, `run.timeLimitStop` says why it stopped, what is done and what continuing costs at most. An imported result has `run` null.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -142827,7 +143257,7 @@ func (c *ClientWithResponses) PostV1ModelMigrationByMigrationIdCancelWithRespons
 
 // PostV1ModelMigrationByMigrationIdContinueWithBodyWithResponse Continue a model migration
 //
-// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+// Carries on a migration that stopped at its spending cap or at its time limit, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept: calls that had answered are not sent again, only calls the provider had failed. Send the cap: the same, or higher to carry on one that stopped at its cap.
 //
 // When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
 //
@@ -142846,7 +143276,7 @@ func (c *ClientWithResponses) PostV1ModelMigrationByMigrationIdContinueWithBodyW
 
 // PostV1ModelMigrationByMigrationIdContinueWithResponse Continue a model migration
 //
-// Carries on a migration that stopped at its spending cap or after 9 hours, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept and not paid for twice. Send the cap: the same, or higher to carry on one that stopped at its cap.
+// Carries on a migration that stopped at its spending cap or at its time limit, that was stopped, or that failed, when `run.canContinue` is true. What it has done is kept: calls that had answered are not sent again, only calls the provider had failed. Send the cap: the same, or higher to carry on one that stopped at its cap.
 //
 // When `run.resultOnlyFrom` is set, the run only writes its result again from the answers it has: it makes no call, charges nothing and keeps its cap, so send no cap. `POST /v1/model-migration/{migrationId}/finish` does the same.
 //

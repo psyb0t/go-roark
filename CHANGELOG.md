@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.39.0, 2026-12-21
+
+- Changed `PostV1AutoimproveJobByJobIdRollback`, `PostV1AutoimproveJobByJobIdRollbackWithResponse` and `NewPostV1AutoimproveJobByJobIdRollbackRequest` to take a request body of the new type `PostV1AutoimproveJobByJobIdRollbackJSONRequestBody` (an alias of `RollBackAutoimproveJobInput`, which has an optional `ReopenIssue`). Existing callers must pass the new argument. Custom implementations of `ClientInterface` and `ClientWithResponsesInterface` must update the signature and add the new `WithBody` methods.
+- Added `PostV1AutoimproveJobByJobIdRollbackWithBody`, `PostV1AutoimproveJobByJobIdRollbackWithBodyWithResponse` and `NewPostV1AutoimproveJobByJobIdRollbackRequestWithBody`.
+- Changed the inline `Data` struct of `IssueOpenedWebhook` and `IssueResolvedWebhook`, which now includes checks (`IssueCheckCount`) and reopen details (`Reopened`, `PreviousResolvedAt`).
+- Added `Issue.Checks` and `IssueDetail.Checks` with the new `IssueCheckCount` type.
+- Added `AutoimproveJob.IssueReopenedAt` and `AutoimproveJobDetail.IssueReopenedAt`, and `OpensIssues` on `CreateThresholdInput`.
+- Added `ModelMigrationEstimate.Duration` (`ModelMigrationEstimateDuration`) and `ModelMigrationEstimate.HandoverToSelfPromptKeys`.
+- Added `ModelMigrationReplaySet.AwaitingUpload`, `ModelMigrationRun.CatchingUpTo` (`ModelMigrationRunCatchingUpTo`) and `ModelMigrationRun.TimeLimitStop`, with the new reason, done stages and stopped-in enums.
+
 ## v0.38.0, 2026-12-20
 
 - Added auto optimization on the client: `PostV1SimulationAutoOptimization` (plus `WithBody` and `WithResponse` variants), `GetV1SimulationAutoOptimization`, `GetV1SimulationAutoOptimizationByAutoOptimizationId` and `PostV1SimulationAutoOptimizationByAutoOptimizationIdCancel`, each with a `WithResponse` variant. All are also added to `ClientInterface` and `ClientWithResponsesInterface`, so custom implementations of those interfaces must add them.

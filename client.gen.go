@@ -4681,6 +4681,342 @@ func (e CallEvaluationFailedWebhookVersion) Valid() bool {
 	}
 }
 
+// Defines values for CallTransferConnectedWebhookDataDestination0Type.
+const (
+	CallTransferConnectedWebhookDataDestination0TypeNUMBER CallTransferConnectedWebhookDataDestination0Type = "NUMBER"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferConnectedWebhookDataDestination0Type enum.
+func (e CallTransferConnectedWebhookDataDestination0Type) Valid() bool {
+	switch e {
+	case CallTransferConnectedWebhookDataDestination0TypeNUMBER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferConnectedWebhookDataDestination1Type.
+const (
+	CallTransferConnectedWebhookDataDestination1TypeSIP CallTransferConnectedWebhookDataDestination1Type = "SIP"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferConnectedWebhookDataDestination1Type enum.
+func (e CallTransferConnectedWebhookDataDestination1Type) Valid() bool {
+	switch e {
+	case CallTransferConnectedWebhookDataDestination1TypeSIP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferConnectedWebhookDataMode.
+const (
+	CallTransferConnectedWebhookDataModeCOLD CallTransferConnectedWebhookDataMode = "COLD"
+	CallTransferConnectedWebhookDataModeWARM CallTransferConnectedWebhookDataMode = "WARM"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferConnectedWebhookDataMode enum.
+func (e CallTransferConnectedWebhookDataMode) Valid() bool {
+	switch e {
+	case CallTransferConnectedWebhookDataModeCOLD:
+		return true
+	case CallTransferConnectedWebhookDataModeWARM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferConnectedWebhookDataSource.
+const (
+	CallTransferConnectedWebhookDataSourceCONFIG CallTransferConnectedWebhookDataSource = "CONFIG"
+	CallTransferConnectedWebhookDataSourceLOOKUP CallTransferConnectedWebhookDataSource = "LOOKUP"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferConnectedWebhookDataSource enum.
+func (e CallTransferConnectedWebhookDataSource) Valid() bool {
+	switch e {
+	case CallTransferConnectedWebhookDataSourceCONFIG:
+		return true
+	case CallTransferConnectedWebhookDataSourceLOOKUP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferConnectedWebhookEvent.
+const (
+	CallTransferConnectedWebhookEventCallTransferConnected CallTransferConnectedWebhookEvent = "call.transfer.connected"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferConnectedWebhookEvent enum.
+func (e CallTransferConnectedWebhookEvent) Valid() bool {
+	switch e {
+	case CallTransferConnectedWebhookEventCallTransferConnected:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferConnectedWebhookVersion.
+const (
+	CallTransferConnectedWebhookVersionN10 CallTransferConnectedWebhookVersion = "1.0"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferConnectedWebhookVersion enum.
+func (e CallTransferConnectedWebhookVersion) Valid() bool {
+	switch e {
+	case CallTransferConnectedWebhookVersionN10:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferFailedWebhookDataDestination0Type.
+const (
+	CallTransferFailedWebhookDataDestination0TypeNUMBER CallTransferFailedWebhookDataDestination0Type = "NUMBER"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferFailedWebhookDataDestination0Type enum.
+func (e CallTransferFailedWebhookDataDestination0Type) Valid() bool {
+	switch e {
+	case CallTransferFailedWebhookDataDestination0TypeNUMBER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferFailedWebhookDataDestination1Type.
+const (
+	CallTransferFailedWebhookDataDestination1TypeSIP CallTransferFailedWebhookDataDestination1Type = "SIP"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferFailedWebhookDataDestination1Type enum.
+func (e CallTransferFailedWebhookDataDestination1Type) Valid() bool {
+	switch e {
+	case CallTransferFailedWebhookDataDestination1TypeSIP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferFailedWebhookDataFailureReason.
+const (
+	CallTransferFailedWebhookDataFailureReasonBUSY         CallTransferFailedWebhookDataFailureReason = "BUSY"
+	CallTransferFailedWebhookDataFailureReasonCALLERHUNGUP CallTransferFailedWebhookDataFailureReason = "CALLER_HUNG_UP"
+	CallTransferFailedWebhookDataFailureReasonDECLINED     CallTransferFailedWebhookDataFailureReason = "DECLINED"
+	CallTransferFailedWebhookDataFailureReasonERROR        CallTransferFailedWebhookDataFailureReason = "ERROR"
+	CallTransferFailedWebhookDataFailureReasonNOANSWER     CallTransferFailedWebhookDataFailureReason = "NO_ANSWER"
+	CallTransferFailedWebhookDataFailureReasonNOTALLOWED   CallTransferFailedWebhookDataFailureReason = "NOT_ALLOWED"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferFailedWebhookDataFailureReason enum.
+func (e CallTransferFailedWebhookDataFailureReason) Valid() bool {
+	switch e {
+	case CallTransferFailedWebhookDataFailureReasonBUSY:
+		return true
+	case CallTransferFailedWebhookDataFailureReasonCALLERHUNGUP:
+		return true
+	case CallTransferFailedWebhookDataFailureReasonDECLINED:
+		return true
+	case CallTransferFailedWebhookDataFailureReasonERROR:
+		return true
+	case CallTransferFailedWebhookDataFailureReasonNOANSWER:
+		return true
+	case CallTransferFailedWebhookDataFailureReasonNOTALLOWED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferFailedWebhookDataMode.
+const (
+	CallTransferFailedWebhookDataModeCOLD CallTransferFailedWebhookDataMode = "COLD"
+	CallTransferFailedWebhookDataModeWARM CallTransferFailedWebhookDataMode = "WARM"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferFailedWebhookDataMode enum.
+func (e CallTransferFailedWebhookDataMode) Valid() bool {
+	switch e {
+	case CallTransferFailedWebhookDataModeCOLD:
+		return true
+	case CallTransferFailedWebhookDataModeWARM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferFailedWebhookDataSource.
+const (
+	CallTransferFailedWebhookDataSourceCONFIG CallTransferFailedWebhookDataSource = "CONFIG"
+	CallTransferFailedWebhookDataSourceLOOKUP CallTransferFailedWebhookDataSource = "LOOKUP"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferFailedWebhookDataSource enum.
+func (e CallTransferFailedWebhookDataSource) Valid() bool {
+	switch e {
+	case CallTransferFailedWebhookDataSourceCONFIG:
+		return true
+	case CallTransferFailedWebhookDataSourceLOOKUP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferFailedWebhookEvent.
+const (
+	CallTransferFailedWebhookEventCallTransferFailed CallTransferFailedWebhookEvent = "call.transfer.failed"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferFailedWebhookEvent enum.
+func (e CallTransferFailedWebhookEvent) Valid() bool {
+	switch e {
+	case CallTransferFailedWebhookEventCallTransferFailed:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferFailedWebhookVersion.
+const (
+	CallTransferFailedWebhookVersionN10 CallTransferFailedWebhookVersion = "1.0"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferFailedWebhookVersion enum.
+func (e CallTransferFailedWebhookVersion) Valid() bool {
+	switch e {
+	case CallTransferFailedWebhookVersionN10:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferStartedWebhookDataDestination0Type.
+const (
+	CallTransferStartedWebhookDataDestination0TypeNUMBER CallTransferStartedWebhookDataDestination0Type = "NUMBER"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferStartedWebhookDataDestination0Type enum.
+func (e CallTransferStartedWebhookDataDestination0Type) Valid() bool {
+	switch e {
+	case CallTransferStartedWebhookDataDestination0TypeNUMBER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferStartedWebhookDataDestination1Type.
+const (
+	CallTransferStartedWebhookDataDestination1TypeSIP CallTransferStartedWebhookDataDestination1Type = "SIP"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferStartedWebhookDataDestination1Type enum.
+func (e CallTransferStartedWebhookDataDestination1Type) Valid() bool {
+	switch e {
+	case CallTransferStartedWebhookDataDestination1TypeSIP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferStartedWebhookDataMode.
+const (
+	CallTransferStartedWebhookDataModeCOLD CallTransferStartedWebhookDataMode = "COLD"
+	CallTransferStartedWebhookDataModeWARM CallTransferStartedWebhookDataMode = "WARM"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferStartedWebhookDataMode enum.
+func (e CallTransferStartedWebhookDataMode) Valid() bool {
+	switch e {
+	case CallTransferStartedWebhookDataModeCOLD:
+		return true
+	case CallTransferStartedWebhookDataModeWARM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferStartedWebhookDataSource.
+const (
+	CallTransferStartedWebhookDataSourceCONFIG CallTransferStartedWebhookDataSource = "CONFIG"
+	CallTransferStartedWebhookDataSourceLOOKUP CallTransferStartedWebhookDataSource = "LOOKUP"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferStartedWebhookDataSource enum.
+func (e CallTransferStartedWebhookDataSource) Valid() bool {
+	switch e {
+	case CallTransferStartedWebhookDataSourceCONFIG:
+		return true
+	case CallTransferStartedWebhookDataSourceLOOKUP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferStartedWebhookDataTranscriptRole.
+const (
+	CallTransferStartedWebhookDataTranscriptRoleAGENT    CallTransferStartedWebhookDataTranscriptRole = "AGENT"
+	CallTransferStartedWebhookDataTranscriptRoleCUSTOMER CallTransferStartedWebhookDataTranscriptRole = "CUSTOMER"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferStartedWebhookDataTranscriptRole enum.
+func (e CallTransferStartedWebhookDataTranscriptRole) Valid() bool {
+	switch e {
+	case CallTransferStartedWebhookDataTranscriptRoleAGENT:
+		return true
+	case CallTransferStartedWebhookDataTranscriptRoleCUSTOMER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferStartedWebhookEvent.
+const (
+	CallTransferStartedWebhookEventCallTransferStarted CallTransferStartedWebhookEvent = "call.transfer.started"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferStartedWebhookEvent enum.
+func (e CallTransferStartedWebhookEvent) Valid() bool {
+	switch e {
+	case CallTransferStartedWebhookEventCallTransferStarted:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallTransferStartedWebhookVersion.
+const (
+	CallTransferStartedWebhookVersionN10 CallTransferStartedWebhookVersion = "1.0"
+)
+
+// Valid indicates whether the value is a known member of the CallTransferStartedWebhookVersion enum.
+func (e CallTransferStartedWebhookVersion) Valid() bool {
+	switch e {
+	case CallTransferStartedWebhookVersionN10:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for CancelSimulationPlanJobResponseStatus.
 const (
 	CancelSimulationPlanJobResponseStatusCANCELLED           CancelSimulationPlanJobResponseStatus = "CANCELLED"
@@ -5007,6 +5343,7 @@ const (
 	ConfigApplyChangeKindDashboard             ConfigApplyChangeKind = "dashboard"
 	ConfigApplyChangeKindFlow                  ConfigApplyChangeKind = "flow"
 	ConfigApplyChangeKindHttpRequestDefinition ConfigApplyChangeKind = "httpRequestDefinition"
+	ConfigApplyChangeKindKnowledgeBase         ConfigApplyChangeKind = "knowledgeBase"
 	ConfigApplyChangeKindLiveReport            ConfigApplyChangeKind = "liveReport"
 	ConfigApplyChangeKindMember                ConfigApplyChangeKind = "member"
 	ConfigApplyChangeKindMetric                ConfigApplyChangeKind = "metric"
@@ -5032,6 +5369,8 @@ func (e ConfigApplyChangeKind) Valid() bool {
 	case ConfigApplyChangeKindFlow:
 		return true
 	case ConfigApplyChangeKindHttpRequestDefinition:
+		return true
+	case ConfigApplyChangeKindKnowledgeBase:
 		return true
 	case ConfigApplyChangeKindLiveReport:
 		return true
@@ -5109,6 +5448,7 @@ const (
 	ConfigDiffChangeKindDashboard             ConfigDiffChangeKind = "dashboard"
 	ConfigDiffChangeKindFlow                  ConfigDiffChangeKind = "flow"
 	ConfigDiffChangeKindHttpRequestDefinition ConfigDiffChangeKind = "httpRequestDefinition"
+	ConfigDiffChangeKindKnowledgeBase         ConfigDiffChangeKind = "knowledgeBase"
 	ConfigDiffChangeKindLiveReport            ConfigDiffChangeKind = "liveReport"
 	ConfigDiffChangeKindMember                ConfigDiffChangeKind = "member"
 	ConfigDiffChangeKindMetric                ConfigDiffChangeKind = "metric"
@@ -5134,6 +5474,8 @@ func (e ConfigDiffChangeKind) Valid() bool {
 	case ConfigDiffChangeKindFlow:
 		return true
 	case ConfigDiffChangeKindHttpRequestDefinition:
+		return true
+	case ConfigDiffChangeKindKnowledgeBase:
 		return true
 	case ConfigDiffChangeKindLiveReport:
 		return true
@@ -6563,6 +6905,9 @@ const (
 	CreateWebhookInputEventsCALLANALYSISFAILED                    CreateWebhookInputEvents = "CALL_ANALYSIS_FAILED"
 	CreateWebhookInputEventsCALLEVALUATIONCOMPLETED               CreateWebhookInputEvents = "CALL_EVALUATION_COMPLETED"
 	CreateWebhookInputEventsCALLEVALUATIONFAILED                  CreateWebhookInputEvents = "CALL_EVALUATION_FAILED"
+	CreateWebhookInputEventsCALLTRANSFERCONNECTED                 CreateWebhookInputEvents = "CALL_TRANSFER_CONNECTED"
+	CreateWebhookInputEventsCALLTRANSFERFAILED                    CreateWebhookInputEvents = "CALL_TRANSFER_FAILED"
+	CreateWebhookInputEventsCALLTRANSFERSTARTED                   CreateWebhookInputEvents = "CALL_TRANSFER_STARTED"
 	CreateWebhookInputEventsCHATANALYSISCOMPLETED                 CreateWebhookInputEvents = "CHAT_ANALYSIS_COMPLETED"
 	CreateWebhookInputEventsCHATANALYSISFAILED                    CreateWebhookInputEvents = "CHAT_ANALYSIS_FAILED"
 	CreateWebhookInputEventsISSUEOPENED                           CreateWebhookInputEvents = "ISSUE_OPENED"
@@ -6593,6 +6938,12 @@ func (e CreateWebhookInputEvents) Valid() bool {
 	case CreateWebhookInputEventsCALLEVALUATIONCOMPLETED:
 		return true
 	case CreateWebhookInputEventsCALLEVALUATIONFAILED:
+		return true
+	case CreateWebhookInputEventsCALLTRANSFERCONNECTED:
+		return true
+	case CreateWebhookInputEventsCALLTRANSFERFAILED:
+		return true
+	case CreateWebhookInputEventsCALLTRANSFERSTARTED:
 		return true
 	case CreateWebhookInputEventsCHATANALYSISCOMPLETED:
 		return true
@@ -6638,6 +6989,9 @@ const (
 	CreateWebhookResponseEventsCALLANALYSISFAILED                    CreateWebhookResponseEvents = "CALL_ANALYSIS_FAILED"
 	CreateWebhookResponseEventsCALLEVALUATIONCOMPLETED               CreateWebhookResponseEvents = "CALL_EVALUATION_COMPLETED"
 	CreateWebhookResponseEventsCALLEVALUATIONFAILED                  CreateWebhookResponseEvents = "CALL_EVALUATION_FAILED"
+	CreateWebhookResponseEventsCALLTRANSFERCONNECTED                 CreateWebhookResponseEvents = "CALL_TRANSFER_CONNECTED"
+	CreateWebhookResponseEventsCALLTRANSFERFAILED                    CreateWebhookResponseEvents = "CALL_TRANSFER_FAILED"
+	CreateWebhookResponseEventsCALLTRANSFERSTARTED                   CreateWebhookResponseEvents = "CALL_TRANSFER_STARTED"
 	CreateWebhookResponseEventsCHATANALYSISCOMPLETED                 CreateWebhookResponseEvents = "CHAT_ANALYSIS_COMPLETED"
 	CreateWebhookResponseEventsCHATANALYSISFAILED                    CreateWebhookResponseEvents = "CHAT_ANALYSIS_FAILED"
 	CreateWebhookResponseEventsISSUEOPENED                           CreateWebhookResponseEvents = "ISSUE_OPENED"
@@ -6668,6 +7022,12 @@ func (e CreateWebhookResponseEvents) Valid() bool {
 	case CreateWebhookResponseEventsCALLEVALUATIONCOMPLETED:
 		return true
 	case CreateWebhookResponseEventsCALLEVALUATIONFAILED:
+		return true
+	case CreateWebhookResponseEventsCALLTRANSFERCONNECTED:
+		return true
+	case CreateWebhookResponseEventsCALLTRANSFERFAILED:
+		return true
+	case CreateWebhookResponseEventsCALLTRANSFERSTARTED:
 		return true
 	case CreateWebhookResponseEventsCHATANALYSISCOMPLETED:
 		return true
@@ -14344,6 +14704,21 @@ const (
 func (e IssueResolvedWebhookVersion) Valid() bool {
 	switch e {
 	case IssueResolvedWebhookVersionN10:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for KnowledgeBaseConfigKind.
+const (
+	KnowledgeBaseConfigKindKnowledgeBase KnowledgeBaseConfigKind = "knowledgeBase"
+)
+
+// Valid indicates whether the value is a known member of the KnowledgeBaseConfigKind enum.
+func (e KnowledgeBaseConfigKind) Valid() bool {
+	switch e {
+	case KnowledgeBaseConfigKindKnowledgeBase:
 		return true
 	default:
 		return false
@@ -28402,6 +28777,78 @@ func (e ToolHandler1Type) Valid() bool {
 	}
 }
 
+// Defines values for ToolHandler2Briefing0Type.
+const (
+	ToolHandler2Briefing0TypeText ToolHandler2Briefing0Type = "text"
+)
+
+// Valid indicates whether the value is a known member of the ToolHandler2Briefing0Type enum.
+func (e ToolHandler2Briefing0Type) Valid() bool {
+	switch e {
+	case ToolHandler2Briefing0TypeText:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolHandler2Briefing1Type.
+const (
+	ToolHandler2Briefing1TypeSummary ToolHandler2Briefing1Type = "summary"
+)
+
+// Valid indicates whether the value is a known member of the ToolHandler2Briefing1Type enum.
+func (e ToolHandler2Briefing1Type) Valid() bool {
+	switch e {
+	case ToolHandler2Briefing1TypeSummary:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolHandler2LookupMethod.
+const (
+	ToolHandler2LookupMethodDELETE ToolHandler2LookupMethod = "DELETE"
+	ToolHandler2LookupMethodGET    ToolHandler2LookupMethod = "GET"
+	ToolHandler2LookupMethodPATCH  ToolHandler2LookupMethod = "PATCH"
+	ToolHandler2LookupMethodPOST   ToolHandler2LookupMethod = "POST"
+	ToolHandler2LookupMethodPUT    ToolHandler2LookupMethod = "PUT"
+)
+
+// Valid indicates whether the value is a known member of the ToolHandler2LookupMethod enum.
+func (e ToolHandler2LookupMethod) Valid() bool {
+	switch e {
+	case ToolHandler2LookupMethodDELETE:
+		return true
+	case ToolHandler2LookupMethodGET:
+		return true
+	case ToolHandler2LookupMethodPATCH:
+		return true
+	case ToolHandler2LookupMethodPOST:
+		return true
+	case ToolHandler2LookupMethodPUT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolHandler2Type.
+const (
+	ToolHandler2TypeTransfer ToolHandler2Type = "transfer"
+)
+
+// Valid indicates whether the value is a known member of the ToolHandler2Type enum.
+func (e ToolHandler2Type) Valid() bool {
+	switch e {
+	case ToolHandler2TypeTransfer:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ToolInputType.
 const (
 	ToolInputTypeBoolean ToolInputType = "boolean"
@@ -28462,6 +28909,183 @@ func (e ToolResponseSource) Valid() bool {
 	case ToolResponseSourceCUSTOM:
 		return true
 	case ToolResponseSourceSYSTEM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolTransferBodyBriefing0Type.
+const (
+	ToolTransferBodyBriefing0TypeTEXT ToolTransferBodyBriefing0Type = "TEXT"
+)
+
+// Valid indicates whether the value is a known member of the ToolTransferBodyBriefing0Type enum.
+func (e ToolTransferBodyBriefing0Type) Valid() bool {
+	switch e {
+	case ToolTransferBodyBriefing0TypeTEXT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolTransferBodyBriefing1Type.
+const (
+	ToolTransferBodyBriefing1TypeSUMMARY ToolTransferBodyBriefing1Type = "SUMMARY"
+)
+
+// Valid indicates whether the value is a known member of the ToolTransferBodyBriefing1Type enum.
+func (e ToolTransferBodyBriefing1Type) Valid() bool {
+	switch e {
+	case ToolTransferBodyBriefing1TypeSUMMARY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolTransferBodyDestination0Type.
+const (
+	ToolTransferBodyDestination0TypeNUMBER ToolTransferBodyDestination0Type = "NUMBER"
+)
+
+// Valid indicates whether the value is a known member of the ToolTransferBodyDestination0Type enum.
+func (e ToolTransferBodyDestination0Type) Valid() bool {
+	switch e {
+	case ToolTransferBodyDestination0TypeNUMBER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolTransferBodyDestination1Type.
+const (
+	ToolTransferBodyDestination1TypeSIP ToolTransferBodyDestination1Type = "SIP"
+)
+
+// Valid indicates whether the value is a known member of the ToolTransferBodyDestination1Type enum.
+func (e ToolTransferBodyDestination1Type) Valid() bool {
+	switch e {
+	case ToolTransferBodyDestination1TypeSIP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolTransferBodyDestination2RequestMethod.
+const (
+	ToolTransferBodyDestination2RequestMethodDELETE ToolTransferBodyDestination2RequestMethod = "DELETE"
+	ToolTransferBodyDestination2RequestMethodGET    ToolTransferBodyDestination2RequestMethod = "GET"
+	ToolTransferBodyDestination2RequestMethodPATCH  ToolTransferBodyDestination2RequestMethod = "PATCH"
+	ToolTransferBodyDestination2RequestMethodPOST   ToolTransferBodyDestination2RequestMethod = "POST"
+	ToolTransferBodyDestination2RequestMethodPUT    ToolTransferBodyDestination2RequestMethod = "PUT"
+)
+
+// Valid indicates whether the value is a known member of the ToolTransferBodyDestination2RequestMethod enum.
+func (e ToolTransferBodyDestination2RequestMethod) Valid() bool {
+	switch e {
+	case ToolTransferBodyDestination2RequestMethodDELETE:
+		return true
+	case ToolTransferBodyDestination2RequestMethodGET:
+		return true
+	case ToolTransferBodyDestination2RequestMethodPATCH:
+		return true
+	case ToolTransferBodyDestination2RequestMethodPOST:
+		return true
+	case ToolTransferBodyDestination2RequestMethodPUT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolTransferBodyDestination2Type.
+const (
+	ToolTransferBodyDestination2TypeLOOKUP ToolTransferBodyDestination2Type = "LOOKUP"
+)
+
+// Valid indicates whether the value is a known member of the ToolTransferBodyDestination2Type enum.
+func (e ToolTransferBodyDestination2Type) Valid() bool {
+	switch e {
+	case ToolTransferBodyDestination2TypeLOOKUP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolTransferLookupDestinationType.
+const (
+	ToolTransferLookupDestinationTypeLOOKUP ToolTransferLookupDestinationType = "LOOKUP"
+)
+
+// Valid indicates whether the value is a known member of the ToolTransferLookupDestinationType enum.
+func (e ToolTransferLookupDestinationType) Valid() bool {
+	switch e {
+	case ToolTransferLookupDestinationTypeLOOKUP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolTransferNumberDestinationType.
+const (
+	ToolTransferNumberDestinationTypeNUMBER ToolTransferNumberDestinationType = "NUMBER"
+)
+
+// Valid indicates whether the value is a known member of the ToolTransferNumberDestinationType enum.
+func (e ToolTransferNumberDestinationType) Valid() bool {
+	switch e {
+	case ToolTransferNumberDestinationTypeNUMBER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolTransferSipDestinationType.
+const (
+	ToolTransferSipDestinationTypeSIP ToolTransferSipDestinationType = "SIP"
+)
+
+// Valid indicates whether the value is a known member of the ToolTransferSipDestinationType enum.
+func (e ToolTransferSipDestinationType) Valid() bool {
+	switch e {
+	case ToolTransferSipDestinationTypeSIP:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolTransferSummaryBriefingType.
+const (
+	ToolTransferSummaryBriefingTypeSUMMARY ToolTransferSummaryBriefingType = "SUMMARY"
+)
+
+// Valid indicates whether the value is a known member of the ToolTransferSummaryBriefingType enum.
+func (e ToolTransferSummaryBriefingType) Valid() bool {
+	switch e {
+	case ToolTransferSummaryBriefingTypeSUMMARY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolTransferTextBriefingType.
+const (
+	ToolTransferTextBriefingTypeTEXT ToolTransferTextBriefingType = "TEXT"
+)
+
+// Valid indicates whether the value is a known member of the ToolTransferTextBriefingType enum.
+func (e ToolTransferTextBriefingType) Valid() bool {
+	switch e {
+	case ToolTransferTextBriefingTypeTEXT:
 		return true
 	default:
 		return false
@@ -31253,6 +31877,9 @@ const (
 	WebhookResponseEventsCALLANALYSISFAILED                    WebhookResponseEvents = "CALL_ANALYSIS_FAILED"
 	WebhookResponseEventsCALLEVALUATIONCOMPLETED               WebhookResponseEvents = "CALL_EVALUATION_COMPLETED"
 	WebhookResponseEventsCALLEVALUATIONFAILED                  WebhookResponseEvents = "CALL_EVALUATION_FAILED"
+	WebhookResponseEventsCALLTRANSFERCONNECTED                 WebhookResponseEvents = "CALL_TRANSFER_CONNECTED"
+	WebhookResponseEventsCALLTRANSFERFAILED                    WebhookResponseEvents = "CALL_TRANSFER_FAILED"
+	WebhookResponseEventsCALLTRANSFERSTARTED                   WebhookResponseEvents = "CALL_TRANSFER_STARTED"
 	WebhookResponseEventsCHATANALYSISCOMPLETED                 WebhookResponseEvents = "CHAT_ANALYSIS_COMPLETED"
 	WebhookResponseEventsCHATANALYSISFAILED                    WebhookResponseEvents = "CHAT_ANALYSIS_FAILED"
 	WebhookResponseEventsISSUEOPENED                           WebhookResponseEvents = "ISSUE_OPENED"
@@ -31283,6 +31910,12 @@ func (e WebhookResponseEvents) Valid() bool {
 	case WebhookResponseEventsCALLEVALUATIONCOMPLETED:
 		return true
 	case WebhookResponseEventsCALLEVALUATIONFAILED:
+		return true
+	case WebhookResponseEventsCALLTRANSFERCONNECTED:
+		return true
+	case WebhookResponseEventsCALLTRANSFERFAILED:
+		return true
+	case WebhookResponseEventsCALLTRANSFERSTARTED:
 		return true
 	case WebhookResponseEventsCHATANALYSISCOMPLETED:
 		return true
@@ -35994,6 +36627,7 @@ const (
 	PostV1KnowledgeBaseJSONBodySourceTypeFILE PostV1KnowledgeBaseJSONBodySourceType = "FILE"
 	PostV1KnowledgeBaseJSONBodySourceTypeJSON PostV1KnowledgeBaseJSONBodySourceType = "JSON"
 	PostV1KnowledgeBaseJSONBodySourceTypeTEXT PostV1KnowledgeBaseJSONBodySourceType = "TEXT"
+	PostV1KnowledgeBaseJSONBodySourceTypeURL  PostV1KnowledgeBaseJSONBodySourceType = "URL"
 )
 
 // Valid indicates whether the value is a known member of the PostV1KnowledgeBaseJSONBodySourceType enum.
@@ -36004,6 +36638,8 @@ func (e PostV1KnowledgeBaseJSONBodySourceType) Valid() bool {
 	case PostV1KnowledgeBaseJSONBodySourceTypeJSON:
 		return true
 	case PostV1KnowledgeBaseJSONBodySourceTypeTEXT:
+		return true
+	case PostV1KnowledgeBaseJSONBodySourceTypeURL:
 		return true
 	default:
 		return false
@@ -36058,6 +36694,21 @@ func (e PostV1KnowledgeBase201JSONResponseBodyDataStatus) Valid() bool {
 	}
 }
 
+// Defines values for DeleteV1KnowledgeBaseById200JSONResponseBodyDataDeleted.
+const (
+	DeleteV1KnowledgeBaseById200JSONResponseBodyDataDeletedTrue DeleteV1KnowledgeBaseById200JSONResponseBodyDataDeleted = true
+)
+
+// Valid indicates whether the value is a known member of the DeleteV1KnowledgeBaseById200JSONResponseBodyDataDeleted enum.
+func (e DeleteV1KnowledgeBaseById200JSONResponseBodyDataDeleted) Valid() bool {
+	switch e {
+	case DeleteV1KnowledgeBaseById200JSONResponseBodyDataDeletedTrue:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1KnowledgeBaseById200JSONResponseBodyDataSourceType.
 const (
 	GetV1KnowledgeBaseById200JSONResponseBodyDataSourceTypeFILE GetV1KnowledgeBaseById200JSONResponseBodyDataSourceType = "FILE"
@@ -36100,6 +36751,54 @@ func (e GetV1KnowledgeBaseById200JSONResponseBodyDataStatus) Valid() bool {
 	case GetV1KnowledgeBaseById200JSONResponseBodyDataStatusPROCESSING:
 		return true
 	case GetV1KnowledgeBaseById200JSONResponseBodyDataStatusREADY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1KnowledgeBaseById200JSONResponseBodyDataSourceType.
+const (
+	PutV1KnowledgeBaseById200JSONResponseBodyDataSourceTypeFILE PutV1KnowledgeBaseById200JSONResponseBodyDataSourceType = "FILE"
+	PutV1KnowledgeBaseById200JSONResponseBodyDataSourceTypeJSON PutV1KnowledgeBaseById200JSONResponseBodyDataSourceType = "JSON"
+	PutV1KnowledgeBaseById200JSONResponseBodyDataSourceTypeTEXT PutV1KnowledgeBaseById200JSONResponseBodyDataSourceType = "TEXT"
+	PutV1KnowledgeBaseById200JSONResponseBodyDataSourceTypeURL  PutV1KnowledgeBaseById200JSONResponseBodyDataSourceType = "URL"
+)
+
+// Valid indicates whether the value is a known member of the PutV1KnowledgeBaseById200JSONResponseBodyDataSourceType enum.
+func (e PutV1KnowledgeBaseById200JSONResponseBodyDataSourceType) Valid() bool {
+	switch e {
+	case PutV1KnowledgeBaseById200JSONResponseBodyDataSourceTypeFILE:
+		return true
+	case PutV1KnowledgeBaseById200JSONResponseBodyDataSourceTypeJSON:
+		return true
+	case PutV1KnowledgeBaseById200JSONResponseBodyDataSourceTypeTEXT:
+		return true
+	case PutV1KnowledgeBaseById200JSONResponseBodyDataSourceTypeURL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1KnowledgeBaseById200JSONResponseBodyDataStatus.
+const (
+	PutV1KnowledgeBaseById200JSONResponseBodyDataStatusFAILED        PutV1KnowledgeBaseById200JSONResponseBodyDataStatus = "FAILED"
+	PutV1KnowledgeBaseById200JSONResponseBodyDataStatusPENDINGUPLOAD PutV1KnowledgeBaseById200JSONResponseBodyDataStatus = "PENDING_UPLOAD"
+	PutV1KnowledgeBaseById200JSONResponseBodyDataStatusPROCESSING    PutV1KnowledgeBaseById200JSONResponseBodyDataStatus = "PROCESSING"
+	PutV1KnowledgeBaseById200JSONResponseBodyDataStatusREADY         PutV1KnowledgeBaseById200JSONResponseBodyDataStatus = "READY"
+)
+
+// Valid indicates whether the value is a known member of the PutV1KnowledgeBaseById200JSONResponseBodyDataStatus enum.
+func (e PutV1KnowledgeBaseById200JSONResponseBodyDataStatus) Valid() bool {
+	switch e {
+	case PutV1KnowledgeBaseById200JSONResponseBodyDataStatusFAILED:
+		return true
+	case PutV1KnowledgeBaseById200JSONResponseBodyDataStatusPENDINGUPLOAD:
+		return true
+	case PutV1KnowledgeBaseById200JSONResponseBodyDataStatusPROCESSING:
+		return true
+	case PutV1KnowledgeBaseById200JSONResponseBodyDataStatusREADY:
 		return true
 	default:
 		return false
@@ -39750,6 +40449,7 @@ type AgentConfig struct {
 	Greeting       *string         `json:"greeting,omitempty"`
 	JobDescription *string         `json:"jobDescription,omitempty"`
 	Kind           AgentConfigKind `json:"kind"`
+	KnowledgeBases *[]string       `json:"knowledgeBases,omitempty"`
 	Llm            *struct {
 		Model    string                 `json:"model"`
 		Provider AgentConfigLlmProvider `json:"provider"`
@@ -40982,6 +41682,15 @@ type AgentIdentificationByRoarkId struct {
 	RoarkId openapi_types.UUID `json:"roarkId"`
 }
 
+// AgentKnowledgeBaseInput defines model for AgentKnowledgeBaseInput.
+type AgentKnowledgeBaseInput struct {
+	// KnowledgeBaseId A knowledge base of the project.
+	KnowledgeBaseId openapi_types.UUID `json:"knowledgeBaseId"`
+
+	// PinnedContentHash Omit to follow the latest copy until the next publish. Send back the pinnedContentHash you read to keep that copy.
+	PinnedContentHash *string `json:"pinnedContentHash,omitempty"`
+}
+
 // AgentLlmConfig A text model. Null settings use the default.
 type AgentLlmConfig struct {
 	MaxTokens *int `json:"maxTokens"`
@@ -41199,6 +41908,27 @@ type AgentVersionIssue struct {
 	Message string `json:"message"`
 }
 
+// AgentVersionKnowledgeBase A knowledge base the agent answers from.
+type AgentVersionKnowledgeBase struct {
+	// ByteSize The size of the copy this version reads, in bytes. Null when there is no copy to read yet.
+	ByteSize *int `json:"byteSize"`
+
+	// IndexFailed Writing the search index of that copy failed. Saving or uploading the knowledge base again retries it.
+	IndexFailed bool `json:"indexFailed"`
+
+	// Indexed Whether the copy this version reads can be searched yet. The agent searches every knowledge base when it needs to, and a version publishes only once each one can be searched.
+	Indexed bool `json:"indexed"`
+
+	// KnowledgeBaseId The knowledge base.
+	KnowledgeBaseId openapi_types.UUID `json:"knowledgeBaseId"`
+
+	// NewerCopyAvailable The knowledge base was edited after this version was pinned to it. Publishing again with pinnedContentHash omitted moves the agent to the newer copy.
+	NewerCopyAvailable bool `json:"newerCopyAvailable"`
+
+	// PinnedContentHash The copy of its content this version reads (its contentHash then). Null on a draft that follows the latest copy; publishing pins it.
+	PinnedContentHash *string `json:"pinnedContentHash"`
+}
+
 // AgentVersionResponse One version of a Roark-hosted agent's configuration. Null settings use the runtime default.
 type AgentVersionResponse struct {
 	AgentId openapi_types.UUID `json:"agentId"`
@@ -41245,6 +41975,9 @@ type AgentVersionResponse struct {
 
 	// Issues Why this version cannot run; empty when it can be published. Returned when reading one version.
 	Issues *[]AgentVersionIssue `json:"issues,omitempty"`
+
+	// KnowledgeBases The knowledge bases the agent answers from, in the order they were added.
+	KnowledgeBases []AgentVersionKnowledgeBase `json:"knowledgeBases"`
 
 	// Language ISO 639-1, e.g. en.
 	Language *string `json:"language"`
@@ -43142,6 +43875,345 @@ type CallEvaluationFailedWebhookEvent string
 //
 // Example: 1.0
 type CallEvaluationFailedWebhookVersion string
+
+// CallTransferConnectedWebhook defines model for CallTransferConnectedWebhook.
+type CallTransferConnectedWebhook struct {
+	Data struct {
+		// AgentId The agent that transferred the call
+		AgentId openapi_types.UUID `json:"agentId"`
+
+		// CallId The call being transferred
+		CallId openapi_types.UUID `json:"callId"`
+
+		// ConnectedAt When the person answered and the caller was connected
+		ConnectedAt time.Time `json:"connectedAt"`
+
+		// Destination Where the call was put through. A SIP destination's headers are never included
+		Destination CallTransferConnectedWebhook_Data_Destination `json:"destination"`
+
+		// Mode COLD connects the caller straight away. WARM plays the person a short briefing first
+		Mode CallTransferConnectedWebhookDataMode `json:"mode"`
+
+		// ProjectId Project the call belongs to
+		ProjectId openapi_types.UUID `json:"projectId"`
+
+		// RingSeconds How long it rang before the person answered
+		RingSeconds *float64 `json:"ringSeconds"`
+
+		// Source CONFIG: the tool's own destination. LOOKUP: the destination your server answered with
+		Source CallTransferConnectedWebhookDataSource `json:"source"`
+
+		// Tool The transfer tool the agent used
+		Tool struct {
+			// Id The transfer tool
+			Id *string `json:"id"`
+
+			// Name The transfer tool's name, as the agent calls it
+			Name string `json:"name"`
+		} `json:"tool"`
+
+		// TransferId One transfer attempt. Every event of the same attempt carries the same ID
+		TransferId openapi_types.UUID `json:"transferId"`
+	} `json:"data"`
+
+	// Event Event name
+	//
+	// Example: call.transfer.connected
+	Event CallTransferConnectedWebhookEvent `json:"event"`
+
+	// Timestamp ISO 8601 timestamp when the webhook was generated
+	//
+	// Example: 2026-05-18T09:44:40.971Z
+	Timestamp time.Time `json:"timestamp"`
+
+	// Version Payload schema version
+	//
+	// Example: 1.0
+	Version CallTransferConnectedWebhookVersion `json:"version"`
+}
+
+// CallTransferConnectedWebhookDataDestination0 defines model for CallTransferConnectedWebhook.Data.Destination.0.
+type CallTransferConnectedWebhookDataDestination0 struct {
+	// Extension Keys pressed once it answered, if any
+	Extension *string `json:"extension"`
+
+	// Number The number dialled, in E.164
+	//
+	// Example: +14155550100
+	Number string                                           `json:"number"`
+	Type   CallTransferConnectedWebhookDataDestination0Type `json:"type"`
+}
+
+// CallTransferConnectedWebhookDataDestination0Type defines model for CallTransferConnectedWebhook.Data.Destination.0.Type.
+type CallTransferConnectedWebhookDataDestination0Type string
+
+// CallTransferConnectedWebhookDataDestination1 defines model for CallTransferConnectedWebhook.Data.Destination.1.
+type CallTransferConnectedWebhookDataDestination1 struct {
+	Type CallTransferConnectedWebhookDataDestination1Type `json:"type"`
+
+	// Uri The SIP address dialled
+	//
+	// Example: sip:desk@pbx.example.com
+	Uri string `json:"uri"`
+}
+
+// CallTransferConnectedWebhookDataDestination1Type defines model for CallTransferConnectedWebhook.Data.Destination.1.Type.
+type CallTransferConnectedWebhookDataDestination1Type string
+
+// CallTransferConnectedWebhook_Data_Destination Where the call was put through. A SIP destination's headers are never included
+type CallTransferConnectedWebhook_Data_Destination struct {
+	union json.RawMessage
+}
+
+// CallTransferConnectedWebhookDataMode COLD connects the caller straight away. WARM plays the person a short briefing first
+type CallTransferConnectedWebhookDataMode string
+
+// CallTransferConnectedWebhookDataSource CONFIG: the tool's own destination. LOOKUP: the destination your server answered with
+type CallTransferConnectedWebhookDataSource string
+
+// CallTransferConnectedWebhookEvent Event name
+//
+// Example: call.transfer.connected
+type CallTransferConnectedWebhookEvent string
+
+// CallTransferConnectedWebhookVersion Payload schema version
+//
+// Example: 1.0
+type CallTransferConnectedWebhookVersion string
+
+// CallTransferFailedWebhook defines model for CallTransferFailedWebhook.
+type CallTransferFailedWebhook struct {
+	Data struct {
+		// AgentId The agent that transferred the call
+		AgentId openapi_types.UUID `json:"agentId"`
+
+		// CallId The call being transferred
+		CallId openapi_types.UUID `json:"callId"`
+
+		// Destination Where the call was put through. A SIP destination's headers are never included
+		Destination CallTransferFailedWebhook_Data_Destination `json:"destination"`
+
+		// FailedAt When the transfer stopped trying
+		FailedAt time.Time `json:"failedAt"`
+
+		// FailureReason Why it did not connect. On every reason but CALLER_HUNG_UP the caller is back with the agent. ERROR is a fault on our side or the carrier
+		FailureReason CallTransferFailedWebhookDataFailureReason `json:"failureReason"`
+
+		// Mode COLD connects the caller straight away. WARM plays the person a short briefing first
+		Mode CallTransferFailedWebhookDataMode `json:"mode"`
+
+		// ProjectId Project the call belongs to
+		ProjectId openapi_types.UUID `json:"projectId"`
+
+		// Source CONFIG: the tool's own destination. LOOKUP: the destination your server answered with
+		Source CallTransferFailedWebhookDataSource `json:"source"`
+
+		// Tool The transfer tool the agent used
+		Tool struct {
+			// Id The transfer tool
+			Id *string `json:"id"`
+
+			// Name The transfer tool's name, as the agent calls it
+			Name string `json:"name"`
+		} `json:"tool"`
+
+		// TransferId One transfer attempt. Every event of the same attempt carries the same ID
+		TransferId openapi_types.UUID `json:"transferId"`
+	} `json:"data"`
+
+	// Event Event name
+	//
+	// Example: call.transfer.failed
+	Event CallTransferFailedWebhookEvent `json:"event"`
+
+	// Timestamp ISO 8601 timestamp when the webhook was generated
+	//
+	// Example: 2026-05-18T09:44:40.971Z
+	Timestamp time.Time `json:"timestamp"`
+
+	// Version Payload schema version
+	//
+	// Example: 1.0
+	Version CallTransferFailedWebhookVersion `json:"version"`
+}
+
+// CallTransferFailedWebhookDataDestination0 defines model for CallTransferFailedWebhook.Data.Destination.0.
+type CallTransferFailedWebhookDataDestination0 struct {
+	// Extension Keys pressed once it answered, if any
+	Extension *string `json:"extension"`
+
+	// Number The number dialled, in E.164
+	//
+	// Example: +14155550100
+	Number string                                        `json:"number"`
+	Type   CallTransferFailedWebhookDataDestination0Type `json:"type"`
+}
+
+// CallTransferFailedWebhookDataDestination0Type defines model for CallTransferFailedWebhook.Data.Destination.0.Type.
+type CallTransferFailedWebhookDataDestination0Type string
+
+// CallTransferFailedWebhookDataDestination1 defines model for CallTransferFailedWebhook.Data.Destination.1.
+type CallTransferFailedWebhookDataDestination1 struct {
+	Type CallTransferFailedWebhookDataDestination1Type `json:"type"`
+
+	// Uri The SIP address dialled
+	//
+	// Example: sip:desk@pbx.example.com
+	Uri string `json:"uri"`
+}
+
+// CallTransferFailedWebhookDataDestination1Type defines model for CallTransferFailedWebhook.Data.Destination.1.Type.
+type CallTransferFailedWebhookDataDestination1Type string
+
+// CallTransferFailedWebhook_Data_Destination Where the call was put through. A SIP destination's headers are never included
+type CallTransferFailedWebhook_Data_Destination struct {
+	union json.RawMessage
+}
+
+// CallTransferFailedWebhookDataFailureReason Why it did not connect. On every reason but CALLER_HUNG_UP the caller is back with the agent. ERROR is a fault on our side or the carrier
+type CallTransferFailedWebhookDataFailureReason string
+
+// CallTransferFailedWebhookDataMode COLD connects the caller straight away. WARM plays the person a short briefing first
+type CallTransferFailedWebhookDataMode string
+
+// CallTransferFailedWebhookDataSource CONFIG: the tool's own destination. LOOKUP: the destination your server answered with
+type CallTransferFailedWebhookDataSource string
+
+// CallTransferFailedWebhookEvent Event name
+//
+// Example: call.transfer.failed
+type CallTransferFailedWebhookEvent string
+
+// CallTransferFailedWebhookVersion Payload schema version
+//
+// Example: 1.0
+type CallTransferFailedWebhookVersion string
+
+// CallTransferStartedWebhook defines model for CallTransferStartedWebhook.
+type CallTransferStartedWebhook struct {
+	Data struct {
+		// AgentId The agent that transferred the call
+		AgentId openapi_types.UUID `json:"agentId"`
+
+		// CallId The call being transferred
+		CallId openapi_types.UUID `json:"callId"`
+
+		// CustomerPhoneNumber The caller's number in E.164, when the call has one
+		CustomerPhoneNumber *string `json:"customerPhoneNumber"`
+
+		// Destination Where the call was put through. A SIP destination's headers are never included
+		Destination CallTransferStartedWebhook_Data_Destination `json:"destination"`
+
+		// Mode COLD connects the caller straight away. WARM plays the person a short briefing first
+		Mode CallTransferStartedWebhookDataMode `json:"mode"`
+
+		// ProjectId Project the call belongs to
+		ProjectId openapi_types.UUID `json:"projectId"`
+
+		// Reason Why the agent transferred, in its own words
+		Reason *string `json:"reason"`
+
+		// Source CONFIG: the tool's own destination. LOOKUP: the destination your server answered with
+		Source CallTransferStartedWebhookDataSource `json:"source"`
+
+		// StartedAt When dialling the destination started
+		StartedAt time.Time `json:"startedAt"`
+
+		// Summary Two sentences on the call so far, or null when the summary was not ready as dialling started
+		Summary *string `json:"summary"`
+
+		// Tool The transfer tool the agent used
+		Tool struct {
+			// Id The transfer tool
+			Id *string `json:"id"`
+
+			// Name The transfer tool's name, as the agent calls it
+			Name string `json:"name"`
+		} `json:"tool"`
+
+		// Transcript The conversation so far. Newest turns are kept when it passes about 100 KB
+		Transcript []struct {
+			Role CallTransferStartedWebhookDataTranscriptRole `json:"role"`
+
+			// StartOffsetMs When the turn started, in milliseconds from the start of the call
+			StartOffsetMs *float64 `json:"startOffsetMs"`
+			Text          string   `json:"text"`
+		} `json:"transcript"`
+
+		// TranscriptTruncated True when older turns were left out of `transcript`
+		TranscriptTruncated bool `json:"transcriptTruncated"`
+
+		// TransferId One transfer attempt. Every event of the same attempt carries the same ID
+		TransferId openapi_types.UUID `json:"transferId"`
+	} `json:"data"`
+
+	// Event Event name
+	//
+	// Example: call.transfer.started
+	Event CallTransferStartedWebhookEvent `json:"event"`
+
+	// Timestamp ISO 8601 timestamp when the webhook was generated
+	//
+	// Example: 2026-05-18T09:44:40.971Z
+	Timestamp time.Time `json:"timestamp"`
+
+	// Version Payload schema version
+	//
+	// Example: 1.0
+	Version CallTransferStartedWebhookVersion `json:"version"`
+}
+
+// CallTransferStartedWebhookDataDestination0 defines model for CallTransferStartedWebhook.Data.Destination.0.
+type CallTransferStartedWebhookDataDestination0 struct {
+	// Extension Keys pressed once it answered, if any
+	Extension *string `json:"extension"`
+
+	// Number The number dialled, in E.164
+	//
+	// Example: +14155550100
+	Number string                                         `json:"number"`
+	Type   CallTransferStartedWebhookDataDestination0Type `json:"type"`
+}
+
+// CallTransferStartedWebhookDataDestination0Type defines model for CallTransferStartedWebhook.Data.Destination.0.Type.
+type CallTransferStartedWebhookDataDestination0Type string
+
+// CallTransferStartedWebhookDataDestination1 defines model for CallTransferStartedWebhook.Data.Destination.1.
+type CallTransferStartedWebhookDataDestination1 struct {
+	Type CallTransferStartedWebhookDataDestination1Type `json:"type"`
+
+	// Uri The SIP address dialled
+	//
+	// Example: sip:desk@pbx.example.com
+	Uri string `json:"uri"`
+}
+
+// CallTransferStartedWebhookDataDestination1Type defines model for CallTransferStartedWebhook.Data.Destination.1.Type.
+type CallTransferStartedWebhookDataDestination1Type string
+
+// CallTransferStartedWebhook_Data_Destination Where the call was put through. A SIP destination's headers are never included
+type CallTransferStartedWebhook_Data_Destination struct {
+	union json.RawMessage
+}
+
+// CallTransferStartedWebhookDataMode COLD connects the caller straight away. WARM plays the person a short briefing first
+type CallTransferStartedWebhookDataMode string
+
+// CallTransferStartedWebhookDataSource CONFIG: the tool's own destination. LOOKUP: the destination your server answered with
+type CallTransferStartedWebhookDataSource string
+
+// CallTransferStartedWebhookDataTranscriptRole defines model for CallTransferStartedWebhook.Data.Transcript.Role.
+type CallTransferStartedWebhookDataTranscriptRole string
+
+// CallTransferStartedWebhookEvent Event name
+//
+// Example: call.transfer.started
+type CallTransferStartedWebhookEvent string
+
+// CallTransferStartedWebhookVersion Payload schema version
+//
+// Example: 1.0
+type CallTransferStartedWebhookVersion string
 
 // CancelSimulationPlanJobResponse Result of cancelling a simulation plan job
 //
@@ -49818,6 +50890,19 @@ type IssueResolvedWebhookEvent string
 //
 // Example: 1.0
 type IssueResolvedWebhookVersion string
+
+// KnowledgeBaseConfig defines model for KnowledgeBaseConfig.
+type KnowledgeBaseConfig struct {
+	Content     *string                 `json:"content,omitempty"`
+	Description *string                 `json:"description,omitempty"`
+	DisplayName *string                 `json:"displayName,omitempty"`
+	Kind        KnowledgeBaseConfigKind `json:"kind"`
+	Name        string                  `json:"name"`
+	Url         *string                 `json:"url,omitempty"`
+}
+
+// KnowledgeBaseConfigKind defines model for KnowledgeBaseConfig.Kind.
+type KnowledgeBaseConfigKind string
 
 // LineCustom The per-direction loss of a CUSTOM line.
 type LineCustom struct {
@@ -60659,6 +61744,9 @@ type ToolBody struct {
 		} `json:"request"`
 		ResponseFields *[]string `json:"responseFields,omitempty"`
 	} `json:"runtime,omitempty"`
+
+	// Transfer Makes this a transfer tool: the agent puts the caller through to a person. It takes no runtime, no calendar and no MCP server, and inputs only with a LOOKUP destination (the inputs are sent in its request). Use only a number, SIP address or URL the user gave: never make one up, since a wrong destination puts real callers through to a stranger. On update, omitting it makes the tool an ordinary one.
+	Transfer *ToolTransferBody `json:"transfer,omitempty"`
 }
 
 // ToolBodyCalendarOperation defines model for ToolBody.Calendar.Operation.
@@ -60795,6 +61883,50 @@ type ToolHandler1Operation string
 // ToolHandler1Type defines model for ToolHandler.1.Type.
 type ToolHandler1Type string
 
+// ToolHandler2 defines model for ToolHandler.2.
+type ToolHandler2 struct {
+	Briefing  *ToolHandler_2_Briefing `json:"briefing,omitempty"`
+	Extension *string                 `json:"extension,omitempty"`
+	Headers   *map[string]string      `json:"headers,omitempty"`
+	Lookup    *struct {
+		Body      *string                   `json:"body,omitempty"`
+		Headers   *map[string]string        `json:"headers,omitempty"`
+		Method    *ToolHandler2LookupMethod `json:"method,omitempty"`
+		TimeoutMs *int                      `json:"timeoutMs,omitempty"`
+		Url       string                    `json:"url"`
+	} `json:"lookup,omitempty"`
+	To   *string          `json:"to,omitempty"`
+	Type ToolHandler2Type `json:"type"`
+}
+
+// ToolHandler2Briefing0 defines model for ToolHandler.2.Briefing.0.
+type ToolHandler2Briefing0 struct {
+	Text string                    `json:"text"`
+	Type ToolHandler2Briefing0Type `json:"type"`
+}
+
+// ToolHandler2Briefing0Type defines model for ToolHandler.2.Briefing.0.Type.
+type ToolHandler2Briefing0Type string
+
+// ToolHandler2Briefing1 defines model for ToolHandler.2.Briefing.1.
+type ToolHandler2Briefing1 struct {
+	Type ToolHandler2Briefing1Type `json:"type"`
+}
+
+// ToolHandler2Briefing1Type defines model for ToolHandler.2.Briefing.1.Type.
+type ToolHandler2Briefing1Type string
+
+// ToolHandler_2_Briefing defines model for ToolHandler.2.Briefing.
+type ToolHandler_2_Briefing struct {
+	union json.RawMessage
+}
+
+// ToolHandler2LookupMethod defines model for ToolHandler.2.Lookup.Method.
+type ToolHandler2LookupMethod string
+
+// ToolHandler2Type defines model for ToolHandler.2.Type.
+type ToolHandler2Type string
+
 // ToolInput defines model for ToolInput.
 type ToolInput struct {
 	// Description What the input is, so the agent fills it in right
@@ -60903,7 +62035,10 @@ type ToolResponse struct {
 
 	// SystemKey The stable key of a built-in tool, such as dtmf (the keypad) or end_call
 	SystemKey *string `json:"systemKey"`
-	UpdatedAt string  `json:"updatedAt"`
+
+	// Transfer Null for every tool that is not a transfer tool
+	Transfer  *ToolTransfer `json:"transfer"`
+	UpdatedAt string        `json:"updatedAt"`
 
 	// Version The latest version; null before any is declared
 	Version *int `json:"version"`
@@ -60927,6 +62062,193 @@ type ToolRuntime struct {
 type ToolSingleResponse struct {
 	Data ToolResponse `json:"data"`
 }
+
+// ToolTransfer Where a transfer tool puts the caller through. Roark runs it; it has no runtime.
+type ToolTransfer struct {
+	// Briefing What the person hears before the caller is connected, in the agent voice: TEXT says your words, SUMMARY says two sentences on the call so far. Null puts the caller straight through.
+	Briefing *ToolTransfer_Briefing `json:"briefing"`
+
+	// Destination Where the call goes: a fixed NUMBER or SIP address, or LOOKUP, which sends the request when the agent transfers and dials the destination your server answers.
+	Destination ToolTransfer_Destination `json:"destination"`
+	Messages    ToolTransferMessages     `json:"messages"`
+}
+
+// ToolTransfer_Briefing What the person hears before the caller is connected, in the agent voice: TEXT says your words, SUMMARY says two sentences on the call so far. Null puts the caller straight through.
+type ToolTransfer_Briefing struct {
+	union json.RawMessage
+}
+
+// ToolTransfer_Destination Where the call goes: a fixed NUMBER or SIP address, or LOOKUP, which sends the request when the agent transfers and dials the destination your server answers.
+type ToolTransfer_Destination struct {
+	union json.RawMessage
+}
+
+// ToolTransferBody defines model for ToolTransferBody.
+type ToolTransferBody struct {
+	// Briefing What the person hears before the caller is connected, in the agent voice: { "type": "TEXT", "text": "..." } (up to 300 characters) or { "type": "SUMMARY" } for two sentences on the call so far. Leave it out or null to put the caller straight through. Not available on speech-to-speech models.
+	Briefing    *ToolTransferBody_Briefing   `json:"briefing,omitempty"`
+	Destination ToolTransferBody_Destination `json:"destination"`
+	Messages    *struct {
+		Before  *string `json:"before,omitempty"`
+		Failure *string `json:"failure,omitempty"`
+	} `json:"messages,omitempty"`
+}
+
+// ToolTransferBodyBriefing0 defines model for ToolTransferBody.Briefing.0.
+type ToolTransferBodyBriefing0 struct {
+	Text string                        `json:"text"`
+	Type ToolTransferBodyBriefing0Type `json:"type"`
+}
+
+// ToolTransferBodyBriefing0Type defines model for ToolTransferBody.Briefing.0.Type.
+type ToolTransferBodyBriefing0Type string
+
+// ToolTransferBodyBriefing1 defines model for ToolTransferBody.Briefing.1.
+type ToolTransferBodyBriefing1 struct {
+	Type ToolTransferBodyBriefing1Type `json:"type"`
+}
+
+// ToolTransferBodyBriefing1Type defines model for ToolTransferBody.Briefing.1.Type.
+type ToolTransferBodyBriefing1Type string
+
+// ToolTransferBody_Briefing What the person hears before the caller is connected, in the agent voice: { "type": "TEXT", "text": "..." } (up to 300 characters) or { "type": "SUMMARY" } for two sentences on the call so far. Leave it out or null to put the caller straight through. Not available on speech-to-speech models.
+type ToolTransferBody_Briefing struct {
+	union json.RawMessage
+}
+
+// ToolTransferBodyDestination0 defines model for ToolTransferBody.Destination.0.
+type ToolTransferBodyDestination0 struct {
+	// Extension Keys pressed once the line answers: 0-9, A-D, *, #, and w (half a second) or W (a second) to wait
+	//
+	// Example: ww204
+	Extension *string `json:"extension,omitempty"`
+
+	// Number US and Canada for now: +1 and ten digits
+	//
+	// Example: +14155550100
+	Number string                           `json:"number"`
+	Type   ToolTransferBodyDestination0Type `json:"type"`
+}
+
+// ToolTransferBodyDestination0Type defines model for ToolTransferBody.Destination.0.Type.
+type ToolTransferBodyDestination0Type string
+
+// ToolTransferBodyDestination1 defines model for ToolTransferBody.Destination.1.
+type ToolTransferBodyDestination1 struct {
+	// Headers X- headers sent with the call. X-Roark- is reserved.
+	Headers *[]struct {
+		// Name Example: X-Api-Version
+		Name string `json:"name"`
+
+		// Value Example: 2026-10-01
+		Value string `json:"value"`
+	} `json:"headers,omitempty"`
+	Type ToolTransferBodyDestination1Type `json:"type"`
+
+	// Uri Example: sip:frontdesk@pbx.example.com
+	Uri string `json:"uri"`
+}
+
+// ToolTransferBodyDestination1Type defines model for ToolTransferBody.Destination.1.Type.
+type ToolTransferBodyDestination1Type string
+
+// ToolTransferBodyDestination2 defines model for ToolTransferBody.Destination.2.
+type ToolTransferBodyDestination2 struct {
+	// Request Sent when the agent transfers, with the inputs and a reason. Your server answers 200 with { "destination": "+14155550100" } or a sip: address, and may add "extension". To keep the caller with the agent, answer { "error": "what the agent tells the caller" }.
+	Request struct {
+		Body    *string `json:"body,omitempty"`
+		Headers *[]struct {
+			// Name Example: X-Api-Version
+			Name string `json:"name"`
+
+			// Value Example: 2026-10-01
+			Value string `json:"value"`
+		} `json:"headers,omitempty"`
+		Method    *ToolTransferBodyDestination2RequestMethod `json:"method,omitempty"`
+		TimeoutMs *int                                       `json:"timeoutMs,omitempty"`
+		Url       string                                     `json:"url"`
+	} `json:"request"`
+	Type ToolTransferBodyDestination2Type `json:"type"`
+}
+
+// ToolTransferBodyDestination2RequestMethod defines model for ToolTransferBody.Destination.2.Request.Method.
+type ToolTransferBodyDestination2RequestMethod string
+
+// ToolTransferBodyDestination2Type defines model for ToolTransferBody.Destination.2.Type.
+type ToolTransferBodyDestination2Type string
+
+// ToolTransferBody_Destination defines model for ToolTransferBody.Destination.
+type ToolTransferBody_Destination struct {
+	union json.RawMessage
+}
+
+// ToolTransferLookupDestination defines model for ToolTransferLookupDestination.
+type ToolTransferLookupDestination struct {
+	Request ToolRequest                       `json:"request"`
+	Type    ToolTransferLookupDestinationType `json:"type"`
+}
+
+// ToolTransferLookupDestinationType defines model for ToolTransferLookupDestination.Type.
+type ToolTransferLookupDestinationType string
+
+// ToolTransferMessages defines model for ToolTransferMessages.
+type ToolTransferMessages struct {
+	// Before Said before the caller is put through
+	Before *string `json:"before"`
+
+	// Failure Given to the agent to say when nobody picks up
+	Failure *string `json:"failure"`
+}
+
+// ToolTransferNumberDestination defines model for ToolTransferNumberDestination.
+type ToolTransferNumberDestination struct {
+	// Extension Keys pressed once the line answers
+	Extension *string `json:"extension"`
+
+	// Number Example: +14155550100
+	Number string                            `json:"number"`
+	Type   ToolTransferNumberDestinationType `json:"type"`
+}
+
+// ToolTransferNumberDestinationType defines model for ToolTransferNumberDestination.Type.
+type ToolTransferNumberDestinationType string
+
+// ToolTransferSipDestination defines model for ToolTransferSipDestination.
+type ToolTransferSipDestination struct {
+	// Headers X- headers sent with the call
+	Headers []struct {
+		// Name Example: X-Api-Version
+		Name string `json:"name"`
+
+		// Value Example: 2026-10-01
+		Value string `json:"value"`
+	} `json:"headers"`
+	Type ToolTransferSipDestinationType `json:"type"`
+
+	// Uri Example: sip:frontdesk@pbx.example.com
+	Uri string `json:"uri"`
+}
+
+// ToolTransferSipDestinationType defines model for ToolTransferSipDestination.Type.
+type ToolTransferSipDestinationType string
+
+// ToolTransferSummaryBriefing defines model for ToolTransferSummaryBriefing.
+type ToolTransferSummaryBriefing struct {
+	Type ToolTransferSummaryBriefingType `json:"type"`
+}
+
+// ToolTransferSummaryBriefingType defines model for ToolTransferSummaryBriefing.Type.
+type ToolTransferSummaryBriefingType string
+
+// ToolTransferTextBriefing defines model for ToolTransferTextBriefing.
+type ToolTransferTextBriefing struct {
+	// Text Example: A patient wants to move a booking.
+	Text string                       `json:"text"`
+	Type ToolTransferTextBriefingType `json:"type"`
+}
+
+// ToolTransferTextBriefingType defines model for ToolTransferTextBriefing.Type.
+type ToolTransferTextBriefingType string
 
 // TranscriptEntryAgent defines model for TranscriptEntryAgent.
 type TranscriptEntryAgent struct {
@@ -60994,9 +62316,12 @@ type UpdateAgentDraftInput struct {
 		IdleMessages                 *[]string                                      `json:"idleMessages,omitempty"`
 		IdleTimeoutSeconds           *int                                           `json:"idleTimeoutSeconds,omitempty"`
 		InterruptionMode             *UpdateAgentDraftInputSettingsInterruptionMode `json:"interruptionMode,omitempty"`
-		Language                     *string                                        `json:"language,omitempty"`
-		Modalities                   *[]UpdateAgentDraftInputSettingsModalities     `json:"modalities,omitempty"`
-		SubAgents                    *[]struct {
+
+		// KnowledgeBases Replaces every knowledge base, at most 20.
+		KnowledgeBases *[]AgentKnowledgeBaseInput                 `json:"knowledgeBases,omitempty"`
+		Language       *string                                    `json:"language,omitempty"`
+		Modalities     *[]UpdateAgentDraftInputSettingsModalities `json:"modalities,omitempty"`
+		SubAgents      *[]struct {
 			Handoffs []struct {
 				Description string                                                `json:"description"`
 				History     UpdateAgentDraftInputSettingsSubAgentsHandoffsHistory `json:"history"`
@@ -64552,8 +65877,11 @@ type PostV1KnowledgeBaseJSONBody struct {
 	// Name Customer-facing name. Unique within the project. Required.
 	Name string `json:"name"`
 
-	// SourceType Source types accepted via the public create endpoint. URL ingestion is currently only available in the platform UI.
+	// SourceType How the content is provided: TEXT or JSON inline in `content`, FILE as `contentBase64`, URL as a public page in `url` that is read once into markdown.
 	SourceType PostV1KnowledgeBaseJSONBodySourceType `json:"sourceType"`
+
+	// Url For URL: the public page to read. Required for URL. It is read once, when the knowledge base is created.
+	Url *string `json:"url,omitempty"`
 }
 
 // PostV1KnowledgeBaseJSONBodyMimeType defines parameters for PostV1KnowledgeBase.
@@ -64568,11 +65896,32 @@ type PostV1KnowledgeBase201JSONResponseBodyDataSourceType string
 // PostV1KnowledgeBase201JSONResponseBodyDataStatus defines parameters for PostV1KnowledgeBase.
 type PostV1KnowledgeBase201JSONResponseBodyDataStatus string
 
+// DeleteV1KnowledgeBaseById200JSONResponseBodyDataDeleted defines parameters for DeleteV1KnowledgeBaseById.
+type DeleteV1KnowledgeBaseById200JSONResponseBodyDataDeleted bool
+
 // GetV1KnowledgeBaseById200JSONResponseBodyDataSourceType defines parameters for GetV1KnowledgeBaseById.
 type GetV1KnowledgeBaseById200JSONResponseBodyDataSourceType string
 
 // GetV1KnowledgeBaseById200JSONResponseBodyDataStatus defines parameters for GetV1KnowledgeBaseById.
 type GetV1KnowledgeBaseById200JSONResponseBodyDataStatus string
+
+// PutV1KnowledgeBaseByIdJSONBody defines parameters for PutV1KnowledgeBaseById.
+type PutV1KnowledgeBaseByIdJSONBody struct {
+	// Content New content, for TEXT, JSON and URL knowledge bases. A FILE knowledge base cannot be edited: create a new one. Agents keep the copy they were published with until they are published again.
+	Content *string `json:"content,omitempty"`
+
+	// Description New description. Null clears it.
+	Description *string `json:"description,omitempty"`
+
+	// Name New name. Unique within the project.
+	Name *string `json:"name,omitempty"`
+}
+
+// PutV1KnowledgeBaseById200JSONResponseBodyDataSourceType defines parameters for PutV1KnowledgeBaseById.
+type PutV1KnowledgeBaseById200JSONResponseBodyDataSourceType string
+
+// PutV1KnowledgeBaseById200JSONResponseBodyDataStatus defines parameters for PutV1KnowledgeBaseById.
+type PutV1KnowledgeBaseById200JSONResponseBodyDataStatus string
 
 // GetV1LiveReportParams defines parameters for GetV1LiveReport.
 type GetV1LiveReportParams struct {
@@ -65425,6 +66774,9 @@ type PostV1IssueByIssueIdMergeJSONRequestBody = MergeIssuesInput
 
 // PostV1KnowledgeBaseJSONRequestBody defines body for PostV1KnowledgeBase for application/json ContentType.
 type PostV1KnowledgeBaseJSONRequestBody PostV1KnowledgeBaseJSONBody
+
+// PutV1KnowledgeBaseByIdJSONRequestBody defines body for PutV1KnowledgeBaseById for application/json ContentType.
+type PutV1KnowledgeBaseByIdJSONRequestBody PutV1KnowledgeBaseByIdJSONBody
 
 // PostV1LiveReportJSONRequestBody defines body for PostV1LiveReport for application/json ContentType.
 type PostV1LiveReportJSONRequestBody = LiveReportInput
@@ -67915,6 +69267,192 @@ func (t *CallCreate_Transcript_Item) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsCallTransferConnectedWebhookDataDestination0 returns the union data inside the CallTransferConnectedWebhook_Data_Destination as a CallTransferConnectedWebhookDataDestination0
+func (t CallTransferConnectedWebhook_Data_Destination) AsCallTransferConnectedWebhookDataDestination0() (CallTransferConnectedWebhookDataDestination0, error) {
+	var body CallTransferConnectedWebhookDataDestination0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCallTransferConnectedWebhookDataDestination0 overwrites any union data inside the CallTransferConnectedWebhook_Data_Destination as the provided CallTransferConnectedWebhookDataDestination0
+func (t *CallTransferConnectedWebhook_Data_Destination) FromCallTransferConnectedWebhookDataDestination0(v CallTransferConnectedWebhookDataDestination0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCallTransferConnectedWebhookDataDestination0 performs a merge with any union data inside the CallTransferConnectedWebhook_Data_Destination, using the provided CallTransferConnectedWebhookDataDestination0
+func (t *CallTransferConnectedWebhook_Data_Destination) MergeCallTransferConnectedWebhookDataDestination0(v CallTransferConnectedWebhookDataDestination0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCallTransferConnectedWebhookDataDestination1 returns the union data inside the CallTransferConnectedWebhook_Data_Destination as a CallTransferConnectedWebhookDataDestination1
+func (t CallTransferConnectedWebhook_Data_Destination) AsCallTransferConnectedWebhookDataDestination1() (CallTransferConnectedWebhookDataDestination1, error) {
+	var body CallTransferConnectedWebhookDataDestination1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCallTransferConnectedWebhookDataDestination1 overwrites any union data inside the CallTransferConnectedWebhook_Data_Destination as the provided CallTransferConnectedWebhookDataDestination1
+func (t *CallTransferConnectedWebhook_Data_Destination) FromCallTransferConnectedWebhookDataDestination1(v CallTransferConnectedWebhookDataDestination1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCallTransferConnectedWebhookDataDestination1 performs a merge with any union data inside the CallTransferConnectedWebhook_Data_Destination, using the provided CallTransferConnectedWebhookDataDestination1
+func (t *CallTransferConnectedWebhook_Data_Destination) MergeCallTransferConnectedWebhookDataDestination1(v CallTransferConnectedWebhookDataDestination1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CallTransferConnectedWebhook_Data_Destination) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CallTransferConnectedWebhook_Data_Destination) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCallTransferFailedWebhookDataDestination0 returns the union data inside the CallTransferFailedWebhook_Data_Destination as a CallTransferFailedWebhookDataDestination0
+func (t CallTransferFailedWebhook_Data_Destination) AsCallTransferFailedWebhookDataDestination0() (CallTransferFailedWebhookDataDestination0, error) {
+	var body CallTransferFailedWebhookDataDestination0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCallTransferFailedWebhookDataDestination0 overwrites any union data inside the CallTransferFailedWebhook_Data_Destination as the provided CallTransferFailedWebhookDataDestination0
+func (t *CallTransferFailedWebhook_Data_Destination) FromCallTransferFailedWebhookDataDestination0(v CallTransferFailedWebhookDataDestination0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCallTransferFailedWebhookDataDestination0 performs a merge with any union data inside the CallTransferFailedWebhook_Data_Destination, using the provided CallTransferFailedWebhookDataDestination0
+func (t *CallTransferFailedWebhook_Data_Destination) MergeCallTransferFailedWebhookDataDestination0(v CallTransferFailedWebhookDataDestination0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCallTransferFailedWebhookDataDestination1 returns the union data inside the CallTransferFailedWebhook_Data_Destination as a CallTransferFailedWebhookDataDestination1
+func (t CallTransferFailedWebhook_Data_Destination) AsCallTransferFailedWebhookDataDestination1() (CallTransferFailedWebhookDataDestination1, error) {
+	var body CallTransferFailedWebhookDataDestination1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCallTransferFailedWebhookDataDestination1 overwrites any union data inside the CallTransferFailedWebhook_Data_Destination as the provided CallTransferFailedWebhookDataDestination1
+func (t *CallTransferFailedWebhook_Data_Destination) FromCallTransferFailedWebhookDataDestination1(v CallTransferFailedWebhookDataDestination1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCallTransferFailedWebhookDataDestination1 performs a merge with any union data inside the CallTransferFailedWebhook_Data_Destination, using the provided CallTransferFailedWebhookDataDestination1
+func (t *CallTransferFailedWebhook_Data_Destination) MergeCallTransferFailedWebhookDataDestination1(v CallTransferFailedWebhookDataDestination1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CallTransferFailedWebhook_Data_Destination) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CallTransferFailedWebhook_Data_Destination) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCallTransferStartedWebhookDataDestination0 returns the union data inside the CallTransferStartedWebhook_Data_Destination as a CallTransferStartedWebhookDataDestination0
+func (t CallTransferStartedWebhook_Data_Destination) AsCallTransferStartedWebhookDataDestination0() (CallTransferStartedWebhookDataDestination0, error) {
+	var body CallTransferStartedWebhookDataDestination0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCallTransferStartedWebhookDataDestination0 overwrites any union data inside the CallTransferStartedWebhook_Data_Destination as the provided CallTransferStartedWebhookDataDestination0
+func (t *CallTransferStartedWebhook_Data_Destination) FromCallTransferStartedWebhookDataDestination0(v CallTransferStartedWebhookDataDestination0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCallTransferStartedWebhookDataDestination0 performs a merge with any union data inside the CallTransferStartedWebhook_Data_Destination, using the provided CallTransferStartedWebhookDataDestination0
+func (t *CallTransferStartedWebhook_Data_Destination) MergeCallTransferStartedWebhookDataDestination0(v CallTransferStartedWebhookDataDestination0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCallTransferStartedWebhookDataDestination1 returns the union data inside the CallTransferStartedWebhook_Data_Destination as a CallTransferStartedWebhookDataDestination1
+func (t CallTransferStartedWebhook_Data_Destination) AsCallTransferStartedWebhookDataDestination1() (CallTransferStartedWebhookDataDestination1, error) {
+	var body CallTransferStartedWebhookDataDestination1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCallTransferStartedWebhookDataDestination1 overwrites any union data inside the CallTransferStartedWebhook_Data_Destination as the provided CallTransferStartedWebhookDataDestination1
+func (t *CallTransferStartedWebhook_Data_Destination) FromCallTransferStartedWebhookDataDestination1(v CallTransferStartedWebhookDataDestination1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCallTransferStartedWebhookDataDestination1 performs a merge with any union data inside the CallTransferStartedWebhook_Data_Destination, using the provided CallTransferStartedWebhookDataDestination1
+func (t *CallTransferStartedWebhook_Data_Destination) MergeCallTransferStartedWebhookDataDestination1(v CallTransferStartedWebhookDataDestination1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CallTransferStartedWebhook_Data_Destination) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CallTransferStartedWebhook_Data_Destination) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsChatAgentIdentificationByRoarkId returns the union data inside the ChatCreate_Agent as a ChatAgentIdentificationByRoarkId
 func (t ChatCreate_Agent) AsChatAgentIdentificationByRoarkId() (ChatAgentIdentificationByRoarkId, error) {
 	var body ChatAgentIdentificationByRoarkId
@@ -68901,6 +70439,32 @@ func (t *ConfigBundleResources0) FromPronunciationListConfig(v PronunciationList
 
 // MergePronunciationListConfig performs a merge with any union data inside the ConfigBundleResources0, using the provided PronunciationListConfig
 func (t *ConfigBundleResources0) MergePronunciationListConfig(v PronunciationListConfig) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsKnowledgeBaseConfig returns the union data inside the ConfigBundleResources0 as a KnowledgeBaseConfig
+func (t ConfigBundleResources0) AsKnowledgeBaseConfig() (KnowledgeBaseConfig, error) {
+	var body KnowledgeBaseConfig
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromKnowledgeBaseConfig overwrites any union data inside the ConfigBundleResources0 as the provided KnowledgeBaseConfig
+func (t *ConfigBundleResources0) FromKnowledgeBaseConfig(v KnowledgeBaseConfig) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeKnowledgeBaseConfig performs a merge with any union data inside the ConfigBundleResources0, using the provided KnowledgeBaseConfig
+func (t *ConfigBundleResources0) MergeKnowledgeBaseConfig(v KnowledgeBaseConfig) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -74866,6 +76430,32 @@ func (t *ProjectConfig_Resources_Item) MergePronunciationListConfig(v Pronunciat
 	return err
 }
 
+// AsKnowledgeBaseConfig returns the union data inside the ProjectConfig_Resources_Item as a KnowledgeBaseConfig
+func (t ProjectConfig_Resources_Item) AsKnowledgeBaseConfig() (KnowledgeBaseConfig, error) {
+	var body KnowledgeBaseConfig
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromKnowledgeBaseConfig overwrites any union data inside the ProjectConfig_Resources_Item as the provided KnowledgeBaseConfig
+func (t *ProjectConfig_Resources_Item) FromKnowledgeBaseConfig(v KnowledgeBaseConfig) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeKnowledgeBaseConfig performs a merge with any union data inside the ProjectConfig_Resources_Item, using the provided KnowledgeBaseConfig
+func (t *ProjectConfig_Resources_Item) MergeKnowledgeBaseConfig(v KnowledgeBaseConfig) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t ProjectConfig_Resources_Item) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -76512,12 +78102,488 @@ func (t *ToolHandler) MergeToolHandler1(v ToolHandler1) error {
 	return err
 }
 
+// AsToolHandler2 returns the union data inside the ToolHandler as a ToolHandler2
+func (t ToolHandler) AsToolHandler2() (ToolHandler2, error) {
+	var body ToolHandler2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolHandler2 overwrites any union data inside the ToolHandler as the provided ToolHandler2
+func (t *ToolHandler) FromToolHandler2(v ToolHandler2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeToolHandler2 performs a merge with any union data inside the ToolHandler, using the provided ToolHandler2
+func (t *ToolHandler) MergeToolHandler2(v ToolHandler2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t ToolHandler) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
 }
 
 func (t *ToolHandler) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsToolHandler2Briefing0 returns the union data inside the ToolHandler_2_Briefing as a ToolHandler2Briefing0
+func (t ToolHandler_2_Briefing) AsToolHandler2Briefing0() (ToolHandler2Briefing0, error) {
+	var body ToolHandler2Briefing0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolHandler2Briefing0 overwrites any union data inside the ToolHandler_2_Briefing as the provided ToolHandler2Briefing0
+func (t *ToolHandler_2_Briefing) FromToolHandler2Briefing0(v ToolHandler2Briefing0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeToolHandler2Briefing0 performs a merge with any union data inside the ToolHandler_2_Briefing, using the provided ToolHandler2Briefing0
+func (t *ToolHandler_2_Briefing) MergeToolHandler2Briefing0(v ToolHandler2Briefing0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsToolHandler2Briefing1 returns the union data inside the ToolHandler_2_Briefing as a ToolHandler2Briefing1
+func (t ToolHandler_2_Briefing) AsToolHandler2Briefing1() (ToolHandler2Briefing1, error) {
+	var body ToolHandler2Briefing1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolHandler2Briefing1 overwrites any union data inside the ToolHandler_2_Briefing as the provided ToolHandler2Briefing1
+func (t *ToolHandler_2_Briefing) FromToolHandler2Briefing1(v ToolHandler2Briefing1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeToolHandler2Briefing1 performs a merge with any union data inside the ToolHandler_2_Briefing, using the provided ToolHandler2Briefing1
+func (t *ToolHandler_2_Briefing) MergeToolHandler2Briefing1(v ToolHandler2Briefing1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ToolHandler_2_Briefing) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ToolHandler_2_Briefing) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsToolTransferTextBriefing returns the union data inside the ToolTransfer_Briefing as a ToolTransferTextBriefing
+func (t ToolTransfer_Briefing) AsToolTransferTextBriefing() (ToolTransferTextBriefing, error) {
+	var body ToolTransferTextBriefing
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolTransferTextBriefing overwrites any union data inside the ToolTransfer_Briefing as the provided ToolTransferTextBriefing
+func (t *ToolTransfer_Briefing) FromToolTransferTextBriefing(v ToolTransferTextBriefing) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"TEXT"}`))
+	t.union = b
+	return err
+}
+
+// MergeToolTransferTextBriefing performs a merge with any union data inside the ToolTransfer_Briefing, using the provided ToolTransferTextBriefing
+func (t *ToolTransfer_Briefing) MergeToolTransferTextBriefing(v ToolTransferTextBriefing) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"TEXT"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsToolTransferSummaryBriefing returns the union data inside the ToolTransfer_Briefing as a ToolTransferSummaryBriefing
+func (t ToolTransfer_Briefing) AsToolTransferSummaryBriefing() (ToolTransferSummaryBriefing, error) {
+	var body ToolTransferSummaryBriefing
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolTransferSummaryBriefing overwrites any union data inside the ToolTransfer_Briefing as the provided ToolTransferSummaryBriefing
+func (t *ToolTransfer_Briefing) FromToolTransferSummaryBriefing(v ToolTransferSummaryBriefing) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"SUMMARY"}`))
+	t.union = b
+	return err
+}
+
+// MergeToolTransferSummaryBriefing performs a merge with any union data inside the ToolTransfer_Briefing, using the provided ToolTransferSummaryBriefing
+func (t *ToolTransfer_Briefing) MergeToolTransferSummaryBriefing(v ToolTransferSummaryBriefing) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"SUMMARY"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ToolTransfer_Briefing) Discriminator() (string, error) {
+	var discriminator struct {
+		Discriminator string `json:"type"`
+	}
+	err := json.Unmarshal(t.union, &discriminator)
+	return discriminator.Discriminator, err
+}
+
+func (t ToolTransfer_Briefing) ValueByDiscriminator() (interface{}, error) {
+	discriminator, err := t.Discriminator()
+	if err != nil {
+		return nil, err
+	}
+	switch discriminator {
+	case "SUMMARY":
+		return t.AsToolTransferSummaryBriefing()
+	case "TEXT":
+		return t.AsToolTransferTextBriefing()
+	default:
+		return nil, errors.New("unknown discriminator value: " + discriminator)
+	}
+}
+
+func (t ToolTransfer_Briefing) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ToolTransfer_Briefing) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsToolTransferNumberDestination returns the union data inside the ToolTransfer_Destination as a ToolTransferNumberDestination
+func (t ToolTransfer_Destination) AsToolTransferNumberDestination() (ToolTransferNumberDestination, error) {
+	var body ToolTransferNumberDestination
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolTransferNumberDestination overwrites any union data inside the ToolTransfer_Destination as the provided ToolTransferNumberDestination
+func (t *ToolTransfer_Destination) FromToolTransferNumberDestination(v ToolTransferNumberDestination) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"NUMBER"}`))
+	t.union = b
+	return err
+}
+
+// MergeToolTransferNumberDestination performs a merge with any union data inside the ToolTransfer_Destination, using the provided ToolTransferNumberDestination
+func (t *ToolTransfer_Destination) MergeToolTransferNumberDestination(v ToolTransferNumberDestination) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"NUMBER"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsToolTransferSipDestination returns the union data inside the ToolTransfer_Destination as a ToolTransferSipDestination
+func (t ToolTransfer_Destination) AsToolTransferSipDestination() (ToolTransferSipDestination, error) {
+	var body ToolTransferSipDestination
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolTransferSipDestination overwrites any union data inside the ToolTransfer_Destination as the provided ToolTransferSipDestination
+func (t *ToolTransfer_Destination) FromToolTransferSipDestination(v ToolTransferSipDestination) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"SIP"}`))
+	t.union = b
+	return err
+}
+
+// MergeToolTransferSipDestination performs a merge with any union data inside the ToolTransfer_Destination, using the provided ToolTransferSipDestination
+func (t *ToolTransfer_Destination) MergeToolTransferSipDestination(v ToolTransferSipDestination) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"SIP"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsToolTransferLookupDestination returns the union data inside the ToolTransfer_Destination as a ToolTransferLookupDestination
+func (t ToolTransfer_Destination) AsToolTransferLookupDestination() (ToolTransferLookupDestination, error) {
+	var body ToolTransferLookupDestination
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolTransferLookupDestination overwrites any union data inside the ToolTransfer_Destination as the provided ToolTransferLookupDestination
+func (t *ToolTransfer_Destination) FromToolTransferLookupDestination(v ToolTransferLookupDestination) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"LOOKUP"}`))
+	t.union = b
+	return err
+}
+
+// MergeToolTransferLookupDestination performs a merge with any union data inside the ToolTransfer_Destination, using the provided ToolTransferLookupDestination
+func (t *ToolTransfer_Destination) MergeToolTransferLookupDestination(v ToolTransferLookupDestination) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"type":"LOOKUP"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ToolTransfer_Destination) Discriminator() (string, error) {
+	var discriminator struct {
+		Discriminator string `json:"type"`
+	}
+	err := json.Unmarshal(t.union, &discriminator)
+	return discriminator.Discriminator, err
+}
+
+func (t ToolTransfer_Destination) ValueByDiscriminator() (interface{}, error) {
+	discriminator, err := t.Discriminator()
+	if err != nil {
+		return nil, err
+	}
+	switch discriminator {
+	case "LOOKUP":
+		return t.AsToolTransferLookupDestination()
+	case "NUMBER":
+		return t.AsToolTransferNumberDestination()
+	case "SIP":
+		return t.AsToolTransferSipDestination()
+	default:
+		return nil, errors.New("unknown discriminator value: " + discriminator)
+	}
+}
+
+func (t ToolTransfer_Destination) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ToolTransfer_Destination) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsToolTransferBodyBriefing0 returns the union data inside the ToolTransferBody_Briefing as a ToolTransferBodyBriefing0
+func (t ToolTransferBody_Briefing) AsToolTransferBodyBriefing0() (ToolTransferBodyBriefing0, error) {
+	var body ToolTransferBodyBriefing0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolTransferBodyBriefing0 overwrites any union data inside the ToolTransferBody_Briefing as the provided ToolTransferBodyBriefing0
+func (t *ToolTransferBody_Briefing) FromToolTransferBodyBriefing0(v ToolTransferBodyBriefing0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeToolTransferBodyBriefing0 performs a merge with any union data inside the ToolTransferBody_Briefing, using the provided ToolTransferBodyBriefing0
+func (t *ToolTransferBody_Briefing) MergeToolTransferBodyBriefing0(v ToolTransferBodyBriefing0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsToolTransferBodyBriefing1 returns the union data inside the ToolTransferBody_Briefing as a ToolTransferBodyBriefing1
+func (t ToolTransferBody_Briefing) AsToolTransferBodyBriefing1() (ToolTransferBodyBriefing1, error) {
+	var body ToolTransferBodyBriefing1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolTransferBodyBriefing1 overwrites any union data inside the ToolTransferBody_Briefing as the provided ToolTransferBodyBriefing1
+func (t *ToolTransferBody_Briefing) FromToolTransferBodyBriefing1(v ToolTransferBodyBriefing1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeToolTransferBodyBriefing1 performs a merge with any union data inside the ToolTransferBody_Briefing, using the provided ToolTransferBodyBriefing1
+func (t *ToolTransferBody_Briefing) MergeToolTransferBodyBriefing1(v ToolTransferBodyBriefing1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ToolTransferBody_Briefing) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ToolTransferBody_Briefing) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsToolTransferBodyDestination0 returns the union data inside the ToolTransferBody_Destination as a ToolTransferBodyDestination0
+func (t ToolTransferBody_Destination) AsToolTransferBodyDestination0() (ToolTransferBodyDestination0, error) {
+	var body ToolTransferBodyDestination0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolTransferBodyDestination0 overwrites any union data inside the ToolTransferBody_Destination as the provided ToolTransferBodyDestination0
+func (t *ToolTransferBody_Destination) FromToolTransferBodyDestination0(v ToolTransferBodyDestination0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeToolTransferBodyDestination0 performs a merge with any union data inside the ToolTransferBody_Destination, using the provided ToolTransferBodyDestination0
+func (t *ToolTransferBody_Destination) MergeToolTransferBodyDestination0(v ToolTransferBodyDestination0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsToolTransferBodyDestination1 returns the union data inside the ToolTransferBody_Destination as a ToolTransferBodyDestination1
+func (t ToolTransferBody_Destination) AsToolTransferBodyDestination1() (ToolTransferBodyDestination1, error) {
+	var body ToolTransferBodyDestination1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolTransferBodyDestination1 overwrites any union data inside the ToolTransferBody_Destination as the provided ToolTransferBodyDestination1
+func (t *ToolTransferBody_Destination) FromToolTransferBodyDestination1(v ToolTransferBodyDestination1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeToolTransferBodyDestination1 performs a merge with any union data inside the ToolTransferBody_Destination, using the provided ToolTransferBodyDestination1
+func (t *ToolTransferBody_Destination) MergeToolTransferBodyDestination1(v ToolTransferBodyDestination1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsToolTransferBodyDestination2 returns the union data inside the ToolTransferBody_Destination as a ToolTransferBodyDestination2
+func (t ToolTransferBody_Destination) AsToolTransferBodyDestination2() (ToolTransferBodyDestination2, error) {
+	var body ToolTransferBodyDestination2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolTransferBodyDestination2 overwrites any union data inside the ToolTransferBody_Destination as the provided ToolTransferBodyDestination2
+func (t *ToolTransferBody_Destination) FromToolTransferBodyDestination2(v ToolTransferBodyDestination2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeToolTransferBodyDestination2 performs a merge with any union data inside the ToolTransferBody_Destination, using the provided ToolTransferBodyDestination2
+func (t *ToolTransferBody_Destination) MergeToolTransferBodyDestination2(v ToolTransferBodyDestination2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ToolTransferBody_Destination) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ToolTransferBody_Destination) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -79733,6 +81799,108 @@ func (t *WebhookEventJSONBody) MergeSimulationResourceGenerationFailedWebhook(v 
 	return err
 }
 
+// AsCallTransferStartedWebhook returns the union data inside the WebhookEventJSONBody as a CallTransferStartedWebhook
+func (t WebhookEventJSONBody) AsCallTransferStartedWebhook() (CallTransferStartedWebhook, error) {
+	var body CallTransferStartedWebhook
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCallTransferStartedWebhook overwrites any union data inside the WebhookEventJSONBody as the provided CallTransferStartedWebhook
+func (t *WebhookEventJSONBody) FromCallTransferStartedWebhook(v CallTransferStartedWebhook) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"event":"call.transfer.started"}`))
+	t.union = b
+	return err
+}
+
+// MergeCallTransferStartedWebhook performs a merge with any union data inside the WebhookEventJSONBody, using the provided CallTransferStartedWebhook
+func (t *WebhookEventJSONBody) MergeCallTransferStartedWebhook(v CallTransferStartedWebhook) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"event":"call.transfer.started"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCallTransferConnectedWebhook returns the union data inside the WebhookEventJSONBody as a CallTransferConnectedWebhook
+func (t WebhookEventJSONBody) AsCallTransferConnectedWebhook() (CallTransferConnectedWebhook, error) {
+	var body CallTransferConnectedWebhook
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCallTransferConnectedWebhook overwrites any union data inside the WebhookEventJSONBody as the provided CallTransferConnectedWebhook
+func (t *WebhookEventJSONBody) FromCallTransferConnectedWebhook(v CallTransferConnectedWebhook) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"event":"call.transfer.connected"}`))
+	t.union = b
+	return err
+}
+
+// MergeCallTransferConnectedWebhook performs a merge with any union data inside the WebhookEventJSONBody, using the provided CallTransferConnectedWebhook
+func (t *WebhookEventJSONBody) MergeCallTransferConnectedWebhook(v CallTransferConnectedWebhook) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"event":"call.transfer.connected"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCallTransferFailedWebhook returns the union data inside the WebhookEventJSONBody as a CallTransferFailedWebhook
+func (t WebhookEventJSONBody) AsCallTransferFailedWebhook() (CallTransferFailedWebhook, error) {
+	var body CallTransferFailedWebhook
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCallTransferFailedWebhook overwrites any union data inside the WebhookEventJSONBody as the provided CallTransferFailedWebhook
+func (t *WebhookEventJSONBody) FromCallTransferFailedWebhook(v CallTransferFailedWebhook) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"event":"call.transfer.failed"}`))
+	t.union = b
+	return err
+}
+
+// MergeCallTransferFailedWebhook performs a merge with any union data inside the WebhookEventJSONBody, using the provided CallTransferFailedWebhook
+func (t *WebhookEventJSONBody) MergeCallTransferFailedWebhook(v CallTransferFailedWebhook) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"event":"call.transfer.failed"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t WebhookEventJSONBody) Discriminator() (string, error) {
 	var discriminator struct {
 		Discriminator string `json:"event"`
@@ -79757,6 +81925,12 @@ func (t WebhookEventJSONBody) ValueByDiscriminator() (interface{}, error) {
 		return t.AsCallEvaluationCompletedWebhook()
 	case "call.evaluation.failed":
 		return t.AsCallEvaluationFailedWebhook()
+	case "call.transfer.connected":
+		return t.AsCallTransferConnectedWebhook()
+	case "call.transfer.failed":
+		return t.AsCallTransferFailedWebhook()
+	case "call.transfer.started":
+		return t.AsCallTransferStartedWebhook()
 	case "chat.analysis.completed":
 		return t.AsChatAnalysisCompletedWebhook()
 	case "chat.analysis.failed":
@@ -81709,7 +83883,7 @@ type ClientInterface interface {
 
 	// PostV1KnowledgeBaseWithBody Create a knowledge base
 	//
-	// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64` — the file is decoded server-side, stored in S3, and (for PDFs) text-extracted inline before the response returns.
+	// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64`: the file is decoded server-side, stored, and (for PDFs) text-extracted before the response returns. URL sources require `url`, a public page that is read into markdown before the response returns.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -81718,12 +83892,19 @@ type ClientInterface interface {
 
 	// PostV1KnowledgeBase Create a knowledge base
 	//
-	// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64` — the file is decoded server-side, stored in S3, and (for PDFs) text-extracted inline before the response returns.
+	// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64`: the file is decoded server-side, stored, and (for PDFs) text-extracted before the response returns. URL sources require `url`, a public page that is read into markdown before the response returns.
 	//
 	// Takes a body of the `application/json` content type.
 	//
 	// Corresponds with POST /v1/knowledge-base (the `PostV1KnowledgeBase` operationId).
 	PostV1KnowledgeBase(ctx context.Context, body PostV1KnowledgeBaseJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DeleteV1KnowledgeBaseById Delete a knowledge base
+	//
+	// Deletes a knowledge base. Metrics stop receiving it at once. Published agents keep the copy they were published with; publishing an agent that still uses it fails until it is removed from that agent.
+	//
+	// Corresponds with DELETE /v1/knowledge-base/{id} (the `DeleteV1KnowledgeBaseById` operationId).
+	DeleteV1KnowledgeBaseById(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1KnowledgeBaseById Get a knowledge base
 	//
@@ -81731,6 +83912,24 @@ type ClientInterface interface {
 	//
 	// Corresponds with GET /v1/knowledge-base/{id} (the `GetV1KnowledgeBaseById` operationId).
 	GetV1KnowledgeBaseById(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PutV1KnowledgeBaseByIdWithBody Update a knowledge base
+	//
+	// Changes the name, the description, or the content of a knowledge base. Content can be replaced for TEXT, JSON and URL knowledge bases, not FILE ones. Agents keep reading the copy they were published with until they are published again; metrics read the new content at once.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with PUT /v1/knowledge-base/{id} (the `PutV1KnowledgeBaseById` operationId).
+	PutV1KnowledgeBaseByIdWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PutV1KnowledgeBaseById Update a knowledge base
+	//
+	// Changes the name, the description, or the content of a knowledge base. Content can be replaced for TEXT, JSON and URL knowledge bases, not FILE ones. Agents keep reading the copy they were published with until they are published again; metrics read the new content at once.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with PUT /v1/knowledge-base/{id} (the `PutV1KnowledgeBaseById` operationId).
+	PutV1KnowledgeBaseById(ctx context.Context, id string, body PutV1KnowledgeBaseByIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1LiveReport List live reports
 	//
@@ -83575,7 +85774,7 @@ type ClientInterface interface {
 
 	// PostV1ToolWithBody Create a tool
 	//
-	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, or `mcp` for it to call a tool on an MCP server connected to the project. Header values are returned on read, so keep secrets out of them.
+	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -83584,7 +85783,7 @@ type ClientInterface interface {
 
 	// PostV1Tool Create a tool
 	//
-	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, or `mcp` for it to call a tool on an MCP server connected to the project. Header values are returned on read, so keep secrets out of them.
+	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -83605,7 +85804,7 @@ type ClientInterface interface {
 
 	// PutV1ToolByToolIdWithBody Update a tool
 	//
-	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar and MCP tool. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar or mcp makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -83614,7 +85813,7 @@ type ClientInterface interface {
 
 	// PutV1ToolByToolId Update a tool
 	//
-	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar and MCP tool. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar or mcp makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -87579,7 +89778,7 @@ func (c *Client) GetV1KnowledgeBase(ctx context.Context, params *GetV1KnowledgeB
 
 // PostV1KnowledgeBaseWithBody Create a knowledge base
 //
-// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64` — the file is decoded server-side, stored in S3, and (for PDFs) text-extracted inline before the response returns.
+// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64`: the file is decoded server-side, stored, and (for PDFs) text-extracted before the response returns. URL sources require `url`, a public page that is read into markdown before the response returns.
 //
 // Takes any type of body and a specified content type.
 //
@@ -87598,13 +89797,30 @@ func (c *Client) PostV1KnowledgeBaseWithBody(ctx context.Context, contentType st
 
 // PostV1KnowledgeBase Create a knowledge base
 //
-// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64` — the file is decoded server-side, stored in S3, and (for PDFs) text-extracted inline before the response returns.
+// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64`: the file is decoded server-side, stored, and (for PDFs) text-extracted before the response returns. URL sources require `url`, a public page that is read into markdown before the response returns.
 //
 // Takes a body of the `application/json` content type.
 //
 // Corresponds with POST /v1/knowledge-base (the `PostV1KnowledgeBase` operationId).
 func (c *Client) PostV1KnowledgeBase(ctx context.Context, body PostV1KnowledgeBaseJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPostV1KnowledgeBaseRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// DeleteV1KnowledgeBaseById Delete a knowledge base
+//
+// Deletes a knowledge base. Metrics stop receiving it at once. Published agents keep the copy they were published with; publishing an agent that still uses it fails until it is removed from that agent.
+//
+// Corresponds with DELETE /v1/knowledge-base/{id} (the `DeleteV1KnowledgeBaseById` operationId).
+func (c *Client) DeleteV1KnowledgeBaseById(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDeleteV1KnowledgeBaseByIdRequest(c.Server, id)
 	if err != nil {
 		return nil, err
 	}
@@ -87622,6 +89838,44 @@ func (c *Client) PostV1KnowledgeBase(ctx context.Context, body PostV1KnowledgeBa
 // Corresponds with GET /v1/knowledge-base/{id} (the `GetV1KnowledgeBaseById` operationId).
 func (c *Client) GetV1KnowledgeBaseById(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1KnowledgeBaseByIdRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PutV1KnowledgeBaseByIdWithBody Update a knowledge base
+//
+// Changes the name, the description, or the content of a knowledge base. Content can be replaced for TEXT, JSON and URL knowledge bases, not FILE ones. Agents keep reading the copy they were published with until they are published again; metrics read the new content at once.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with PUT /v1/knowledge-base/{id} (the `PutV1KnowledgeBaseById` operationId).
+func (c *Client) PutV1KnowledgeBaseByIdWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPutV1KnowledgeBaseByIdRequestWithBody(c.Server, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PutV1KnowledgeBaseById Update a knowledge base
+//
+// Changes the name, the description, or the content of a knowledge base. Content can be replaced for TEXT, JSON and URL knowledge bases, not FILE ones. Agents keep reading the copy they were published with until they are published again; metrics read the new content at once.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with PUT /v1/knowledge-base/{id} (the `PutV1KnowledgeBaseById` operationId).
+func (c *Client) PutV1KnowledgeBaseById(ctx context.Context, id string, body PutV1KnowledgeBaseByIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPutV1KnowledgeBaseByIdRequest(c.Server, id, body)
 	if err != nil {
 		return nil, err
 	}
@@ -91373,7 +93627,7 @@ func (c *Client) GetV1Tool(ctx context.Context, params *GetV1ToolParams, reqEdit
 
 // PostV1ToolWithBody Create a tool
 //
-// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, or `mcp` for it to call a tool on an MCP server connected to the project. Header values are returned on read, so keep secrets out of them.
+// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
 //
 // Takes any type of body and a specified content type.
 //
@@ -91392,7 +93646,7 @@ func (c *Client) PostV1ToolWithBody(ctx context.Context, contentType string, bod
 
 // PostV1Tool Create a tool
 //
-// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, or `mcp` for it to call a tool on an MCP server connected to the project. Header values are returned on read, so keep secrets out of them.
+// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -91443,7 +93697,7 @@ func (c *Client) GetV1ToolByToolId(ctx context.Context, toolId openapi_types.UUI
 
 // PutV1ToolByToolIdWithBody Update a tool
 //
-// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar and MCP tool. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar or mcp makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 //
 // Takes any type of body and a specified content type.
 //
@@ -91462,7 +93716,7 @@ func (c *Client) PutV1ToolByToolIdWithBody(ctx context.Context, toolId openapi_t
 
 // PutV1ToolByToolId Update a tool
 //
-// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar and MCP tool. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar or mcp makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -98746,6 +101000,40 @@ func NewPostV1KnowledgeBaseRequestWithBody(server string, contentType string, bo
 	return req, nil
 }
 
+// NewDeleteV1KnowledgeBaseByIdRequest constructs an http.Request for the DeleteV1KnowledgeBaseById method
+func NewDeleteV1KnowledgeBaseByIdRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/knowledge-base/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewGetV1KnowledgeBaseByIdRequest constructs an http.Request for the GetV1KnowledgeBaseById method
 func NewGetV1KnowledgeBaseByIdRequest(server string, id string) (*http.Request, error) {
 	var err error
@@ -98776,6 +101064,53 @@ func NewGetV1KnowledgeBaseByIdRequest(server string, id string) (*http.Request, 
 	if err != nil {
 		return nil, err
 	}
+
+	return req, nil
+}
+
+// NewPutV1KnowledgeBaseByIdRequest calls the generic PutV1KnowledgeBaseById builder with application/json body
+func NewPutV1KnowledgeBaseByIdRequest(server string, id string, body PutV1KnowledgeBaseByIdJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPutV1KnowledgeBaseByIdRequestWithBody(server, id, "application/json", bodyReader)
+}
+
+// NewPutV1KnowledgeBaseByIdRequestWithBody constructs an http.Request for the PutV1KnowledgeBaseById method, with any body, and a specified content type
+func NewPutV1KnowledgeBaseByIdRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/knowledge-base/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPut, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
 
 	return req, nil
 }
@@ -107435,7 +109770,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1KnowledgeBaseWithBodyWithResponse Create a knowledge base
 	//
-	// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64` — the file is decoded server-side, stored in S3, and (for PDFs) text-extracted inline before the response returns.
+	// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64`: the file is decoded server-side, stored, and (for PDFs) text-extracted before the response returns. URL sources require `url`, a public page that is read into markdown before the response returns.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -107444,12 +109779,21 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1KnowledgeBaseWithResponse Create a knowledge base
 	//
-	// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64` — the file is decoded server-side, stored in S3, and (for PDFs) text-extracted inline before the response returns.
+	// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64`: the file is decoded server-side, stored, and (for PDFs) text-extracted before the response returns. URL sources require `url`, a public page that is read into markdown before the response returns.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with POST /v1/knowledge-base (the `PostV1KnowledgeBase` operationId).
 	PostV1KnowledgeBaseWithResponse(ctx context.Context, body PostV1KnowledgeBaseJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1KnowledgeBaseResponse, error)
+
+	// DeleteV1KnowledgeBaseByIdWithResponse Delete a knowledge base
+	//
+	// Deletes a knowledge base. Metrics stop receiving it at once. Published agents keep the copy they were published with; publishing an agent that still uses it fails until it is removed from that agent.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with DELETE /v1/knowledge-base/{id} (the `DeleteV1KnowledgeBaseById` operationId).
+	DeleteV1KnowledgeBaseByIdWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DeleteV1KnowledgeBaseByIdResponse, error)
 
 	// GetV1KnowledgeBaseByIdWithResponse Get a knowledge base
 	//
@@ -107459,6 +109803,24 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with GET /v1/knowledge-base/{id} (the `GetV1KnowledgeBaseById` operationId).
 	GetV1KnowledgeBaseByIdWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*GetV1KnowledgeBaseByIdResponse, error)
+
+	// PutV1KnowledgeBaseByIdWithBodyWithResponse Update a knowledge base
+	//
+	// Changes the name, the description, or the content of a knowledge base. Content can be replaced for TEXT, JSON and URL knowledge bases, not FILE ones. Agents keep reading the copy they were published with until they are published again; metrics read the new content at once.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /v1/knowledge-base/{id} (the `PutV1KnowledgeBaseById` operationId).
+	PutV1KnowledgeBaseByIdWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1KnowledgeBaseByIdResponse, error)
+
+	// PutV1KnowledgeBaseByIdWithResponse Update a knowledge base
+	//
+	// Changes the name, the description, or the content of a knowledge base. Content can be replaced for TEXT, JSON and URL knowledge bases, not FILE ones. Agents keep reading the copy they were published with until they are published again; metrics read the new content at once.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /v1/knowledge-base/{id} (the `PutV1KnowledgeBaseById` operationId).
+	PutV1KnowledgeBaseByIdWithResponse(ctx context.Context, id string, body PutV1KnowledgeBaseByIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1KnowledgeBaseByIdResponse, error)
 
 	// GetV1LiveReportWithResponse List live reports
 	//
@@ -109483,7 +111845,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1ToolWithBodyWithResponse Create a tool
 	//
-	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, or `mcp` for it to call a tool on an MCP server connected to the project. Header values are returned on read, so keep secrets out of them.
+	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -109492,7 +111854,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1ToolWithResponse Create a tool
 	//
-	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, or `mcp` for it to call a tool on an MCP server connected to the project. Header values are returned on read, so keep secrets out of them.
+	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -109517,7 +111879,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1ToolByToolIdWithBodyWithResponse Update a tool
 	//
-	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar and MCP tool. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar or mcp makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -109526,7 +111888,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1ToolByToolIdWithResponse Update a tool
 	//
-	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar and MCP tool. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar or mcp makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -125089,6 +127451,12 @@ type GetV1KnowledgeBaseResponse struct {
 			// Id Unique identifier of the knowledge base.
 			Id openapi_types.UUID `json:"id"`
 
+			// IndexFailed Writing the search index of the current content failed. Saving or uploading the content again retries it.
+			IndexFailed bool `json:"indexFailed"`
+
+			// Indexed Whether the current content can be searched. Agents search every knowledge base they use, so publishing an agent with it waits until this is true.
+			Indexed bool `json:"indexed"`
+
 			// MimeType For FILE source: the mime type of the uploaded file. Null for TEXT/JSON/URL.
 			MimeType *string `json:"mimeType"`
 
@@ -125147,6 +127515,12 @@ func (r GetV1KnowledgeBaseResponse) GetJSON200() *struct {
 
 		// Id Unique identifier of the knowledge base.
 		Id openapi_types.UUID `json:"id"`
+
+		// IndexFailed Writing the search index of the current content failed. Saving or uploading the content again retries it.
+		IndexFailed bool `json:"indexFailed"`
+
+		// Indexed Whether the current content can be searched. Agents search every knowledge base they use, so publishing an agent with it waits until this is true.
+		Indexed bool `json:"indexed"`
 
 		// MimeType For FILE source: the mime type of the uploaded file. Null for TEXT/JSON/URL.
 		MimeType *string `json:"mimeType"`
@@ -125227,7 +127601,7 @@ type PostV1KnowledgeBaseResponse struct {
 	HTTPResponse *http.Response
 	// JSON201 the response for an HTTP 201 `application/json` response
 	JSON201 *struct {
-		// Data A customer-uploaded reference document attached to custom metrics as ground truth at evaluation time.
+		// Data A customer-uploaded reference document. Agents answer from it, and metrics use it as ground truth at evaluation time.
 		Data struct {
 			// ByteSize Size of the content the model will read at evaluation time. For FILE this is the EXTRACTED text size, not the original PDF size.
 			ByteSize int `json:"byteSize"`
@@ -125246,6 +127620,12 @@ type PostV1KnowledgeBaseResponse struct {
 
 			// Id Unique identifier of the knowledge base.
 			Id openapi_types.UUID `json:"id"`
+
+			// IndexFailed Writing the search index of the current content failed. Saving or uploading the content again retries it.
+			IndexFailed bool `json:"indexFailed"`
+
+			// Indexed Whether the current content can be searched. Agents search every knowledge base they use, so publishing an agent with it waits until this is true.
+			Indexed bool `json:"indexed"`
 
 			// MimeType For FILE source: the mime type of the uploaded file. Null for TEXT/JSON/URL.
 			MimeType *string `json:"mimeType"`
@@ -125279,7 +127659,7 @@ type PostV1KnowledgeBaseResponse struct {
 
 // GetJSON201 returns the response for an HTTP 201 `application/json` response
 func (r PostV1KnowledgeBaseResponse) GetJSON201() *struct {
-	// Data A customer-uploaded reference document attached to custom metrics as ground truth at evaluation time.
+	// Data A customer-uploaded reference document. Agents answer from it, and metrics use it as ground truth at evaluation time.
 	Data struct {
 		// ByteSize Size of the content the model will read at evaluation time. For FILE this is the EXTRACTED text size, not the original PDF size.
 		ByteSize int `json:"byteSize"`
@@ -125298,6 +127678,12 @@ func (r PostV1KnowledgeBaseResponse) GetJSON201() *struct {
 
 		// Id Unique identifier of the knowledge base.
 		Id openapi_types.UUID `json:"id"`
+
+		// IndexFailed Writing the search index of the current content failed. Saving or uploading the content again retries it.
+		IndexFailed bool `json:"indexFailed"`
+
+		// Indexed Whether the current content can be searched. Agents search every knowledge base they use, so publishing an agent with it waits until this is true.
+		Indexed bool `json:"indexed"`
 
 		// MimeType For FILE source: the mime type of the uploaded file. Null for TEXT/JSON/URL.
 		MimeType *string `json:"mimeType"`
@@ -125368,12 +127754,88 @@ func (r PostV1KnowledgeBaseResponse) ContentType() string {
 	return ""
 }
 
+type DeleteV1KnowledgeBaseByIdResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data struct {
+			Deleted DeleteV1KnowledgeBaseById200JSONResponseBodyDataDeleted `json:"deleted"`
+
+			// Id The deleted knowledge base.
+			Id openapi_types.UUID `json:"id"`
+		} `json:"data"`
+	}
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r DeleteV1KnowledgeBaseByIdResponse) GetJSON200() *struct {
+	Data struct {
+		Deleted DeleteV1KnowledgeBaseById200JSONResponseBodyDataDeleted `json:"deleted"`
+
+		// Id The deleted knowledge base.
+		Id openapi_types.UUID `json:"id"`
+	} `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r DeleteV1KnowledgeBaseByIdResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r DeleteV1KnowledgeBaseByIdResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r DeleteV1KnowledgeBaseByIdResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r DeleteV1KnowledgeBaseByIdResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r DeleteV1KnowledgeBaseByIdResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DeleteV1KnowledgeBaseByIdResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r DeleteV1KnowledgeBaseByIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type GetV1KnowledgeBaseByIdResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	// JSON200 the response for an HTTP 200 `application/json` response
 	JSON200 *struct {
-		// Data A customer-uploaded reference document attached to custom metrics as ground truth at evaluation time.
+		// Data A customer-uploaded reference document. Agents answer from it, and metrics use it as ground truth at evaluation time.
 		Data struct {
 			// ByteSize Size of the content the model will read at evaluation time. For FILE this is the EXTRACTED text size, not the original PDF size.
 			ByteSize int `json:"byteSize"`
@@ -125392,6 +127854,12 @@ type GetV1KnowledgeBaseByIdResponse struct {
 
 			// Id Unique identifier of the knowledge base.
 			Id openapi_types.UUID `json:"id"`
+
+			// IndexFailed Writing the search index of the current content failed. Saving or uploading the content again retries it.
+			IndexFailed bool `json:"indexFailed"`
+
+			// Indexed Whether the current content can be searched. Agents search every knowledge base they use, so publishing an agent with it waits until this is true.
+			Indexed bool `json:"indexed"`
 
 			// MimeType For FILE source: the mime type of the uploaded file. Null for TEXT/JSON/URL.
 			MimeType *string `json:"mimeType"`
@@ -125425,7 +127893,7 @@ type GetV1KnowledgeBaseByIdResponse struct {
 
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
 func (r GetV1KnowledgeBaseByIdResponse) GetJSON200() *struct {
-	// Data A customer-uploaded reference document attached to custom metrics as ground truth at evaluation time.
+	// Data A customer-uploaded reference document. Agents answer from it, and metrics use it as ground truth at evaluation time.
 	Data struct {
 		// ByteSize Size of the content the model will read at evaluation time. For FILE this is the EXTRACTED text size, not the original PDF size.
 		ByteSize int `json:"byteSize"`
@@ -125444,6 +127912,12 @@ func (r GetV1KnowledgeBaseByIdResponse) GetJSON200() *struct {
 
 		// Id Unique identifier of the knowledge base.
 		Id openapi_types.UUID `json:"id"`
+
+		// IndexFailed Writing the search index of the current content failed. Saving or uploading the content again retries it.
+		IndexFailed bool `json:"indexFailed"`
+
+		// Indexed Whether the current content can be searched. Agents search every knowledge base they use, so publishing an agent with it waits until this is true.
+		Indexed bool `json:"indexed"`
 
 		// MimeType For FILE source: the mime type of the uploaded file. Null for TEXT/JSON/URL.
 		MimeType *string `json:"mimeType"`
@@ -125508,6 +127982,171 @@ func (r GetV1KnowledgeBaseByIdResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r GetV1KnowledgeBaseByIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PutV1KnowledgeBaseByIdResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data A customer-uploaded reference document. Agents answer from it, and metrics use it as ground truth at evaluation time.
+		Data struct {
+			// ByteSize Size of the content the model will read at evaluation time. For FILE this is the EXTRACTED text size, not the original PDF size.
+			ByteSize int `json:"byteSize"`
+
+			// ContentHash SHA-256 of the content. Stable across whitespace-equivalent edits for JSON (pretty-printed before hashing). Use it to detect change without diffing the content.
+			ContentHash *string `json:"contentHash"`
+
+			// CreatedAt Creation timestamp in ISO 8601 format.
+			CreatedAt string `json:"createdAt"`
+
+			// Description Optional customer-supplied description.
+			Description *string `json:"description"`
+
+			// ErrorMessage When `status` is FAILED, the reason. Null otherwise.
+			ErrorMessage *string `json:"errorMessage"`
+
+			// Id Unique identifier of the knowledge base.
+			Id openapi_types.UUID `json:"id"`
+
+			// IndexFailed Writing the search index of the current content failed. Saving or uploading the content again retries it.
+			IndexFailed bool `json:"indexFailed"`
+
+			// Indexed Whether the current content can be searched. Agents search every knowledge base they use, so publishing an agent with it waits until this is true.
+			Indexed bool `json:"indexed"`
+
+			// MimeType For FILE source: the mime type of the uploaded file. Null for TEXT/JSON/URL.
+			MimeType *string `json:"mimeType"`
+
+			// Name Customer-supplied name. Unique within the project.
+			Name string `json:"name"`
+
+			// OriginalFilename For FILE source: the customer-supplied filename. Null for TEXT/JSON/URL.
+			OriginalFilename *string `json:"originalFilename"`
+
+			// SourceType How the knowledge base content was provided. TEXT/JSON are stored as-is; FILE was uploaded and its text content extracted (PDF → text); URL was scraped from a webpage into markdown.
+			SourceType PutV1KnowledgeBaseById200JSONResponseBodyDataSourceType `json:"sourceType"`
+
+			// SourceUrl For URL source: the page that was scraped into markdown. Null for TEXT/JSON/FILE.
+			SourceUrl *string `json:"sourceUrl"`
+
+			// Status Lifecycle of the knowledge base. READY means the content is available to metrics. PROCESSING is set during PDF text extraction. FAILED means extraction errored — see `errorMessage`.
+			Status PutV1KnowledgeBaseById200JSONResponseBodyDataStatus `json:"status"`
+
+			// UpdatedAt Last update timestamp in ISO 8601 format.
+			UpdatedAt string `json:"updatedAt"`
+		} `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PutV1KnowledgeBaseByIdResponse) GetJSON200() *struct {
+	// Data A customer-uploaded reference document. Agents answer from it, and metrics use it as ground truth at evaluation time.
+	Data struct {
+		// ByteSize Size of the content the model will read at evaluation time. For FILE this is the EXTRACTED text size, not the original PDF size.
+		ByteSize int `json:"byteSize"`
+
+		// ContentHash SHA-256 of the content. Stable across whitespace-equivalent edits for JSON (pretty-printed before hashing). Use it to detect change without diffing the content.
+		ContentHash *string `json:"contentHash"`
+
+		// CreatedAt Creation timestamp in ISO 8601 format.
+		CreatedAt string `json:"createdAt"`
+
+		// Description Optional customer-supplied description.
+		Description *string `json:"description"`
+
+		// ErrorMessage When `status` is FAILED, the reason. Null otherwise.
+		ErrorMessage *string `json:"errorMessage"`
+
+		// Id Unique identifier of the knowledge base.
+		Id openapi_types.UUID `json:"id"`
+
+		// IndexFailed Writing the search index of the current content failed. Saving or uploading the content again retries it.
+		IndexFailed bool `json:"indexFailed"`
+
+		// Indexed Whether the current content can be searched. Agents search every knowledge base they use, so publishing an agent with it waits until this is true.
+		Indexed bool `json:"indexed"`
+
+		// MimeType For FILE source: the mime type of the uploaded file. Null for TEXT/JSON/URL.
+		MimeType *string `json:"mimeType"`
+
+		// Name Customer-supplied name. Unique within the project.
+		Name string `json:"name"`
+
+		// OriginalFilename For FILE source: the customer-supplied filename. Null for TEXT/JSON/URL.
+		OriginalFilename *string `json:"originalFilename"`
+
+		// SourceType How the knowledge base content was provided. TEXT/JSON are stored as-is; FILE was uploaded and its text content extracted (PDF → text); URL was scraped from a webpage into markdown.
+		SourceType PutV1KnowledgeBaseById200JSONResponseBodyDataSourceType `json:"sourceType"`
+
+		// SourceUrl For URL source: the page that was scraped into markdown. Null for TEXT/JSON/FILE.
+		SourceUrl *string `json:"sourceUrl"`
+
+		// Status Lifecycle of the knowledge base. READY means the content is available to metrics. PROCESSING is set during PDF text extraction. FAILED means extraction errored — see `errorMessage`.
+		Status PutV1KnowledgeBaseById200JSONResponseBodyDataStatus `json:"status"`
+
+		// UpdatedAt Last update timestamp in ISO 8601 format.
+		UpdatedAt string `json:"updatedAt"`
+	} `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PutV1KnowledgeBaseByIdResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PutV1KnowledgeBaseByIdResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PutV1KnowledgeBaseByIdResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PutV1KnowledgeBaseByIdResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PutV1KnowledgeBaseByIdResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PutV1KnowledgeBaseByIdResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PutV1KnowledgeBaseByIdResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PutV1KnowledgeBaseByIdResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -142053,7 +144692,7 @@ func (c *ClientWithResponses) GetV1KnowledgeBaseWithResponse(ctx context.Context
 
 // PostV1KnowledgeBaseWithBodyWithResponse Create a knowledge base
 //
-// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64` — the file is decoded server-side, stored in S3, and (for PDFs) text-extracted inline before the response returns.
+// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64`: the file is decoded server-side, stored, and (for PDFs) text-extracted before the response returns. URL sources require `url`, a public page that is read into markdown before the response returns.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -142068,7 +144707,7 @@ func (c *ClientWithResponses) PostV1KnowledgeBaseWithBodyWithResponse(ctx contex
 
 // PostV1KnowledgeBaseWithResponse Create a knowledge base
 //
-// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64` — the file is decoded server-side, stored in S3, and (for PDFs) text-extracted inline before the response returns.
+// Creates a knowledge base. TEXT and JSON sources accept inline `content`. FILE sources require `filename`, `mimeType`, and base64-encoded `contentBase64`: the file is decoded server-side, stored, and (for PDFs) text-extracted before the response returns. URL sources require `url`, a public page that is read into markdown before the response returns.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -142079,6 +144718,21 @@ func (c *ClientWithResponses) PostV1KnowledgeBaseWithResponse(ctx context.Contex
 		return nil, err
 	}
 	return ParsePostV1KnowledgeBaseResponse(rsp)
+}
+
+// DeleteV1KnowledgeBaseByIdWithResponse Delete a knowledge base
+//
+// Deletes a knowledge base. Metrics stop receiving it at once. Published agents keep the copy they were published with; publishing an agent that still uses it fails until it is removed from that agent.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/knowledge-base/{id} (the `DeleteV1KnowledgeBaseById` operationId).
+func (c *ClientWithResponses) DeleteV1KnowledgeBaseByIdWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DeleteV1KnowledgeBaseByIdResponse, error) {
+	rsp, err := c.DeleteV1KnowledgeBaseById(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDeleteV1KnowledgeBaseByIdResponse(rsp)
 }
 
 // GetV1KnowledgeBaseByIdWithResponse Get a knowledge base
@@ -142094,6 +144748,36 @@ func (c *ClientWithResponses) GetV1KnowledgeBaseByIdWithResponse(ctx context.Con
 		return nil, err
 	}
 	return ParseGetV1KnowledgeBaseByIdResponse(rsp)
+}
+
+// PutV1KnowledgeBaseByIdWithBodyWithResponse Update a knowledge base
+//
+// Changes the name, the description, or the content of a knowledge base. Content can be replaced for TEXT, JSON and URL knowledge bases, not FILE ones. Agents keep reading the copy they were published with until they are published again; metrics read the new content at once.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/knowledge-base/{id} (the `PutV1KnowledgeBaseById` operationId).
+func (c *ClientWithResponses) PutV1KnowledgeBaseByIdWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1KnowledgeBaseByIdResponse, error) {
+	rsp, err := c.PutV1KnowledgeBaseByIdWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePutV1KnowledgeBaseByIdResponse(rsp)
+}
+
+// PutV1KnowledgeBaseByIdWithResponse Update a knowledge base
+//
+// Changes the name, the description, or the content of a knowledge base. Content can be replaced for TEXT, JSON and URL knowledge bases, not FILE ones. Agents keep reading the copy they were published with until they are published again; metrics read the new content at once.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/knowledge-base/{id} (the `PutV1KnowledgeBaseById` operationId).
+func (c *ClientWithResponses) PutV1KnowledgeBaseByIdWithResponse(ctx context.Context, id string, body PutV1KnowledgeBaseByIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1KnowledgeBaseByIdResponse, error) {
+	rsp, err := c.PutV1KnowledgeBaseById(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePutV1KnowledgeBaseByIdResponse(rsp)
 }
 
 // GetV1LiveReportWithResponse List live reports
@@ -145258,7 +147942,7 @@ func (c *ClientWithResponses) GetV1ToolWithResponse(ctx context.Context, params 
 
 // PostV1ToolWithBodyWithResponse Create a tool
 //
-// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, or `mcp` for it to call a tool on an MCP server connected to the project. Header values are returned on read, so keep secrets out of them.
+// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -145273,7 +147957,7 @@ func (c *ClientWithResponses) PostV1ToolWithBodyWithResponse(ctx context.Context
 
 // PostV1ToolWithResponse Create a tool
 //
-// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, or `mcp` for it to call a tool on an MCP server connected to the project. Header values are returned on read, so keep secrets out of them.
+// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -145316,7 +148000,7 @@ func (c *ClientWithResponses) GetV1ToolByToolIdWithResponse(ctx context.Context,
 
 // PutV1ToolByToolIdWithBodyWithResponse Update a tool
 //
-// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar and MCP tool. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar or mcp makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -145331,7 +148015,7 @@ func (c *ClientWithResponses) PutV1ToolByToolIdWithBodyWithResponse(ctx context.
 
 // PutV1ToolByToolIdWithResponse Update a tool
 //
-// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar and MCP tool. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar or mcp makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -156348,6 +159032,12 @@ func ParseGetV1KnowledgeBaseResponse(rsp *http.Response) (*GetV1KnowledgeBaseRes
 				// Id Unique identifier of the knowledge base.
 				Id openapi_types.UUID `json:"id"`
 
+				// IndexFailed Writing the search index of the current content failed. Saving or uploading the content again retries it.
+				IndexFailed bool `json:"indexFailed"`
+
+				// Indexed Whether the current content can be searched. Agents search every knowledge base they use, so publishing an agent with it waits until this is true.
+				Indexed bool `json:"indexed"`
+
 				// MimeType For FILE source: the mime type of the uploaded file. Null for TEXT/JSON/URL.
 				MimeType *string `json:"mimeType"`
 
@@ -156420,7 +159110,7 @@ func ParsePostV1KnowledgeBaseResponse(rsp *http.Response) (*PostV1KnowledgeBaseR
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
 		var dest struct {
-			// Data A customer-uploaded reference document attached to custom metrics as ground truth at evaluation time.
+			// Data A customer-uploaded reference document. Agents answer from it, and metrics use it as ground truth at evaluation time.
 			Data struct {
 				// ByteSize Size of the content the model will read at evaluation time. For FILE this is the EXTRACTED text size, not the original PDF size.
 				ByteSize int `json:"byteSize"`
@@ -156439,6 +159129,12 @@ func ParsePostV1KnowledgeBaseResponse(rsp *http.Response) (*PostV1KnowledgeBaseR
 
 				// Id Unique identifier of the knowledge base.
 				Id openapi_types.UUID `json:"id"`
+
+				// IndexFailed Writing the search index of the current content failed. Saving or uploading the content again retries it.
+				IndexFailed bool `json:"indexFailed"`
+
+				// Indexed Whether the current content can be searched. Agents search every knowledge base they use, so publishing an agent with it waits until this is true.
+				Indexed bool `json:"indexed"`
 
 				// MimeType For FILE source: the mime type of the uploaded file. Null for TEXT/JSON/URL.
 				MimeType *string `json:"mimeType"`
@@ -156493,6 +159189,60 @@ func ParsePostV1KnowledgeBaseResponse(rsp *http.Response) (*PostV1KnowledgeBaseR
 	return response, nil
 }
 
+// ParseDeleteV1KnowledgeBaseByIdResponse parses an HTTP response from a DeleteV1KnowledgeBaseByIdWithResponse call
+func ParseDeleteV1KnowledgeBaseByIdResponse(rsp *http.Response) (*DeleteV1KnowledgeBaseByIdResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DeleteV1KnowledgeBaseByIdResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data struct {
+				Deleted DeleteV1KnowledgeBaseById200JSONResponseBodyDataDeleted `json:"deleted"`
+
+				// Id The deleted knowledge base.
+				Id openapi_types.UUID `json:"id"`
+			} `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseGetV1KnowledgeBaseByIdResponse parses an HTTP response from a GetV1KnowledgeBaseByIdWithResponse call
 func ParseGetV1KnowledgeBaseByIdResponse(rsp *http.Response) (*GetV1KnowledgeBaseByIdResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -156509,7 +159259,7 @@ func ParseGetV1KnowledgeBaseByIdResponse(rsp *http.Response) (*GetV1KnowledgeBas
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest struct {
-			// Data A customer-uploaded reference document attached to custom metrics as ground truth at evaluation time.
+			// Data A customer-uploaded reference document. Agents answer from it, and metrics use it as ground truth at evaluation time.
 			Data struct {
 				// ByteSize Size of the content the model will read at evaluation time. For FILE this is the EXTRACTED text size, not the original PDF size.
 				ByteSize int `json:"byteSize"`
@@ -156528,6 +159278,12 @@ func ParseGetV1KnowledgeBaseByIdResponse(rsp *http.Response) (*GetV1KnowledgeBas
 
 				// Id Unique identifier of the knowledge base.
 				Id openapi_types.UUID `json:"id"`
+
+				// IndexFailed Writing the search index of the current content failed. Saving or uploading the content again retries it.
+				IndexFailed bool `json:"indexFailed"`
+
+				// Indexed Whether the current content can be searched. Agents search every knowledge base they use, so publishing an agent with it waits until this is true.
+				Indexed bool `json:"indexed"`
 
 				// MimeType For FILE source: the mime type of the uploaded file. Null for TEXT/JSON/URL.
 				MimeType *string `json:"mimeType"`
@@ -156555,6 +159311,108 @@ func ParseGetV1KnowledgeBaseByIdResponse(rsp *http.Response) (*GetV1KnowledgeBas
 			return nil, err
 		}
 		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePutV1KnowledgeBaseByIdResponse parses an HTTP response from a PutV1KnowledgeBaseByIdWithResponse call
+func ParsePutV1KnowledgeBaseByIdResponse(rsp *http.Response) (*PutV1KnowledgeBaseByIdResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PutV1KnowledgeBaseByIdResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data A customer-uploaded reference document. Agents answer from it, and metrics use it as ground truth at evaluation time.
+			Data struct {
+				// ByteSize Size of the content the model will read at evaluation time. For FILE this is the EXTRACTED text size, not the original PDF size.
+				ByteSize int `json:"byteSize"`
+
+				// ContentHash SHA-256 of the content. Stable across whitespace-equivalent edits for JSON (pretty-printed before hashing). Use it to detect change without diffing the content.
+				ContentHash *string `json:"contentHash"`
+
+				// CreatedAt Creation timestamp in ISO 8601 format.
+				CreatedAt string `json:"createdAt"`
+
+				// Description Optional customer-supplied description.
+				Description *string `json:"description"`
+
+				// ErrorMessage When `status` is FAILED, the reason. Null otherwise.
+				ErrorMessage *string `json:"errorMessage"`
+
+				// Id Unique identifier of the knowledge base.
+				Id openapi_types.UUID `json:"id"`
+
+				// IndexFailed Writing the search index of the current content failed. Saving or uploading the content again retries it.
+				IndexFailed bool `json:"indexFailed"`
+
+				// Indexed Whether the current content can be searched. Agents search every knowledge base they use, so publishing an agent with it waits until this is true.
+				Indexed bool `json:"indexed"`
+
+				// MimeType For FILE source: the mime type of the uploaded file. Null for TEXT/JSON/URL.
+				MimeType *string `json:"mimeType"`
+
+				// Name Customer-supplied name. Unique within the project.
+				Name string `json:"name"`
+
+				// OriginalFilename For FILE source: the customer-supplied filename. Null for TEXT/JSON/URL.
+				OriginalFilename *string `json:"originalFilename"`
+
+				// SourceType How the knowledge base content was provided. TEXT/JSON are stored as-is; FILE was uploaded and its text content extracted (PDF → text); URL was scraped from a webpage into markdown.
+				SourceType PutV1KnowledgeBaseById200JSONResponseBodyDataSourceType `json:"sourceType"`
+
+				// SourceUrl For URL source: the page that was scraped into markdown. Null for TEXT/JSON/FILE.
+				SourceUrl *string `json:"sourceUrl"`
+
+				// Status Lifecycle of the knowledge base. READY means the content is available to metrics. PROCESSING is set during PDF text extraction. FAILED means extraction errored — see `errorMessage`.
+				Status PutV1KnowledgeBaseById200JSONResponseBodyDataStatus `json:"status"`
+
+				// UpdatedAt Last update timestamp in ISO 8601 format.
+				UpdatedAt string `json:"updatedAt"`
+			} `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
 		var dest ErrorResponse

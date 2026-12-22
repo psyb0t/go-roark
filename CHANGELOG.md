@@ -2,6 +2,15 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.40.0, 2026-12-22
+
+- Added knowledge base update and delete: `PutV1KnowledgeBaseById` (plus `WithBody` and `WithResponse` variants, with `PutV1KnowledgeBaseByIdJSONRequestBody`) and `DeleteV1KnowledgeBaseById` with `DeleteV1KnowledgeBaseByIdWithResponse`. All are also added to `ClientInterface` and `ClientWithResponsesInterface`, so custom implementations of those interfaces must add them.
+- Changed the inline `Data` structs of `GetV1KnowledgeBaseResponse`, `GetV1KnowledgeBaseByIdResponse` and `PostV1KnowledgeBaseResponse` (`JSON200`, `JSON201` and their getters), which now include `Indexed` and `IndexFailed`.
+- Added `KnowledgeBases` on `AgentConfig`, `AgentVersionResponse` and the `UpdateAgentDraftInput.Settings` struct, with the new `AgentKnowledgeBaseInput` and `AgentVersionKnowledgeBase` types. The inline `Settings` struct type changed, so code that builds it from a named struct type must be checked.
+- Added `KnowledgeBaseConfig` as a resource variant with `FromKnowledgeBaseConfig` and `MergeKnowledgeBaseConfig` on `ProjectConfig_Resources_Item` and `ConfigBundleResources0`.
+- Added the call transfer webhooks `CallTransferStartedWebhook`, `CallTransferConnectedWebhook` and `CallTransferFailedWebhook`, with `From` and `Merge` methods on `WebhookEventJSONBody`.
+- Added the tool handler variant `ToolHandler2` with `FromToolHandler2` and `MergeToolHandler2` on `ToolHandler`, and the new `ToolTransferBody` type.
+
 ## v0.39.0, 2026-12-21
 
 - Changed `PostV1AutoimproveJobByJobIdRollback`, `PostV1AutoimproveJobByJobIdRollbackWithResponse` and `NewPostV1AutoimproveJobByJobIdRollbackRequest` to take a request body of the new type `PostV1AutoimproveJobByJobIdRollbackJSONRequestBody` (an alias of `RollBackAutoimproveJobInput`, which has an optional `ReopenIssue`). Existing callers must pass the new argument. Custom implementations of `ClientInterface` and `ClientWithResponsesInterface` must update the signature and add the new `WithBody` methods.

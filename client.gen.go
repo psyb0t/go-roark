@@ -34,6 +34,24 @@ func (e AgentCascadeModelConfigType) Valid() bool {
 	}
 }
 
+// Defines values for AgentConfigAutoimproveAutopilot.
+const (
+	AgentConfigAutoimproveAutopilotOFF     AgentConfigAutoimproveAutopilot = "OFF"
+	AgentConfigAutoimproveAutopilotPREPARE AgentConfigAutoimproveAutopilot = "PREPARE"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigAutoimproveAutopilot enum.
+func (e AgentConfigAutoimproveAutopilot) Valid() bool {
+	switch e {
+	case AgentConfigAutoimproveAutopilotOFF:
+		return true
+	case AgentConfigAutoimproveAutopilotPREPARE:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentConfigAutoimproveLocked.
 const (
 	AgentConfigAutoimproveLockedCALLSETTINGS AgentConfigAutoimproveLocked = "CALL_SETTINGS"
@@ -14497,6 +14515,99 @@ func (e IssueDetailStatus) Valid() bool {
 	}
 }
 
+// Defines values for IssueMarkedNotAnIssueScope.
+const (
+	IssueMarkedNotAnIssueScopeLIVE      IssueMarkedNotAnIssueScope = "LIVE"
+	IssueMarkedNotAnIssueScopeSIMULATED IssueMarkedNotAnIssueScope = "SIMULATED"
+)
+
+// Valid indicates whether the value is a known member of the IssueMarkedNotAnIssueScope enum.
+func (e IssueMarkedNotAnIssueScope) Valid() bool {
+	switch e {
+	case IssueMarkedNotAnIssueScopeLIVE:
+		return true
+	case IssueMarkedNotAnIssueScopeSIMULATED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for IssueMarkedNotAnIssueSeverity.
+const (
+	IssueMarkedNotAnIssueSeverityCRITICAL IssueMarkedNotAnIssueSeverity = "CRITICAL"
+	IssueMarkedNotAnIssueSeverityHIGH     IssueMarkedNotAnIssueSeverity = "HIGH"
+	IssueMarkedNotAnIssueSeverityLOW      IssueMarkedNotAnIssueSeverity = "LOW"
+	IssueMarkedNotAnIssueSeverityMEDIUM   IssueMarkedNotAnIssueSeverity = "MEDIUM"
+)
+
+// Valid indicates whether the value is a known member of the IssueMarkedNotAnIssueSeverity enum.
+func (e IssueMarkedNotAnIssueSeverity) Valid() bool {
+	switch e {
+	case IssueMarkedNotAnIssueSeverityCRITICAL:
+		return true
+	case IssueMarkedNotAnIssueSeverityHIGH:
+		return true
+	case IssueMarkedNotAnIssueSeverityLOW:
+		return true
+	case IssueMarkedNotAnIssueSeverityMEDIUM:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for IssueMarkedNotAnIssueSource.
+const (
+	IssueMarkedNotAnIssueSourceAGENT           IssueMarkedNotAnIssueSource = "AGENT"
+	IssueMarkedNotAnIssueSourceAPI             IssueMarkedNotAnIssueSource = "API"
+	IssueMarkedNotAnIssueSourceMANUAL          IssueMarkedNotAnIssueSource = "MANUAL"
+	IssueMarkedNotAnIssueSourceSINGLECALLALERT IssueMarkedNotAnIssueSource = "SINGLE_CALL_ALERT"
+	IssueMarkedNotAnIssueSourceTRACEFAILURE    IssueMarkedNotAnIssueSource = "TRACE_FAILURE"
+	IssueMarkedNotAnIssueSourceTRENDALERT      IssueMarkedNotAnIssueSource = "TREND_ALERT"
+)
+
+// Valid indicates whether the value is a known member of the IssueMarkedNotAnIssueSource enum.
+func (e IssueMarkedNotAnIssueSource) Valid() bool {
+	switch e {
+	case IssueMarkedNotAnIssueSourceAGENT:
+		return true
+	case IssueMarkedNotAnIssueSourceAPI:
+		return true
+	case IssueMarkedNotAnIssueSourceMANUAL:
+		return true
+	case IssueMarkedNotAnIssueSourceSINGLECALLALERT:
+		return true
+	case IssueMarkedNotAnIssueSourceTRACEFAILURE:
+		return true
+	case IssueMarkedNotAnIssueSourceTRENDALERT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for IssueMarkedNotAnIssueStatus.
+const (
+	IssueMarkedNotAnIssueStatusACKED    IssueMarkedNotAnIssueStatus = "ACKED"
+	IssueMarkedNotAnIssueStatusOPEN     IssueMarkedNotAnIssueStatus = "OPEN"
+	IssueMarkedNotAnIssueStatusRESOLVED IssueMarkedNotAnIssueStatus = "RESOLVED"
+)
+
+// Valid indicates whether the value is a known member of the IssueMarkedNotAnIssueStatus enum.
+func (e IssueMarkedNotAnIssueStatus) Valid() bool {
+	switch e {
+	case IssueMarkedNotAnIssueStatusACKED:
+		return true
+	case IssueMarkedNotAnIssueStatusOPEN:
+		return true
+	case IssueMarkedNotAnIssueStatusRESOLVED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for IssueOpenedWebhookDataSeverity.
 const (
 	IssueOpenedWebhookDataSeverityCRITICAL IssueOpenedWebhookDataSeverity = "CRITICAL"
@@ -14592,6 +14703,7 @@ const (
 	IssueResolutionReasonMANUAL         IssueResolutionReason = "MANUAL"
 	IssueResolutionReasonMERGED         IssueResolutionReason = "MERGED"
 	IssueResolutionReasonNOFAILURES     IssueResolutionReason = "NO_FAILURES"
+	IssueResolutionReasonNOTANISSUE     IssueResolutionReason = "NOT_AN_ISSUE"
 	IssueResolutionReasonQUIET          IssueResolutionReason = "QUIET"
 	IssueResolutionReasonREGRADED       IssueResolutionReason = "REGRADED"
 )
@@ -14616,6 +14728,8 @@ func (e IssueResolutionReason) Valid() bool {
 	case IssueResolutionReasonMERGED:
 		return true
 	case IssueResolutionReasonNOFAILURES:
+		return true
+	case IssueResolutionReasonNOTANISSUE:
 		return true
 	case IssueResolutionReasonQUIET:
 		return true
@@ -14704,6 +14818,24 @@ const (
 func (e IssueResolvedWebhookVersion) Valid() bool {
 	switch e {
 	case IssueResolvedWebhookVersionN10:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for IssueSetupKind.
+const (
+	IssueSetupKindCALENDAR   IssueSetupKind = "CALENDAR"
+	IssueSetupKindCONNECTION IssueSetupKind = "CONNECTION"
+)
+
+// Valid indicates whether the value is a known member of the IssueSetupKind enum.
+func (e IssueSetupKind) Valid() bool {
+	switch e {
+	case IssueSetupKindCALENDAR:
+		return true
+	case IssueSetupKindCONNECTION:
 		return true
 	default:
 		return false
@@ -31147,6 +31279,288 @@ func (e UsageReportCurrency) Valid() bool {
 	}
 }
 
+// Defines values for VoiceComplianceResponseAvailableJurisdictionsCode.
+const (
+	VoiceComplianceResponseAvailableJurisdictionsCodeAU   VoiceComplianceResponseAvailableJurisdictionsCode = "AU"
+	VoiceComplianceResponseAvailableJurisdictionsCodeCA   VoiceComplianceResponseAvailableJurisdictionsCode = "CA"
+	VoiceComplianceResponseAvailableJurisdictionsCodeEU   VoiceComplianceResponseAvailableJurisdictionsCode = "EU"
+	VoiceComplianceResponseAvailableJurisdictionsCodeGB   VoiceComplianceResponseAvailableJurisdictionsCode = "GB"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUS   VoiceComplianceResponseAvailableJurisdictionsCode = "US"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSCA VoiceComplianceResponseAvailableJurisdictionsCode = "US-CA"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSCO VoiceComplianceResponseAvailableJurisdictionsCode = "US-CO"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSCT VoiceComplianceResponseAvailableJurisdictionsCode = "US-CT"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSFL VoiceComplianceResponseAvailableJurisdictionsCode = "US-FL"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSIL VoiceComplianceResponseAvailableJurisdictionsCode = "US-IL"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSMA VoiceComplianceResponseAvailableJurisdictionsCode = "US-MA"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSMD VoiceComplianceResponseAvailableJurisdictionsCode = "US-MD"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSMT VoiceComplianceResponseAvailableJurisdictionsCode = "US-MT"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSNH VoiceComplianceResponseAvailableJurisdictionsCode = "US-NH"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSNV VoiceComplianceResponseAvailableJurisdictionsCode = "US-NV"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSPA VoiceComplianceResponseAvailableJurisdictionsCode = "US-PA"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSUT VoiceComplianceResponseAvailableJurisdictionsCode = "US-UT"
+	VoiceComplianceResponseAvailableJurisdictionsCodeUSWA VoiceComplianceResponseAvailableJurisdictionsCode = "US-WA"
+)
+
+// Valid indicates whether the value is a known member of the VoiceComplianceResponseAvailableJurisdictionsCode enum.
+func (e VoiceComplianceResponseAvailableJurisdictionsCode) Valid() bool {
+	switch e {
+	case VoiceComplianceResponseAvailableJurisdictionsCodeAU:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeCA:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeEU:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeGB:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUS:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSCA:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSCO:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSCT:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSFL:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSIL:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSMA:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSMD:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSMT:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSNH:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSNV:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSPA:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSUT:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsCodeUSWA:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for VoiceComplianceResponseAvailableJurisdictionsKind.
+const (
+	VoiceComplianceResponseAvailableJurisdictionsKindCOUNTRY VoiceComplianceResponseAvailableJurisdictionsKind = "COUNTRY"
+	VoiceComplianceResponseAvailableJurisdictionsKindREGION  VoiceComplianceResponseAvailableJurisdictionsKind = "REGION"
+	VoiceComplianceResponseAvailableJurisdictionsKindSTATE   VoiceComplianceResponseAvailableJurisdictionsKind = "STATE"
+)
+
+// Valid indicates whether the value is a known member of the VoiceComplianceResponseAvailableJurisdictionsKind enum.
+func (e VoiceComplianceResponseAvailableJurisdictionsKind) Valid() bool {
+	switch e {
+	case VoiceComplianceResponseAvailableJurisdictionsKindCOUNTRY:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsKindREGION:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsKindSTATE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for VoiceComplianceResponseAvailableJurisdictionsParentCode.
+const (
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeAU   VoiceComplianceResponseAvailableJurisdictionsParentCode = "AU"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeCA   VoiceComplianceResponseAvailableJurisdictionsParentCode = "CA"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeEU   VoiceComplianceResponseAvailableJurisdictionsParentCode = "EU"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeGB   VoiceComplianceResponseAvailableJurisdictionsParentCode = "GB"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUS   VoiceComplianceResponseAvailableJurisdictionsParentCode = "US"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSCA VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-CA"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSCO VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-CO"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSCT VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-CT"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSFL VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-FL"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSIL VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-IL"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSMA VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-MA"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSMD VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-MD"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSMT VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-MT"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSNH VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-NH"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSNV VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-NV"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSPA VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-PA"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSUT VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-UT"
+	VoiceComplianceResponseAvailableJurisdictionsParentCodeUSWA VoiceComplianceResponseAvailableJurisdictionsParentCode = "US-WA"
+)
+
+// Valid indicates whether the value is a known member of the VoiceComplianceResponseAvailableJurisdictionsParentCode enum.
+func (e VoiceComplianceResponseAvailableJurisdictionsParentCode) Valid() bool {
+	switch e {
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeAU:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeCA:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeEU:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeGB:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUS:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSCA:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSCO:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSCT:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSFL:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSIL:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSMA:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSMD:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSMT:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSNH:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSNV:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSPA:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSUT:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsParentCodeUSWA:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for VoiceComplianceResponseAvailableJurisdictionsRulesCheck.
+const (
+	VoiceComplianceResponseAvailableJurisdictionsRulesCheckAIDISCLOSURE         VoiceComplianceResponseAvailableJurisdictionsRulesCheck = "AI_DISCLOSURE"
+	VoiceComplianceResponseAvailableJurisdictionsRulesCheckCALLERIDENTIFICATION VoiceComplianceResponseAvailableJurisdictionsRulesCheck = "CALLER_IDENTIFICATION"
+	VoiceComplianceResponseAvailableJurisdictionsRulesCheckCALLINGHOURS         VoiceComplianceResponseAvailableJurisdictionsRulesCheck = "CALLING_HOURS"
+	VoiceComplianceResponseAvailableJurisdictionsRulesCheckOPTOUT               VoiceComplianceResponseAvailableJurisdictionsRulesCheck = "OPT_OUT"
+	VoiceComplianceResponseAvailableJurisdictionsRulesCheckRECORDINGNOTICE      VoiceComplianceResponseAvailableJurisdictionsRulesCheck = "RECORDING_NOTICE"
+)
+
+// Valid indicates whether the value is a known member of the VoiceComplianceResponseAvailableJurisdictionsRulesCheck enum.
+func (e VoiceComplianceResponseAvailableJurisdictionsRulesCheck) Valid() bool {
+	switch e {
+	case VoiceComplianceResponseAvailableJurisdictionsRulesCheckAIDISCLOSURE:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsRulesCheckCALLERIDENTIFICATION:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsRulesCheckCALLINGHOURS:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsRulesCheckOPTOUT:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsRulesCheckRECORDINGNOTICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for VoiceComplianceResponseAvailableJurisdictionsRulesDirection.
+const (
+	VoiceComplianceResponseAvailableJurisdictionsRulesDirectionANY      VoiceComplianceResponseAvailableJurisdictionsRulesDirection = "ANY"
+	VoiceComplianceResponseAvailableJurisdictionsRulesDirectionOUTBOUND VoiceComplianceResponseAvailableJurisdictionsRulesDirection = "OUTBOUND"
+)
+
+// Valid indicates whether the value is a known member of the VoiceComplianceResponseAvailableJurisdictionsRulesDirection enum.
+func (e VoiceComplianceResponseAvailableJurisdictionsRulesDirection) Valid() bool {
+	switch e {
+	case VoiceComplianceResponseAvailableJurisdictionsRulesDirectionANY:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsRulesDirectionOUTBOUND:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for VoiceComplianceResponseAvailableJurisdictionsRulesTrigger.
+const (
+	VoiceComplianceResponseAvailableJurisdictionsRulesTriggerONREQUEST VoiceComplianceResponseAvailableJurisdictionsRulesTrigger = "ON_REQUEST"
+	VoiceComplianceResponseAvailableJurisdictionsRulesTriggerPROACTIVE VoiceComplianceResponseAvailableJurisdictionsRulesTrigger = "PROACTIVE"
+)
+
+// Valid indicates whether the value is a known member of the VoiceComplianceResponseAvailableJurisdictionsRulesTrigger enum.
+func (e VoiceComplianceResponseAvailableJurisdictionsRulesTrigger) Valid() bool {
+	switch e {
+	case VoiceComplianceResponseAvailableJurisdictionsRulesTriggerONREQUEST:
+		return true
+	case VoiceComplianceResponseAvailableJurisdictionsRulesTriggerPROACTIVE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for VoiceComplianceResponseJurisdictions.
+const (
+	VoiceComplianceResponseJurisdictionsAU   VoiceComplianceResponseJurisdictions = "AU"
+	VoiceComplianceResponseJurisdictionsCA   VoiceComplianceResponseJurisdictions = "CA"
+	VoiceComplianceResponseJurisdictionsEU   VoiceComplianceResponseJurisdictions = "EU"
+	VoiceComplianceResponseJurisdictionsGB   VoiceComplianceResponseJurisdictions = "GB"
+	VoiceComplianceResponseJurisdictionsUS   VoiceComplianceResponseJurisdictions = "US"
+	VoiceComplianceResponseJurisdictionsUSCA VoiceComplianceResponseJurisdictions = "US-CA"
+	VoiceComplianceResponseJurisdictionsUSCO VoiceComplianceResponseJurisdictions = "US-CO"
+	VoiceComplianceResponseJurisdictionsUSCT VoiceComplianceResponseJurisdictions = "US-CT"
+	VoiceComplianceResponseJurisdictionsUSFL VoiceComplianceResponseJurisdictions = "US-FL"
+	VoiceComplianceResponseJurisdictionsUSIL VoiceComplianceResponseJurisdictions = "US-IL"
+	VoiceComplianceResponseJurisdictionsUSMA VoiceComplianceResponseJurisdictions = "US-MA"
+	VoiceComplianceResponseJurisdictionsUSMD VoiceComplianceResponseJurisdictions = "US-MD"
+	VoiceComplianceResponseJurisdictionsUSMT VoiceComplianceResponseJurisdictions = "US-MT"
+	VoiceComplianceResponseJurisdictionsUSNH VoiceComplianceResponseJurisdictions = "US-NH"
+	VoiceComplianceResponseJurisdictionsUSNV VoiceComplianceResponseJurisdictions = "US-NV"
+	VoiceComplianceResponseJurisdictionsUSPA VoiceComplianceResponseJurisdictions = "US-PA"
+	VoiceComplianceResponseJurisdictionsUSUT VoiceComplianceResponseJurisdictions = "US-UT"
+	VoiceComplianceResponseJurisdictionsUSWA VoiceComplianceResponseJurisdictions = "US-WA"
+)
+
+// Valid indicates whether the value is a known member of the VoiceComplianceResponseJurisdictions enum.
+func (e VoiceComplianceResponseJurisdictions) Valid() bool {
+	switch e {
+	case VoiceComplianceResponseJurisdictionsAU:
+		return true
+	case VoiceComplianceResponseJurisdictionsCA:
+		return true
+	case VoiceComplianceResponseJurisdictionsEU:
+		return true
+	case VoiceComplianceResponseJurisdictionsGB:
+		return true
+	case VoiceComplianceResponseJurisdictionsUS:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSCA:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSCO:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSCT:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSFL:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSIL:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSMA:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSMD:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSMT:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSNH:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSNV:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSPA:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSUT:
+		return true
+	case VoiceComplianceResponseJurisdictionsUSWA:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for VoicemailCustomerFlowAgentsCapabilities.
 const (
 	VoicemailCustomerFlowAgentsCapabilitiesACCOUNTMANAGEMENT    VoicemailCustomerFlowAgentsCapabilities = "ACCOUNT_MANAGEMENT"
@@ -31972,6 +32386,48 @@ func (e WriteManagedConfigRequestChannel) Valid() bool {
 	}
 }
 
+// Defines values for GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot.
+const (
+	GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot = "FIX_AND_GO_LIVE"
+	GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotOFF          GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot = "OFF"
+	GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotPREPARE      GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot = "PREPARE"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot enum.
+func (e GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot) Valid() bool {
+	switch e {
+	case GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotOFF:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotPREPARE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1Agent200JSONResponseBodyDataAutoimproveGoLive.
+const (
+	GetV1Agent200JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS GetV1Agent200JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_SKIP_TESTS"
+	GetV1Agent200JSONResponseBodyDataAutoimproveGoLiveDEPLOYTHENTEST  GetV1Agent200JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_THEN_TEST"
+	GetV1Agent200JSONResponseBodyDataAutoimproveGoLiveTESTTHENDEPLOY  GetV1Agent200JSONResponseBodyDataAutoimproveGoLive = "TEST_THEN_DEPLOY"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Agent200JSONResponseBodyDataAutoimproveGoLive enum.
+func (e GetV1Agent200JSONResponseBodyDataAutoimproveGoLive) Valid() bool {
+	switch e {
+	case GetV1Agent200JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveGoLiveDEPLOYTHENTEST:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveGoLiveTESTTHENDEPLOY:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1Agent200JSONResponseBodyDataAutoimproveLocked.
 const (
 	GetV1Agent200JSONResponseBodyDataAutoimproveLockedCALLSETTINGS GetV1Agent200JSONResponseBodyDataAutoimproveLocked = "CALL_SETTINGS"
@@ -32224,6 +32680,48 @@ func (e PostV1AgentJSONBodyIndustry) Valid() bool {
 	case PostV1AgentJSONBodyIndustryTRAVELANDHOSPITALITY:
 		return true
 	case PostV1AgentJSONBodyIndustryUTILITIES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot.
+const (
+	PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot = "FIX_AND_GO_LIVE"
+	PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotOFF          PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot = "OFF"
+	PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotPREPARE      PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot = "PREPARE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot enum.
+func (e PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot) Valid() bool {
+	switch e {
+	case PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotOFF:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotPREPARE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1Agent201JSONResponseBodyDataAutoimproveGoLive.
+const (
+	PostV1Agent201JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS PostV1Agent201JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_SKIP_TESTS"
+	PostV1Agent201JSONResponseBodyDataAutoimproveGoLiveDEPLOYTHENTEST  PostV1Agent201JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_THEN_TEST"
+	PostV1Agent201JSONResponseBodyDataAutoimproveGoLiveTESTTHENDEPLOY  PostV1Agent201JSONResponseBodyDataAutoimproveGoLive = "TEST_THEN_DEPLOY"
+)
+
+// Valid indicates whether the value is a known member of the PostV1Agent201JSONResponseBodyDataAutoimproveGoLive enum.
+func (e PostV1Agent201JSONResponseBodyDataAutoimproveGoLive) Valid() bool {
+	switch e {
+	case PostV1Agent201JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveGoLiveDEPLOYTHENTEST:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveGoLiveTESTTHENDEPLOY:
 		return true
 	default:
 		return false
@@ -32611,6 +33109,48 @@ func (e PostV1AgentBuildJSONBodyTtsProvider) Valid() bool {
 	}
 }
 
+// Defines values for PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot.
+const (
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot = "FIX_AND_GO_LIVE"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotOFF          PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot = "OFF"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotPREPARE      PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot = "PREPARE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot enum.
+func (e PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot) Valid() bool {
+	switch e {
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotOFF:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotPREPARE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive.
+const (
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_SKIP_TESTS"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveDEPLOYTHENTEST  PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_THEN_TEST"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveTESTTHENDEPLOY  PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive = "TEST_THEN_DEPLOY"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive enum.
+func (e PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive) Valid() bool {
+	switch e {
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveDEPLOYTHENTEST:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveTESTTHENDEPLOY:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked.
 const (
 	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedCALLSETTINGS PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "CALL_SETTINGS"
@@ -32776,6 +33316,48 @@ func (e DeleteV1AgentByAgentId200JSONResponseBodyDataDeleted) Valid() bool {
 	}
 }
 
+// Defines values for GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot.
+const (
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot = "FIX_AND_GO_LIVE"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotOFF          GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot = "OFF"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotPREPARE      GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot = "PREPARE"
+)
+
+// Valid indicates whether the value is a known member of the GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot enum.
+func (e GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot) Valid() bool {
+	switch e {
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotOFF:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotPREPARE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive.
+const (
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_SKIP_TESTS"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveDEPLOYTHENTEST  GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_THEN_TEST"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveTESTTHENDEPLOY  GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive = "TEST_THEN_DEPLOY"
+)
+
+// Valid indicates whether the value is a known member of the GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive enum.
+func (e GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive) Valid() bool {
+	switch e {
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveDEPLOYTHENTEST:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveTESTTHENDEPLOY:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked.
 const (
 	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLockedCALLSETTINGS GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked = "CALL_SETTINGS"
@@ -32926,6 +33508,48 @@ func (e GetV1AgentByAgentId200JSONResponseBodyDataIndustry) Valid() bool {
 	}
 }
 
+// Defines values for PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot.
+const (
+	PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotFIXANDGOLIVE PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot = "FIX_AND_GO_LIVE"
+	PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotOFF          PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot = "OFF"
+	PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotPREPARE      PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot = "PREPARE"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot enum.
+func (e PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotFIXANDGOLIVE:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotOFF:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotPREPARE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodyAutoimproveGoLive.
+const (
+	PutV1AgentByAgentIdJSONBodyAutoimproveGoLiveDEPLOYSKIPTESTS PutV1AgentByAgentIdJSONBodyAutoimproveGoLive = "DEPLOY_SKIP_TESTS"
+	PutV1AgentByAgentIdJSONBodyAutoimproveGoLiveDEPLOYTHENTEST  PutV1AgentByAgentIdJSONBodyAutoimproveGoLive = "DEPLOY_THEN_TEST"
+	PutV1AgentByAgentIdJSONBodyAutoimproveGoLiveTESTTHENDEPLOY  PutV1AgentByAgentIdJSONBodyAutoimproveGoLive = "TEST_THEN_DEPLOY"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodyAutoimproveGoLive enum.
+func (e PutV1AgentByAgentIdJSONBodyAutoimproveGoLive) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodyAutoimproveGoLiveDEPLOYSKIPTESTS:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveGoLiveDEPLOYTHENTEST:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveGoLiveTESTTHENDEPLOY:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PutV1AgentByAgentIdJSONBodyAutoimproveLocked.
 const (
 	PutV1AgentByAgentIdJSONBodyAutoimproveLockedCALLSETTINGS PutV1AgentByAgentIdJSONBodyAutoimproveLocked = "CALL_SETTINGS"
@@ -33070,6 +33694,48 @@ func (e PutV1AgentByAgentIdJSONBodyIndustry) Valid() bool {
 	case PutV1AgentByAgentIdJSONBodyIndustryTRAVELANDHOSPITALITY:
 		return true
 	case PutV1AgentByAgentIdJSONBodyIndustryUTILITIES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot.
+const (
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot = "FIX_AND_GO_LIVE"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotOFF          PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot = "OFF"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotPREPARE      PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot = "PREPARE"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot enum.
+func (e PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotOFF:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotPREPARE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive.
+const (
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_SKIP_TESTS"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveDEPLOYTHENTEST  PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_THEN_TEST"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveTESTTHENDEPLOY  PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive = "TEST_THEN_DEPLOY"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive enum.
+func (e PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveDEPLOYTHENTEST:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveTESTTHENDEPLOY:
 		return true
 	default:
 		return false
@@ -36451,6 +37117,54 @@ func (e GetV1IssueParamsStatus) Valid() bool {
 	case GetV1IssueParamsStatusOPEN:
 		return true
 	case GetV1IssueParamsStatusRESOLVED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1IssueParamsResolutionReason.
+const (
+	GetV1IssueParamsResolutionReasonALERTCHANGED   GetV1IssueParamsResolutionReason = "ALERT_CHANGED"
+	GetV1IssueParamsResolutionReasonCALLSPASSED    GetV1IssueParamsResolutionReason = "CALLS_PASSED"
+	GetV1IssueParamsResolutionReasonCHECKSPASSED   GetV1IssueParamsResolutionReason = "CHECKS_PASSED"
+	GetV1IssueParamsResolutionReasonFIXAPPLIED     GetV1IssueParamsResolutionReason = "FIX_APPLIED"
+	GetV1IssueParamsResolutionReasonFIXHELD        GetV1IssueParamsResolutionReason = "FIX_HELD"
+	GetV1IssueParamsResolutionReasonGROUPEDBYCAUSE GetV1IssueParamsResolutionReason = "GROUPED_BY_CAUSE"
+	GetV1IssueParamsResolutionReasonMANUAL         GetV1IssueParamsResolutionReason = "MANUAL"
+	GetV1IssueParamsResolutionReasonMERGED         GetV1IssueParamsResolutionReason = "MERGED"
+	GetV1IssueParamsResolutionReasonNOFAILURES     GetV1IssueParamsResolutionReason = "NO_FAILURES"
+	GetV1IssueParamsResolutionReasonNOTANISSUE     GetV1IssueParamsResolutionReason = "NOT_AN_ISSUE"
+	GetV1IssueParamsResolutionReasonQUIET          GetV1IssueParamsResolutionReason = "QUIET"
+	GetV1IssueParamsResolutionReasonREGRADED       GetV1IssueParamsResolutionReason = "REGRADED"
+)
+
+// Valid indicates whether the value is a known member of the GetV1IssueParamsResolutionReason enum.
+func (e GetV1IssueParamsResolutionReason) Valid() bool {
+	switch e {
+	case GetV1IssueParamsResolutionReasonALERTCHANGED:
+		return true
+	case GetV1IssueParamsResolutionReasonCALLSPASSED:
+		return true
+	case GetV1IssueParamsResolutionReasonCHECKSPASSED:
+		return true
+	case GetV1IssueParamsResolutionReasonFIXAPPLIED:
+		return true
+	case GetV1IssueParamsResolutionReasonFIXHELD:
+		return true
+	case GetV1IssueParamsResolutionReasonGROUPEDBYCAUSE:
+		return true
+	case GetV1IssueParamsResolutionReasonMANUAL:
+		return true
+	case GetV1IssueParamsResolutionReasonMERGED:
+		return true
+	case GetV1IssueParamsResolutionReasonNOFAILURES:
+		return true
+	case GetV1IssueParamsResolutionReasonNOTANISSUE:
+		return true
+	case GetV1IssueParamsResolutionReasonQUIET:
+		return true
+	case GetV1IssueParamsResolutionReasonREGRADED:
 		return true
 	default:
 		return false
@@ -40433,7 +41147,8 @@ type AgentCascadeModelConfigType string
 // AgentConfig defines model for AgentConfig.
 type AgentConfig struct {
 	Autoimprove *struct {
-		Locked []AgentConfigAutoimproveLocked `json:"locked"`
+		Autopilot *AgentConfigAutoimproveAutopilot `json:"autopilot,omitempty"`
+		Locked    *[]AgentConfigAutoimproveLocked  `json:"locked,omitempty"`
 	} `json:"autoimprove,omitempty"`
 	CustomId    *string `json:"customId,omitempty"`
 	Description *string `json:"description,omitempty"`
@@ -40469,6 +41184,9 @@ type AgentConfig struct {
 	} `json:"tts,omitempty"`
 	Voice *string `json:"voice,omitempty"`
 }
+
+// AgentConfigAutoimproveAutopilot defines model for AgentConfig.Autoimprove.Autopilot.
+type AgentConfigAutoimproveAutopilot string
 
 // AgentConfigAutoimproveLocked defines model for AgentConfig.Autoimprove.Locked.
 type AgentConfigAutoimproveLocked string
@@ -50343,11 +51061,14 @@ type Issue struct {
 	// ResolvedByFixId The autoimprove job whose fix closed the issue when it went live. Null otherwise, and again if the issue comes back.
 	ResolvedByFixId *openapi_types.UUID `json:"resolvedByFixId"`
 
-	// ResolvedByUserId The user who resolved the issue by hand (`resolution.reason` MANUAL). Null for every other reason, while the issue is active, and on issues resolved by hand before this was recorded.
+	// ResolvedByUserId The user who resolved the issue by hand (`resolution.reason` MANUAL) or marked it as not an issue (NOT_AN_ISSUE). Null for every other reason, when it was marked with an API key, while the issue is active, and on issues resolved by hand before this was recorded.
 	ResolvedByUserId *openapi_types.UUID `json:"resolvedByUserId"`
 
 	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
 	Scope *IssueScope `json:"scope"`
+
+	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`. Null for every other issue.
+	Setup *IssueSetup `json:"setup"`
 
 	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
 	Severity *IssueSeverity `json:"severity"`
@@ -50653,11 +51374,14 @@ type IssueDetail struct {
 	// ResolvedByFixId The autoimprove job whose fix closed the issue when it went live. Null otherwise, and again if the issue comes back.
 	ResolvedByFixId *openapi_types.UUID `json:"resolvedByFixId"`
 
-	// ResolvedByUserId The user who resolved the issue by hand (`resolution.reason` MANUAL). Null for every other reason, while the issue is active, and on issues resolved by hand before this was recorded.
+	// ResolvedByUserId The user who resolved the issue by hand (`resolution.reason` MANUAL) or marked it as not an issue (NOT_AN_ISSUE). Null for every other reason, when it was marked with an API key, while the issue is active, and on issues resolved by hand before this was recorded.
 	ResolvedByUserId *openapi_types.UUID `json:"resolvedByUserId"`
 
 	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
 	Scope *IssueDetailScope `json:"scope"`
+
+	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`. Null for every other issue.
+	Setup *IssueSetup `json:"setup"`
 
 	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
 	Severity *IssueDetailSeverity `json:"severity"`
@@ -50696,6 +51420,114 @@ type IssueEvidence struct {
 	// ObservedAt When the evidence was observed (ISO-8601)
 	ObservedAt string `json:"observedAt"`
 }
+
+// IssueMarkedNotAnIssue An issue marked as not an issue, and whether its fix stopped
+type IssueMarkedNotAnIssue struct {
+	// AgentId For an issue a failing check opened for a single agent: that agent. Null otherwise, including an issue that covers every agent of its alert; `agents` lists the agents whose calls are on the issue.
+	AgentId *openapi_types.UUID `json:"agentId"`
+
+	// AgentName That agent's name, or null when there is no agent or it has been deleted.
+	AgentName *string `json:"agentName"`
+
+	// Agents The agents that handled the calls and chats counted in `callCount`, most calls first. A call two agents handled counts for both.
+	Agents []IssueAgent `json:"agents"`
+
+	// AlertId The alert that opened the issue. An issue grouped by cause can hold calls from several alerts: `alerts` lists them all. Kept for compatibility.
+	AlertId *openapi_types.UUID `json:"alertId"`
+
+	// Alerts The alerts that put the issue's calls on it, most calls first. Empty for issues not grouped by cause.
+	Alerts         []IssueAlertCount   `json:"alerts"`
+	AssigneeUserId *openapi_types.UUID `json:"assigneeUserId"`
+
+	// CallCount How many calls and chats count against the issue, among the 500 it saw most recently: for an alert judged over a window, those whose own value pushed it toward firing; for any other issue, all of them.
+	CallCount int `json:"callCount"`
+
+	// Cause For an issue that groups failing calls by why they failed: the cause. Null otherwise.
+	Cause *IssueCause `json:"cause"`
+
+	// Check For an issue opened by a failing check: the check that failed. Otherwise null.
+	Check *IssueCheck `json:"check"`
+
+	// Checks The checks the issue's calls and chats failed, most calls first. Empty for issues not grouped by cause, and for issues no check has been counted on yet.
+	Checks    []IssueCheckCount `json:"checks"`
+	CreatedAt string            `json:"createdAt"`
+
+	// EventCount How many times this issue has been observed.
+	EventCount int `json:"eventCount"`
+
+	// Evidence Calls / chats attached as evidence
+	Evidence []IssueEvidence `json:"evidence"`
+
+	// FiledByUserId The user who filed the issue in Roark (`source` MANUAL). Null for every other source, including issues created through the API, and when that user has been removed.
+	FiledByUserId *openapi_types.UUID `json:"filedByUserId"`
+
+	// Fingerprint Producer-supplied dedup key. Same fingerprint coalesces into the same issue.
+	Fingerprint string `json:"fingerprint"`
+
+	// FixNotStopped True when a fix being worked on for the issue could not be stopped, so it goes on. The issue is marked all the same. Send the request again to try once more.
+	FixNotStopped bool               `json:"fixNotStopped"`
+	Id            openapi_types.UUID `json:"id"`
+
+	// LastEventAt Timestamp of the most recent occurrence, or null if no events yet.
+	LastEventAt *string `json:"lastEventAt"`
+
+	// LatestFixId The newest autoimprove job for this issue, whatever its state: running, waiting for a person, applied, or ended without a fix. Read it at GET /v1/autoimprove/job/{jobId}. Null when none was started.
+	LatestFixId *openapi_types.UUID `json:"latestFixId"`
+
+	// MergedIntoIssueId The issue this one was merged into, or null
+	MergedIntoIssueId *openapi_types.UUID `json:"mergedIntoIssueId"`
+	OpenedAt          string              `json:"openedAt"`
+	OrganizationId    openapi_types.UUID  `json:"organizationId"`
+	ProjectId         openapi_types.UUID  `json:"projectId"`
+
+	// PromotedFixId The newest autoimprove job whose fix went live for this issue, kept after the issue reopens. Read it at GET /v1/autoimprove/job/{jobId}. Null when none did.
+	PromotedFixId *openapi_types.UUID `json:"promotedFixId"`
+
+	// RegressedAt When the problem last came back after the issue resolved, which reopened it (a regression). Null when it never came back. An issue a fix closed stays closed when the fix is rolled back, until the problem shows again.
+	//
+	// Example: 2026-12-16T10:00:00.000Z
+	RegressedAt *string `json:"regressedAt"`
+
+	// Resolution Why the issue resolved. Null while it is active, and on issues resolved before reasons were kept.
+	Resolution *IssueResolution `json:"resolution"`
+	ResolvedAt *string          `json:"resolvedAt"`
+
+	// ResolvedByFixId The autoimprove job whose fix closed the issue when it went live. Null otherwise, and again if the issue comes back.
+	ResolvedByFixId *openapi_types.UUID `json:"resolvedByFixId"`
+
+	// ResolvedByUserId The user who resolved the issue by hand (`resolution.reason` MANUAL) or marked it as not an issue (NOT_AN_ISSUE). Null for every other reason, when it was marked with an API key, while the issue is active, and on issues resolved by hand before this was recorded.
+	ResolvedByUserId *openapi_types.UUID `json:"resolvedByUserId"`
+
+	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
+	Scope *IssueMarkedNotAnIssueScope `json:"scope"`
+
+	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`. Null for every other issue.
+	Setup *IssueSetup `json:"setup"`
+
+	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
+	Severity *IssueMarkedNotAnIssueSeverity `json:"severity"`
+
+	// Source Who opened the issue
+	Source IssueMarkedNotAnIssueSource `json:"source"`
+
+	// Status Lifecycle state
+	Status    IssueMarkedNotAnIssueStatus `json:"status"`
+	Summary   *string                     `json:"summary"`
+	Title     string                      `json:"title"`
+	UpdatedAt *string                     `json:"updatedAt"`
+}
+
+// IssueMarkedNotAnIssueScope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
+type IssueMarkedNotAnIssueScope string
+
+// IssueMarkedNotAnIssueSeverity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
+type IssueMarkedNotAnIssueSeverity string
+
+// IssueMarkedNotAnIssueSource Who opened the issue
+type IssueMarkedNotAnIssueSource string
+
+// IssueMarkedNotAnIssueStatus Lifecycle state
+type IssueMarkedNotAnIssueStatus string
 
 // IssueOpenedWebhook defines model for IssueOpenedWebhook.
 type IssueOpenedWebhook struct {
@@ -50792,7 +51624,12 @@ type IssueResolution struct {
 	// Minutes NO_FAILURES: minutes since the last failing check. QUIET: minutes since the last occurrence. FIX_HELD: minutes since the fix went live. Otherwise null.
 	Minutes *int `json:"minutes"`
 
-	// Reason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while. FIX_APPLIED: a fix for it went live, and is being watched on live calls and chats. FIX_HELD: that fix then held on live calls and chats.
+	// Note NOT_AN_ISSUE: why the agent is meant to do this, as given when it was marked. Null when no reason was given. Otherwise null.
+	//
+	// Example: We take bookings by hand
+	Note *string `json:"note"`
+
+	// Reason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while. FIX_APPLIED: a fix for it went live, and is being watched on live calls and chats. FIX_HELD: that fix then held on live calls and chats. NOT_AN_ISSUE: marked as what the agent is meant to do; later calls and chats with the same problem join it and it stays resolved.
 	Reason IssueResolutionReason `json:"reason"`
 
 	// Summary The reason in one sentence, for display. Branch on `reason`, not on this text.
@@ -50804,7 +51641,7 @@ type IssueResolution struct {
 	ThinChecks *int `json:"thinChecks"`
 }
 
-// IssueResolutionReason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while. FIX_APPLIED: a fix for it went live, and is being watched on live calls and chats. FIX_HELD: that fix then held on live calls and chats.
+// IssueResolutionReason CHECKS_PASSED: enough checks with enough calls passed in a row. NO_FAILURES: no failing checks for a while, counting checks with too few calls. CALLS_PASSED: enough calls passed in a row. REGRADED: re-graded calls passed and none were left. MANUAL: resolved by hand. ALERT_CHANGED: its alert was changed. QUIET: no new occurrences for a while. FIX_APPLIED: a fix for it went live, and is being watched on live calls and chats. FIX_HELD: that fix then held on live calls and chats. NOT_AN_ISSUE: marked as what the agent is meant to do; later calls and chats with the same problem join it and it stays resolved.
 type IssueResolutionReason string
 
 // IssueResolvedWebhook defines model for IssueResolvedWebhook.
@@ -50890,6 +51727,19 @@ type IssueResolvedWebhookEvent string
 //
 // Example: 1.0
 type IssueResolvedWebhookVersion string
+
+// IssueSetup What an issue waits for you to do
+type IssueSetup struct {
+	// AgentId For `CALENDAR`: the agent that needs a calendar. Null for every other kind.
+	AgentId *openapi_types.UUID `json:"agentId"`
+
+	// ConnectionId For `CONNECTION`: the agent connection to fix. Null for every other kind.
+	ConnectionId *openapi_types.UUID `json:"connectionId"`
+	Kind         IssueSetupKind      `json:"kind"`
+}
+
+// IssueSetupKind defines model for IssueSetup.Kind.
+type IssueSetupKind string
 
 // KnowledgeBaseConfig defines model for KnowledgeBaseConfig.
 type KnowledgeBaseConfig struct {
@@ -51432,6 +52282,7 @@ type LiveReportDocument struct {
 			MemberConversationIds  []string                                          `json:"memberConversationIds"`
 			MetricDefinitionIds    []string                                          `json:"metricDefinitionIds"`
 			MissedByMetrics        *[]string                                         `json:"missedByMetrics,omitempty"`
+			NotAnIssue             *bool                                             `json:"notAnIssue,omitempty"`
 			Prevalence             *LiveReportDocumentDocumentThemesPrevalence       `json:"prevalence"`
 			ReviewFindingId        *string                                           `json:"reviewFindingId,omitempty"`
 			RootCauseChannel       *LiveReportDocumentDocumentThemesRootCauseChannel `json:"rootCauseChannel"`
@@ -51869,6 +52720,7 @@ type LiveReportDocumentDetail struct {
 			MemberConversationIds  []string                                                `json:"memberConversationIds"`
 			MetricDefinitionIds    []string                                                `json:"metricDefinitionIds"`
 			MissedByMetrics        *[]string                                               `json:"missedByMetrics,omitempty"`
+			NotAnIssue             *bool                                                   `json:"notAnIssue,omitempty"`
 			Prevalence             *LiveReportDocumentDetailDocumentThemesPrevalence       `json:"prevalence"`
 			ReviewFindingId        *string                                                 `json:"reviewFindingId,omitempty"`
 			RootCauseChannel       *LiveReportDocumentDetailDocumentThemesRootCauseChannel `json:"rootCauseChannel"`
@@ -52435,6 +53287,14 @@ type ManagedAgentConfigRevision struct {
 
 // ManagedAgentConfigRevisionCreatedByType Who wrote it: your own pushes, or the Autoimprove loop staging a candidate.
 type ManagedAgentConfigRevisionCreatedByType string
+
+// MarkIssueNotAnIssueInput defines model for MarkIssueNotAnIssueInput.
+type MarkIssueNotAnIssueInput struct {
+	// Note Why the agent is meant to do this, in one line of at most 280 characters. Roark reads it when it decides whether a later finding is this one.
+	//
+	// Example: We take bookings by hand
+	Note *string `json:"note,omitempty"`
+}
 
 // McpServerAuth How the server authenticates. Stored encrypted; never returned.
 type McpServerAuth struct {
@@ -53760,7 +54620,7 @@ type ModelMigrationEstimate struct {
 	// CreditCoversCap Whether the organization's spendable credit holds `totalHighUsdMicros`, the top of the estimate and the cap to start with. It does not answer for a lower cap you choose: false means only that the top is more than the credit. Start holds the whole cap against credit, so a run started with a cap the credit does not hold is refused with `model_migration_insufficient_credits`. A yes or no with no amount, for a credential that may start a run (`agent:update`, acting as a person) or has `billing:read`; the balance itself, `creditBalanceUsdMicros`, needs `billing:read`. Null for any other credential, and while Roark's charge is not set (`chargeSet` false).
 	CreditCoversCap *bool `json:"creditCoversCap"`
 
-	// CreditNotShownReason Why `creditBalanceUsdMicros` and `creditCap` are null. `BILLING_READ_REQUIRED`: this credential does not have `billing:read`, which `GET /v1/usage` also needs; a key that has it sees the balance and the cap it holds. Without it, `creditCoversCap` still says whether the credit holds the top of the estimate, for a credential that may start a run. To see the balance, use a key with `billing:read`, or open Billing in the Roark app. Null when they are not withheld.
+	// CreditNotShownReason Why `creditBalanceUsdMicros` and `creditCap` are null. `BILLING_READ_REQUIRED`: this credential does not have `billing:read`, which `GET /v1/usage` also needs. A credential that may start a run is still told, in `creditCoversCap`, whether the credit holds the top of the estimate. The balance itself is on the Billing page of the organization's settings in the Roark app, which the organization's Owners and Admins, and members given billing access, can open. Null when they are not withheld.
 	CreditNotShownReason *ModelMigrationEstimateCreditNotShownReason `json:"creditNotShownReason"`
 
 	// DocumentedNotBuilt Set when `notSimulatedReason` is `DOCUMENTED_PROMPT_NOT_BUILT`: the agent prompt that could not be built and the one reason. Null otherwise.
@@ -53987,7 +54847,7 @@ type ModelMigrationEstimateCreditCapStagesCoverage string
 // ModelMigrationEstimateCreditCapStagesStage defines model for ModelMigrationEstimate.CreditCap.Stages.Stage.
 type ModelMigrationEstimateCreditCapStagesStage string
 
-// ModelMigrationEstimateCreditNotShownReason Why `creditBalanceUsdMicros` and `creditCap` are null. `BILLING_READ_REQUIRED`: this credential does not have `billing:read`, which `GET /v1/usage` also needs; a key that has it sees the balance and the cap it holds. Without it, `creditCoversCap` still says whether the credit holds the top of the estimate, for a credential that may start a run. To see the balance, use a key with `billing:read`, or open Billing in the Roark app. Null when they are not withheld.
+// ModelMigrationEstimateCreditNotShownReason Why `creditBalanceUsdMicros` and `creditCap` are null. `BILLING_READ_REQUIRED`: this credential does not have `billing:read`, which `GET /v1/usage` also needs. A credential that may start a run is still told, in `creditCoversCap`, whether the credit holds the top of the estimate. The balance itself is on the Billing page of the organization's settings in the Roark app, which the organization's Owners and Admins, and members given billing access, can open. Null when they are not withheld.
 type ModelMigrationEstimateCreditNotShownReason string
 
 // ModelMigrationEstimateDocumentedNotBuiltMissing `PROMPT_TEXT`: its prompt is not in your documents. `VALUES`: its prompt needs values that none of your recorded requests gives.
@@ -54748,14 +55608,14 @@ type ModelMigrationResult struct {
 		// CapUsdMicros The spending cap. Null when the run had none. In millionths of a dollar.
 		CapUsdMicros *float64 `json:"capUsdMicros"`
 
-		// EstimatedSpentUsdMicros Usually 0, as it should be: not the total and not a forecast, but the part of `spentUsdMicros` Roark had to guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), charged at the most they could have cost. `spentUsdMicros` is the total and already includes it. In millionths of a dollar. Null when the result does not say.
+		// EstimatedSpentUsdMicros The part of `spentUsdMicros` charged at what was held for a call, because the provider returned no usage or price for it: its answer broke off or went silent, or came back without them. 0 when every call reported its usage, which is the usual case. Not a forecast; `spentUsdMicros` already includes it. In millionths of a dollar. Null when the result does not say.
 		EstimatedSpentUsdMicros *float64 `json:"estimatedSpentUsdMicros"`
 		ModelCallCount          int      `json:"modelCallCount"`
 
 		// SpentUsdMicros What the run cost you. In millionths of a dollar.
 		SpentUsdMicros float64 `json:"spentUsdMicros"`
 		Stages         []struct {
-			// EstimatedSpentUsdMicros Usually 0, as it should be: the part of this stage's `spentUsdMicros` Roark had to guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), charged at the most they could have cost. Null when the result does not say.
+			// EstimatedSpentUsdMicros The part of this stage's `spentUsdMicros` charged at what was held for a call, because the provider returned no usage or price for it. 0 when every call reported its usage, which is the usual case. Null when the result does not say.
 			EstimatedSpentUsdMicros *float64 `json:"estimatedSpentUsdMicros"`
 			Label                   string   `json:"label"`
 			ModelCallCount          int      `json:"modelCallCount"`
@@ -54983,7 +55843,7 @@ type ModelMigrationRun struct {
 	// CannotFinishReason Why a stopped run cannot be finished with what it has yet. Continue it instead.
 	CannotFinishReason *ModelMigrationRunCannotFinishReason `json:"cannotFinishReason"`
 
-	// CatchingUpTo Set after a continue while the run goes back through the stages it had already been through, up to the stage it was in when it was continued: the stage named here. Those stages send again only the calls that had not answered, so `stage` can read an earlier stage for some minutes while nothing starts over. Null otherwise.
+	// CatchingUpTo Set after a continue while the run goes back through the stages it had already done, up to the stage it was in when it was continued: the stage named here, which `stage` reads too. Those stages send again only the calls that had not answered, so the run is catching up on finished work for some minutes, not starting over. Null otherwise.
 	CatchingUpTo *ModelMigrationRunCatchingUpTo `json:"catchingUpTo"`
 
 	// EstimateAtStart The totals of the estimate the run was started on, the range its estimate showed. For a run started with simulation on, they count its simulated conversations from their typical cost to their budget, both kept in `simulation`; that is null for a run started with simulation off, or whose prompts are known at the start not to simulate. Of that budget, `simulation.gradingBudgetUsdMicros` is grading's share: writing and playing the conversations leave it for grading, so a run that reaches the budget still grades what it played. A run that has it can still find its prompts cannot be simulated, and then spends none of it. For a run started with prompt changes on, the high also counts proposing and testing prompt changes up to their budget, kept in `promptChanges` (never more than half the run's most to spend); that is null for a run started with prompt changes off, which proposes none.
@@ -55019,13 +55879,19 @@ type ModelMigrationRun struct {
 		TotalLowUsdMicros  *int `json:"totalLowUsdMicros"`
 	} `json:"estimateAtStart"`
 
-	// EstimatedSpentUsdMicros Usually 0, as it should be: not a forecast of the spend, but the part of spentUsdMicros Roark had to guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), each charged at the most it could have cost. spentUsdMicros is the total and already includes it. The forecast is `estimateAtStart`. In millionths of a dollar.
+	// EstimatedSpentUsdMicros The part of `spentUsdMicros` charged at what was held for a call, because the provider returned no usage or price for it: its answer broke off or went silent, or came back without them. 0 when every call reported its usage, which is the usual case. It is not a forecast of the spend, which is `estimateAtStart`, and `spentUsdMicros` already includes it. In millionths of a dollar.
 	EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
 
 	// Failure Set while the status is FAILED. MODEL_ACCESS_REFUSED: a provider refused Roark's access to a model. REQUEST_REJECTED: a model refuses the requests as sent. PROVIDER_UNAVAILABLE: calls kept failing after their retries, or every setting failed the access check. PROVIDER_OUT_OF_CREDIT: the model provider stopped accepting requests for this run; the calls it refused were not charged, and the run can be continued once it is back. RESULT_NOT_WRITTEN: every call was made and the result could not be written; finish it. RUN_NOT_ENABLED: starting migrations was switched off for the project while it ran. INTERNAL: a fault of Roark's own.
 	Failure *struct {
 		CanContinue bool                         `json:"canContinue"`
 		Code        ModelMigrationRunFailureCode `json:"code"`
+
+		// Headline What happened, in plain words to show as it is: the cause where the run knows it, else a general sentence.
+		Headline string `json:"headline"`
+
+		// NextStep What to do next, in plain words to show as it is: how continuing picks the run up where it stopped, or why it cannot be continued.
+		NextStep string `json:"nextStep"`
 
 		// ResultCause For `RESULT_NOT_WRITTEN`: why scoring the answers or writing the result failed. Null for any other code, and when it is not known.
 		ResultCause *struct {
@@ -55073,7 +55939,9 @@ type ModelMigrationRun struct {
 		ConfirmedGuessIds        *[]string                                                `json:"confirmedGuessIds,omitempty"`
 		HandoverToSelf           ModelMigrationRunPlatformAnswersHandoverToSelf           `json:"handoverToSelf"`
 		ReasoningEffortPerPrompt ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt `json:"reasoningEffortPerPrompt"`
-		SilenceFallback          ModelMigrationRunPlatformAnswersSilenceFallback          `json:"silenceFallback"`
+
+		// SilenceFallback Whether the platform has a fallback when the agent says nothing. Not asked, and always `NOT_KNOWN`: nothing in a run uses it.
+		SilenceFallback ModelMigrationRunPlatformAnswersSilenceFallback `json:"silenceFallback"`
 	} `json:"platformAnswers"`
 
 	// Prompts Per prompt, the model it is compared against, fixed when the run started.
@@ -55098,7 +55966,7 @@ type ModelMigrationRun struct {
 		// EndedCallCount Calls that have ended, answered or not.
 		EndedCallCount int `json:"endedCallCount"`
 
-		// EstimatedSpentUsdMicros Usually 0, as it should be: not a forecast of the spend, but the part of spentUsdMicros Roark had to guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), each charged at the most it could have cost. spentUsdMicros is the total and already includes it. In millionths of a dollar.
+		// EstimatedSpentUsdMicros The part of `spentUsdMicros` charged at what was held for a call, because the provider returned no usage or price for it: its answer broke off or went silent, or came back without them. 0 when every call reported its usage, which is the usual case. `spentUsdMicros` already includes it. In millionths of a dollar.
 		EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
 
 		// FailedCallCount Calls that still had an error after their retries.
@@ -55122,7 +55990,7 @@ type ModelMigrationRun struct {
 	// SpentUsdMicros What the run has cost you so far. In millionths of a dollar.
 	SpentUsdMicros float64 `json:"spentUsdMicros"`
 
-	// Stage Where the run is. Null until it has begun its first stage.
+	// Stage Where the run is. After a continue, while it goes back through the stages it had already done, the stage it was in when it was continued, which `catchingUpTo` also names. Null until it has begun its first stage.
 	Stage *ModelMigrationRunStage `json:"stage"`
 
 	// StageResults Per stage that has ended, what it found, as figures. A speed stage gives each side's median time to its first token on agent turns, and how many timed requests that median is of. The time limit is judged on each request's time against the model in use's on the same request, so the result's speed figures can differ from a ratio of two of these medians.
@@ -55163,7 +56031,7 @@ type ModelMigrationRun struct {
 		// EndedCallCount Calls that have ended, answered or not.
 		EndedCallCount int `json:"endedCallCount"`
 
-		// EstimatedSpentUsdMicros Usually 0, as it should be: not a forecast of the spend, but the part of spentUsdMicros Roark had to guess, for calls whose cost was not reported (the answer broke off or went silent, or came back without usage or a price), each charged at the most it could have cost. spentUsdMicros is the total and already includes it. In millionths of a dollar.
+		// EstimatedSpentUsdMicros The part of `spentUsdMicros` charged at what was held for a call, because the provider returned no usage or price for it: its answer broke off or went silent, or came back without them. 0 when every call reported its usage, which is the usual case. `spentUsdMicros` already includes it. In millionths of a dollar.
 		EstimatedSpentUsdMicros float64 `json:"estimatedSpentUsdMicros"`
 
 		// FailedCallCount Calls that still had an error after their retries.
@@ -55233,7 +56101,7 @@ type ModelMigrationRunCandidatesNotRunReason string
 // ModelMigrationRunCannotFinishReason Why a stopped run cannot be finished with what it has yet. Continue it instead.
 type ModelMigrationRunCannotFinishReason string
 
-// ModelMigrationRunCatchingUpTo Set after a continue while the run goes back through the stages it had already been through, up to the stage it was in when it was continued: the stage named here. Those stages send again only the calls that had not answered, so `stage` can read an earlier stage for some minutes while nothing starts over. Null otherwise.
+// ModelMigrationRunCatchingUpTo Set after a continue while the run goes back through the stages it had already done, up to the stage it was in when it was continued: the stage named here, which `stage` reads too. Those stages send again only the calls that had not answered, so the run is catching up on finished work for some minutes, not starting over. Null otherwise.
 type ModelMigrationRunCatchingUpTo string
 
 // ModelMigrationRunEstimateAtStartNotSimulatedReason defines model for ModelMigrationRun.EstimateAtStart.NotSimulatedReason.
@@ -55257,7 +56125,7 @@ type ModelMigrationRunPlatformAnswersHandoverToSelf string
 // ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt defines model for ModelMigrationRun.PlatformAnswers.ReasoningEffortPerPrompt.
 type ModelMigrationRunPlatformAnswersReasoningEffortPerPrompt string
 
-// ModelMigrationRunPlatformAnswersSilenceFallback defines model for ModelMigrationRun.PlatformAnswers.SilenceFallback.
+// ModelMigrationRunPlatformAnswersSilenceFallback Whether the platform has a fallback when the agent says nothing. Not asked, and always `NOT_KNOWN`: nothing in a run uses it.
 type ModelMigrationRunPlatformAnswersSilenceFallback string
 
 // ModelMigrationRunPromptsBaselineSource defines model for ModelMigrationRun.Prompts.BaselineSource.
@@ -55272,7 +56140,7 @@ type ModelMigrationRunResultOnlyFrom string
 // ModelMigrationRunSidesApiFamily defines model for ModelMigrationRun.Sides.ApiFamily.
 type ModelMigrationRunSidesApiFamily string
 
-// ModelMigrationRunStage Where the run is. Null until it has begun its first stage.
+// ModelMigrationRunStage Where the run is. After a continue, while it goes back through the stages it had already done, the stage it was in when it was continued, which `catchingUpTo` also names. Null until it has begun its first stage.
 type ModelMigrationRunStage string
 
 // ModelMigrationRunStageResultsDropsReason `NOT_A_SCENARIO`: not the shape asked for, or longer than a scenario may be. `NOTHING_TO_GRADE`: no tool check and no expectation. `REPEATS_CALLER_DETAIL`: it repeated a caller detail from the recorded conversations. `OVER_PROMPT_LIMIT`: it came after the scenarios asked for per agent prompt. `DRY_RUN_NOT_PLAYED`: its play on the model in use could not be kept after a retry. `DRY_RUN_NOT_FINISHED`: a request of that play got no answer. `DRY_RUN_NO_AGENT_TURN`: that play ended before any agent spoke. `MISSING_FIXTURE`: that play still met a tool call with no answer after it was repaired. `REPAIR_NOT_ANSWERED`: the request to repair it got no answer. `REPAIR_UNUSABLE`: its repaired version did not read as a scenario.
@@ -59302,7 +60170,7 @@ type SimulationRunDebriefStatus string
 
 // SimulationRunDebriefReport defines model for SimulationRunDebriefReport.
 type SimulationRunDebriefReport struct {
-	// AcknowledgedThemes Themes whose issue was already acknowledged when the report was written. Kept out of `themes`: the report does not raise them again.
+	// AcknowledgedThemes Themes whose issue was already acknowledged, or marked as not an issue, when the report was written. Kept out of `themes`: the report does not raise them again.
 	AcknowledgedThemes []struct {
 		AffectedCallCount int                                                 `json:"affectedCallCount"`
 		Analysis          string                                              `json:"analysis"`
@@ -63558,6 +64426,14 @@ type UpdateSimulationToolFixtureRequest struct {
 	Responses *[]interface{} `json:"responses,omitempty"`
 }
 
+// UpdateVoiceComplianceRequest defines model for UpdateVoiceComplianceRequest.
+type UpdateVoiceComplianceRequest struct {
+	// Jurisdictions Jurisdiction codes, such as US, US-CA, CA, EU, GB or AU. A state brings in its country. Null goes back to the default selection.
+	//
+	// Example: ["US","US-CA"]
+	Jurisdictions *[]string `json:"jurisdictions"`
+}
+
 // UpsertSimulationToolFixtureRequest defines model for UpsertSimulationToolFixtureRequest.
 type UpsertSimulationToolFixtureRequest struct {
 	// ArgumentMatch Argument values a tool call must carry, by argument name (a dotted path such as `address.postcode` reaches into nested objects). Values compare as text, ignoring case and spacing, so `4417` matches `"4417"`. Extra arguments never matter. Empty matches any call. At most 20 arguments and 1 KB as JSON.
@@ -63671,6 +64547,77 @@ type VapiCallUploadResponse struct {
 	// CallId ID of the uploaded call
 	CallId string `json:"callId"`
 }
+
+// VoiceComplianceResponse The voice compliance jurisdictions of the project and the rules each one adds
+type VoiceComplianceResponse struct {
+	// AvailableJurisdictions Every jurisdiction that can be selected, with the rules it adds.
+	AvailableJurisdictions []struct {
+		Code       VoiceComplianceResponseAvailableJurisdictionsCode        `json:"code"`
+		Kind       VoiceComplianceResponseAvailableJurisdictionsKind        `json:"kind"`
+		Name       string                                                   `json:"name"`
+		ParentCode *VoiceComplianceResponseAvailableJurisdictionsParentCode `json:"parentCode"`
+		Rules      []struct {
+			CallingWindow *struct {
+				Saturday *struct {
+					EndHour   float64 `json:"endHour"`
+					StartHour float64 `json:"startHour"`
+				} `json:"saturday"`
+				Sunday *struct {
+					EndHour   float64 `json:"endHour"`
+					StartHour float64 `json:"startHour"`
+				} `json:"sunday"`
+				Weekday struct {
+					EndHour   float64 `json:"endHour"`
+					StartHour float64 `json:"startHour"`
+				} `json:"weekday"`
+			} `json:"callingWindow"`
+			Check         VoiceComplianceResponseAvailableJurisdictionsRulesCheck     `json:"check"`
+			Direction     VoiceComplianceResponseAvailableJurisdictionsRulesDirection `json:"direction"`
+			EffectiveFrom *openapi_types.Date                                         `json:"effectiveFrom"`
+			Key           string                                                      `json:"key"`
+			Note          *string                                                     `json:"note"`
+			Requirement   string                                                      `json:"requirement"`
+			Sources       []struct {
+				Citation string  `json:"citation"`
+				Url      *string `json:"url"`
+			} `json:"sources"`
+			Summary string                                                    `json:"summary"`
+			Trigger VoiceComplianceResponseAvailableJurisdictionsRulesTrigger `json:"trigger"`
+		} `json:"rules"`
+	} `json:"availableJurisdictions"`
+	Disclaimer string `json:"disclaimer"`
+
+	// IsDefault True when nobody has chosen jurisdictions, so the default selection applies.
+	IsDefault bool `json:"isDefault"`
+
+	// Jurisdictions The jurisdictions chosen for this project. A state also applies the rules of its country.
+	Jurisdictions []VoiceComplianceResponseJurisdictions `json:"jurisdictions"`
+	ProjectId     string                                 `json:"projectId"`
+
+	// RulesReviewedOn The date the rules were last reviewed (YYYY-MM-DD).
+	RulesReviewedOn string `json:"rulesReviewedOn"`
+}
+
+// VoiceComplianceResponseAvailableJurisdictionsCode defines model for VoiceComplianceResponse.AvailableJurisdictions.Code.
+type VoiceComplianceResponseAvailableJurisdictionsCode string
+
+// VoiceComplianceResponseAvailableJurisdictionsKind defines model for VoiceComplianceResponse.AvailableJurisdictions.Kind.
+type VoiceComplianceResponseAvailableJurisdictionsKind string
+
+// VoiceComplianceResponseAvailableJurisdictionsParentCode defines model for VoiceComplianceResponse.AvailableJurisdictions.ParentCode.
+type VoiceComplianceResponseAvailableJurisdictionsParentCode string
+
+// VoiceComplianceResponseAvailableJurisdictionsRulesCheck defines model for VoiceComplianceResponse.AvailableJurisdictions.Rules.Check.
+type VoiceComplianceResponseAvailableJurisdictionsRulesCheck string
+
+// VoiceComplianceResponseAvailableJurisdictionsRulesDirection defines model for VoiceComplianceResponse.AvailableJurisdictions.Rules.Direction.
+type VoiceComplianceResponseAvailableJurisdictionsRulesDirection string
+
+// VoiceComplianceResponseAvailableJurisdictionsRulesTrigger defines model for VoiceComplianceResponse.AvailableJurisdictions.Rules.Trigger.
+type VoiceComplianceResponseAvailableJurisdictionsRulesTrigger string
+
+// VoiceComplianceResponseJurisdictions defines model for VoiceComplianceResponse.Jurisdictions.
+type VoiceComplianceResponseJurisdictions string
 
 // VoicemailCustomerFlow A flow that leaves a voicemail. Curated by Roark, read-only.
 type VoicemailCustomerFlow struct {
@@ -63990,6 +64937,12 @@ type GetV1AgentParams struct {
 	SearchText *string `form:"searchText,omitempty" json:"searchText,omitempty"`
 }
 
+// GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot defines parameters for GetV1Agent.
+type GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot string
+
+// GetV1Agent200JSONResponseBodyDataAutoimproveGoLive defines parameters for GetV1Agent.
+type GetV1Agent200JSONResponseBodyDataAutoimproveGoLive string
+
 // GetV1Agent200JSONResponseBodyDataAutoimproveLocked defines parameters for GetV1Agent.
 type GetV1Agent200JSONResponseBodyDataAutoimproveLocked string
 
@@ -64038,6 +64991,12 @@ type PostV1AgentJSONBodyCapabilities string
 // PostV1AgentJSONBodyIndustry defines parameters for PostV1Agent.
 type PostV1AgentJSONBodyIndustry string
 
+// PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot defines parameters for PostV1Agent.
+type PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot string
+
+// PostV1Agent201JSONResponseBodyDataAutoimproveGoLive defines parameters for PostV1Agent.
+type PostV1Agent201JSONResponseBodyDataAutoimproveGoLive string
+
 // PostV1Agent201JSONResponseBodyDataAutoimproveLocked defines parameters for PostV1Agent.
 type PostV1Agent201JSONResponseBodyDataAutoimproveLocked string
 
@@ -64052,7 +65011,7 @@ type PostV1AgentBuildJSONBody struct {
 	// Capabilities What the agent handles. Recorded on the agent, so its simulation setup tests each.
 	Capabilities *[]PostV1AgentBuildJSONBodyCapabilities `json:"capabilities,omitempty"`
 
-	// Industry The industry the agent serves. Recorded on the agent, so its simulation setup starts from that industry.
+	// Industry The industry the agent serves. Recorded on the agent, so its simulation setup starts from that industry. It also picks the models recommended for whichever of `stt`, `llm` and `tts` you leave out.
 	Industry *PostV1AgentBuildJSONBodyIndustry `json:"industry,omitempty"`
 
 	// IndustryDescription The industry in your own words, when none of the listed ones fits. Use it with industry OTHER.
@@ -64061,7 +65020,7 @@ type PostV1AgentBuildJSONBody struct {
 	// JobDescription One-line description of what the agent should do. Roark authors the system prompt from this.
 	JobDescription string `json:"jobDescription"`
 
-	// Llm Optional text model the hosted agent thinks with. Roark's default when omitted
+	// Llm Optional text model the hosted agent thinks with. The one recommended for the agent's industry when omitted
 	Llm *struct {
 		// Model The provider's model id, for example gpt-4.1
 		Model string `json:"model"`
@@ -64076,7 +65035,7 @@ type PostV1AgentBuildJSONBody struct {
 	// SkipTestSetup Leave the agent without generated tests. By default Roark sets them up once the agent is live. Roark reads the agent's prompt, description and website and writes flows, checks and a run plan, usually within a few minutes. It places no calls to the agent, so nothing is billed per minute. To have Roark call the agent to explore it afterwards, request a resource generation (POST /v1/simulation/generations/resources) with explore enabled. Setup needs the 'simulation:create' and 'metric:create' permissions and is left out for keys without them. Set it to true when you build agents in bulk.
 	SkipTestSetup *bool `json:"skipTestSetup,omitempty"`
 
-	// Stt Optional transcriber the hosted agent hears with. Roark's default when omitted
+	// Stt Optional transcriber the hosted agent hears with. The one recommended for the agent's industry when omitted
 	Stt *struct {
 		// Model The provider's model id, for example nova-3
 		Model string `json:"model"`
@@ -64085,9 +65044,9 @@ type PostV1AgentBuildJSONBody struct {
 		Provider PostV1AgentBuildJSONBodySttProvider `json:"provider"`
 	} `json:"stt,omitempty"`
 
-	// Tts Optional provider voice the hosted agent speaks with
+	// Tts Optional provider voice the hosted agent speaks with. When omitted along with `voice`, a voice on the model recommended for the agent's industry
 	Tts *struct {
-		// Model The provider's voice model, for example eleven_flash_v2_5. Its current one when omitted
+		// Model The provider's voice model, for example eleven_flash_v2_5. When omitted, the one recommended for the agent's industry if it is this provider's, otherwise the provider's current one
 		Model *string `json:"model,omitempty"`
 
 		// Provider Text-to-speech provider, for example ELEVENLABS
@@ -64119,6 +65078,12 @@ type PostV1AgentBuildJSONBodySttProvider string
 // PostV1AgentBuildJSONBodyTtsProvider defines parameters for PostV1AgentBuild.
 type PostV1AgentBuildJSONBodyTtsProvider string
 
+// PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot defines parameters for PostV1AgentBuild.
+type PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot string
+
+// PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive defines parameters for PostV1AgentBuild.
+type PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive string
+
 // PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked defines parameters for PostV1AgentBuild.
 type PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked string
 
@@ -64139,6 +65104,12 @@ type GetV1AgentEndpointParams struct {
 // DeleteV1AgentByAgentId200JSONResponseBodyDataDeleted defines parameters for DeleteV1AgentByAgentId.
 type DeleteV1AgentByAgentId200JSONResponseBodyDataDeleted bool
 
+// GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot defines parameters for GetV1AgentByAgentId.
+type GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot string
+
+// GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive defines parameters for GetV1AgentByAgentId.
+type GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive string
+
 // GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked defines parameters for GetV1AgentByAgentId.
 type GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked string
 
@@ -64150,10 +65121,16 @@ type GetV1AgentByAgentId200JSONResponseBodyDataIndustry string
 
 // PutV1AgentByAgentIdJSONBody defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBody struct {
-	// Autoimprove What Roarky may change on the agent when it improves it by itself. Omit it to leave the agent as it is.
+	// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself. A field left out stays as it is.
 	Autoimprove *struct {
+		// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Null goes back to the project's default. FIX_AND_GO_LIVE is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
+		Autopilot *PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot `json:"autopilot,omitempty"`
+
+		// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null goes back to waiting for someone to apply it. Any choice is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
+		GoLive *PutV1AgentByAgentIdJSONBodyAutoimproveGoLive `json:"goLive,omitempty"`
+
 		// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Replaces the agent's list: send every part you keep, and [] to let Roarky change everything.
-		Locked []PutV1AgentByAgentIdJSONBodyAutoimproveLocked `json:"locked"`
+		Locked *[]PutV1AgentByAgentIdJSONBodyAutoimproveLocked `json:"locked,omitempty"`
 	} `json:"autoimprove,omitempty"`
 
 	// Capabilities What the agent handles. Simulation setup tests each one.
@@ -64175,6 +65152,12 @@ type PutV1AgentByAgentIdJSONBody struct {
 	WebsiteUrl *string `json:"websiteUrl,omitempty"`
 }
 
+// PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot string
+
+// PutV1AgentByAgentIdJSONBodyAutoimproveGoLive defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyAutoimproveGoLive string
+
 // PutV1AgentByAgentIdJSONBodyAutoimproveLocked defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodyAutoimproveLocked string
 
@@ -64183,6 +65166,12 @@ type PutV1AgentByAgentIdJSONBodyCapabilities string
 
 // PutV1AgentByAgentIdJSONBodyIndustry defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodyIndustry string
+
+// PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot string
+
+// PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive string
 
 // PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked string
@@ -65819,17 +66808,21 @@ type GetV1HttpRequestDefinitionParams struct {
 
 // GetV1IssueParams defines parameters for GetV1Issue.
 type GetV1IssueParams struct {
-	Status   *GetV1IssueParamsStatus   `form:"status,omitempty" json:"status,omitempty"`
-	Source   *GetV1IssueParamsSource   `form:"source,omitempty" json:"source,omitempty"`
-	Severity *GetV1IssueParamsSeverity `form:"severity,omitempty" json:"severity,omitempty"`
-	AgentId  *openapi_types.UUID       `form:"agentId,omitempty" json:"agentId,omitempty"`
-	Scope    *GetV1IssueParamsScope    `form:"scope,omitempty" json:"scope,omitempty"`
-	Limit    *int                      `form:"limit,omitempty" json:"limit,omitempty"`
-	Offset   *int                      `form:"offset,omitempty" json:"offset,omitempty"`
+	Status           *GetV1IssueParamsStatus           `form:"status,omitempty" json:"status,omitempty"`
+	ResolutionReason *GetV1IssueParamsResolutionReason `form:"resolutionReason,omitempty" json:"resolutionReason,omitempty"`
+	Source           *GetV1IssueParamsSource           `form:"source,omitempty" json:"source,omitempty"`
+	Severity         *GetV1IssueParamsSeverity         `form:"severity,omitempty" json:"severity,omitempty"`
+	AgentId          *openapi_types.UUID               `form:"agentId,omitempty" json:"agentId,omitempty"`
+	Scope            *GetV1IssueParamsScope            `form:"scope,omitempty" json:"scope,omitempty"`
+	Limit            *int                              `form:"limit,omitempty" json:"limit,omitempty"`
+	Offset           *int                              `form:"offset,omitempty" json:"offset,omitempty"`
 }
 
 // GetV1IssueParamsStatus defines parameters for GetV1Issue.
 type GetV1IssueParamsStatus string
+
+// GetV1IssueParamsResolutionReason defines parameters for GetV1Issue.
+type GetV1IssueParamsResolutionReason string
 
 // GetV1IssueParamsSource defines parameters for GetV1Issue.
 type GetV1IssueParamsSource string
@@ -66772,6 +67765,9 @@ type PatchV1IssueByIssueIdJSONRequestBody = UpdateIssueInput
 // PostV1IssueByIssueIdMergeJSONRequestBody defines body for PostV1IssueByIssueIdMerge for application/json ContentType.
 type PostV1IssueByIssueIdMergeJSONRequestBody = MergeIssuesInput
 
+// PostV1IssueByIssueIdNotAnIssueJSONRequestBody defines body for PostV1IssueByIssueIdNotAnIssue for application/json ContentType.
+type PostV1IssueByIssueIdNotAnIssueJSONRequestBody = MarkIssueNotAnIssueInput
+
 // PostV1KnowledgeBaseJSONRequestBody defines body for PostV1KnowledgeBase for application/json ContentType.
 type PostV1KnowledgeBaseJSONRequestBody PostV1KnowledgeBaseJSONBody
 
@@ -66935,6 +67931,9 @@ type PostV1ToolJSONRequestBody = ToolBody
 
 // PutV1ToolByToolIdJSONRequestBody defines body for PutV1ToolByToolId for application/json ContentType.
 type PutV1ToolByToolIdJSONRequestBody = ToolBody
+
+// PutV1VoiceComplianceJSONRequestBody defines body for PutV1VoiceCompliance for application/json ContentType.
+type PutV1VoiceComplianceJSONRequestBody = UpdateVoiceComplianceRequest
 
 // PostV1WebhookJSONRequestBody defines body for PostV1Webhook for application/json ContentType.
 type PostV1WebhookJSONRequestBody = CreateWebhookInput
@@ -82619,7 +83618,7 @@ type ClientInterface interface {
 	//
 	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 	//
-	// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+	// Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
 	//
 	// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 	//
@@ -82632,7 +83631,7 @@ type ClientInterface interface {
 	//
 	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 	//
-	// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+	// Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
 	//
 	// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 	//
@@ -83808,7 +84807,7 @@ type ClientInterface interface {
 
 	// GetV1Issue List issues
 	//
-	// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, agent and live or simulated scope, with offset pagination.
+	// Returns the project’s issues, ordered newest-first. Supports filtering by status, resolution reason, source, severity, agent and live or simulated scope, with offset pagination.
 	//
 	// Corresponds with GET /v1/issue (the `GetV1Issue` operationId).
 	GetV1Issue(ctx context.Context, params *GetV1IssueParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -83873,6 +84872,31 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /v1/issue/{issueId}/merge (the `PostV1IssueByIssueIdMerge` operationId).
 	PostV1IssueByIssueIdMerge(ctx context.Context, issueId string, body PostV1IssueByIssueIdMergeJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1IssueByIssueIdNotAnIssueWithBody Mark an issue as not an issue
+	//
+	// Says the agent is meant to do what the issue is about. The issue resolves with `resolution.reason` NOT_AN_ISSUE, from any status, and stays resolved: later calls and chats with the same problem join it without opening a new issue or sending a notice, and a fix being worked on for it stops (one already live stays live). When that fix could not be stopped, `fixNotStopped` is true. Marking it again changes the note. No webhook is sent. `POST /v1/issue/{issueId}/reopen` takes it back.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/issue/{issueId}/not-an-issue (the `PostV1IssueByIssueIdNotAnIssue` operationId).
+	PostV1IssueByIssueIdNotAnIssueWithBody(ctx context.Context, issueId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1IssueByIssueIdNotAnIssue Mark an issue as not an issue
+	//
+	// Says the agent is meant to do what the issue is about. The issue resolves with `resolution.reason` NOT_AN_ISSUE, from any status, and stays resolved: later calls and chats with the same problem join it without opening a new issue or sending a notice, and a fix being worked on for it stops (one already live stays live). When that fix could not be stopped, `fixNotStopped` is true. Marking it again changes the note. No webhook is sent. `POST /v1/issue/{issueId}/reopen` takes it back.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/issue/{issueId}/not-an-issue (the `PostV1IssueByIssueIdNotAnIssue` operationId).
+	PostV1IssueByIssueIdNotAnIssue(ctx context.Context, issueId string, body PostV1IssueByIssueIdNotAnIssueJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1IssueByIssueIdReopen Reopen an issue marked as not an issue
+	//
+	// Sets an issue marked as not an issue back to OPEN, with the calls and chats that joined it meanwhile. One that is already open is returned as it is. An issue that resolved for another reason is refused: it reopens by itself when the problem comes back. No webhook is sent.
+	//
+	// Corresponds with POST /v1/issue/{issueId}/reopen (the `PostV1IssueByIssueIdReopen` operationId).
+	PostV1IssueByIssueIdReopen(ctx context.Context, issueId string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1KnowledgeBase List knowledge bases
 	//
@@ -85792,7 +86816,7 @@ type ClientInterface interface {
 
 	// DeleteV1ToolByToolId Delete a tool
 	//
-	// Deletes a tool no agent version uses. A tool an agent version uses returns 409.
+	// Deletes a tool. Past calls keep its name and results, and its name can be used again. Returns 409 while an agent that can still run the tool uses it: the agent's draft, live or earlier published versions, or a version still finishing calls. A deleted agent or a discarded draft does not count.
 	//
 	// Corresponds with DELETE /v1/tool/{toolId} (the `DeleteV1ToolByToolId` operationId).
 	DeleteV1ToolByToolId(ctx context.Context, toolId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -85826,6 +86850,31 @@ type ClientInterface interface {
 	//
 	// Corresponds with GET /v1/usage (the `GetV1Usage` operationId).
 	GetV1Usage(ctx context.Context, params *GetV1UsageParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1VoiceCompliance Get voice compliance jurisdictions
+	//
+	// Returns the jurisdictions the Voice AI Compliance checks apply on this project, and every jurisdiction that can be selected with the rules it adds.
+	//
+	// Corresponds with GET /v1/voice-compliance (the `GetV1VoiceCompliance` operationId).
+	GetV1VoiceCompliance(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PutV1VoiceComplianceWithBody Set voice compliance jurisdictions
+	//
+	// Sets the jurisdictions the Voice AI Compliance checks apply on this project. A state brings in its country. Send null to go back to the default selection.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with PUT /v1/voice-compliance (the `PutV1VoiceCompliance` operationId).
+	PutV1VoiceComplianceWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PutV1VoiceCompliance Set voice compliance jurisdictions
+	//
+	// Sets the jurisdictions the Voice AI Compliance checks apply on this project. A state brings in its country. Send null to go back to the default selection.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with PUT /v1/voice-compliance (the `PutV1VoiceCompliance` operationId).
+	PutV1VoiceCompliance(ctx context.Context, body PutV1VoiceComplianceJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1Webhook List webhooks
 	//
@@ -87034,7 +88083,7 @@ func (c *Client) PostV1AutoimproveJobByJobIdPromote(ctx context.Context, jobId o
 //
 // Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 //
-// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+// Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
 //
 // The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 //
@@ -87057,7 +88106,7 @@ func (c *Client) PostV1AutoimproveJobByJobIdRollbackWithBody(ctx context.Context
 //
 // Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 //
-// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+// Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
 //
 // The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 //
@@ -89613,7 +90662,7 @@ func (c *Client) PutV1HttpRequestDefinitionByDefinitionId(ctx context.Context, d
 
 // GetV1Issue List issues
 //
-// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, agent and live or simulated scope, with offset pagination.
+// Returns the project’s issues, ordered newest-first. Supports filtering by status, resolution reason, source, severity, agent and live or simulated scope, with offset pagination.
 //
 // Corresponds with GET /v1/issue (the `GetV1Issue` operationId).
 func (c *Client) GetV1Issue(ctx context.Context, params *GetV1IssueParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -89749,6 +90798,61 @@ func (c *Client) PostV1IssueByIssueIdMergeWithBody(ctx context.Context, issueId 
 // Corresponds with POST /v1/issue/{issueId}/merge (the `PostV1IssueByIssueIdMerge` operationId).
 func (c *Client) PostV1IssueByIssueIdMerge(ctx context.Context, issueId string, body PostV1IssueByIssueIdMergeJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPostV1IssueByIssueIdMergeRequest(c.Server, issueId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1IssueByIssueIdNotAnIssueWithBody Mark an issue as not an issue
+//
+// Says the agent is meant to do what the issue is about. The issue resolves with `resolution.reason` NOT_AN_ISSUE, from any status, and stays resolved: later calls and chats with the same problem join it without opening a new issue or sending a notice, and a fix being worked on for it stops (one already live stays live). When that fix could not be stopped, `fixNotStopped` is true. Marking it again changes the note. No webhook is sent. `POST /v1/issue/{issueId}/reopen` takes it back.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/issue/{issueId}/not-an-issue (the `PostV1IssueByIssueIdNotAnIssue` operationId).
+func (c *Client) PostV1IssueByIssueIdNotAnIssueWithBody(ctx context.Context, issueId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1IssueByIssueIdNotAnIssueRequestWithBody(c.Server, issueId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1IssueByIssueIdNotAnIssue Mark an issue as not an issue
+//
+// Says the agent is meant to do what the issue is about. The issue resolves with `resolution.reason` NOT_AN_ISSUE, from any status, and stays resolved: later calls and chats with the same problem join it without opening a new issue or sending a notice, and a fix being worked on for it stops (one already live stays live). When that fix could not be stopped, `fixNotStopped` is true. Marking it again changes the note. No webhook is sent. `POST /v1/issue/{issueId}/reopen` takes it back.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/issue/{issueId}/not-an-issue (the `PostV1IssueByIssueIdNotAnIssue` operationId).
+func (c *Client) PostV1IssueByIssueIdNotAnIssue(ctx context.Context, issueId string, body PostV1IssueByIssueIdNotAnIssueJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1IssueByIssueIdNotAnIssueRequest(c.Server, issueId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1IssueByIssueIdReopen Reopen an issue marked as not an issue
+//
+// Sets an issue marked as not an issue back to OPEN, with the calls and chats that joined it meanwhile. One that is already open is returned as it is. An issue that resolved for another reason is refused: it reopens by itself when the problem comes back. No webhook is sent.
+//
+// Corresponds with POST /v1/issue/{issueId}/reopen (the `PostV1IssueByIssueIdReopen` operationId).
+func (c *Client) PostV1IssueByIssueIdReopen(ctx context.Context, issueId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1IssueByIssueIdReopenRequest(c.Server, issueId)
 	if err != nil {
 		return nil, err
 	}
@@ -93665,7 +94769,7 @@ func (c *Client) PostV1Tool(ctx context.Context, body PostV1ToolJSONRequestBody,
 
 // DeleteV1ToolByToolId Delete a tool
 //
-// Deletes a tool no agent version uses. A tool an agent version uses returns 409.
+// Deletes a tool. Past calls keep its name and results, and its name can be used again. Returns 409 while an agent that can still run the tool uses it: the agent's draft, live or earlier published versions, or a version still finishing calls. A deleted agent or a discarded draft does not count.
 //
 // Corresponds with DELETE /v1/tool/{toolId} (the `DeleteV1ToolByToolId` operationId).
 func (c *Client) DeleteV1ToolByToolId(ctx context.Context, toolId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -93740,6 +94844,61 @@ func (c *Client) PutV1ToolByToolId(ctx context.Context, toolId openapi_types.UUI
 // Corresponds with GET /v1/usage (the `GetV1Usage` operationId).
 func (c *Client) GetV1Usage(ctx context.Context, params *GetV1UsageParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1UsageRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1VoiceCompliance Get voice compliance jurisdictions
+//
+// Returns the jurisdictions the Voice AI Compliance checks apply on this project, and every jurisdiction that can be selected with the rules it adds.
+//
+// Corresponds with GET /v1/voice-compliance (the `GetV1VoiceCompliance` operationId).
+func (c *Client) GetV1VoiceCompliance(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1VoiceComplianceRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PutV1VoiceComplianceWithBody Set voice compliance jurisdictions
+//
+// Sets the jurisdictions the Voice AI Compliance checks apply on this project. A state brings in its country. Send null to go back to the default selection.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with PUT /v1/voice-compliance (the `PutV1VoiceCompliance` operationId).
+func (c *Client) PutV1VoiceComplianceWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPutV1VoiceComplianceRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PutV1VoiceCompliance Set voice compliance jurisdictions
+//
+// Sets the jurisdictions the Voice AI Compliance checks apply on this project. A state brings in its country. Send null to go back to the default selection.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with PUT /v1/voice-compliance (the `PutV1VoiceCompliance` operationId).
+func (c *Client) PutV1VoiceCompliance(ctx context.Context, body PutV1VoiceComplianceJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPutV1VoiceComplianceRequest(c.Server, body)
 	if err != nil {
 		return nil, err
 	}
@@ -100616,6 +101775,18 @@ func NewGetV1IssueRequest(server string, params *GetV1IssueParams) (*http.Reques
 
 		}
 
+		if params.ResolutionReason != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "resolutionReason", *params.ResolutionReason, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
 		if params.Source != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "source", *params.Source, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
@@ -100866,6 +102037,87 @@ func NewPostV1IssueByIssueIdMergeRequestWithBody(server string, issueId string, 
 	}
 
 	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewPostV1IssueByIssueIdNotAnIssueRequest calls the generic PostV1IssueByIssueIdNotAnIssue builder with application/json body
+func NewPostV1IssueByIssueIdNotAnIssueRequest(server string, issueId string, body PostV1IssueByIssueIdNotAnIssueJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1IssueByIssueIdNotAnIssueRequestWithBody(server, issueId, "application/json", bodyReader)
+}
+
+// NewPostV1IssueByIssueIdNotAnIssueRequestWithBody constructs an http.Request for the PostV1IssueByIssueIdNotAnIssue method, with any body, and a specified content type
+func NewPostV1IssueByIssueIdNotAnIssueRequestWithBody(server string, issueId string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "issueId", issueId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/issue/%s/not-an-issue", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewPostV1IssueByIssueIdReopenRequest constructs an http.Request for the PostV1IssueByIssueIdReopen method
+func NewPostV1IssueByIssueIdReopenRequest(server string, issueId string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "issueId", issueId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/issue/%s/reopen", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
 
 	return req, nil
 }
@@ -107549,6 +108801,73 @@ func NewGetV1UsageRequest(server string, params *GetV1UsageParams) (*http.Reques
 	return req, nil
 }
 
+// NewGetV1VoiceComplianceRequest constructs an http.Request for the GetV1VoiceCompliance method
+func NewGetV1VoiceComplianceRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/voice-compliance")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPutV1VoiceComplianceRequest calls the generic PutV1VoiceCompliance builder with application/json body
+func NewPutV1VoiceComplianceRequest(server string, body PutV1VoiceComplianceJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPutV1VoiceComplianceRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewPutV1VoiceComplianceRequestWithBody constructs an http.Request for the PutV1VoiceCompliance method, with any body, and a specified content type
+func NewPutV1VoiceComplianceRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/voice-compliance")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPut, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewGetV1WebhookRequest constructs an http.Request for the GetV1Webhook method
 func NewGetV1WebhookRequest(server string, params *GetV1WebhookParams) (*http.Request, error) {
 	var err error
@@ -108382,7 +109701,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 	//
-	// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+	// Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
 	//
 	// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 	//
@@ -108395,7 +109714,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 	//
-	// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+	// Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
 	//
 	// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 	//
@@ -109689,7 +111008,7 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1IssueWithResponse List issues
 	//
-	// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, agent and live or simulated scope, with offset pagination.
+	// Returns the project’s issues, ordered newest-first. Supports filtering by status, resolution reason, source, severity, agent and live or simulated scope, with offset pagination.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -109758,6 +111077,33 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with POST /v1/issue/{issueId}/merge (the `PostV1IssueByIssueIdMerge` operationId).
 	PostV1IssueByIssueIdMergeWithResponse(ctx context.Context, issueId string, body PostV1IssueByIssueIdMergeJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1IssueByIssueIdMergeResponse, error)
+
+	// PostV1IssueByIssueIdNotAnIssueWithBodyWithResponse Mark an issue as not an issue
+	//
+	// Says the agent is meant to do what the issue is about. The issue resolves with `resolution.reason` NOT_AN_ISSUE, from any status, and stays resolved: later calls and chats with the same problem join it without opening a new issue or sending a notice, and a fix being worked on for it stops (one already live stays live). When that fix could not be stopped, `fixNotStopped` is true. Marking it again changes the note. No webhook is sent. `POST /v1/issue/{issueId}/reopen` takes it back.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/issue/{issueId}/not-an-issue (the `PostV1IssueByIssueIdNotAnIssue` operationId).
+	PostV1IssueByIssueIdNotAnIssueWithBodyWithResponse(ctx context.Context, issueId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1IssueByIssueIdNotAnIssueResponse, error)
+
+	// PostV1IssueByIssueIdNotAnIssueWithResponse Mark an issue as not an issue
+	//
+	// Says the agent is meant to do what the issue is about. The issue resolves with `resolution.reason` NOT_AN_ISSUE, from any status, and stays resolved: later calls and chats with the same problem join it without opening a new issue or sending a notice, and a fix being worked on for it stops (one already live stays live). When that fix could not be stopped, `fixNotStopped` is true. Marking it again changes the note. No webhook is sent. `POST /v1/issue/{issueId}/reopen` takes it back.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/issue/{issueId}/not-an-issue (the `PostV1IssueByIssueIdNotAnIssue` operationId).
+	PostV1IssueByIssueIdNotAnIssueWithResponse(ctx context.Context, issueId string, body PostV1IssueByIssueIdNotAnIssueJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1IssueByIssueIdNotAnIssueResponse, error)
+
+	// PostV1IssueByIssueIdReopenWithResponse Reopen an issue marked as not an issue
+	//
+	// Sets an issue marked as not an issue back to OPEN, with the calls and chats that joined it meanwhile. One that is already open is returned as it is. An issue that resolved for another reason is refused: it reopens by itself when the problem comes back. No webhook is sent.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/issue/{issueId}/reopen (the `PostV1IssueByIssueIdReopen` operationId).
+	PostV1IssueByIssueIdReopenWithResponse(ctx context.Context, issueId string, reqEditors ...RequestEditorFn) (*PostV1IssueByIssueIdReopenResponse, error)
 
 	// GetV1KnowledgeBaseWithResponse List knowledge bases
 	//
@@ -111863,7 +113209,7 @@ type ClientWithResponsesInterface interface {
 
 	// DeleteV1ToolByToolIdWithResponse Delete a tool
 	//
-	// Deletes a tool no agent version uses. A tool an agent version uses returns 409.
+	// Deletes a tool. Past calls keep its name and results, and its name can be used again. Returns 409 while an agent that can still run the tool uses it: the agent's draft, live or earlier published versions, or a version still finishing calls. A deleted agent or a discarded draft does not count.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -111903,6 +113249,33 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with GET /v1/usage (the `GetV1Usage` operationId).
 	GetV1UsageWithResponse(ctx context.Context, params *GetV1UsageParams, reqEditors ...RequestEditorFn) (*GetV1UsageResponse, error)
+
+	// GetV1VoiceComplianceWithResponse Get voice compliance jurisdictions
+	//
+	// Returns the jurisdictions the Voice AI Compliance checks apply on this project, and every jurisdiction that can be selected with the rules it adds.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/voice-compliance (the `GetV1VoiceCompliance` operationId).
+	GetV1VoiceComplianceWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1VoiceComplianceResponse, error)
+
+	// PutV1VoiceComplianceWithBodyWithResponse Set voice compliance jurisdictions
+	//
+	// Sets the jurisdictions the Voice AI Compliance checks apply on this project. A state brings in its country. Send null to go back to the default selection.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /v1/voice-compliance (the `PutV1VoiceCompliance` operationId).
+	PutV1VoiceComplianceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1VoiceComplianceResponse, error)
+
+	// PutV1VoiceComplianceWithResponse Set voice compliance jurisdictions
+	//
+	// Sets the jurisdictions the Voice AI Compliance checks apply on this project. A state brings in its country. Send null to go back to the default selection.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /v1/voice-compliance (the `PutV1VoiceCompliance` operationId).
+	PutV1VoiceComplianceWithResponse(ctx context.Context, body PutV1VoiceComplianceJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1VoiceComplianceResponse, error)
 
 	// GetV1WebhookWithResponse List webhooks
 	//
@@ -112021,8 +113394,14 @@ type GetV1AgentResponse struct {
 	// JSON200 the response for an HTTP 200 `application/json` response
 	JSON200 *struct {
 		Data []struct {
-			// Autoimprove What Roarky may change on the agent when it improves it by itself.
+			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				Autopilot GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				GoLive *GetV1Agent200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 				Locked []GetV1Agent200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 			} `json:"autoimprove"`
@@ -112080,8 +113459,14 @@ type GetV1AgentResponse struct {
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
 func (r GetV1AgentResponse) GetJSON200() *struct {
 	Data []struct {
-		// Autoimprove What Roarky may change on the agent when it improves it by itself.
+		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			Autopilot GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			GoLive *GetV1Agent200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 			Locked []GetV1Agent200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 		} `json:"autoimprove"`
@@ -112178,8 +113563,14 @@ type PostV1AgentResponse struct {
 	// JSON201 the response for an HTTP 201 `application/json` response
 	JSON201 *struct {
 		Data struct {
-			// Autoimprove What Roarky may change on the agent when it improves it by itself.
+			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				Autopilot PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				GoLive *PostV1Agent201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 				Locked []PostV1Agent201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 			} `json:"autoimprove"`
@@ -112233,8 +113624,14 @@ type PostV1AgentResponse struct {
 // GetJSON201 returns the response for an HTTP 201 `application/json` response
 func (r PostV1AgentResponse) GetJSON201() *struct {
 	Data struct {
-		// Autoimprove What Roarky may change on the agent when it improves it by itself.
+		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			Autopilot PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			GoLive *PostV1Agent201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 			Locked []PostV1Agent201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 		} `json:"autoimprove"`
@@ -112857,8 +114254,14 @@ type PostV1AgentBuildResponse struct {
 	// JSON201 the response for an HTTP 201 `application/json` response
 	JSON201 *struct {
 		Data struct {
-			// Autoimprove What Roarky may change on the agent when it improves it by itself.
+			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				Autopilot PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				GoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 				Locked []PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 			} `json:"autoimprove"`
@@ -112910,8 +114313,14 @@ type PostV1AgentBuildResponse struct {
 // GetJSON201 returns the response for an HTTP 201 `application/json` response
 func (r PostV1AgentBuildResponse) GetJSON201() *struct {
 	Data struct {
-		// Autoimprove What Roarky may change on the agent when it improves it by itself.
+		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			Autopilot PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			GoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 			Locked []PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 		} `json:"autoimprove"`
@@ -113486,8 +114895,14 @@ type GetV1AgentByAgentIdResponse struct {
 	// JSON200 the response for an HTTP 200 `application/json` response
 	JSON200 *struct {
 		Data struct {
-			// Autoimprove What Roarky may change on the agent when it improves it by itself.
+			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				Autopilot GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				GoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 				Locked []GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 			} `json:"autoimprove"`
@@ -113537,8 +114952,14 @@ type GetV1AgentByAgentIdResponse struct {
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
 func (r GetV1AgentByAgentIdResponse) GetJSON200() *struct {
 	Data struct {
-		// Autoimprove What Roarky may change on the agent when it improves it by itself.
+		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			Autopilot GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			GoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 			Locked []GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 		} `json:"autoimprove"`
@@ -113630,8 +115051,14 @@ type PutV1AgentByAgentIdResponse struct {
 	// JSON200 the response for an HTTP 200 `application/json` response
 	JSON200 *struct {
 		Data struct {
-			// Autoimprove What Roarky may change on the agent when it improves it by itself.
+			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				Autopilot PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				GoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 				Locked []PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 			} `json:"autoimprove"`
@@ -113683,8 +115110,14 @@ type PutV1AgentByAgentIdResponse struct {
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
 func (r PutV1AgentByAgentIdResponse) GetJSON200() *struct {
 	Data struct {
-		// Autoimprove What Roarky may change on the agent when it improves it by itself.
+		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			Autopilot PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			GoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 			Locked []PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 		} `json:"autoimprove"`
@@ -127427,6 +128860,177 @@ func (r PostV1IssueByIssueIdMergeResponse) ContentType() string {
 	return ""
 }
 
+type PostV1IssueByIssueIdNotAnIssueResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data An issue marked as not an issue, and whether its fix stopped
+		Data IssueMarkedNotAnIssue `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1IssueByIssueIdNotAnIssueResponse) GetJSON200() *struct {
+	// Data An issue marked as not an issue, and whether its fix stopped
+	Data IssueMarkedNotAnIssue `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1IssueByIssueIdNotAnIssueResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1IssueByIssueIdNotAnIssueResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1IssueByIssueIdNotAnIssueResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1IssueByIssueIdNotAnIssueResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1IssueByIssueIdNotAnIssueResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1IssueByIssueIdNotAnIssueResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1IssueByIssueIdNotAnIssueResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1IssueByIssueIdNotAnIssueResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1IssueByIssueIdNotAnIssueResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1IssueByIssueIdNotAnIssueResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1IssueByIssueIdReopenResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data An issue with the calls and chats attached to it
+		Data IssueDetail `json:"data"`
+	}
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1IssueByIssueIdReopenResponse) GetJSON200() *struct {
+	// Data An issue with the calls and chats attached to it
+	Data IssueDetail `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1IssueByIssueIdReopenResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1IssueByIssueIdReopenResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1IssueByIssueIdReopenResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1IssueByIssueIdReopenResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1IssueByIssueIdReopenResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1IssueByIssueIdReopenResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1IssueByIssueIdReopenResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1IssueByIssueIdReopenResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1IssueByIssueIdReopenResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type GetV1KnowledgeBaseResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -141161,6 +142765,163 @@ func (r GetV1UsageResponse) ContentType() string {
 	return ""
 }
 
+type GetV1VoiceComplianceResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data The voice compliance jurisdictions of the project and the rules each one adds
+		Data VoiceComplianceResponse `json:"data"`
+	}
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1VoiceComplianceResponse) GetJSON200() *struct {
+	// Data The voice compliance jurisdictions of the project and the rules each one adds
+	Data VoiceComplianceResponse `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1VoiceComplianceResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1VoiceComplianceResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV1VoiceComplianceResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1VoiceComplianceResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1VoiceComplianceResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1VoiceComplianceResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1VoiceComplianceResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1VoiceComplianceResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PutV1VoiceComplianceResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data The voice compliance jurisdictions of the project and the rules each one adds
+		Data VoiceComplianceResponse `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PutV1VoiceComplianceResponse) GetJSON200() *struct {
+	// Data The voice compliance jurisdictions of the project and the rules each one adds
+	Data VoiceComplianceResponse `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PutV1VoiceComplianceResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PutV1VoiceComplianceResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PutV1VoiceComplianceResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PutV1VoiceComplianceResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PutV1VoiceComplianceResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PutV1VoiceComplianceResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PutV1VoiceComplianceResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PutV1VoiceComplianceResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PutV1VoiceComplianceResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type GetV1WebhookResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -142416,7 +144177,7 @@ func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdPromoteWithResponse(ctx
 //
 // Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 //
-// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+// Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
 //
 // The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 //
@@ -142435,7 +144196,7 @@ func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdRollbackWithBodyWithRes
 //
 // Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 //
-// Only the latest change can be undone this way. Once another version is live, roll back to the version you want through the agent version endpoints instead.
+// Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
 //
 // The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 //
@@ -144557,7 +146318,7 @@ func (c *ClientWithResponses) PutV1HttpRequestDefinitionByDefinitionIdWithRespon
 
 // GetV1IssueWithResponse List issues
 //
-// Returns the project’s issues, ordered newest-first. Supports filtering by status, source, severity, agent and live or simulated scope, with offset pagination.
+// Returns the project’s issues, ordered newest-first. Supports filtering by status, resolution reason, source, severity, agent and live or simulated scope, with offset pagination.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -144673,6 +146434,51 @@ func (c *ClientWithResponses) PostV1IssueByIssueIdMergeWithResponse(ctx context.
 		return nil, err
 	}
 	return ParsePostV1IssueByIssueIdMergeResponse(rsp)
+}
+
+// PostV1IssueByIssueIdNotAnIssueWithBodyWithResponse Mark an issue as not an issue
+//
+// Says the agent is meant to do what the issue is about. The issue resolves with `resolution.reason` NOT_AN_ISSUE, from any status, and stays resolved: later calls and chats with the same problem join it without opening a new issue or sending a notice, and a fix being worked on for it stops (one already live stays live). When that fix could not be stopped, `fixNotStopped` is true. Marking it again changes the note. No webhook is sent. `POST /v1/issue/{issueId}/reopen` takes it back.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/issue/{issueId}/not-an-issue (the `PostV1IssueByIssueIdNotAnIssue` operationId).
+func (c *ClientWithResponses) PostV1IssueByIssueIdNotAnIssueWithBodyWithResponse(ctx context.Context, issueId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1IssueByIssueIdNotAnIssueResponse, error) {
+	rsp, err := c.PostV1IssueByIssueIdNotAnIssueWithBody(ctx, issueId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1IssueByIssueIdNotAnIssueResponse(rsp)
+}
+
+// PostV1IssueByIssueIdNotAnIssueWithResponse Mark an issue as not an issue
+//
+// Says the agent is meant to do what the issue is about. The issue resolves with `resolution.reason` NOT_AN_ISSUE, from any status, and stays resolved: later calls and chats with the same problem join it without opening a new issue or sending a notice, and a fix being worked on for it stops (one already live stays live). When that fix could not be stopped, `fixNotStopped` is true. Marking it again changes the note. No webhook is sent. `POST /v1/issue/{issueId}/reopen` takes it back.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/issue/{issueId}/not-an-issue (the `PostV1IssueByIssueIdNotAnIssue` operationId).
+func (c *ClientWithResponses) PostV1IssueByIssueIdNotAnIssueWithResponse(ctx context.Context, issueId string, body PostV1IssueByIssueIdNotAnIssueJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1IssueByIssueIdNotAnIssueResponse, error) {
+	rsp, err := c.PostV1IssueByIssueIdNotAnIssue(ctx, issueId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1IssueByIssueIdNotAnIssueResponse(rsp)
+}
+
+// PostV1IssueByIssueIdReopenWithResponse Reopen an issue marked as not an issue
+//
+// Sets an issue marked as not an issue back to OPEN, with the calls and chats that joined it meanwhile. One that is already open is returned as it is. An issue that resolved for another reason is refused: it reopens by itself when the problem comes back. No webhook is sent.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/issue/{issueId}/reopen (the `PostV1IssueByIssueIdReopen` operationId).
+func (c *ClientWithResponses) PostV1IssueByIssueIdReopenWithResponse(ctx context.Context, issueId string, reqEditors ...RequestEditorFn) (*PostV1IssueByIssueIdReopenResponse, error) {
+	rsp, err := c.PostV1IssueByIssueIdReopen(ctx, issueId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1IssueByIssueIdReopenResponse(rsp)
 }
 
 // GetV1KnowledgeBaseWithResponse List knowledge bases
@@ -147972,7 +149778,7 @@ func (c *ClientWithResponses) PostV1ToolWithResponse(ctx context.Context, body P
 
 // DeleteV1ToolByToolIdWithResponse Delete a tool
 //
-// Deletes a tool no agent version uses. A tool an agent version uses returns 409.
+// Deletes a tool. Past calls keep its name and results, and its name can be used again. Returns 409 while an agent that can still run the tool uses it: the agent's draft, live or earlier published versions, or a version still finishing calls. A deleted agent or a discarded draft does not count.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -148041,6 +149847,51 @@ func (c *ClientWithResponses) GetV1UsageWithResponse(ctx context.Context, params
 		return nil, err
 	}
 	return ParseGetV1UsageResponse(rsp)
+}
+
+// GetV1VoiceComplianceWithResponse Get voice compliance jurisdictions
+//
+// Returns the jurisdictions the Voice AI Compliance checks apply on this project, and every jurisdiction that can be selected with the rules it adds.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/voice-compliance (the `GetV1VoiceCompliance` operationId).
+func (c *ClientWithResponses) GetV1VoiceComplianceWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1VoiceComplianceResponse, error) {
+	rsp, err := c.GetV1VoiceCompliance(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1VoiceComplianceResponse(rsp)
+}
+
+// PutV1VoiceComplianceWithBodyWithResponse Set voice compliance jurisdictions
+//
+// Sets the jurisdictions the Voice AI Compliance checks apply on this project. A state brings in its country. Send null to go back to the default selection.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/voice-compliance (the `PutV1VoiceCompliance` operationId).
+func (c *ClientWithResponses) PutV1VoiceComplianceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1VoiceComplianceResponse, error) {
+	rsp, err := c.PutV1VoiceComplianceWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePutV1VoiceComplianceResponse(rsp)
+}
+
+// PutV1VoiceComplianceWithResponse Set voice compliance jurisdictions
+//
+// Sets the jurisdictions the Voice AI Compliance checks apply on this project. A state brings in its country. Send null to go back to the default selection.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/voice-compliance (the `PutV1VoiceCompliance` operationId).
+func (c *ClientWithResponses) PutV1VoiceComplianceWithResponse(ctx context.Context, body PutV1VoiceComplianceJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1VoiceComplianceResponse, error) {
+	rsp, err := c.PutV1VoiceCompliance(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePutV1VoiceComplianceResponse(rsp)
 }
 
 // GetV1WebhookWithResponse List webhooks
@@ -148183,8 +150034,14 @@ func ParseGetV1AgentResponse(rsp *http.Response) (*GetV1AgentResponse, error) {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest struct {
 			Data []struct {
-				// Autoimprove What Roarky may change on the agent when it improves it by itself.
+				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					Autopilot GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					GoLive *GetV1Agent200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 					Locked []GetV1Agent200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 				} `json:"autoimprove"`
@@ -148274,8 +150131,14 @@ func ParsePostV1AgentResponse(rsp *http.Response) (*PostV1AgentResponse, error) 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
 		var dest struct {
 			Data struct {
-				// Autoimprove What Roarky may change on the agent when it improves it by itself.
+				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					Autopilot PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					GoLive *PostV1Agent201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 					Locked []PostV1Agent201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 				} `json:"autoimprove"`
@@ -148792,8 +150655,14 @@ func ParsePostV1AgentBuildResponse(rsp *http.Response) (*PostV1AgentBuildRespons
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
 		var dest struct {
 			Data struct {
-				// Autoimprove What Roarky may change on the agent when it improves it by itself.
+				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					Autopilot PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					GoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 					Locked []PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 				} `json:"autoimprove"`
@@ -149243,8 +151112,14 @@ func ParseGetV1AgentByAgentIdResponse(rsp *http.Response) (*GetV1AgentByAgentIdR
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest struct {
 			Data struct {
-				// Autoimprove What Roarky may change on the agent when it improves it by itself.
+				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					Autopilot GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					GoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 					Locked []GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 				} `json:"autoimprove"`
@@ -149331,8 +151206,14 @@ func ParsePutV1AgentByAgentIdResponse(rsp *http.Response) (*PutV1AgentByAgentIdR
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest struct {
 			Data struct {
-				// Autoimprove What Roarky may change on the agent when it improves it by itself.
+				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					Autopilot PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
+
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					GoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
+
 					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 					Locked []PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 				} `json:"autoimprove"`
@@ -158984,6 +160865,141 @@ func ParsePostV1IssueByIssueIdMergeResponse(rsp *http.Response) (*PostV1IssueByI
 			return nil, err
 		}
 		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1IssueByIssueIdNotAnIssueResponse parses an HTTP response from a PostV1IssueByIssueIdNotAnIssueWithResponse call
+func ParsePostV1IssueByIssueIdNotAnIssueResponse(rsp *http.Response) (*PostV1IssueByIssueIdNotAnIssueResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1IssueByIssueIdNotAnIssueResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data An issue marked as not an issue, and whether its fix stopped
+			Data IssueMarkedNotAnIssue `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1IssueByIssueIdReopenResponse parses an HTTP response from a PostV1IssueByIssueIdReopenWithResponse call
+func ParsePostV1IssueByIssueIdReopenResponse(rsp *http.Response) (*PostV1IssueByIssueIdReopenResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1IssueByIssueIdReopenResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data An issue with the calls and chats attached to it
+			Data IssueDetail `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
 		var dest ErrorResponse
@@ -169497,6 +171513,127 @@ func ParseGetV1UsageResponse(rsp *http.Response) (*GetV1UsageResponse, error) {
 			return nil, err
 		}
 		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1VoiceComplianceResponse parses an HTTP response from a GetV1VoiceComplianceWithResponse call
+func ParseGetV1VoiceComplianceResponse(rsp *http.Response) (*GetV1VoiceComplianceResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1VoiceComplianceResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data The voice compliance jurisdictions of the project and the rules each one adds
+			Data VoiceComplianceResponse `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePutV1VoiceComplianceResponse parses an HTTP response from a PutV1VoiceComplianceWithResponse call
+func ParsePutV1VoiceComplianceResponse(rsp *http.Response) (*PutV1VoiceComplianceResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PutV1VoiceComplianceResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data The voice compliance jurisdictions of the project and the rules each one adds
+			Data VoiceComplianceResponse `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
 		var dest ErrorResponse

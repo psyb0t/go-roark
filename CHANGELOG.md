@@ -2,6 +2,17 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.41.0, 2026-12-23
+
+- Changed the inline `Autoimprove` struct of `AgentConfig`: `Locked` is now a pointer to a slice (`*[]AgentConfigAutoimproveLocked`) with `omitempty`, and the struct has a new optional `Autopilot` field (`AgentConfigAutoimproveAutopilot`, values `OFF`, `PREPARE`). Code that builds or reads `Locked` must be updated.
+- Changed the `Autoimprove` structs in the agent responses (`GetV1AgentResponse`, `GetV1AgentByAgentIdResponse`, `PostV1AgentResponse`, `PostV1AgentBuildResponse`, `PutV1AgentByAgentIdResponse`, with their `JSON200`, `JSON201` and getters). They now include `Autopilot` (`OFF`, `PREPARE`, `FIX_AND_GO_LIVE`) and `GoLive` (`DEPLOY_SKIP_TESTS`, `DEPLOY_THEN_TEST`, `TEST_THEN_DEPLOY`).
+- Changed `Autoimprove` on `PutV1AgentByAgentIdJSONBody` and `PutV1AgentByAgentIdJSONRequestBody`, which now has `Autopilot` and `GoLive` fields.
+- Added issue actions: `PostV1IssueByIssueIdNotAnIssue` (plus `WithBody` and `WithResponse` variants, with `PostV1IssueByIssueIdNotAnIssueJSONRequestBody` and `MarkIssueNotAnIssueInput`) and `PostV1IssueByIssueIdReopen` with `PostV1IssueByIssueIdReopenWithResponse`. Added the `IssueMarkedNotAnIssue` type.
+- Added voice compliance: `GetV1VoiceCompliance` and `PutV1VoiceCompliance` (plus `WithBody` and `WithResponse` variants), with `VoiceComplianceResponse`, `UpdateVoiceComplianceRequest` and `PutV1VoiceComplianceJSONRequestBody`.
+- Added `ResolutionReason` to `GetV1IssueParams`, `Setup` (`IssueSetup`) on `Issue` and `IssueDetail`, and `Note` on `IssueResolution`.
+- Changed the inline `Document` structs of `LiveReportDocument` and `LiveReportDocumentDetail`, and the `Failure` struct of `ModelMigrationRun`. Code that builds them from named struct types must be checked.
+- Added all of the new methods to `ClientInterface` and `ClientWithResponsesInterface`, so custom implementations of those interfaces must add them.
+
 ## v0.40.0, 2026-12-22
 
 - Added knowledge base update and delete: `PutV1KnowledgeBaseById` (plus `WithBody` and `WithResponse` variants, with `PutV1KnowledgeBaseByIdJSONRequestBody`) and `DeleteV1KnowledgeBaseById` with `DeleteV1KnowledgeBaseByIdWithResponse`. All are also added to `ClientInterface` and `ClientWithResponsesInterface`, so custom implementations of those interfaces must add them.

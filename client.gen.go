@@ -1366,6 +1366,54 @@ func (e AgentConnectionUpdateVapiStatus) Valid() bool {
 	}
 }
 
+// Defines values for AgentDeviceConversationCreatedChannel.
+const (
+	AgentDeviceConversationCreatedChannelDevice AgentDeviceConversationCreatedChannel = "device"
+)
+
+// Valid indicates whether the value is a known member of the AgentDeviceConversationCreatedChannel enum.
+func (e AgentDeviceConversationCreatedChannel) Valid() bool {
+	switch e {
+	case AgentDeviceConversationCreatedChannelDevice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentDeviceConversationCreatedModality.
+const (
+	AgentDeviceConversationCreatedModalityChat  AgentDeviceConversationCreatedModality = "chat"
+	AgentDeviceConversationCreatedModalityVoice AgentDeviceConversationCreatedModality = "voice"
+)
+
+// Valid indicates whether the value is a known member of the AgentDeviceConversationCreatedModality enum.
+func (e AgentDeviceConversationCreatedModality) Valid() bool {
+	switch e {
+	case AgentDeviceConversationCreatedModalityChat:
+		return true
+	case AgentDeviceConversationCreatedModalityVoice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentDeviceConversationCreatedStatus.
+const (
+	AgentDeviceConversationCreatedStatusPENDING AgentDeviceConversationCreatedStatus = "PENDING"
+)
+
+// Valid indicates whether the value is a known member of the AgentDeviceConversationCreatedStatus enum.
+func (e AgentDeviceConversationCreatedStatus) Valid() bool {
+	switch e {
+	case AgentDeviceConversationCreatedStatusPENDING:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentEndpointDetailResponseDirection.
 const (
 	AgentEndpointDetailResponseDirectionINCOMING            AgentEndpointDetailResponseDirection = "INCOMING"
@@ -5800,6 +5848,39 @@ func (e CostBreakdownItemSurface) Valid() bool {
 	case CostBreakdownItemSurfacePOSTCALL:
 		return true
 	case CostBreakdownItemSurfaceSIMULATION:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateAgentDeviceConversationInputChannel.
+const (
+	CreateAgentDeviceConversationInputChannelDevice CreateAgentDeviceConversationInputChannel = "device"
+)
+
+// Valid indicates whether the value is a known member of the CreateAgentDeviceConversationInputChannel enum.
+func (e CreateAgentDeviceConversationInputChannel) Valid() bool {
+	switch e {
+	case CreateAgentDeviceConversationInputChannelDevice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CreateAgentDeviceConversationInputModality.
+const (
+	CreateAgentDeviceConversationInputModalityCall  CreateAgentDeviceConversationInputModality = "call"
+	CreateAgentDeviceConversationInputModalityVoice CreateAgentDeviceConversationInputModality = "voice"
+)
+
+// Valid indicates whether the value is a known member of the CreateAgentDeviceConversationInputModality enum.
+func (e CreateAgentDeviceConversationInputModality) Valid() bool {
+	switch e {
+	case CreateAgentDeviceConversationInputModalityCall:
+		return true
+	case CreateAgentDeviceConversationInputModalityVoice:
 		return true
 	default:
 		return false
@@ -14826,14 +14907,20 @@ func (e IssueResolvedWebhookVersion) Valid() bool {
 
 // Defines values for IssueSetupKind.
 const (
-	IssueSetupKindCALENDAR   IssueSetupKind = "CALENDAR"
-	IssueSetupKindCONNECTION IssueSetupKind = "CONNECTION"
+	IssueSetupKindAGENTSYNC          IssueSetupKind = "AGENT_SYNC"
+	IssueSetupKindCALENDAR           IssueSetupKind = "CALENDAR"
+	IssueSetupKindCALENDARCREDENTIAL IssueSetupKind = "CALENDAR_CREDENTIAL"
+	IssueSetupKindCONNECTION         IssueSetupKind = "CONNECTION"
 )
 
 // Valid indicates whether the value is a known member of the IssueSetupKind enum.
 func (e IssueSetupKind) Valid() bool {
 	switch e {
+	case IssueSetupKindAGENTSYNC:
+		return true
 	case IssueSetupKindCALENDAR:
+		return true
+	case IssueSetupKindCALENDARCREDENTIAL:
 		return true
 	case IssueSetupKindCONNECTION:
 		return true
@@ -28822,6 +28909,21 @@ func (e ToolDeleteResponseDataDeleted) Valid() bool {
 	}
 }
 
+// Defines values for ToolDeviceHandlerType.
+const (
+	ToolDeviceHandlerTypeDevice ToolDeviceHandlerType = "device"
+)
+
+// Valid indicates whether the value is a known member of the ToolDeviceHandlerType enum.
+func (e ToolDeviceHandlerType) Valid() bool {
+	switch e {
+	case ToolDeviceHandlerTypeDevice:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ToolHandler0Method.
 const (
 	ToolHandler0MethodDELETE ToolHandler0Method = "DELETE"
@@ -32284,6 +32386,69 @@ func (e VoicemailFlowVariantType) Valid() bool {
 	}
 }
 
+// Defines values for WebVoiceOkOk.
+const (
+	WebVoiceOkOkTrue WebVoiceOkOk = true
+)
+
+// Valid indicates whether the value is a known member of the WebVoiceOkOk enum.
+func (e WebVoiceOkOk) Valid() bool {
+	switch e {
+	case WebVoiceOkOkTrue:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for WebVoiceSessionStateOfferType.
+const (
+	WebVoiceSessionStateOfferTypeOffer WebVoiceSessionStateOfferType = "offer"
+)
+
+// Valid indicates whether the value is a known member of the WebVoiceSessionStateOfferType enum.
+func (e WebVoiceSessionStateOfferType) Valid() bool {
+	switch e {
+	case WebVoiceSessionStateOfferTypeOffer:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for WebVoiceSessionStateStatus.
+const (
+	WebVoiceSessionStateStatusACTIVE     WebVoiceSessionStateStatus = "ACTIVE"
+	WebVoiceSessionStateStatusCONNECTING WebVoiceSessionStateStatus = "CONNECTING"
+	WebVoiceSessionStateStatusCREATED    WebVoiceSessionStateStatus = "CREATED"
+	WebVoiceSessionStateStatusENDED      WebVoiceSessionStateStatus = "ENDED"
+	WebVoiceSessionStateStatusFAILED     WebVoiceSessionStateStatus = "FAILED"
+	WebVoiceSessionStateStatusPENDING    WebVoiceSessionStateStatus = "PENDING"
+	WebVoiceSessionStateStatusSIGNALING  WebVoiceSessionStateStatus = "SIGNALING"
+)
+
+// Valid indicates whether the value is a known member of the WebVoiceSessionStateStatus enum.
+func (e WebVoiceSessionStateStatus) Valid() bool {
+	switch e {
+	case WebVoiceSessionStateStatusACTIVE:
+		return true
+	case WebVoiceSessionStateStatusCONNECTING:
+		return true
+	case WebVoiceSessionStateStatusCREATED:
+		return true
+	case WebVoiceSessionStateStatusENDED:
+		return true
+	case WebVoiceSessionStateStatusFAILED:
+		return true
+	case WebVoiceSessionStateStatusPENDING:
+		return true
+	case WebVoiceSessionStateStatusSIGNALING:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for WebhookResponseEvents.
 const (
 	WebhookResponseEventsCALLANALYSISCANCELLED                 WebhookResponseEvents = "CALL_ANALYSIS_CANCELLED"
@@ -32401,6 +32566,27 @@ func (e GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot) Valid() bool {
 	case GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotOFF:
 		return true
 	case GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotPREPARE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive.
+const (
+	GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive = "DEPLOY_SKIP_TESTS"
+	GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYTHENTEST  GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive = "DEPLOY_THEN_TEST"
+	GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLiveTESTTHENDEPLOY  GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive = "TEST_THEN_DEPLOY"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive enum.
+func (e GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive) Valid() bool {
+	switch e {
+	case GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYTHENTEST:
+		return true
+	case GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLiveTESTTHENDEPLOY:
 		return true
 	default:
 		return false
@@ -32701,6 +32887,27 @@ func (e PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot) Valid() bool {
 	case PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotOFF:
 		return true
 	case PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotPREPARE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive.
+const (
+	PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive = "DEPLOY_SKIP_TESTS"
+	PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYTHENTEST  PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive = "DEPLOY_THEN_TEST"
+	PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLiveTESTTHENDEPLOY  PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive = "TEST_THEN_DEPLOY"
+)
+
+// Valid indicates whether the value is a known member of the PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive enum.
+func (e PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive) Valid() bool {
+	switch e {
+	case PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYTHENTEST:
+		return true
+	case PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLiveTESTTHENDEPLOY:
 		return true
 	default:
 		return false
@@ -33130,6 +33337,27 @@ func (e PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot) Valid() boo
 	}
 }
 
+// Defines values for PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive.
+const (
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive = "DEPLOY_SKIP_TESTS"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYTHENTEST  PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive = "DEPLOY_THEN_TEST"
+	PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLiveTESTTHENDEPLOY  PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive = "TEST_THEN_DEPLOY"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive enum.
+func (e PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive) Valid() bool {
+	switch e {
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYTHENTEST:
+		return true
+	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLiveTESTTHENDEPLOY:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive.
 const (
 	PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_SKIP_TESTS"
@@ -33337,6 +33565,27 @@ func (e GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot) Valid() 
 	}
 }
 
+// Defines values for GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive.
+const (
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive = "DEPLOY_SKIP_TESTS"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYTHENTEST  GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive = "DEPLOY_THEN_TEST"
+	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLiveTESTTHENDEPLOY  GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive = "TEST_THEN_DEPLOY"
+)
+
+// Valid indicates whether the value is a known member of the GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive enum.
+func (e GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive) Valid() bool {
+	switch e {
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYTHENTEST:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLiveTESTTHENDEPLOY:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive.
 const (
 	GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_SKIP_TESTS"
@@ -33529,6 +33778,27 @@ func (e PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot) Valid() bool {
 	}
 }
 
+// Defines values for PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLive.
+const (
+	PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLive = "DEPLOY_SKIP_TESTS"
+	PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLiveDEPLOYTHENTEST  PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLive = "DEPLOY_THEN_TEST"
+	PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLiveTESTTHENDEPLOY  PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLive = "TEST_THEN_DEPLOY"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLive enum.
+func (e PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLive) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLiveDEPLOYTHENTEST:
+		return true
+	case PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLiveTESTTHENDEPLOY:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PutV1AgentByAgentIdJSONBodyAutoimproveGoLive.
 const (
 	PutV1AgentByAgentIdJSONBodyAutoimproveGoLiveDEPLOYSKIPTESTS PutV1AgentByAgentIdJSONBodyAutoimproveGoLive = "DEPLOY_SKIP_TESTS"
@@ -33715,6 +33985,27 @@ func (e PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot) Valid() 
 	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotOFF:
 		return true
 	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotPREPARE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive.
+const (
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive = "DEPLOY_SKIP_TESTS"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYTHENTEST  PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive = "DEPLOY_THEN_TEST"
+	PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLiveTESTTHENDEPLOY  PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive = "TEST_THEN_DEPLOY"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive enum.
+func (e PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYTHENTEST:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLiveTESTTHENDEPLOY:
 		return true
 	default:
 		return false
@@ -34150,6 +34441,27 @@ func (e GetV1Call200JSONResponseBodyDataEndedStatus) Valid() bool {
 	}
 }
 
+// Defines values for GetV1Call200JSONResponseBodyDataInterfaceType.
+const (
+	GetV1Call200JSONResponseBodyDataInterfaceTypeDEVICE GetV1Call200JSONResponseBodyDataInterfaceType = "DEVICE"
+	GetV1Call200JSONResponseBodyDataInterfaceTypePHONE  GetV1Call200JSONResponseBodyDataInterfaceType = "PHONE"
+	GetV1Call200JSONResponseBodyDataInterfaceTypeWEB    GetV1Call200JSONResponseBodyDataInterfaceType = "WEB"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Call200JSONResponseBodyDataInterfaceType enum.
+func (e GetV1Call200JSONResponseBodyDataInterfaceType) Valid() bool {
+	switch e {
+	case GetV1Call200JSONResponseBodyDataInterfaceTypeDEVICE:
+		return true
+	case GetV1Call200JSONResponseBodyDataInterfaceTypePHONE:
+		return true
+	case GetV1Call200JSONResponseBodyDataInterfaceTypeWEB:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1Call200JSONResponseBodyDataRecordingUrlAccess.
 const (
 	GetV1Call200JSONResponseBodyDataRecordingUrlAccessAVAILABLE    GetV1Call200JSONResponseBodyDataRecordingUrlAccess = "AVAILABLE"
@@ -34330,6 +34642,27 @@ func (e GetV1CallByCallId200JSONResponseBodyDataEndedStatus) Valid() bool {
 	case GetV1CallByCallId200JSONResponseBodyDataEndedStatusUNKNOWN:
 		return true
 	case GetV1CallByCallId200JSONResponseBodyDataEndedStatusVOICEMAILREACHED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1CallByCallId200JSONResponseBodyDataInterfaceType.
+const (
+	GetV1CallByCallId200JSONResponseBodyDataInterfaceTypeDEVICE GetV1CallByCallId200JSONResponseBodyDataInterfaceType = "DEVICE"
+	GetV1CallByCallId200JSONResponseBodyDataInterfaceTypePHONE  GetV1CallByCallId200JSONResponseBodyDataInterfaceType = "PHONE"
+	GetV1CallByCallId200JSONResponseBodyDataInterfaceTypeWEB    GetV1CallByCallId200JSONResponseBodyDataInterfaceType = "WEB"
+)
+
+// Valid indicates whether the value is a known member of the GetV1CallByCallId200JSONResponseBodyDataInterfaceType enum.
+func (e GetV1CallByCallId200JSONResponseBodyDataInterfaceType) Valid() bool {
+	switch e {
+	case GetV1CallByCallId200JSONResponseBodyDataInterfaceTypeDEVICE:
+		return true
+	case GetV1CallByCallId200JSONResponseBodyDataInterfaceTypePHONE:
+		return true
+	case GetV1CallByCallId200JSONResponseBodyDataInterfaceTypeWEB:
 		return true
 	default:
 		return false
@@ -41113,6 +41446,21 @@ func (e GetV1ToolParamsIncludeBuiltIn) Valid() bool {
 	}
 }
 
+// Defines values for PostV1WebVoiceSessionsBySessionIdAnswerJSONBodyType.
+const (
+	PostV1WebVoiceSessionsBySessionIdAnswerJSONBodyTypeAnswer PostV1WebVoiceSessionsBySessionIdAnswerJSONBodyType = "answer"
+)
+
+// Valid indicates whether the value is a known member of the PostV1WebVoiceSessionsBySessionIdAnswerJSONBodyType enum.
+func (e PostV1WebVoiceSessionsBySessionIdAnswerJSONBodyType) Valid() bool {
+	switch e {
+	case PostV1WebVoiceSessionsBySessionIdAnswerJSONBodyTypeAnswer:
+		return true
+	default:
+		return false
+	}
+}
+
 // AddFlowEdgeCaseInput defines model for AddFlowEdgeCaseInput.
 type AddFlowEdgeCaseInput = FlowEdgeCaseInput
 
@@ -42296,7 +42644,48 @@ type AgentConnectionUpdateVapiProvider string
 type AgentConnectionUpdateVapiStatus string
 
 // AgentConversationCreated defines model for AgentConversationCreated.
-type AgentConversationCreated = AgentWebConversationCreated
+type AgentConversationCreated struct {
+	union json.RawMessage
+}
+
+// AgentDeviceConversationCreated defines model for AgentDeviceConversationCreated.
+type AgentDeviceConversationCreated struct {
+	AgentId openapi_types.UUID                    `json:"agentId"`
+	Channel AgentDeviceConversationCreatedChannel `json:"channel"`
+
+	// CreatedAt When it was created (ISO 8601).
+	CreatedAt string `json:"createdAt"`
+
+	// Device What a device needs to join the conversation.
+	Device AgentDeviceJoin `json:"device"`
+
+	// Id The conversation id. Read it with `GET /v1/conversation/{conversationId}`; once it is recorded it is also its call id, and the call's tools get it as `{{conversation.id}}`.
+	Id       openapi_types.UUID                     `json:"id"`
+	Modality AgentDeviceConversationCreatedModality `json:"modality"`
+
+	// Status Waiting for the device to join.
+	Status AgentDeviceConversationCreatedStatus `json:"status"`
+}
+
+// AgentDeviceConversationCreatedChannel defines model for AgentDeviceConversationCreated.Channel.
+type AgentDeviceConversationCreatedChannel string
+
+// AgentDeviceConversationCreatedModality defines model for AgentDeviceConversationCreated.Modality.
+type AgentDeviceConversationCreatedModality string
+
+// AgentDeviceConversationCreatedStatus Waiting for the device to join.
+type AgentDeviceConversationCreatedStatus string
+
+// AgentDeviceJoin What a device needs to join the conversation.
+type AgentDeviceJoin struct {
+	// ClientToken A single-use token for the device. The device SDK spends it once, before `clientTokenExpiresAt`, to open the session and run the call. It is not an API key, and it is bound to no origin, so keep it on the device.
+	ClientToken string `json:"clientToken"`
+
+	// ClientTokenExpiresAt When the device can no longer join (ISO 8601).
+	//
+	// Example: 2026-11-10T09:02:00.000Z
+	ClientTokenExpiresAt string `json:"clientTokenExpiresAt"`
+}
 
 // AgentEndpointById defines model for AgentEndpointById.
 type AgentEndpointById struct {
@@ -45560,7 +45949,33 @@ type CostBreakdownItemSource string
 type CostBreakdownItemSurface string
 
 // CreateAgentConversationInput defines model for CreateAgentConversationInput.
-type CreateAgentConversationInput = CreateAgentWebConversationInput
+type CreateAgentConversationInput struct {
+	union json.RawMessage
+}
+
+// CreateAgentDeviceConversationInput defines model for CreateAgentDeviceConversationInput.
+type CreateAgentDeviceConversationInput struct {
+	// Channel How it is reached. `device`: from hardware or a program with no browser, such as a Raspberry Pi, joined with the device SDK. The client token is bound to no origin.
+	Channel CreateAgentDeviceConversationInputChannel `json:"channel"`
+
+	// ClientTokenTtlSeconds How long the device has to join, in seconds. Default 120.
+	//
+	// Example: 120
+	ClientTokenTtlSeconds *int `json:"clientTokenTtlSeconds,omitempty"`
+
+	// Modality `voice`. A device conversation is always a voice conversation.
+	//
+	// Example: voice
+	Modality CreateAgentDeviceConversationInputModality `json:"modality"`
+}
+
+// CreateAgentDeviceConversationInputChannel How it is reached. `device`: from hardware or a program with no browser, such as a Raspberry Pi, joined with the device SDK. The client token is bound to no origin.
+type CreateAgentDeviceConversationInputChannel string
+
+// CreateAgentDeviceConversationInputModality `voice`. A device conversation is always a voice conversation.
+//
+// Example: voice
+type CreateAgentDeviceConversationInputModality string
 
 // CreateAgentDraftInput defines model for CreateAgentDraftInput.
 type CreateAgentDraftInput struct {
@@ -51067,7 +51482,7 @@ type Issue struct {
 	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
 	Scope *IssueScope `json:"scope"`
 
-	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`. Null for every other issue.
+	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`, which brings in no new calls. `AGENT_SYNC`: let the connection `connectionId` read the agents the issue names, or choose others. `CALENDAR_CREDENTIAL`: reconnect the calendar `agentId` books on. Null for every other issue.
 	Setup *IssueSetup `json:"setup"`
 
 	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
@@ -51380,7 +51795,7 @@ type IssueDetail struct {
 	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
 	Scope *IssueDetailScope `json:"scope"`
 
-	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`. Null for every other issue.
+	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`, which brings in no new calls. `AGENT_SYNC`: let the connection `connectionId` read the agents the issue names, or choose others. `CALENDAR_CREDENTIAL`: reconnect the calendar `agentId` books on. Null for every other issue.
 	Setup *IssueSetup `json:"setup"`
 
 	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
@@ -51501,7 +51916,7 @@ type IssueMarkedNotAnIssue struct {
 	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
 	Scope *IssueMarkedNotAnIssueScope `json:"scope"`
 
-	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`. Null for every other issue.
+	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`, which brings in no new calls. `AGENT_SYNC`: let the connection `connectionId` read the agents the issue names, or choose others. `CALENDAR_CREDENTIAL`: reconnect the calendar `agentId` books on. Null for every other issue.
 	Setup *IssueSetup `json:"setup"`
 
 	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
@@ -51730,10 +52145,10 @@ type IssueResolvedWebhookVersion string
 
 // IssueSetup What an issue waits for you to do
 type IssueSetup struct {
-	// AgentId For `CALENDAR`: the agent that needs a calendar. Null for every other kind.
+	// AgentId For `CALENDAR` and `CALENDAR_CREDENTIAL`: the agent whose calendar it is about. Null for every other kind.
 	AgentId *openapi_types.UUID `json:"agentId"`
 
-	// ConnectionId For `CONNECTION`: the agent connection to fix. Null for every other kind.
+	// ConnectionId For `CONNECTION` and `AGENT_SYNC`: the agent connection to fix. Null for every other kind.
 	ConnectionId *openapi_types.UUID `json:"connectionId"`
 	Kind         IssueSetupKind      `json:"kind"`
 }
@@ -62561,8 +62976,11 @@ type ToolBody struct {
 	} `json:"calendar,omitempty"`
 
 	// Description When the agent should use the tool
-	Description    string  `json:"description"`
-	ExpectedResult *string `json:"expectedResult,omitempty"`
+	Description string `json:"description"`
+
+	// Device Makes this a device tool: the device the conversation is on runs it, with the inputs the agent fills in. It takes no runtime, no calendar, no MCP server and no transfer. Only a conversation started with channel device can use it. On update, omitting it makes the tool an ordinary one.
+	Device         *ToolDeviceBody `json:"device,omitempty"`
+	ExpectedResult *string         `json:"expectedResult,omitempty"`
 	Inputs         *[]struct {
 		Description *string `json:"description,omitempty"`
 
@@ -62706,6 +63124,50 @@ type ToolDeleteResponse struct {
 
 // ToolDeleteResponseDataDeleted defines model for ToolDeleteResponse.Data.Deleted.
 type ToolDeleteResponseDataDeleted bool
+
+// ToolDevice A tool the device the conversation is on runs, such as a light switch or a sensor read. It has no runtime: the agent sends the call to the device and waits for its answer. Only a conversation started with channel device can use it.
+type ToolDevice struct {
+	// ChangesData The tool changes something: its call is not abandoned when the person interrupts.
+	ChangesData bool               `json:"changesData"`
+	Messages    ToolDeviceMessages `json:"messages"`
+
+	// TimeoutMs How long the agent waits for the device to answer, 1000 to 30000 ms. Null waits 10 seconds.
+	TimeoutMs *int `json:"timeoutMs"`
+}
+
+// ToolDeviceBody Makes this a device tool: the device the conversation is on runs it, with the inputs the agent fills in. It takes no runtime, no calendar, no MCP server and no transfer. Only a conversation started with channel device can use it. On update, omitting it makes the tool an ordinary one.
+type ToolDeviceBody struct {
+	ChangesData *bool `json:"changesData,omitempty"`
+	Messages    *struct {
+		Before  *string `json:"before,omitempty"`
+		Failure *string `json:"failure,omitempty"`
+		Slow    *string `json:"slow,omitempty"`
+	} `json:"messages,omitempty"`
+
+	// TimeoutMs How long the agent waits for the device, 1000 to 30000 ms. Omit for 10 seconds.
+	TimeoutMs *int `json:"timeoutMs,omitempty"`
+}
+
+// ToolDeviceHandler defines model for ToolDeviceHandler.
+type ToolDeviceHandler struct {
+	TimeoutMs *int                  `json:"timeoutMs,omitempty"`
+	Type      ToolDeviceHandlerType `json:"type"`
+}
+
+// ToolDeviceHandlerType defines model for ToolDeviceHandler.Type.
+type ToolDeviceHandlerType string
+
+// ToolDeviceMessages defines model for ToolDeviceMessages.
+type ToolDeviceMessages struct {
+	// Before Said as the call goes to the device
+	Before *string `json:"before"`
+
+	// Failure Given to the agent to say when the device fails or does not answer
+	Failure *string `json:"failure"`
+
+	// Slow Said once if the device is slow to answer
+	Slow *string `json:"slow"`
+}
 
 // ToolHandler defines model for ToolHandler.
 type ToolHandler struct {
@@ -62880,6 +63342,9 @@ type ToolResponse struct {
 	Calendar    *ToolCalendar `json:"calendar"`
 	CreatedAt   string        `json:"createdAt"`
 	Description *string       `json:"description"`
+
+	// Device Null for every tool that is not a device tool
+	Device *ToolDevice `json:"device"`
 
 	// ExpectedResult How it should handle the result, for grading
 	ExpectedResult *string            `json:"expectedResult"`
@@ -64885,6 +65350,65 @@ type VoicemailFlowVariantPersonaOverrideUnderstoodLanguages string
 // VoicemailFlowVariantType defines model for VoicemailFlowVariant.Type.
 type VoicemailFlowVariantType string
 
+// WebVoiceIceServer A STUN or TURN server. TURN entries carry short-lived credentials.
+type WebVoiceIceServer struct {
+	Credential *string                `json:"credential,omitempty"`
+	Urls       WebVoiceIceServer_Urls `json:"urls"`
+	Username   *string                `json:"username,omitempty"`
+}
+
+// WebVoiceIceServerUrls0 defines model for WebVoiceIceServer.Urls.0.
+type WebVoiceIceServerUrls0 = string
+
+// WebVoiceIceServerUrls1 defines model for WebVoiceIceServer.Urls.1.
+type WebVoiceIceServerUrls1 = []string
+
+// WebVoiceIceServer_Urls defines model for WebVoiceIceServer.Urls.
+type WebVoiceIceServer_Urls struct {
+	union json.RawMessage
+}
+
+// WebVoiceOk defines model for WebVoiceOk.
+type WebVoiceOk struct {
+	Ok WebVoiceOkOk `json:"ok"`
+}
+
+// WebVoiceOkOk defines model for WebVoiceOk.Ok.
+type WebVoiceOkOk bool
+
+// WebVoiceSessionOpened defines model for WebVoiceSessionOpened.
+type WebVoiceSessionOpened struct {
+	// ExpiresAt When the session token stops working (ISO 8601).
+	ExpiresAt string `json:"expiresAt"`
+
+	// IceServers Relay servers for this call. Absent: use a public STUN server.
+	IceServers *[]WebVoiceIceServer `json:"iceServers,omitempty"`
+
+	// SessionId The session id, the same as the conversation id.
+	SessionId openapi_types.UUID `json:"sessionId"`
+
+	// SessionToken Send it as `X-Roark-Session-Token` on every request about this session. Not an API key.
+	SessionToken string `json:"sessionToken"`
+}
+
+// WebVoiceSessionState defines model for WebVoiceSessionState.
+type WebVoiceSessionState struct {
+	// Offer The agent's SDP offer, until it is answered. Null before it arrives and after.
+	Offer *struct {
+		Sdp  string                        `json:"sdp"`
+		Type WebVoiceSessionStateOfferType `json:"type"`
+	} `json:"offer"`
+
+	// Status `CREATED` once joined, `SIGNALING` once connecting, `CONNECTING` once answered. `ENDED` or `FAILED` when over.
+	Status WebVoiceSessionStateStatus `json:"status"`
+}
+
+// WebVoiceSessionStateOfferType defines model for WebVoiceSessionState.Offer.Type.
+type WebVoiceSessionStateOfferType string
+
+// WebVoiceSessionStateStatus `CREATED` once joined, `SIGNALING` once connecting, `CONNECTING` once answered. `ENDED` or `FAILED` when over.
+type WebVoiceSessionStateStatus string
+
 // WebhookResponse Webhook with its subscribed event types
 type WebhookResponse struct {
 	// CreatedAt Creation timestamp
@@ -64940,6 +65464,9 @@ type GetV1AgentParams struct {
 // GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot defines parameters for GetV1Agent.
 type GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot string
 
+// GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive defines parameters for GetV1Agent.
+type GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive string
+
 // GetV1Agent200JSONResponseBodyDataAutoimproveGoLive defines parameters for GetV1Agent.
 type GetV1Agent200JSONResponseBodyDataAutoimproveGoLive string
 
@@ -64993,6 +65520,9 @@ type PostV1AgentJSONBodyIndustry string
 
 // PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot defines parameters for PostV1Agent.
 type PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot string
+
+// PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive defines parameters for PostV1Agent.
+type PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive string
 
 // PostV1Agent201JSONResponseBodyDataAutoimproveGoLive defines parameters for PostV1Agent.
 type PostV1Agent201JSONResponseBodyDataAutoimproveGoLive string
@@ -65081,6 +65611,9 @@ type PostV1AgentBuildJSONBodyTtsProvider string
 // PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot defines parameters for PostV1AgentBuild.
 type PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot string
 
+// PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive defines parameters for PostV1AgentBuild.
+type PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive string
+
 // PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive defines parameters for PostV1AgentBuild.
 type PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive string
 
@@ -65107,6 +65640,9 @@ type DeleteV1AgentByAgentId200JSONResponseBodyDataDeleted bool
 // GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot defines parameters for GetV1AgentByAgentId.
 type GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot string
 
+// GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive defines parameters for GetV1AgentByAgentId.
+type GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive string
+
 // GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive defines parameters for GetV1AgentByAgentId.
 type GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive string
 
@@ -65123,10 +65659,13 @@ type GetV1AgentByAgentId200JSONResponseBodyDataIndustry string
 type PutV1AgentByAgentIdJSONBody struct {
 	// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself. A field left out stays as it is.
 	Autoimprove *struct {
-		// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Null goes back to the project's default. FIX_AND_GO_LIVE is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
+		// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Null goes back to the project's default. FIX_AND_GO_LIVE is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
 		Autopilot *PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot `json:"autopilot,omitempty"`
 
-		// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null goes back to waiting for someone to apply it. Any choice is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
+		// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null goes back to testing first. Any choice is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
+		AutopilotGoLive *PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLive `json:"autopilotGoLive,omitempty"`
+
+		// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null goes back to waiting for someone to apply it. Any choice is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
 		GoLive *PutV1AgentByAgentIdJSONBodyAutoimproveGoLive `json:"goLive,omitempty"`
 
 		// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Replaces the agent's list: send every part you keep, and [] to let Roarky change everything.
@@ -65155,6 +65694,9 @@ type PutV1AgentByAgentIdJSONBody struct {
 // PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot string
 
+// PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLive defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLive string
+
 // PutV1AgentByAgentIdJSONBodyAutoimproveGoLive defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodyAutoimproveGoLive string
 
@@ -65169,6 +65711,9 @@ type PutV1AgentByAgentIdJSONBodyIndustry string
 
 // PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot string
+
+// PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive string
 
 // PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive string
@@ -65257,6 +65802,7 @@ type GetV1CallParams struct {
 	SortDirection           *GetV1CallParamsSortDirection     `form:"sortDirection,omitempty" json:"sortDirection,omitempty"`
 	Status                  *GetV1CallParamsStatus            `form:"status,omitempty" json:"status,omitempty"`
 	SearchText              *string                           `form:"searchText,omitempty" json:"searchText,omitempty"`
+	InterfaceType           *string                           `form:"interfaceType,omitempty" json:"interfaceType,omitempty"`
 	AgentId                 *string                           `form:"agentId,omitempty" json:"agentId,omitempty"`
 	SimulationRunPlanJobId  *openapi_types.UUID               `form:"simulationRunPlanJobId,omitempty" json:"simulationRunPlanJobId,omitempty"`
 	SimulationRunPlanJobIds *string                           `form:"simulationRunPlanJobIds,omitempty" json:"simulationRunPlanJobIds,omitempty"`
@@ -65293,6 +65839,9 @@ type GetV1Call200JSONResponseBodyDataCallDirection string
 // GetV1Call200JSONResponseBodyDataEndedStatus defines parameters for GetV1Call.
 type GetV1Call200JSONResponseBodyDataEndedStatus string
 
+// GetV1Call200JSONResponseBodyDataInterfaceType defines parameters for GetV1Call.
+type GetV1Call200JSONResponseBodyDataInterfaceType string
+
 // GetV1Call200JSONResponseBodyDataRecordingUrlAccess defines parameters for GetV1Call.
 type GetV1Call200JSONResponseBodyDataRecordingUrlAccess string
 
@@ -65321,6 +65870,9 @@ type GetV1CallByCallId200JSONResponseBodyDataCallDirection string
 
 // GetV1CallByCallId200JSONResponseBodyDataEndedStatus defines parameters for GetV1CallByCallId.
 type GetV1CallByCallId200JSONResponseBodyDataEndedStatus string
+
+// GetV1CallByCallId200JSONResponseBodyDataInterfaceType defines parameters for GetV1CallByCallId.
+type GetV1CallByCallId200JSONResponseBodyDataInterfaceType string
 
 // GetV1CallByCallId200JSONResponseBodyDataRecordingUrlAccess defines parameters for GetV1CallByCallId.
 type GetV1CallByCallId200JSONResponseBodyDataRecordingUrlAccess string
@@ -67571,6 +68123,45 @@ type GetV1UsageParams struct {
 	ProjectId *openapi_types.UUID `form:"projectId,omitempty" json:"projectId,omitempty"`
 }
 
+// PostV1WebVoiceSessionsParams defines parameters for PostV1WebVoiceSessions.
+type PostV1WebVoiceSessionsParams struct {
+	// XRoarkClientToken The client token from `POST /v1/agent/{agentId}/conversations`. Spent by this request.
+	XRoarkClientToken string `json:"x-roark-client-token"`
+}
+
+// GetV1WebVoiceSessionsBySessionIdParams defines parameters for GetV1WebVoiceSessionsBySessionId.
+type GetV1WebVoiceSessionsBySessionIdParams struct {
+	// XRoarkSessionToken The session token this session was opened with.
+	XRoarkSessionToken string `json:"x-roark-session-token"`
+}
+
+// PostV1WebVoiceSessionsBySessionIdAnswerJSONBody defines parameters for PostV1WebVoiceSessionsBySessionIdAnswer.
+type PostV1WebVoiceSessionsBySessionIdAnswerJSONBody struct {
+	Sdp  string                                              `json:"sdp"`
+	Type PostV1WebVoiceSessionsBySessionIdAnswerJSONBodyType `json:"type"`
+}
+
+// PostV1WebVoiceSessionsBySessionIdAnswerParams defines parameters for PostV1WebVoiceSessionsBySessionIdAnswer.
+type PostV1WebVoiceSessionsBySessionIdAnswerParams struct {
+	// XRoarkSessionToken The session token this session was opened with.
+	XRoarkSessionToken string `json:"x-roark-session-token"`
+}
+
+// PostV1WebVoiceSessionsBySessionIdAnswerJSONBodyType defines parameters for PostV1WebVoiceSessionsBySessionIdAnswer.
+type PostV1WebVoiceSessionsBySessionIdAnswerJSONBodyType string
+
+// PostV1WebVoiceSessionsBySessionIdConnectParams defines parameters for PostV1WebVoiceSessionsBySessionIdConnect.
+type PostV1WebVoiceSessionsBySessionIdConnectParams struct {
+	// XRoarkSessionToken The session token this session was opened with.
+	XRoarkSessionToken string `json:"x-roark-session-token"`
+}
+
+// PostV1WebVoiceSessionsBySessionIdEndParams defines parameters for PostV1WebVoiceSessionsBySessionIdEnd.
+type PostV1WebVoiceSessionsBySessionIdEndParams struct {
+	// XRoarkSessionToken The session token this session was opened with.
+	XRoarkSessionToken string `json:"x-roark-session-token"`
+}
+
 // GetV1WebhookParams defines parameters for GetV1Webhook.
 type GetV1WebhookParams struct {
 	Limit *int    `form:"limit,omitempty" json:"limit,omitempty"`
@@ -67934,6 +68525,9 @@ type PutV1ToolByToolIdJSONRequestBody = ToolBody
 
 // PutV1VoiceComplianceJSONRequestBody defines body for PutV1VoiceCompliance for application/json ContentType.
 type PutV1VoiceComplianceJSONRequestBody = UpdateVoiceComplianceRequest
+
+// PostV1WebVoiceSessionsBySessionIdAnswerJSONRequestBody defines body for PostV1WebVoiceSessionsBySessionIdAnswer for application/json ContentType.
+type PostV1WebVoiceSessionsBySessionIdAnswerJSONRequestBody PostV1WebVoiceSessionsBySessionIdAnswerJSONBody
 
 // PostV1WebhookJSONRequestBody defines body for PostV1Webhook for application/json ContentType.
 type PostV1WebhookJSONRequestBody = CreateWebhookInput
@@ -68790,6 +69384,107 @@ func (t AgentConnectionUpdateBody) MarshalJSON() ([]byte, error) {
 }
 
 func (t *AgentConnectionUpdateBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsAgentWebConversationCreated returns the union data inside the AgentConversationCreated as a AgentWebConversationCreated
+func (t AgentConversationCreated) AsAgentWebConversationCreated() (AgentWebConversationCreated, error) {
+	var body AgentWebConversationCreated
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentWebConversationCreated overwrites any union data inside the AgentConversationCreated as the provided AgentWebConversationCreated
+func (t *AgentConversationCreated) FromAgentWebConversationCreated(v AgentWebConversationCreated) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"channel":"web"}`))
+	t.union = b
+	return err
+}
+
+// MergeAgentWebConversationCreated performs a merge with any union data inside the AgentConversationCreated, using the provided AgentWebConversationCreated
+func (t *AgentConversationCreated) MergeAgentWebConversationCreated(v AgentWebConversationCreated) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"channel":"web"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAgentDeviceConversationCreated returns the union data inside the AgentConversationCreated as a AgentDeviceConversationCreated
+func (t AgentConversationCreated) AsAgentDeviceConversationCreated() (AgentDeviceConversationCreated, error) {
+	var body AgentDeviceConversationCreated
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentDeviceConversationCreated overwrites any union data inside the AgentConversationCreated as the provided AgentDeviceConversationCreated
+func (t *AgentConversationCreated) FromAgentDeviceConversationCreated(v AgentDeviceConversationCreated) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"channel":"device"}`))
+	t.union = b
+	return err
+}
+
+// MergeAgentDeviceConversationCreated performs a merge with any union data inside the AgentConversationCreated, using the provided AgentDeviceConversationCreated
+func (t *AgentConversationCreated) MergeAgentDeviceConversationCreated(v AgentDeviceConversationCreated) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"channel":"device"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t AgentConversationCreated) Discriminator() (string, error) {
+	var discriminator struct {
+		Discriminator string `json:"channel"`
+	}
+	err := json.Unmarshal(t.union, &discriminator)
+	return discriminator.Discriminator, err
+}
+
+func (t AgentConversationCreated) ValueByDiscriminator() (interface{}, error) {
+	discriminator, err := t.Discriminator()
+	if err != nil {
+		return nil, err
+	}
+	switch discriminator {
+	case "device":
+		return t.AsAgentDeviceConversationCreated()
+	case "web":
+		return t.AsAgentWebConversationCreated()
+	default:
+		return nil, errors.New("unknown discriminator value: " + discriminator)
+	}
+}
+
+func (t AgentConversationCreated) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *AgentConversationCreated) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -71604,6 +72299,107 @@ func (t ConfigFlowStep_Stage) MarshalJSON() ([]byte, error) {
 }
 
 func (t *ConfigFlowStep_Stage) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCreateAgentWebConversationInput returns the union data inside the CreateAgentConversationInput as a CreateAgentWebConversationInput
+func (t CreateAgentConversationInput) AsCreateAgentWebConversationInput() (CreateAgentWebConversationInput, error) {
+	var body CreateAgentWebConversationInput
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCreateAgentWebConversationInput overwrites any union data inside the CreateAgentConversationInput as the provided CreateAgentWebConversationInput
+func (t *CreateAgentConversationInput) FromCreateAgentWebConversationInput(v CreateAgentWebConversationInput) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"channel":"web"}`))
+	t.union = b
+	return err
+}
+
+// MergeCreateAgentWebConversationInput performs a merge with any union data inside the CreateAgentConversationInput, using the provided CreateAgentWebConversationInput
+func (t *CreateAgentConversationInput) MergeCreateAgentWebConversationInput(v CreateAgentWebConversationInput) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"channel":"web"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCreateAgentDeviceConversationInput returns the union data inside the CreateAgentConversationInput as a CreateAgentDeviceConversationInput
+func (t CreateAgentConversationInput) AsCreateAgentDeviceConversationInput() (CreateAgentDeviceConversationInput, error) {
+	var body CreateAgentDeviceConversationInput
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCreateAgentDeviceConversationInput overwrites any union data inside the CreateAgentConversationInput as the provided CreateAgentDeviceConversationInput
+func (t *CreateAgentConversationInput) FromCreateAgentDeviceConversationInput(v CreateAgentDeviceConversationInput) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"channel":"device"}`))
+	t.union = b
+	return err
+}
+
+// MergeCreateAgentDeviceConversationInput performs a merge with any union data inside the CreateAgentConversationInput, using the provided CreateAgentDeviceConversationInput
+func (t *CreateAgentConversationInput) MergeCreateAgentDeviceConversationInput(v CreateAgentDeviceConversationInput) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"channel":"device"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CreateAgentConversationInput) Discriminator() (string, error) {
+	var discriminator struct {
+		Discriminator string `json:"channel"`
+	}
+	err := json.Unmarshal(t.union, &discriminator)
+	return discriminator.Discriminator, err
+}
+
+func (t CreateAgentConversationInput) ValueByDiscriminator() (interface{}, error) {
+	discriminator, err := t.Discriminator()
+	if err != nil {
+		return nil, err
+	}
+	switch discriminator {
+	case "device":
+		return t.AsCreateAgentDeviceConversationInput()
+	case "web":
+		return t.AsCreateAgentWebConversationInput()
+	default:
+		return nil, errors.New("unknown discriminator value: " + discriminator)
+	}
+}
+
+func (t CreateAgentConversationInput) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CreateAgentConversationInput) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -79127,6 +79923,32 @@ func (t *ToolHandler) MergeToolHandler2(v ToolHandler2) error {
 	return err
 }
 
+// AsToolDeviceHandler returns the union data inside the ToolHandler as a ToolDeviceHandler
+func (t ToolHandler) AsToolDeviceHandler() (ToolDeviceHandler, error) {
+	var body ToolDeviceHandler
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromToolDeviceHandler overwrites any union data inside the ToolHandler as the provided ToolDeviceHandler
+func (t *ToolHandler) FromToolDeviceHandler(v ToolDeviceHandler) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeToolDeviceHandler performs a merge with any union data inside the ToolHandler, using the provided ToolDeviceHandler
+func (t *ToolHandler) MergeToolDeviceHandler(v ToolDeviceHandler) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t ToolHandler) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -80920,6 +81742,68 @@ func (t UpdateRunPlanInput_ComparisonValues_Item) MarshalJSON() ([]byte, error) 
 }
 
 func (t *UpdateRunPlanInput_ComparisonValues_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsWebVoiceIceServerUrls0 returns the union data inside the WebVoiceIceServer_Urls as a WebVoiceIceServerUrls0
+func (t WebVoiceIceServer_Urls) AsWebVoiceIceServerUrls0() (WebVoiceIceServerUrls0, error) {
+	var body WebVoiceIceServerUrls0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromWebVoiceIceServerUrls0 overwrites any union data inside the WebVoiceIceServer_Urls as the provided WebVoiceIceServerUrls0
+func (t *WebVoiceIceServer_Urls) FromWebVoiceIceServerUrls0(v WebVoiceIceServerUrls0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeWebVoiceIceServerUrls0 performs a merge with any union data inside the WebVoiceIceServer_Urls, using the provided WebVoiceIceServerUrls0
+func (t *WebVoiceIceServer_Urls) MergeWebVoiceIceServerUrls0(v WebVoiceIceServerUrls0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsWebVoiceIceServerUrls1 returns the union data inside the WebVoiceIceServer_Urls as a WebVoiceIceServerUrls1
+func (t WebVoiceIceServer_Urls) AsWebVoiceIceServerUrls1() (WebVoiceIceServerUrls1, error) {
+	var body WebVoiceIceServerUrls1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromWebVoiceIceServerUrls1 overwrites any union data inside the WebVoiceIceServer_Urls as the provided WebVoiceIceServerUrls1
+func (t *WebVoiceIceServer_Urls) FromWebVoiceIceServerUrls1(v WebVoiceIceServerUrls1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeWebVoiceIceServerUrls1 performs a merge with any union data inside the WebVoiceIceServer_Urls, using the provided WebVoiceIceServerUrls1
+func (t *WebVoiceIceServer_Urls) MergeWebVoiceIceServerUrls1(v WebVoiceIceServerUrls1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t WebVoiceIceServer_Urls) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *WebVoiceIceServer_Urls) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -83271,11 +84155,13 @@ type ClientInterface interface {
 
 	// PostV1AgentByAgentIdConversationsWithBody Start a conversation with an agent
 	//
-	// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away.
+	// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away. The response carries a single-use client token; whoever joins spends it, and it is not an API key.
 	//
 	// `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 	//
-	// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting a voice conversation needs `call:create`, a chat `chat:create`, and the agent a published version that takes that kind.
+	// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+	//
+	// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -83284,11 +84170,13 @@ type ClientInterface interface {
 
 	// PostV1AgentByAgentIdConversations Start a conversation with an agent
 	//
-	// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away.
+	// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away. The response carries a single-use client token; whoever joins spends it, and it is not an API key.
 	//
 	// `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 	//
-	// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting a voice conversation needs `call:create`, a chat `chat:create`, and the agent a published version that takes that kind.
+	// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+	//
+	// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -83951,7 +84839,7 @@ type ClientInterface interface {
 
 	// PatchV1ConnectionsAgentByConnectionIdWithBody Update an agent connection
 	//
-	// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything.
+	// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything. Setting it back to ACTIVE on Retell, Vapi, ElevenLabs or Bland checks the key first, the stored one when you send none: a key the platform refuses returns 400 `invalid_credentials`, and an `agentScope` SELECTED of which no agent exists there any more returns 400 `connection_agents_not_found`. Nothing is changed in either case.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -83960,7 +84848,7 @@ type ClientInterface interface {
 
 	// PatchV1ConnectionsAgentByConnectionId Update an agent connection
 	//
-	// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything.
+	// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything. Setting it back to ACTIVE on Retell, Vapi, ElevenLabs or Bland checks the key first, the stored one when you send none: a key the platform refuses returns 400 `invalid_credentials`, and an `agentScope` SELECTED of which no agent exists there any more returns 400 `connection_agents_not_found`. Nothing is changed in either case.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -86798,7 +87686,7 @@ type ClientInterface interface {
 
 	// PostV1ToolWithBody Create a tool
 	//
-	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
+	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes, or `device` for the device the conversation is on to run it. Header values are returned on read, so keep secrets out of them.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -86807,7 +87695,7 @@ type ClientInterface interface {
 
 	// PostV1Tool Create a tool
 	//
-	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
+	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes, or `device` for the device the conversation is on to run it. Header values are returned on read, so keep secrets out of them.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -86828,7 +87716,7 @@ type ClientInterface interface {
 
 	// PutV1ToolByToolIdWithBody Update a tool
 	//
-	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -86837,7 +87725,7 @@ type ClientInterface interface {
 
 	// PutV1ToolByToolId Update a tool
 	//
-	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -86875,6 +87763,64 @@ type ClientInterface interface {
 	//
 	// Corresponds with PUT /v1/voice-compliance (the `PutV1VoiceCompliance` operationId).
 	PutV1VoiceCompliance(ctx context.Context, body PutV1VoiceComplianceJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1WebVoiceSessions Join a voice conversation
+	//
+	// Spends the conversation's client token and opens its session. Returns the session token every later request sends, and the relay servers for the call. Then `POST .../connect` starts the agent while you poll `GET .../{sessionId}` for its SDP offer and post your answer to `POST .../answer`.
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Corresponds with POST /v1/web/voice/sessions (the `PostV1WebVoiceSessions` operationId).
+	PostV1WebVoiceSessions(ctx context.Context, params *PostV1WebVoiceSessionsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1WebVoiceSessionsBySessionId Read a voice session
+	//
+	// The session's status, and the agent's SDP offer once it has made one and until it is answered. Poll it every 250 ms or so after `POST .../connect`.
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Corresponds with GET /v1/web/voice/sessions/{sessionId} (the `GetV1WebVoiceSessionsBySessionId` operationId).
+	GetV1WebVoiceSessionsBySessionId(ctx context.Context, sessionId openapi_types.UUID, params *GetV1WebVoiceSessionsBySessionIdParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1WebVoiceSessionsBySessionIdAnswerWithBody Answer the agent's offer
+	//
+	// Your SDP answer to the agent's offer, with its ICE candidates gathered (no trickle ICE).
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/answer (the `PostV1WebVoiceSessionsBySessionIdAnswer` operationId).
+	PostV1WebVoiceSessionsBySessionIdAnswerWithBody(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdAnswerParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1WebVoiceSessionsBySessionIdAnswer Answer the agent's offer
+	//
+	// Your SDP answer to the agent's offer, with its ICE candidates gathered (no trickle ICE).
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/answer (the `PostV1WebVoiceSessionsBySessionIdAnswer` operationId).
+	PostV1WebVoiceSessionsBySessionIdAnswer(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdAnswerParams, body PostV1WebVoiceSessionsBySessionIdAnswerJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1WebVoiceSessionsBySessionIdConnect Start the agent on a voice session
+	//
+	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events.
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/connect (the `PostV1WebVoiceSessionsBySessionIdConnect` operationId).
+	PostV1WebVoiceSessionsBySessionIdConnect(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1WebVoiceSessionsBySessionIdEnd End a voice session
+	//
+	// Ends the session and the call, which stops its billing. Safe to repeat.
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/end (the `PostV1WebVoiceSessionsBySessionIdEnd` operationId).
+	PostV1WebVoiceSessionsBySessionIdEnd(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdEndParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1Webhook List webhooks
 	//
@@ -87396,11 +88342,13 @@ func (c *Client) GetV1AgentByAgentIdAutoimproveSuite(ctx context.Context, agentI
 
 // PostV1AgentByAgentIdConversationsWithBody Start a conversation with an agent
 //
-// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away.
+// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away. The response carries a single-use client token; whoever joins spends it, and it is not an API key.
 //
 // `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 //
-// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting a voice conversation needs `call:create`, a chat `chat:create`, and the agent a published version that takes that kind.
+// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+//
+// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 //
 // Takes any type of body and a specified content type.
 //
@@ -87419,11 +88367,13 @@ func (c *Client) PostV1AgentByAgentIdConversationsWithBody(ctx context.Context, 
 
 // PostV1AgentByAgentIdConversations Start a conversation with an agent
 //
-// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away.
+// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away. The response carries a single-use client token; whoever joins spends it, and it is not an API key.
 //
 // `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 //
-// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting a voice conversation needs `call:create`, a chat `chat:create`, and the agent a published version that takes that kind.
+// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+//
+// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -88826,7 +89776,7 @@ func (c *Client) GetV1ConnectionsAgentByConnectionId(ctx context.Context, connec
 
 // PatchV1ConnectionsAgentByConnectionIdWithBody Update an agent connection
 //
-// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything.
+// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything. Setting it back to ACTIVE on Retell, Vapi, ElevenLabs or Bland checks the key first, the stored one when you send none: a key the platform refuses returns 400 `invalid_credentials`, and an `agentScope` SELECTED of which no agent exists there any more returns 400 `connection_agents_not_found`. Nothing is changed in either case.
 //
 // Takes any type of body and a specified content type.
 //
@@ -88845,7 +89795,7 @@ func (c *Client) PatchV1ConnectionsAgentByConnectionIdWithBody(ctx context.Conte
 
 // PatchV1ConnectionsAgentByConnectionId Update an agent connection
 //
-// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything.
+// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything. Setting it back to ACTIVE on Retell, Vapi, ElevenLabs or Bland checks the key first, the stored one when you send none: a key the platform refuses returns 400 `invalid_credentials`, and an `agentScope` SELECTED of which no agent exists there any more returns 400 `connection_agents_not_found`. Nothing is changed in either case.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -94731,7 +95681,7 @@ func (c *Client) GetV1Tool(ctx context.Context, params *GetV1ToolParams, reqEdit
 
 // PostV1ToolWithBody Create a tool
 //
-// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
+// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes, or `device` for the device the conversation is on to run it. Header values are returned on read, so keep secrets out of them.
 //
 // Takes any type of body and a specified content type.
 //
@@ -94750,7 +95700,7 @@ func (c *Client) PostV1ToolWithBody(ctx context.Context, contentType string, bod
 
 // PostV1Tool Create a tool
 //
-// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
+// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes, or `device` for the device the conversation is on to run it. Header values are returned on read, so keep secrets out of them.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -94801,7 +95751,7 @@ func (c *Client) GetV1ToolByToolId(ctx context.Context, toolId openapi_types.UUI
 
 // PutV1ToolByToolIdWithBody Update a tool
 //
-// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 //
 // Takes any type of body and a specified content type.
 //
@@ -94820,7 +95770,7 @@ func (c *Client) PutV1ToolByToolIdWithBody(ctx context.Context, toolId openapi_t
 
 // PutV1ToolByToolId Update a tool
 //
-// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -94899,6 +95849,124 @@ func (c *Client) PutV1VoiceComplianceWithBody(ctx context.Context, contentType s
 // Corresponds with PUT /v1/voice-compliance (the `PutV1VoiceCompliance` operationId).
 func (c *Client) PutV1VoiceCompliance(ctx context.Context, body PutV1VoiceComplianceJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPutV1VoiceComplianceRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1WebVoiceSessions Join a voice conversation
+//
+// Spends the conversation's client token and opens its session. Returns the session token every later request sends, and the relay servers for the call. Then `POST .../connect` starts the agent while you poll `GET .../{sessionId}` for its SDP offer and post your answer to `POST .../answer`.
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Corresponds with POST /v1/web/voice/sessions (the `PostV1WebVoiceSessions` operationId).
+func (c *Client) PostV1WebVoiceSessions(ctx context.Context, params *PostV1WebVoiceSessionsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1WebVoiceSessionsRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1WebVoiceSessionsBySessionId Read a voice session
+//
+// The session's status, and the agent's SDP offer once it has made one and until it is answered. Poll it every 250 ms or so after `POST .../connect`.
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Corresponds with GET /v1/web/voice/sessions/{sessionId} (the `GetV1WebVoiceSessionsBySessionId` operationId).
+func (c *Client) GetV1WebVoiceSessionsBySessionId(ctx context.Context, sessionId openapi_types.UUID, params *GetV1WebVoiceSessionsBySessionIdParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1WebVoiceSessionsBySessionIdRequest(c.Server, sessionId, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1WebVoiceSessionsBySessionIdAnswerWithBody Answer the agent's offer
+//
+// Your SDP answer to the agent's offer, with its ICE candidates gathered (no trickle ICE).
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/web/voice/sessions/{sessionId}/answer (the `PostV1WebVoiceSessionsBySessionIdAnswer` operationId).
+func (c *Client) PostV1WebVoiceSessionsBySessionIdAnswerWithBody(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdAnswerParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1WebVoiceSessionsBySessionIdAnswerRequestWithBody(c.Server, sessionId, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1WebVoiceSessionsBySessionIdAnswer Answer the agent's offer
+//
+// Your SDP answer to the agent's offer, with its ICE candidates gathered (no trickle ICE).
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/web/voice/sessions/{sessionId}/answer (the `PostV1WebVoiceSessionsBySessionIdAnswer` operationId).
+func (c *Client) PostV1WebVoiceSessionsBySessionIdAnswer(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdAnswerParams, body PostV1WebVoiceSessionsBySessionIdAnswerJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1WebVoiceSessionsBySessionIdAnswerRequest(c.Server, sessionId, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1WebVoiceSessionsBySessionIdConnect Start the agent on a voice session
+//
+// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events.
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Corresponds with POST /v1/web/voice/sessions/{sessionId}/connect (the `PostV1WebVoiceSessionsBySessionIdConnect` operationId).
+func (c *Client) PostV1WebVoiceSessionsBySessionIdConnect(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1WebVoiceSessionsBySessionIdConnectRequest(c.Server, sessionId, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1WebVoiceSessionsBySessionIdEnd End a voice session
+//
+// Ends the session and the call, which stops its billing. Safe to repeat.
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Corresponds with POST /v1/web/voice/sessions/{sessionId}/end (the `PostV1WebVoiceSessionsBySessionIdEnd` operationId).
+func (c *Client) PostV1WebVoiceSessionsBySessionIdEnd(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdEndParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1WebVoiceSessionsBySessionIdEndRequest(c.Server, sessionId, params)
 	if err != nil {
 		return nil, err
 	}
@@ -97448,6 +98516,18 @@ func NewGetV1CallRequest(server string, params *GetV1CallParams) (*http.Request,
 		if params.SearchText != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "searchText", *params.SearchText, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.InterfaceType != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "interfaceType", *params.InterfaceType, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
 				return nil, err
 			} else {
 				for _, qp := range strings.Split(queryFrag, "&") {
@@ -108868,6 +109948,247 @@ func NewPutV1VoiceComplianceRequestWithBody(server string, contentType string, b
 	return req, nil
 }
 
+// NewPostV1WebVoiceSessionsRequest constructs an http.Request for the PostV1WebVoiceSessions method
+func NewPostV1WebVoiceSessionsRequest(server string, params *PostV1WebVoiceSessionsParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/web/voice/sessions")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+
+		var headerParam0 string
+
+		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-roark-client-token", params.XRoarkClientToken, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+		if err != nil {
+			return nil, err
+		}
+
+		req.Header.Set("x-roark-client-token", headerParam0)
+
+	}
+
+	return req, nil
+}
+
+// NewGetV1WebVoiceSessionsBySessionIdRequest constructs an http.Request for the GetV1WebVoiceSessionsBySessionId method
+func NewGetV1WebVoiceSessionsBySessionIdRequest(server string, sessionId openapi_types.UUID, params *GetV1WebVoiceSessionsBySessionIdParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "sessionId", sessionId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/web/voice/sessions/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+
+		var headerParam0 string
+
+		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-roark-session-token", params.XRoarkSessionToken, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+		if err != nil {
+			return nil, err
+		}
+
+		req.Header.Set("x-roark-session-token", headerParam0)
+
+	}
+
+	return req, nil
+}
+
+// NewPostV1WebVoiceSessionsBySessionIdAnswerRequest calls the generic PostV1WebVoiceSessionsBySessionIdAnswer builder with application/json body
+func NewPostV1WebVoiceSessionsBySessionIdAnswerRequest(server string, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdAnswerParams, body PostV1WebVoiceSessionsBySessionIdAnswerJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1WebVoiceSessionsBySessionIdAnswerRequestWithBody(server, sessionId, params, "application/json", bodyReader)
+}
+
+// NewPostV1WebVoiceSessionsBySessionIdAnswerRequestWithBody constructs an http.Request for the PostV1WebVoiceSessionsBySessionIdAnswer method, with any body, and a specified content type
+func NewPostV1WebVoiceSessionsBySessionIdAnswerRequestWithBody(server string, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdAnswerParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "sessionId", sessionId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/web/voice/sessions/%s/answer", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		var headerParam0 string
+
+		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-roark-session-token", params.XRoarkSessionToken, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+		if err != nil {
+			return nil, err
+		}
+
+		req.Header.Set("x-roark-session-token", headerParam0)
+
+	}
+
+	return req, nil
+}
+
+// NewPostV1WebVoiceSessionsBySessionIdConnectRequest constructs an http.Request for the PostV1WebVoiceSessionsBySessionIdConnect method
+func NewPostV1WebVoiceSessionsBySessionIdConnectRequest(server string, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "sessionId", sessionId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/web/voice/sessions/%s/connect", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+
+		var headerParam0 string
+
+		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-roark-session-token", params.XRoarkSessionToken, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+		if err != nil {
+			return nil, err
+		}
+
+		req.Header.Set("x-roark-session-token", headerParam0)
+
+	}
+
+	return req, nil
+}
+
+// NewPostV1WebVoiceSessionsBySessionIdEndRequest constructs an http.Request for the PostV1WebVoiceSessionsBySessionIdEnd method
+func NewPostV1WebVoiceSessionsBySessionIdEndRequest(server string, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdEndParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "sessionId", sessionId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/web/voice/sessions/%s/end", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+
+		var headerParam0 string
+
+		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-roark-session-token", params.XRoarkSessionToken, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+		if err != nil {
+			return nil, err
+		}
+
+		req.Header.Set("x-roark-session-token", headerParam0)
+
+	}
+
+	return req, nil
+}
+
 // NewGetV1WebhookRequest constructs an http.Request for the GetV1Webhook method
 func NewGetV1WebhookRequest(server string, params *GetV1WebhookParams) (*http.Request, error) {
 	var err error
@@ -109330,11 +110651,13 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentByAgentIdConversationsWithBodyWithResponse Start a conversation with an agent
 	//
-	// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away.
+	// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away. The response carries a single-use client token; whoever joins spends it, and it is not an API key.
 	//
 	// `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 	//
-	// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting a voice conversation needs `call:create`, a chat `chat:create`, and the agent a published version that takes that kind.
+	// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+	//
+	// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -109343,11 +110666,13 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentByAgentIdConversationsWithResponse Start a conversation with an agent
 	//
-	// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away.
+	// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away. The response carries a single-use client token; whoever joins spends it, and it is not an API key.
 	//
 	// `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 	//
-	// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting a voice conversation needs `call:create`, a chat `chat:create`, and the agent a published version that takes that kind.
+	// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+	//
+	// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -110076,7 +111401,7 @@ type ClientWithResponsesInterface interface {
 
 	// PatchV1ConnectionsAgentByConnectionIdWithBodyWithResponse Update an agent connection
 	//
-	// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything.
+	// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything. Setting it back to ACTIVE on Retell, Vapi, ElevenLabs or Bland checks the key first, the stored one when you send none: a key the platform refuses returns 400 `invalid_credentials`, and an `agentScope` SELECTED of which no agent exists there any more returns 400 `connection_agents_not_found`. Nothing is changed in either case.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -110085,7 +111410,7 @@ type ClientWithResponsesInterface interface {
 
 	// PatchV1ConnectionsAgentByConnectionIdWithResponse Update an agent connection
 	//
-	// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything.
+	// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything. Setting it back to ACTIVE on Retell, Vapi, ElevenLabs or Bland checks the key first, the stored one when you send none: a key the platform refuses returns 400 `invalid_credentials`, and an `agentScope` SELECTED of which no agent exists there any more returns 400 `connection_agents_not_found`. Nothing is changed in either case.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -113191,7 +114516,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1ToolWithBodyWithResponse Create a tool
 	//
-	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
+	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes, or `device` for the device the conversation is on to run it. Header values are returned on read, so keep secrets out of them.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -113200,7 +114525,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1ToolWithResponse Create a tool
 	//
-	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
+	// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes, or `device` for the device the conversation is on to run it. Header values are returned on read, so keep secrets out of them.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -113225,7 +114550,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1ToolByToolIdWithBodyWithResponse Update a tool
 	//
-	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -113234,7 +114559,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1ToolByToolIdWithResponse Update a tool
 	//
-	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -113276,6 +114601,72 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with PUT /v1/voice-compliance (the `PutV1VoiceCompliance` operationId).
 	PutV1VoiceComplianceWithResponse(ctx context.Context, body PutV1VoiceComplianceJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1VoiceComplianceResponse, error)
+
+	// PostV1WebVoiceSessionsWithResponse Join a voice conversation
+	//
+	// Spends the conversation's client token and opens its session. Returns the session token every later request sends, and the relay servers for the call. Then `POST .../connect` starts the agent while you poll `GET .../{sessionId}` for its SDP offer and post your answer to `POST .../answer`.
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/web/voice/sessions (the `PostV1WebVoiceSessions` operationId).
+	PostV1WebVoiceSessionsWithResponse(ctx context.Context, params *PostV1WebVoiceSessionsParams, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsResponse, error)
+
+	// GetV1WebVoiceSessionsBySessionIdWithResponse Read a voice session
+	//
+	// The session's status, and the agent's SDP offer once it has made one and until it is answered. Poll it every 250 ms or so after `POST .../connect`.
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/web/voice/sessions/{sessionId} (the `GetV1WebVoiceSessionsBySessionId` operationId).
+	GetV1WebVoiceSessionsBySessionIdWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *GetV1WebVoiceSessionsBySessionIdParams, reqEditors ...RequestEditorFn) (*GetV1WebVoiceSessionsBySessionIdResponse, error)
+
+	// PostV1WebVoiceSessionsBySessionIdAnswerWithBodyWithResponse Answer the agent's offer
+	//
+	// Your SDP answer to the agent's offer, with its ICE candidates gathered (no trickle ICE).
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/answer (the `PostV1WebVoiceSessionsBySessionIdAnswer` operationId).
+	PostV1WebVoiceSessionsBySessionIdAnswerWithBodyWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdAnswerParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdAnswerResponse, error)
+
+	// PostV1WebVoiceSessionsBySessionIdAnswerWithResponse Answer the agent's offer
+	//
+	// Your SDP answer to the agent's offer, with its ICE candidates gathered (no trickle ICE).
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/answer (the `PostV1WebVoiceSessionsBySessionIdAnswer` operationId).
+	PostV1WebVoiceSessionsBySessionIdAnswerWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdAnswerParams, body PostV1WebVoiceSessionsBySessionIdAnswerJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdAnswerResponse, error)
+
+	// PostV1WebVoiceSessionsBySessionIdConnectWithResponse Start the agent on a voice session
+	//
+	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events.
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/connect (the `PostV1WebVoiceSessionsBySessionIdConnect` operationId).
+	PostV1WebVoiceSessionsBySessionIdConnectWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdConnectResponse, error)
+
+	// PostV1WebVoiceSessionsBySessionIdEndWithResponse End a voice session
+	//
+	// Ends the session and the call, which stops its billing. Safe to repeat.
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/end (the `PostV1WebVoiceSessionsBySessionIdEnd` operationId).
+	PostV1WebVoiceSessionsBySessionIdEndWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdEndParams, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdEndResponse, error)
 
 	// GetV1WebhookWithResponse List webhooks
 	//
@@ -113396,10 +114787,13 @@ type GetV1AgentResponse struct {
 		Data []struct {
 			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
-				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 				Autopilot GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+				AutopilotGoLive *GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 				GoLive *GetV1Agent200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -113461,10 +114855,13 @@ func (r GetV1AgentResponse) GetJSON200() *struct {
 	Data []struct {
 		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
-			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 			Autopilot GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+			AutopilotGoLive *GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 			GoLive *GetV1Agent200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -113565,10 +114962,13 @@ type PostV1AgentResponse struct {
 		Data struct {
 			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
-				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 				Autopilot PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+				AutopilotGoLive *PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 				GoLive *PostV1Agent201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -113626,10 +115026,13 @@ func (r PostV1AgentResponse) GetJSON201() *struct {
 	Data struct {
 		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
-			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 			Autopilot PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+			AutopilotGoLive *PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 			GoLive *PostV1Agent201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -114256,10 +115659,13 @@ type PostV1AgentBuildResponse struct {
 		Data struct {
 			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
-				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 				Autopilot PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+				AutopilotGoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 				GoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -114315,10 +115721,13 @@ func (r PostV1AgentBuildResponse) GetJSON201() *struct {
 	Data struct {
 		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
-			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 			Autopilot PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+			AutopilotGoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 			GoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -114897,10 +116306,13 @@ type GetV1AgentByAgentIdResponse struct {
 		Data struct {
 			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
-				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 				Autopilot GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+				AutopilotGoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 				GoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -114954,10 +116366,13 @@ func (r GetV1AgentByAgentIdResponse) GetJSON200() *struct {
 	Data struct {
 		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
-			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 			Autopilot GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+			AutopilotGoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 			GoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -115053,10 +116468,13 @@ type PutV1AgentByAgentIdResponse struct {
 		Data struct {
 			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
-				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 				Autopilot PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+				AutopilotGoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 				GoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -115112,10 +116530,13 @@ func (r PutV1AgentByAgentIdResponse) GetJSON200() *struct {
 	Data struct {
 		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
-			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 			Autopilot PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+			AutopilotGoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 			GoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -115299,6 +116720,8 @@ type PostV1AgentByAgentIdConversationsResponse struct {
 	JSON400 *ErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *ErrorResponse
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *ErrorResponse
 	// JSON403 the response for an HTTP 403 `application/json` response
 	JSON403 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
@@ -115326,6 +116749,11 @@ func (r PostV1AgentByAgentIdConversationsResponse) GetJSON400() *ErrorResponse {
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
 func (r PostV1AgentByAgentIdConversationsResponse) GetJSON401() *ErrorResponse {
 	return r.JSON401
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r PostV1AgentByAgentIdConversationsResponse) GetJSON402() *ErrorResponse {
+	return r.JSON402
 }
 
 // GetJSON403 returns the response for an HTTP 403 `application/json` response
@@ -117824,6 +119252,11 @@ type GetV1CallResponse struct {
 			// Example: 550e8400-e29b-41d4-a716-446655440000
 			Id openapi_types.UUID `json:"id"`
 
+			// InterfaceType What the call came through: PHONE for a phone line, WEB for a browser, DEVICE for a device that started it with POST /v1/agent/{agentId}/conversations and channel "device"
+			//
+			// Example: PHONE
+			InterfaceType GetV1Call200JSONResponseBodyDataInterfaceType `json:"interfaceType"`
+
 			// PolicyIds IDs of metric policies that have been applied to this call
 			//
 			// Example: ["550e8400-e29b-41d4-a716-446655440000"]
@@ -117963,6 +119396,11 @@ func (r GetV1CallResponse) GetJSON200() *struct {
 		//
 		// Example: 550e8400-e29b-41d4-a716-446655440000
 		Id openapi_types.UUID `json:"id"`
+
+		// InterfaceType What the call came through: PHONE for a phone line, WEB for a browser, DEVICE for a device that started it with POST /v1/agent/{agentId}/conversations and channel "device"
+		//
+		// Example: PHONE
+		InterfaceType GetV1Call200JSONResponseBodyDataInterfaceType `json:"interfaceType"`
 
 		// PolicyIds IDs of metric policies that have been applied to this call
 		//
@@ -118513,6 +119951,11 @@ type GetV1CallByCallIdResponse struct {
 			// Example: 550e8400-e29b-41d4-a716-446655440000
 			Id openapi_types.UUID `json:"id"`
 
+			// InterfaceType What the call came through: PHONE for a phone line, WEB for a browser, DEVICE for a device that started it with POST /v1/agent/{agentId}/conversations and channel "device"
+			//
+			// Example: PHONE
+			InterfaceType GetV1CallByCallId200JSONResponseBodyDataInterfaceType `json:"interfaceType"`
+
 			// PolicyIds IDs of metric policies that have been applied to this call
 			//
 			// Example: ["550e8400-e29b-41d4-a716-446655440000"]
@@ -118647,6 +120090,11 @@ func (r GetV1CallByCallIdResponse) GetJSON200() *struct {
 		//
 		// Example: 550e8400-e29b-41d4-a716-446655440000
 		Id openapi_types.UUID `json:"id"`
+
+		// InterfaceType What the call came through: PHONE for a phone line, WEB for a browser, DEVICE for a device that started it with POST /v1/agent/{agentId}/conversations and channel "device"
+		//
+		// Example: PHONE
+		InterfaceType GetV1CallByCallId200JSONResponseBodyDataInterfaceType `json:"interfaceType"`
 
 		// PolicyIds IDs of metric policies that have been applied to this call
 		//
@@ -142922,6 +144370,441 @@ func (r PutV1VoiceComplianceResponse) ContentType() string {
 	return ""
 }
 
+type PostV1WebVoiceSessionsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *struct {
+		Data WebVoiceSessionOpened `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r PostV1WebVoiceSessionsResponse) GetJSON201() *struct {
+	Data WebVoiceSessionOpened `json:"data"`
+} {
+	return r.JSON201
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1WebVoiceSessionsResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1WebVoiceSessionsResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1WebVoiceSessionsResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1WebVoiceSessionsResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1WebVoiceSessionsResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1WebVoiceSessionsResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1WebVoiceSessionsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1WebVoiceSessionsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1WebVoiceSessionsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1WebVoiceSessionsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV1WebVoiceSessionsBySessionIdResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data WebVoiceSessionState `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1WebVoiceSessionsBySessionIdResponse) GetJSON200() *struct {
+	Data WebVoiceSessionState `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1WebVoiceSessionsBySessionIdResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1WebVoiceSessionsBySessionIdResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1WebVoiceSessionsBySessionIdResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r GetV1WebVoiceSessionsBySessionIdResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r GetV1WebVoiceSessionsBySessionIdResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1WebVoiceSessionsBySessionIdResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1WebVoiceSessionsBySessionIdResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1WebVoiceSessionsBySessionIdResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1WebVoiceSessionsBySessionIdResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1WebVoiceSessionsBySessionIdResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1WebVoiceSessionsBySessionIdAnswerResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data WebVoiceOk `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdAnswerResponse) GetJSON200() *struct {
+	Data WebVoiceOk `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdAnswerResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdAnswerResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdAnswerResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdAnswerResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdAnswerResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdAnswerResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1WebVoiceSessionsBySessionIdAnswerResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1WebVoiceSessionsBySessionIdAnswerResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1WebVoiceSessionsBySessionIdAnswerResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1WebVoiceSessionsBySessionIdAnswerResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1WebVoiceSessionsBySessionIdConnectResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data WebVoiceOk `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdConnectResponse) GetJSON200() *struct {
+	Data WebVoiceOk `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdConnectResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdConnectResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdConnectResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdConnectResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdConnectResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdConnectResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1WebVoiceSessionsBySessionIdConnectResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1WebVoiceSessionsBySessionIdConnectResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1WebVoiceSessionsBySessionIdConnectResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1WebVoiceSessionsBySessionIdConnectResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1WebVoiceSessionsBySessionIdEndResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data WebVoiceOk `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdEndResponse) GetJSON200() *struct {
+	Data WebVoiceOk `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdEndResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdEndResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdEndResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdEndResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdEndResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1WebVoiceSessionsBySessionIdEndResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1WebVoiceSessionsBySessionIdEndResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1WebVoiceSessionsBySessionIdEndResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1WebVoiceSessionsBySessionIdEndResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1WebVoiceSessionsBySessionIdEndResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type GetV1WebhookResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -143602,11 +145485,13 @@ func (c *ClientWithResponses) GetV1AgentByAgentIdAutoimproveSuiteWithResponse(ct
 
 // PostV1AgentByAgentIdConversationsWithBodyWithResponse Start a conversation with an agent
 //
-// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away.
+// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away. The response carries a single-use client token; whoever joins spends it, and it is not an API key.
 //
 // `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 //
-// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting a voice conversation needs `call:create`, a chat `chat:create`, and the agent a published version that takes that kind.
+// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+//
+// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -143621,11 +145506,13 @@ func (c *ClientWithResponses) PostV1AgentByAgentIdConversationsWithBodyWithRespo
 
 // PostV1AgentByAgentIdConversationsWithResponse Start a conversation with an agent
 //
-// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away.
+// Starts a voice conversation (`modality: voice`) or chat (`modality: chat`) with this Roark-hosted agent and returns its id right away. The response carries a single-use client token; whoever joins spends it, and it is not an API key.
 //
 // `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 //
-// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting a voice conversation needs `call:create`, a chat `chat:create`, and the agent a published version that takes that kind.
+// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+//
+// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -144798,7 +146685,7 @@ func (c *ClientWithResponses) GetV1ConnectionsAgentByConnectionIdWithResponse(ct
 
 // PatchV1ConnectionsAgentByConnectionIdWithBodyWithResponse Update an agent connection
 //
-// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything.
+// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything. Setting it back to ACTIVE on Retell, Vapi, ElevenLabs or Bland checks the key first, the stored one when you send none: a key the platform refuses returns 400 `invalid_credentials`, and an `agentScope` SELECTED of which no agent exists there any more returns 400 `connection_agents_not_found`. Nothing is changed in either case.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -144813,7 +146700,7 @@ func (c *ClientWithResponses) PatchV1ConnectionsAgentByConnectionIdWithBodyWithR
 
 // PatchV1ConnectionsAgentByConnectionIdWithResponse Update an agent connection
 //
-// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything.
+// Changes a connection’s settings or rotates its credential. Send `provider` (it must match the connection’s) and only the fields to change; the rest keep their stored values. A new Retell, Vapi, ElevenLabs or Bland key is checked by listing agents first. Moving to `agentScope` ALL, or giving an ALL connection a new key, on an account with more agents than the project allows returns 400 `too_many_agents`, as does selecting more than 1,000. Set `status` to INACTIVE to pause syncing without deleting anything. Setting it back to ACTIVE on Retell, Vapi, ElevenLabs or Bland checks the key first, the stored one when you send none: a key the platform refuses returns 400 `invalid_credentials`, and an `agentScope` SELECTED of which no agent exists there any more returns 400 `connection_agents_not_found`. Nothing is changed in either case.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -149748,7 +151635,7 @@ func (c *ClientWithResponses) GetV1ToolWithResponse(ctx context.Context, params 
 
 // PostV1ToolWithBodyWithResponse Create a tool
 //
-// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
+// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes, or `device` for the device the conversation is on to run it. Header values are returned on read, so keep secrets out of them.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -149763,7 +151650,7 @@ func (c *ClientWithResponses) PostV1ToolWithBodyWithResponse(ctx context.Context
 
 // PostV1ToolWithResponse Create a tool
 //
-// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, or `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes. Header values are returned on read, so keep secrets out of them.
+// Creates a tool and declares its first version. A tool only recorded from calls under the same name is adopted; one already declared returns 409. Give it a `runtime` for a hosted agent to call your endpoint, a `calendar` for it to book on a calendar connected to the project, `mcp` for it to call a tool on an MCP server connected to the project, `transfer` for it to put the caller through to a person: a fixed number or SIP address, or `LOOKUP` to ask your server where each call goes, or `device` for the device the conversation is on to run it. Header values are returned on read, so keep secrets out of them.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -149806,7 +151693,7 @@ func (c *ClientWithResponses) GetV1ToolByToolIdWithResponse(ctx context.Context,
 
 // PutV1ToolByToolIdWithBodyWithResponse Update a tool
 //
-// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -149821,7 +151708,7 @@ func (c *ClientWithResponses) PutV1ToolByToolIdWithBodyWithResponse(ctx context.
 
 // PutV1ToolByToolIdWithResponse Update a tool
 //
-// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool and transfer. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp or transfer makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -149892,6 +151779,108 @@ func (c *ClientWithResponses) PutV1VoiceComplianceWithResponse(ctx context.Conte
 		return nil, err
 	}
 	return ParsePutV1VoiceComplianceResponse(rsp)
+}
+
+// PostV1WebVoiceSessionsWithResponse Join a voice conversation
+//
+// Spends the conversation's client token and opens its session. Returns the session token every later request sends, and the relay servers for the call. Then `POST .../connect` starts the agent while you poll `GET .../{sessionId}` for its SDP offer and post your answer to `POST .../answer`.
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/web/voice/sessions (the `PostV1WebVoiceSessions` operationId).
+func (c *ClientWithResponses) PostV1WebVoiceSessionsWithResponse(ctx context.Context, params *PostV1WebVoiceSessionsParams, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsResponse, error) {
+	rsp, err := c.PostV1WebVoiceSessions(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1WebVoiceSessionsResponse(rsp)
+}
+
+// GetV1WebVoiceSessionsBySessionIdWithResponse Read a voice session
+//
+// The session's status, and the agent's SDP offer once it has made one and until it is answered. Poll it every 250 ms or so after `POST .../connect`.
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/web/voice/sessions/{sessionId} (the `GetV1WebVoiceSessionsBySessionId` operationId).
+func (c *ClientWithResponses) GetV1WebVoiceSessionsBySessionIdWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *GetV1WebVoiceSessionsBySessionIdParams, reqEditors ...RequestEditorFn) (*GetV1WebVoiceSessionsBySessionIdResponse, error) {
+	rsp, err := c.GetV1WebVoiceSessionsBySessionId(ctx, sessionId, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1WebVoiceSessionsBySessionIdResponse(rsp)
+}
+
+// PostV1WebVoiceSessionsBySessionIdAnswerWithBodyWithResponse Answer the agent's offer
+//
+// Your SDP answer to the agent's offer, with its ICE candidates gathered (no trickle ICE).
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/web/voice/sessions/{sessionId}/answer (the `PostV1WebVoiceSessionsBySessionIdAnswer` operationId).
+func (c *ClientWithResponses) PostV1WebVoiceSessionsBySessionIdAnswerWithBodyWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdAnswerParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdAnswerResponse, error) {
+	rsp, err := c.PostV1WebVoiceSessionsBySessionIdAnswerWithBody(ctx, sessionId, params, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1WebVoiceSessionsBySessionIdAnswerResponse(rsp)
+}
+
+// PostV1WebVoiceSessionsBySessionIdAnswerWithResponse Answer the agent's offer
+//
+// Your SDP answer to the agent's offer, with its ICE candidates gathered (no trickle ICE).
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/web/voice/sessions/{sessionId}/answer (the `PostV1WebVoiceSessionsBySessionIdAnswer` operationId).
+func (c *ClientWithResponses) PostV1WebVoiceSessionsBySessionIdAnswerWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdAnswerParams, body PostV1WebVoiceSessionsBySessionIdAnswerJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdAnswerResponse, error) {
+	rsp, err := c.PostV1WebVoiceSessionsBySessionIdAnswer(ctx, sessionId, params, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1WebVoiceSessionsBySessionIdAnswerResponse(rsp)
+}
+
+// PostV1WebVoiceSessionsBySessionIdConnectWithResponse Start the agent on a voice session
+//
+// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events.
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/web/voice/sessions/{sessionId}/connect (the `PostV1WebVoiceSessionsBySessionIdConnect` operationId).
+func (c *ClientWithResponses) PostV1WebVoiceSessionsBySessionIdConnectWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdConnectResponse, error) {
+	rsp, err := c.PostV1WebVoiceSessionsBySessionIdConnect(ctx, sessionId, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1WebVoiceSessionsBySessionIdConnectResponse(rsp)
+}
+
+// PostV1WebVoiceSessionsBySessionIdEndWithResponse End a voice session
+//
+// Ends the session and the call, which stops its billing. Safe to repeat.
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/web/voice/sessions/{sessionId}/end (the `PostV1WebVoiceSessionsBySessionIdEnd` operationId).
+func (c *ClientWithResponses) PostV1WebVoiceSessionsBySessionIdEndWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdEndParams, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdEndResponse, error) {
+	rsp, err := c.PostV1WebVoiceSessionsBySessionIdEnd(ctx, sessionId, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1WebVoiceSessionsBySessionIdEndResponse(rsp)
 }
 
 // GetV1WebhookWithResponse List webhooks
@@ -150036,10 +152025,13 @@ func ParseGetV1AgentResponse(rsp *http.Response) (*GetV1AgentResponse, error) {
 			Data []struct {
 				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
-					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 					Autopilot GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+					AutopilotGoLive *GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 					GoLive *GetV1Agent200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -150133,10 +152125,13 @@ func ParsePostV1AgentResponse(rsp *http.Response) (*PostV1AgentResponse, error) 
 			Data struct {
 				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
-					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 					Autopilot PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+					AutopilotGoLive *PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 					GoLive *PostV1Agent201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -150657,10 +152652,13 @@ func ParsePostV1AgentBuildResponse(rsp *http.Response) (*PostV1AgentBuildRespons
 			Data struct {
 				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
-					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 					Autopilot PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+					AutopilotGoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 					GoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -151114,10 +153112,13 @@ func ParseGetV1AgentByAgentIdResponse(rsp *http.Response) (*GetV1AgentByAgentIdR
 			Data struct {
 				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
-					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 					Autopilot GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+					AutopilotGoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 					GoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -151208,10 +153209,13 @@ func ParsePutV1AgentByAgentIdResponse(rsp *http.Response) (*PutV1AgentByAgentIdR
 			Data struct {
 				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
-					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small, tested prompt change live; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 					Autopilot PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
-					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
+					AutopilotGoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
+
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 					GoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
 					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
@@ -151389,6 +153393,13 @@ func ParsePostV1AgentByAgentIdConversationsResponse(rsp *http.Response) (*PostV1
 			return nil, err
 		}
 		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
 		var dest ErrorResponse
@@ -153361,6 +155372,11 @@ func ParseGetV1CallResponse(rsp *http.Response) (*GetV1CallResponse, error) {
 				// Example: 550e8400-e29b-41d4-a716-446655440000
 				Id openapi_types.UUID `json:"id"`
 
+				// InterfaceType What the call came through: PHONE for a phone line, WEB for a browser, DEVICE for a device that started it with POST /v1/agent/{agentId}/conversations and channel "device"
+				//
+				// Example: PHONE
+				InterfaceType GetV1Call200JSONResponseBodyDataInterfaceType `json:"interfaceType"`
+
 				// PolicyIds IDs of metric policies that have been applied to this call
 				//
 				// Example: ["550e8400-e29b-41d4-a716-446655440000"]
@@ -153797,6 +155813,11 @@ func ParseGetV1CallByCallIdResponse(rsp *http.Response) (*GetV1CallByCallIdRespo
 				//
 				// Example: 550e8400-e29b-41d4-a716-446655440000
 				Id openapi_types.UUID `json:"id"`
+
+				// InterfaceType What the call came through: PHONE for a phone line, WEB for a browser, DEVICE for a device that started it with POST /v1/agent/{agentId}/conversations and channel "device"
+				//
+				// Example: PHONE
+				InterfaceType GetV1CallByCallId200JSONResponseBodyDataInterfaceType `json:"interfaceType"`
 
 				// PolicyIds IDs of metric policies that have been applied to this call
 				//
@@ -171634,6 +173655,356 @@ func ParsePutV1VoiceComplianceResponse(rsp *http.Response) (*PutV1VoiceComplianc
 			return nil, err
 		}
 		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1WebVoiceSessionsResponse parses an HTTP response from a PostV1WebVoiceSessionsWithResponse call
+func ParsePostV1WebVoiceSessionsResponse(rsp *http.Response) (*PostV1WebVoiceSessionsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1WebVoiceSessionsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest struct {
+			Data WebVoiceSessionOpened `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1WebVoiceSessionsBySessionIdResponse parses an HTTP response from a GetV1WebVoiceSessionsBySessionIdWithResponse call
+func ParseGetV1WebVoiceSessionsBySessionIdResponse(rsp *http.Response) (*GetV1WebVoiceSessionsBySessionIdResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1WebVoiceSessionsBySessionIdResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data WebVoiceSessionState `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1WebVoiceSessionsBySessionIdAnswerResponse parses an HTTP response from a PostV1WebVoiceSessionsBySessionIdAnswerWithResponse call
+func ParsePostV1WebVoiceSessionsBySessionIdAnswerResponse(rsp *http.Response) (*PostV1WebVoiceSessionsBySessionIdAnswerResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1WebVoiceSessionsBySessionIdAnswerResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data WebVoiceOk `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1WebVoiceSessionsBySessionIdConnectResponse parses an HTTP response from a PostV1WebVoiceSessionsBySessionIdConnectWithResponse call
+func ParsePostV1WebVoiceSessionsBySessionIdConnectResponse(rsp *http.Response) (*PostV1WebVoiceSessionsBySessionIdConnectResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1WebVoiceSessionsBySessionIdConnectResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data WebVoiceOk `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1WebVoiceSessionsBySessionIdEndResponse parses an HTTP response from a PostV1WebVoiceSessionsBySessionIdEndWithResponse call
+func ParsePostV1WebVoiceSessionsBySessionIdEndResponse(rsp *http.Response) (*PostV1WebVoiceSessionsBySessionIdEndResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1WebVoiceSessionsBySessionIdEndResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data WebVoiceOk `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
 		var dest ErrorResponse

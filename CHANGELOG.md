@@ -2,6 +2,17 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.42.0, 2026-12-25
+
+- Changed `AgentConversationCreated` from an alias of `AgentWebConversationCreated` to a union type, with `AsAgentWebConversationCreated`, `AsAgentDeviceConversationCreated`, `FromAgentWebConversationCreated`, `FromAgentDeviceConversationCreated`, `Discriminator` and `ValueByDiscriminator`. Code that reads fields directly must call an `As` method first. The new `AgentDeviceConversationCreated` type is the device variant.
+- Changed `CreateAgentConversationInput` from an alias of `CreateAgentWebConversationInput` to a union type with `FromCreateAgentWebConversationInput` and `FromCreateAgentDeviceConversationInput`. `CreateAgentWebConversationInput` no longer has `AllowedOrigins`, `Channel`, `ClientTokenTtlSeconds` or `Modality` as before, so callers that set them must be updated. Added `CreateAgentDeviceConversationInput` and `AgentDeviceJoin`.
+- Added web voice sessions: `PostV1WebVoiceSessions`, `GetV1WebVoiceSessionsBySessionId`, `PostV1WebVoiceSessionsBySessionIdAnswer` (plus `WithBody`), `PostV1WebVoiceSessionsBySessionIdConnect` and `PostV1WebVoiceSessionsBySessionIdEnd`, each with a `WithResponse` variant, and the types `WebVoiceSessionOpened`, `WebVoiceSessionState`, `WebVoiceIceServer` and `WebVoiceOk`. All are added to `ClientInterface` and `ClientWithResponsesInterface`, so custom implementations of those interfaces must add them.
+- Added the device tool handler `ToolDeviceHandler` with `FromToolDeviceHandler` and `MergeToolDeviceHandler` on `ToolHandler`, plus `ToolDevice`, `ToolDeviceBody` and `ToolDeviceMessages`, and `Device` on `ToolBody` and `ToolResponse`.
+- Changed the inline `Autoimprove` structs in the agent responses (`GetV1AgentResponse`, `GetV1AgentByAgentIdResponse`, `PostV1AgentResponse`, `PostV1AgentBuildResponse`, `PutV1AgentByAgentIdResponse`, with `JSON200`, `JSON201` and getters) and in `PutV1AgentByAgentIdJSONBody` and `PutV1AgentByAgentIdJSONRequestBody`. `Autopilot` now has a `GoLive` setting (`DEPLOY_SKIP_TESTS`, `DEPLOY_THEN_TEST`, `TEST_THEN_DEPLOY`).
+- Changed the inline `Data` structs in `GetV1CallResponse` and `GetV1CallByCallIdResponse`, which now include `InterfaceType` (`DEVICE`, `PHONE`, `WEB`). Added `GetV1CallParams.InterfaceType`.
+- Added `JSON402` and `GetJSON402` to `PostV1AgentByAgentIdConversationsResponse`.
+- Added the issue setup kinds `IssueSetupKindAGENTSYNC` and `IssueSetupKindCALENDARCREDENTIAL`.
+
 ## v0.41.0, 2026-12-23
 
 - Changed the inline `Autoimprove` struct of `AgentConfig`: `Locked` is now a pointer to a slice (`*[]AgentConfigAutoimproveLocked`) with `omitempty`, and the struct has a new optional `Autopilot` field (`AgentConfigAutoimproveAutopilot`, values `OFF`, `PREPARE`). Code that builds or reads `Locked` must be updated.

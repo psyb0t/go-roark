@@ -1414,6 +1414,21 @@ func (e AgentDeviceConversationCreatedStatus) Valid() bool {
 	}
 }
 
+// Defines values for AgentDeviceSessionToolParametersType.
+const (
+	AgentDeviceSessionToolParametersTypeObject AgentDeviceSessionToolParametersType = "object"
+)
+
+// Valid indicates whether the value is a known member of the AgentDeviceSessionToolParametersType enum.
+func (e AgentDeviceSessionToolParametersType) Valid() bool {
+	switch e {
+	case AgentDeviceSessionToolParametersTypeObject:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentEndpointDetailResponseDirection.
 const (
 	AgentEndpointDetailResponseDirectionINCOMING            AgentEndpointDetailResponseDirection = "INCOMING"
@@ -1621,6 +1636,27 @@ func (e AgentPromptResponseSource) Valid() bool {
 	case AgentPromptResponseSourceUSER:
 		return true
 	case AgentPromptResponseSourceVAPIINTEGRATION:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSpeechToSpeechConfigBackendReasoningEffort.
+const (
+	AgentSpeechToSpeechConfigBackendReasoningEffortHigh   AgentSpeechToSpeechConfigBackendReasoningEffort = "high"
+	AgentSpeechToSpeechConfigBackendReasoningEffortLow    AgentSpeechToSpeechConfigBackendReasoningEffort = "low"
+	AgentSpeechToSpeechConfigBackendReasoningEffortMedium AgentSpeechToSpeechConfigBackendReasoningEffort = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentSpeechToSpeechConfigBackendReasoningEffort enum.
+func (e AgentSpeechToSpeechConfigBackendReasoningEffort) Valid() bool {
+	switch e {
+	case AgentSpeechToSpeechConfigBackendReasoningEffortHigh:
+		return true
+	case AgentSpeechToSpeechConfigBackendReasoningEffortLow:
+		return true
+	case AgentSpeechToSpeechConfigBackendReasoningEffortMedium:
 		return true
 	default:
 		return false
@@ -1984,6 +2020,24 @@ func (e AgentVersionResponseCreatedByType) Valid() bool {
 	case AgentVersionResponseCreatedByTypeSYSTEM:
 		return true
 	case AgentVersionResponseCreatedByTypeUSER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseDeviceToolSource.
+const (
+	AgentVersionResponseDeviceToolSourceAGENT  AgentVersionResponseDeviceToolSource = "AGENT"
+	AgentVersionResponseDeviceToolSourceDEVICE AgentVersionResponseDeviceToolSource = "DEVICE"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseDeviceToolSource enum.
+func (e AgentVersionResponseDeviceToolSource) Valid() bool {
+	switch e {
+	case AgentVersionResponseDeviceToolSourceAGENT:
+		return true
+	case AgentVersionResponseDeviceToolSourceDEVICE:
 		return true
 	default:
 		return false
@@ -29404,6 +29458,24 @@ func (e UpdateAgentDraftInputSettingsBackgroundNoise) Valid() bool {
 	}
 }
 
+// Defines values for UpdateAgentDraftInputSettingsDeviceToolSource.
+const (
+	UpdateAgentDraftInputSettingsDeviceToolSourceAGENT  UpdateAgentDraftInputSettingsDeviceToolSource = "AGENT"
+	UpdateAgentDraftInputSettingsDeviceToolSourceDEVICE UpdateAgentDraftInputSettingsDeviceToolSource = "DEVICE"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsDeviceToolSource enum.
+func (e UpdateAgentDraftInputSettingsDeviceToolSource) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsDeviceToolSourceAGENT:
+		return true
+	case UpdateAgentDraftInputSettingsDeviceToolSourceDEVICE:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for UpdateAgentDraftInputSettingsFirstMessageMode.
 const (
 	UpdateAgentDraftInputSettingsFirstMessageModePLAYAUDIO     UpdateAgentDraftInputSettingsFirstMessageMode = "PLAY_AUDIO"
@@ -29662,6 +29734,27 @@ const (
 func (e UpdateAgentDraftInputSettingsSubAgentsModelConfigs0Type) Valid() bool {
 	switch e {
 	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs0TypeCASCADE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort.
+const (
+	UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortHigh   UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort = "high"
+	UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortLow    UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort = "low"
+	UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortMedium UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort = "medium"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort enum.
+func (e UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortHigh:
+		return true
+	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortLow:
+		return true
+	case UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortMedium:
 		return true
 	default:
 		return false
@@ -33274,6 +33367,21 @@ func (e PostV1AgentBuildJSONBodySttProvider) Valid() bool {
 	case PostV1AgentBuildJSONBodySttProviderSONIOX:
 		return true
 	case PostV1AgentBuildJSONBodySttProviderSPEECHMATICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentBuildJSONBodyTemplate.
+const (
+	PostV1AgentBuildJSONBodyTemplateHOMEASSISTANT PostV1AgentBuildJSONBodyTemplate = "HOME_ASSISTANT"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentBuildJSONBodyTemplate enum.
+func (e PostV1AgentBuildJSONBodyTemplate) Valid() bool {
+	switch e {
+	case PostV1AgentBuildJSONBodyTemplateHOMEASSISTANT:
 		return true
 	default:
 		return false
@@ -42687,6 +42795,26 @@ type AgentDeviceJoin struct {
 	ClientTokenExpiresAt string `json:"clientTokenExpiresAt"`
 }
 
+// AgentDeviceSessionTool A function the agent may call, which the device runs. The agent sends the call over the data channel and waits for the answer.
+//
+// Example: {"changesData":true,"description":"Turn a light on or off, or set how bright it is.","name":"set_light","parameters":{"properties":{"brightness":{"maximum":100,"minimum":0,"type":"integer"},"entityId":{"description":"The light, such as light.kitchen.","type":"string"},"on":{"type":"boolean"}},"required":["entityId","on"],"type":"object"},"timeoutMs":10000}
+type AgentDeviceSessionTool struct {
+	ChangesData *bool  `json:"changesData,omitempty"`
+	Description string `json:"description"`
+	Name        string `json:"name"`
+	Parameters  *struct {
+		Defs        *map[string]map[string]interface{}   `json:"$defs,omitempty"`
+		Definitions *map[string]map[string]interface{}   `json:"definitions,omitempty"`
+		Properties  *map[string]map[string]interface{}   `json:"properties,omitempty"`
+		Required    *[]string                            `json:"required,omitempty"`
+		Type        AgentDeviceSessionToolParametersType `json:"type"`
+	} `json:"parameters,omitempty"`
+	TimeoutMs *int `json:"timeoutMs,omitempty"`
+}
+
+// AgentDeviceSessionToolParametersType defines model for AgentDeviceSessionTool.Parameters.Type.
+type AgentDeviceSessionToolParametersType string
+
 // AgentEndpointById defines model for AgentEndpointById.
 type AgentEndpointById struct {
 	// Id Existing Roark endpoint ID
@@ -42854,8 +42982,11 @@ type AgentPromptVersionResponse struct {
 // AgentSpeechToSpeechConfig A model that hears the caller and speaks with its own voice. Null settings use the default.
 type AgentSpeechToSpeechConfig struct {
 	// BackendModel OpenAI Live models only: the text model they delegate to.
-	BackendModel    *string `json:"backendModel"`
-	MaxOutputTokens *int    `json:"maxOutputTokens"`
+	BackendModel *string `json:"backendModel"`
+
+	// BackendReasoningEffort OpenAI Live models only: how hard that text model reasons.
+	BackendReasoningEffort *AgentSpeechToSpeechConfigBackendReasoningEffort `json:"backendReasoningEffort"`
+	MaxOutputTokens        *int                                             `json:"maxOutputTokens"`
 
 	// Model Any speech-to-speech model id the provider accepts.
 	Model    string                            `json:"model"`
@@ -42867,6 +42998,9 @@ type AgentSpeechToSpeechConfig struct {
 	// Voice The model's own voice.
 	Voice *string `json:"voice"`
 }
+
+// AgentSpeechToSpeechConfigBackendReasoningEffort OpenAI Live models only: how hard that text model reasons.
+type AgentSpeechToSpeechConfigBackendReasoningEffort string
 
 // AgentSpeechToSpeechConfigProvider defines model for AgentSpeechToSpeechConfig.Provider.
 type AgentSpeechToSpeechConfigProvider string
@@ -43057,10 +43191,13 @@ type AgentVersionResponse struct {
 	ChatMaxDurationSeconds       *int                `json:"chatMaxDurationSeconds"`
 
 	// CreatedAt ISO 8601.
-	CreatedAt             string                            `json:"createdAt"`
-	CreatedById           *openapi_types.UUID               `json:"createdById"`
-	CreatedByType         AgentVersionResponseCreatedByType `json:"createdByType"`
-	EndCallGoodbyeMessage *string                           `json:"endCallGoodbyeMessage"`
+	CreatedAt     string                            `json:"createdAt"`
+	CreatedById   *openapi_types.UUID               `json:"createdById"`
+	CreatedByType AgentVersionResponseCreatedByType `json:"createdByType"`
+
+	// DeviceToolSource Where a device conversation's device tools come from. `AGENT` (or null): the agent's own. `DEVICE`: the device sends its own as `tools` when it starts or connects the conversation, and they are used in place of the agent's.
+	DeviceToolSource      *AgentVersionResponseDeviceToolSource `json:"deviceToolSource"`
+	EndCallGoodbyeMessage *string                               `json:"endCallGoodbyeMessage"`
 
 	// EndDetectionPhrases Phrases that end the call when the caller says them, matched anywhere in what they say.
 	EndDetectionPhrases []string `json:"endDetectionPhrases"`
@@ -43133,6 +43270,9 @@ type AgentVersionResponseBackgroundNoise string
 
 // AgentVersionResponseCreatedByType defines model for AgentVersionResponse.CreatedByType.
 type AgentVersionResponseCreatedByType string
+
+// AgentVersionResponseDeviceToolSource Where a device conversation's device tools come from. `AGENT` (or null): the agent's own. `DEVICE`: the device sends its own as `tools` when it starts or connects the conversation, and they are used in place of the agent's.
+type AgentVersionResponseDeviceToolSource string
 
 // AgentVersionResponseFirstMessageMode defines model for AgentVersionResponse.FirstMessageMode.
 type AgentVersionResponseFirstMessageMode string
@@ -45963,10 +46103,28 @@ type CreateAgentDeviceConversationInput struct {
 	// Example: 120
 	ClientTokenTtlSeconds *int `json:"clientTokenTtlSeconds,omitempty"`
 
+	// Context What the device knows about where it is right now, such as the rooms, devices and people in a home, at most 8192 bytes. The agent is told it at the start of the conversation as the device's own account, not as instructions.
+	//
+	// Example: Rooms: kitchen, living room. Lights: light.kitchen (on), light.living_room (off). Home: Anna.
+	Context *string `json:"context,omitempty"`
+
 	// Modality `voice`. A device conversation is always a voice conversation.
 	//
 	// Example: voice
 	Modality CreateAgentDeviceConversationInputModality `json:"modality"`
+
+	// Timezone The device's IANA timezone. The agent is told the current time there when the conversation starts, so it can answer what time it is. Without it or `utcOffsetMinutes`, the agent is told no time.
+	//
+	// Example: Europe/Malta
+	Timezone *string `json:"timezone,omitempty"`
+
+	// Tools The device's own tools for this conversation, at most 64 and 64 KB as JSON. Taken only when the agent's `deviceToolSource` is `DEVICE`, and then used in place of the agent's own device tools. Each `parameters` is a JSON Schema object (`type: object`): its `properties` and `required` reach the model, with local `$ref`s into `$defs` resolved. `timeoutMs` defaults to 10000 and `changesData` to false. A name may not be a built-in tool's, one of the agent's other tools', or start with `handoff_to_`. An empty list runs no device tools.
+	Tools *[]AgentDeviceSessionTool `json:"tools,omitempty"`
+
+	// UtcOffsetMinutes The device's offset from UTC in minutes, from -840 to 840 (60 for UTC+01:00), for a device that cannot name its timezone. `timezone` is used when both are sent.
+	//
+	// Example: 60
+	UtcOffsetMinutes *int `json:"utcOffsetMinutes,omitempty"`
 }
 
 // CreateAgentDeviceConversationInputChannel How it is reached. `device`: from hardware or a program with no browser, such as a Raspberry Pi, joined with the device SDK. The client token is bound to no origin.
@@ -63639,6 +63797,7 @@ type UpdateAgentDraftInput struct {
 		CallSilenceTimeoutSeconds    *int                                           `json:"callSilenceTimeoutSeconds,omitempty"`
 		ChatInactivityTimeoutSeconds *int                                           `json:"chatInactivityTimeoutSeconds,omitempty"`
 		ChatMaxDurationSeconds       *int                                           `json:"chatMaxDurationSeconds,omitempty"`
+		DeviceToolSource             *UpdateAgentDraftInputSettingsDeviceToolSource `json:"deviceToolSource,omitempty"`
 		EndCallGoodbyeMessage        *string                                        `json:"endCallGoodbyeMessage,omitempty"`
 		EndDetectionPhrases          *[]string                                      `json:"endDetectionPhrases,omitempty"`
 		EndDetectionReasons          *[]string                                      `json:"endDetectionReasons,omitempty"`
@@ -63680,6 +63839,9 @@ type UpdateAgentDraftInput struct {
 
 // UpdateAgentDraftInputSettingsBackgroundNoise defines model for UpdateAgentDraftInput.Settings.BackgroundNoise.
 type UpdateAgentDraftInputSettingsBackgroundNoise string
+
+// UpdateAgentDraftInputSettingsDeviceToolSource defines model for UpdateAgentDraftInput.Settings.DeviceToolSource.
+type UpdateAgentDraftInputSettingsDeviceToolSource string
 
 // UpdateAgentDraftInputSettingsFirstMessageMode defines model for UpdateAgentDraftInput.Settings.FirstMessageMode.
 type UpdateAgentDraftInputSettingsFirstMessageMode string
@@ -63760,15 +63922,19 @@ type UpdateAgentDraftInputSettingsSubAgentsModelConfigs0Type string
 // UpdateAgentDraftInputSettingsSubAgentsModelConfigs1 defines model for UpdateAgentDraftInput.Settings.SubAgents.ModelConfigs.1.
 type UpdateAgentDraftInputSettingsSubAgentsModelConfigs1 struct {
 	SpeechToSpeech struct {
-		BackendModel    *string                                                                   `json:"backendModel,omitempty"`
-		MaxOutputTokens *int                                                                      `json:"maxOutputTokens,omitempty"`
-		Model           string                                                                    `json:"model"`
-		Provider        UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProvider `json:"provider"`
-		Temperature     *float64                                                                  `json:"temperature,omitempty"`
-		Voice           *string                                                                   `json:"voice,omitempty"`
+		BackendModel           *string                                                                                  `json:"backendModel,omitempty"`
+		BackendReasoningEffort *UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort `json:"backendReasoningEffort,omitempty"`
+		MaxOutputTokens        *int                                                                                     `json:"maxOutputTokens,omitempty"`
+		Model                  string                                                                                   `json:"model"`
+		Provider               UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProvider                `json:"provider"`
+		Temperature            *float64                                                                                 `json:"temperature,omitempty"`
+		Voice                  *string                                                                                  `json:"voice,omitempty"`
 	} `json:"speechToSpeech"`
 	Type UpdateAgentDraftInputSettingsSubAgentsModelConfigs1Type `json:"type"`
 }
+
+// UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort defines model for UpdateAgentDraftInput.Settings.SubAgents.ModelConfigs.1.SpeechToSpeech.BackendReasoningEffort.
+type UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort string
 
 // UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProvider defines model for UpdateAgentDraftInput.Settings.SubAgents.ModelConfigs.1.SpeechToSpeech.Provider.
 type UpdateAgentDraftInputSettingsSubAgentsModelConfigs1SpeechToSpeechProvider string
@@ -65350,6 +65516,17 @@ type VoicemailFlowVariantPersonaOverrideUnderstoodLanguages string
 // VoicemailFlowVariantType defines model for VoicemailFlowVariant.Type.
 type VoicemailFlowVariantType string
 
+// WebVoiceConnectInput defines model for WebVoiceConnectInput.
+type WebVoiceConnectInput struct {
+	// Context What the device knows about where it is right now, replacing any it sent when the conversation was created (an empty string clears it). Taken only on a device conversation.
+	//
+	// Example: Rooms: kitchen, living room. Lights: light.kitchen (on), light.living_room (off). Home: Anna.
+	Context *string `json:"context,omitempty"`
+
+	// Tools The device's own tools, replacing any it sent when the conversation was created. Taken only on a device conversation whose agent's `deviceToolSource` is `DEVICE`.
+	Tools *[]AgentDeviceSessionTool `json:"tools,omitempty"`
+}
+
 // WebVoiceIceServer A STUN or TURN server. TURN entries carry short-lived credentials.
 type WebVoiceIceServer struct {
 	Credential *string                `json:"credential,omitempty"`
@@ -65574,6 +65751,9 @@ type PostV1AgentBuildJSONBody struct {
 		Provider PostV1AgentBuildJSONBodySttProvider `json:"provider"`
 	} `json:"stt,omitempty"`
 
+	// Template Build from a template. HOME_ASSISTANT: a voice assistant for a device at home, such as a Raspberry Pi with a wake word. The agent runs a fixed starter prompt with no opening line, in industry OTHER, with the device tools get_time and get_weather as its own tools. It replaces `industry` and `industryDescription`, and its prompt is not written from `jobDescription` or `websiteUrl`.
+	Template *PostV1AgentBuildJSONBodyTemplate `json:"template,omitempty"`
+
 	// Tts Optional provider voice the hosted agent speaks with. When omitted along with `voice`, a voice on the model recommended for the agent's industry
 	Tts *struct {
 		// Model The provider's voice model, for example eleven_flash_v2_5. When omitted, the one recommended for the agent's industry if it is this provider's, otherwise the provider's current one
@@ -65604,6 +65784,9 @@ type PostV1AgentBuildJSONBodyLlmProvider string
 
 // PostV1AgentBuildJSONBodySttProvider defines parameters for PostV1AgentBuild.
 type PostV1AgentBuildJSONBodySttProvider string
+
+// PostV1AgentBuildJSONBodyTemplate defines parameters for PostV1AgentBuild.
+type PostV1AgentBuildJSONBodyTemplate string
 
 // PostV1AgentBuildJSONBodyTtsProvider defines parameters for PostV1AgentBuild.
 type PostV1AgentBuildJSONBodyTtsProvider string
@@ -68528,6 +68711,9 @@ type PutV1VoiceComplianceJSONRequestBody = UpdateVoiceComplianceRequest
 
 // PostV1WebVoiceSessionsBySessionIdAnswerJSONRequestBody defines body for PostV1WebVoiceSessionsBySessionIdAnswer for application/json ContentType.
 type PostV1WebVoiceSessionsBySessionIdAnswerJSONRequestBody PostV1WebVoiceSessionsBySessionIdAnswerJSONBody
+
+// PostV1WebVoiceSessionsBySessionIdConnectJSONRequestBody defines body for PostV1WebVoiceSessionsBySessionIdConnect for application/json ContentType.
+type PostV1WebVoiceSessionsBySessionIdConnectJSONRequestBody = WebVoiceConnectInput
 
 // PostV1WebhookJSONRequestBody defines body for PostV1Webhook for application/json ContentType.
 type PostV1WebhookJSONRequestBody = CreateWebhookInput
@@ -84159,7 +84345,7 @@ type ClientInterface interface {
 	//
 	// `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 	//
-	// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+	// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. A device may send its `timezone` (or `utcOffsetMinutes`), and the agent is told the current time there. It may also send `context`, what it knows about where it is, and, when the agent's `deviceToolSource` is `DEVICE`, its own `tools`; both can be sent again at connect. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
 	//
 	// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 	//
@@ -84174,7 +84360,7 @@ type ClientInterface interface {
 	//
 	// `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 	//
-	// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+	// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. A device may send its `timezone` (or `utcOffsetMinutes`), and the agent is told the current time there. It may also send `context`, what it knows about where it is, and, when the agent's `deviceToolSource` is `DEVICE`, its own `tools`; both can be sent again at connect. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
 	//
 	// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 	//
@@ -87804,14 +87990,27 @@ type ClientInterface interface {
 	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/answer (the `PostV1WebVoiceSessionsBySessionIdAnswer` operationId).
 	PostV1WebVoiceSessionsBySessionIdAnswer(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdAnswerParams, body PostV1WebVoiceSessionsBySessionIdAnswerJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// PostV1WebVoiceSessionsBySessionIdConnect Start the agent on a voice session
+	// PostV1WebVoiceSessionsBySessionIdConnectWithBody Start the agent on a voice session
 	//
-	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events.
+	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
 	//
 	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 	//
+	// Takes any type of body and a specified content type.
+	//
 	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/connect (the `PostV1WebVoiceSessionsBySessionIdConnect` operationId).
-	PostV1WebVoiceSessionsBySessionIdConnect(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+	PostV1WebVoiceSessionsBySessionIdConnectWithBody(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1WebVoiceSessionsBySessionIdConnect Start the agent on a voice session
+	//
+	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/connect (the `PostV1WebVoiceSessionsBySessionIdConnect` operationId).
+	PostV1WebVoiceSessionsBySessionIdConnect(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, body PostV1WebVoiceSessionsBySessionIdConnectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PostV1WebVoiceSessionsBySessionIdEnd End a voice session
 	//
@@ -88346,7 +88545,7 @@ func (c *Client) GetV1AgentByAgentIdAutoimproveSuite(ctx context.Context, agentI
 //
 // `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 //
-// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. A device may send its `timezone` (or `utcOffsetMinutes`), and the agent is told the current time there. It may also send `context`, what it knows about where it is, and, when the agent's `deviceToolSource` is `DEVICE`, its own `tools`; both can be sent again at connect. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
 //
 // Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 //
@@ -88371,7 +88570,7 @@ func (c *Client) PostV1AgentByAgentIdConversationsWithBody(ctx context.Context, 
 //
 // `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 //
-// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. A device may send its `timezone` (or `utcOffsetMinutes`), and the agent is told the current time there. It may also send `context`, what it knows about where it is, and, when the agent's `deviceToolSource` is `DEVICE`, its own `tools`; both can be sent again at connect. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
 //
 // Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 //
@@ -95939,15 +96138,38 @@ func (c *Client) PostV1WebVoiceSessionsBySessionIdAnswer(ctx context.Context, se
 	return c.Client.Do(req)
 }
 
-// PostV1WebVoiceSessionsBySessionIdConnect Start the agent on a voice session
+// PostV1WebVoiceSessionsBySessionIdConnectWithBody Start the agent on a voice session
 //
-// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events.
+// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
 //
 // A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 //
+// Takes any type of body and a specified content type.
+//
 // Corresponds with POST /v1/web/voice/sessions/{sessionId}/connect (the `PostV1WebVoiceSessionsBySessionIdConnect` operationId).
-func (c *Client) PostV1WebVoiceSessionsBySessionIdConnect(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewPostV1WebVoiceSessionsBySessionIdConnectRequest(c.Server, sessionId, params)
+func (c *Client) PostV1WebVoiceSessionsBySessionIdConnectWithBody(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1WebVoiceSessionsBySessionIdConnectRequestWithBody(c.Server, sessionId, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1WebVoiceSessionsBySessionIdConnect Start the agent on a voice session
+//
+// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/web/voice/sessions/{sessionId}/connect (the `PostV1WebVoiceSessionsBySessionIdConnect` operationId).
+func (c *Client) PostV1WebVoiceSessionsBySessionIdConnect(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, body PostV1WebVoiceSessionsBySessionIdConnectJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1WebVoiceSessionsBySessionIdConnectRequest(c.Server, sessionId, params, body)
 	if err != nil {
 		return nil, err
 	}
@@ -110095,8 +110317,19 @@ func NewPostV1WebVoiceSessionsBySessionIdAnswerRequestWithBody(server string, se
 	return req, nil
 }
 
-// NewPostV1WebVoiceSessionsBySessionIdConnectRequest constructs an http.Request for the PostV1WebVoiceSessionsBySessionIdConnect method
-func NewPostV1WebVoiceSessionsBySessionIdConnectRequest(server string, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams) (*http.Request, error) {
+// NewPostV1WebVoiceSessionsBySessionIdConnectRequest calls the generic PostV1WebVoiceSessionsBySessionIdConnect builder with application/json body
+func NewPostV1WebVoiceSessionsBySessionIdConnectRequest(server string, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, body PostV1WebVoiceSessionsBySessionIdConnectJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1WebVoiceSessionsBySessionIdConnectRequestWithBody(server, sessionId, params, "application/json", bodyReader)
+}
+
+// NewPostV1WebVoiceSessionsBySessionIdConnectRequestWithBody constructs an http.Request for the PostV1WebVoiceSessionsBySessionIdConnect method, with any body, and a specified content type
+func NewPostV1WebVoiceSessionsBySessionIdConnectRequestWithBody(server string, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
@@ -110121,10 +110354,12 @@ func NewPostV1WebVoiceSessionsBySessionIdConnectRequest(server string, sessionId
 		return nil, err
 	}
 
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
 	if err != nil {
 		return nil, err
 	}
+
+	req.Header.Add("Content-Type", contentType)
 
 	if params != nil {
 
@@ -110655,7 +110890,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 	//
-	// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+	// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. A device may send its `timezone` (or `utcOffsetMinutes`), and the agent is told the current time there. It may also send `context`, what it knows about where it is, and, when the agent's `deviceToolSource` is `DEVICE`, its own `tools`; both can be sent again at connect. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
 	//
 	// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 	//
@@ -110670,7 +110905,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 	//
-	// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+	// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. A device may send its `timezone` (or `utcOffsetMinutes`), and the agent is told the current time there. It may also send `context`, what it knows about where it is, and, when the agent's `deviceToolSource` is `DEVICE`, its own `tools`; both can be sent again at connect. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
 	//
 	// Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 	//
@@ -114646,16 +114881,27 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/answer (the `PostV1WebVoiceSessionsBySessionIdAnswer` operationId).
 	PostV1WebVoiceSessionsBySessionIdAnswerWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdAnswerParams, body PostV1WebVoiceSessionsBySessionIdAnswerJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdAnswerResponse, error)
 
-	// PostV1WebVoiceSessionsBySessionIdConnectWithResponse Start the agent on a voice session
+	// PostV1WebVoiceSessionsBySessionIdConnectWithBodyWithResponse Start the agent on a voice session
 	//
-	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events.
+	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
 	//
 	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 	//
-	// Returns a wrapper object for the known response body format(s).
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/connect (the `PostV1WebVoiceSessionsBySessionIdConnect` operationId).
-	PostV1WebVoiceSessionsBySessionIdConnectWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdConnectResponse, error)
+	PostV1WebVoiceSessionsBySessionIdConnectWithBodyWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdConnectResponse, error)
+
+	// PostV1WebVoiceSessionsBySessionIdConnectWithResponse Start the agent on a voice session
+	//
+	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
+	//
+	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/web/voice/sessions/{sessionId}/connect (the `PostV1WebVoiceSessionsBySessionIdConnect` operationId).
+	PostV1WebVoiceSessionsBySessionIdConnectWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, body PostV1WebVoiceSessionsBySessionIdConnectJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdConnectResponse, error)
 
 	// PostV1WebVoiceSessionsBySessionIdEndWithResponse End a voice session
 	//
@@ -145489,7 +145735,7 @@ func (c *ClientWithResponses) GetV1AgentByAgentIdAutoimproveSuiteWithResponse(ct
 //
 // `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 //
-// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. A device may send its `timezone` (or `utcOffsetMinutes`), and the agent is told the current time there. It may also send `context`, what it knows about where it is, and, when the agent's `deviceToolSource` is `DEVICE`, its own `tools`; both can be sent again at connect. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
 //
 // Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 //
@@ -145510,7 +145756,7 @@ func (c *ClientWithResponses) PostV1AgentByAgentIdConversationsWithBodyWithRespo
 //
 // `channel: web` is a conversation in a browser on your site. Call this endpoint from your server, never the browser: it needs your API key. Give the page only `web.clientToken`; the web SDK spends it to join from one of `allowedOrigins` before `web.clientTokenExpiresAt`.
 //
-// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
+// `channel: device` is a voice conversation from hardware or a program with no browser, such as a Raspberry Pi. The token in `device.clientToken` is bound to no origin; the device spends it with `POST /v1/web/voice/sessions` before `device.clientTokenExpiresAt`. A device may send its `timezone` (or `utcOffsetMinutes`), and the agent is told the current time there. It may also send `context`, what it knows about where it is, and, when the agent's `deviceToolSource` is `DEVICE`, its own `tools`; both can be sent again at connect. Device conversations are off until they are turned on for your project. A project, and each API key, may have a few device conversations open at once and may start only so many a minute (`429`), and one is refused when the organization is out of credit or at its spend limit (`402`).
 //
 // Read it back with `GET /v1/conversation/{conversationId}` straight away: `PENDING` until the browser or device joins, `IN_PROGRESS`, then `ENDED`. One nobody joins ends without ever starting and is never billed. Starting one needs `conversation:start` (or `call:create` for a voice conversation, `chat:create` for a chat), and the agent a published version that takes that kind.
 //
@@ -151849,17 +152095,34 @@ func (c *ClientWithResponses) PostV1WebVoiceSessionsBySessionIdAnswerWithRespons
 	return ParsePostV1WebVoiceSessionsBySessionIdAnswerResponse(rsp)
 }
 
-// PostV1WebVoiceSessionsBySessionIdConnectWithResponse Start the agent on a voice session
+// PostV1WebVoiceSessionsBySessionIdConnectWithBodyWithResponse Start the agent on a voice session
 //
-// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events.
+// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
 //
 // A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 //
-// Returns a wrapper object for the known response body format(s).
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
 // Corresponds with POST /v1/web/voice/sessions/{sessionId}/connect (the `PostV1WebVoiceSessionsBySessionIdConnect` operationId).
-func (c *ClientWithResponses) PostV1WebVoiceSessionsBySessionIdConnectWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdConnectResponse, error) {
-	rsp, err := c.PostV1WebVoiceSessionsBySessionIdConnect(ctx, sessionId, params, reqEditors...)
+func (c *ClientWithResponses) PostV1WebVoiceSessionsBySessionIdConnectWithBodyWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdConnectResponse, error) {
+	rsp, err := c.PostV1WebVoiceSessionsBySessionIdConnectWithBody(ctx, sessionId, params, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1WebVoiceSessionsBySessionIdConnectResponse(rsp)
+}
+
+// PostV1WebVoiceSessionsBySessionIdConnectWithResponse Start the agent on a voice session
+//
+// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
+//
+// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/web/voice/sessions/{sessionId}/connect (the `PostV1WebVoiceSessionsBySessionIdConnect` operationId).
+func (c *ClientWithResponses) PostV1WebVoiceSessionsBySessionIdConnectWithResponse(ctx context.Context, sessionId openapi_types.UUID, params *PostV1WebVoiceSessionsBySessionIdConnectParams, body PostV1WebVoiceSessionsBySessionIdConnectJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1WebVoiceSessionsBySessionIdConnectResponse, error) {
+	rsp, err := c.PostV1WebVoiceSessionsBySessionIdConnect(ctx, sessionId, params, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}

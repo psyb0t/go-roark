@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.43.0, 2026-12-26
+
+- Changed `PostV1WebVoiceSessionsBySessionIdConnect` and `PostV1WebVoiceSessionsBySessionIdConnectWithResponse` on `Client`, `ClientWithResponses`, `ClientInterface` and `ClientWithResponsesInterface`: they now take a `PostV1WebVoiceSessionsBySessionIdConnectJSONRequestBody` argument before the editors. `NewPostV1WebVoiceSessionsBySessionIdConnectRequest` takes the same new argument. Callers and custom implementations of the interfaces must be updated.
+- Added `PostV1WebVoiceSessionsBySessionIdConnectWithBody`, `PostV1WebVoiceSessionsBySessionIdConnectWithBodyWithResponse` and `NewPostV1WebVoiceSessionsBySessionIdConnectRequestWithBody`, plus the `WebVoiceConnectInput` type with `Context` and `Tools`.
+- Added `AgentDeviceSessionTool` and `AgentDeviceSessionToolParametersType` for device session tools.
+- Added `Context`, `Timezone`, `Tools` and `UtcOffsetMinutes` to `CreateAgentDeviceConversationInput`.
+- Added `BackendReasoningEffort` (`low`, `medium`, `high`) to `AgentSpeechToSpeechConfig`. The inline `SpeechToSpeech` struct in `UpdateAgentDraftInputSettingsSubAgentsModelConfigs1` and the inline `Settings` struct in `UpdateAgentDraftInput` changed to match.
+- Added `DeviceToolSource` (`AGENT`, `DEVICE`) to `AgentVersionResponse` and to `UpdateAgentDraftInput` settings.
+- Added `Template` to `PostV1AgentBuildJSONBody` and `PostV1AgentBuildJSONRequestBody`, with the value `HOME_ASSISTANT`.
+
 ## v0.42.0, 2026-12-25
 
 - Changed `AgentConversationCreated` from an alias of `AgentWebConversationCreated` to a union type, with `AsAgentWebConversationCreated`, `AsAgentDeviceConversationCreated`, `FromAgentWebConversationCreated`, `FromAgentDeviceConversationCreated`, `Discriminator` and `ValueByDiscriminator`. Code that reads fields directly must call an `As` method first. The new `AgentDeviceConversationCreated` type is the device variant.

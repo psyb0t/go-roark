@@ -2,6 +2,11 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.43.1, 2026-12-27
+
+- Added `WaitMs` to `GetV1WebVoiceSessionsBySessionIdParams`, sent as the `waitMs` query parameter (at most 10000). `GetV1WebVoiceSessionsBySessionId` and its request builder now hold the request until the agent's offer arrives, the session ends, or the time passes. Without it the call answers at once as before.
+- Updated the doc comments of `GetV1WebVoiceSessionsBySessionId` and `PostV1WebVoiceSessionsBySessionIdConnect` to describe waiting with `waitMs` instead of polling.
+
 ## v0.43.0, 2026-12-26
 
 - Changed `PostV1WebVoiceSessionsBySessionIdConnect` and `PostV1WebVoiceSessionsBySessionIdConnectWithResponse` on `Client`, `ClientWithResponses`, `ClientInterface` and `ClientWithResponsesInterface`: they now take a `PostV1WebVoiceSessionsBySessionIdConnectJSONRequestBody` argument before the editors. `NewPostV1WebVoiceSessionsBySessionIdConnectRequest` takes the same new argument. Callers and custom implementations of the interfaces must be updated.

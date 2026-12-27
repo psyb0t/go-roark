@@ -68314,6 +68314,9 @@ type PostV1WebVoiceSessionsParams struct {
 
 // GetV1WebVoiceSessionsBySessionIdParams defines parameters for GetV1WebVoiceSessionsBySessionId.
 type GetV1WebVoiceSessionsBySessionIdParams struct {
+	// WaitMs Hold the request until the agent's offer arrives, the session is over, or this many milliseconds pass (at most 10000). Absent or 0: answer at once.
+	WaitMs *int `form:"waitMs,omitempty" json:"waitMs,omitempty"`
+
 	// XRoarkSessionToken The session token this session was opened with.
 	XRoarkSessionToken string `json:"x-roark-session-token"`
 }
@@ -87961,7 +87964,7 @@ type ClientInterface interface {
 
 	// GetV1WebVoiceSessionsBySessionId Read a voice session
 	//
-	// The session's status, and the agent's SDP offer once it has made one and until it is answered. Poll it every 250 ms or so after `POST .../connect`.
+	// The session's status, and the agent's SDP offer once it has made one and until it is answered. After `POST .../connect`, send it with `waitMs` (8000 or so) and it returns as soon as the offer arrives; read again if it returns without one. Without `waitMs` it answers at once, and you poll it every 250 ms or so.
 	//
 	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 	//
@@ -87992,7 +87995,7 @@ type ClientInterface interface {
 
 	// PostV1WebVoiceSessionsBySessionIdConnectWithBody Start the agent on a voice session
 	//
-	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
+	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside reading `GET .../{sessionId}?waitMs=8000` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
 	//
 	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 	//
@@ -88003,7 +88006,7 @@ type ClientInterface interface {
 
 	// PostV1WebVoiceSessionsBySessionIdConnect Start the agent on a voice session
 	//
-	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
+	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside reading `GET .../{sessionId}?waitMs=8000` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
 	//
 	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 	//
@@ -96079,7 +96082,7 @@ func (c *Client) PostV1WebVoiceSessions(ctx context.Context, params *PostV1WebVo
 
 // GetV1WebVoiceSessionsBySessionId Read a voice session
 //
-// The session's status, and the agent's SDP offer once it has made one and until it is answered. Poll it every 250 ms or so after `POST .../connect`.
+// The session's status, and the agent's SDP offer once it has made one and until it is answered. After `POST .../connect`, send it with `waitMs` (8000 or so) and it returns as soon as the offer arrives; read again if it returns without one. Without `waitMs` it answers at once, and you poll it every 250 ms or so.
 //
 // A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 //
@@ -96140,7 +96143,7 @@ func (c *Client) PostV1WebVoiceSessionsBySessionIdAnswer(ctx context.Context, se
 
 // PostV1WebVoiceSessionsBySessionIdConnectWithBody Start the agent on a voice session
 //
-// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
+// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside reading `GET .../{sessionId}?waitMs=8000` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
 //
 // A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 //
@@ -96161,7 +96164,7 @@ func (c *Client) PostV1WebVoiceSessionsBySessionIdConnectWithBody(ctx context.Co
 
 // PostV1WebVoiceSessionsBySessionIdConnect Start the agent on a voice session
 //
-// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
+// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside reading `GET .../{sessionId}?waitMs=8000` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
 //
 // A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 //
@@ -110236,6 +110239,33 @@ func NewGetV1WebVoiceSessionsBySessionIdRequest(server string, sessionId openapi
 		return nil, err
 	}
 
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.WaitMs != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "waitMs", *params.WaitMs, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
 	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
 	if err != nil {
 		return nil, err
@@ -114850,7 +114880,7 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1WebVoiceSessionsBySessionIdWithResponse Read a voice session
 	//
-	// The session's status, and the agent's SDP offer once it has made one and until it is answered. Poll it every 250 ms or so after `POST .../connect`.
+	// The session's status, and the agent's SDP offer once it has made one and until it is answered. After `POST .../connect`, send it with `waitMs` (8000 or so) and it returns as soon as the offer arrives; read again if it returns without one. Without `waitMs` it answers at once, and you poll it every 250 ms or so.
 	//
 	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 	//
@@ -114883,7 +114913,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1WebVoiceSessionsBySessionIdConnectWithBodyWithResponse Start the agent on a voice session
 	//
-	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
+	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside reading `GET .../{sessionId}?waitMs=8000` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
 	//
 	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 	//
@@ -114894,7 +114924,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1WebVoiceSessionsBySessionIdConnectWithResponse Start the agent on a voice session
 	//
-	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
+	// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside reading `GET .../{sessionId}?waitMs=8000` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
 	//
 	// A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 	//
@@ -152046,7 +152076,7 @@ func (c *ClientWithResponses) PostV1WebVoiceSessionsWithResponse(ctx context.Con
 
 // GetV1WebVoiceSessionsBySessionIdWithResponse Read a voice session
 //
-// The session's status, and the agent's SDP offer once it has made one and until it is answered. Poll it every 250 ms or so after `POST .../connect`.
+// The session's status, and the agent's SDP offer once it has made one and until it is answered. After `POST .../connect`, send it with `waitMs` (8000 or so) and it returns as soon as the offer arrives; read again if it returns without one. Without `waitMs` it answers at once, and you poll it every 250 ms or so.
 //
 // A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 //
@@ -152097,7 +152127,7 @@ func (c *ClientWithResponses) PostV1WebVoiceSessionsBySessionIdAnswerWithRespons
 
 // PostV1WebVoiceSessionsBySessionIdConnectWithBodyWithResponse Start the agent on a voice session
 //
-// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
+// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside reading `GET .../{sessionId}?waitMs=8000` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
 //
 // A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 //
@@ -152114,7 +152144,7 @@ func (c *ClientWithResponses) PostV1WebVoiceSessionsBySessionIdConnectWithBodyWi
 
 // PostV1WebVoiceSessionsBySessionIdConnectWithResponse Start the agent on a voice session
 //
-// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside polling `GET .../{sessionId}` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
+// Starts the agent, which makes its SDP offer. Held open until the agent has your answer (about 20 seconds at most), so send it alongside reading `GET .../{sessionId}?waitMs=8000` for the offer. Once it returns, audio flows peer to peer. Opus audio, one audio track, plus a data channel on which the agent sends the call's live events. The agent runs the version that is published when you connect, so a session opened ahead of time (to start faster when the device wakes) runs the current one. A device may send `context` and `tools` again here, each replacing what it sent when the conversation was created.
 //
 // A `web` conversation must be joined from one of its allowed origins, sent as `Origin` on every request. A `device` conversation needs no `Origin`.
 //

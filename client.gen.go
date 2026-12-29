@@ -292,6 +292,393 @@ func (e AgentConfigProvider) Valid() bool {
 	}
 }
 
+// Defines values for AgentConfigSettingsBackgroundNoise.
+const (
+	AgentConfigSettingsBackgroundNoiseAIRPORT         AgentConfigSettingsBackgroundNoise = "AIRPORT"
+	AgentConfigSettingsBackgroundNoiseCHILDRENPLAYING AgentConfigSettingsBackgroundNoise = "CHILDREN_PLAYING"
+	AgentConfigSettingsBackgroundNoiseCITY            AgentConfigSettingsBackgroundNoise = "CITY"
+	AgentConfigSettingsBackgroundNoiseCOFFEESHOP      AgentConfigSettingsBackgroundNoise = "COFFEE_SHOP"
+	AgentConfigSettingsBackgroundNoiseCONSTRUCTION    AgentConfigSettingsBackgroundNoise = "CONSTRUCTION"
+	AgentConfigSettingsBackgroundNoiseCRYINGBABY      AgentConfigSettingsBackgroundNoise = "CRYING_BABY"
+	AgentConfigSettingsBackgroundNoiseDRIVING         AgentConfigSettingsBackgroundNoise = "DRIVING"
+	AgentConfigSettingsBackgroundNoiseLIBRARY         AgentConfigSettingsBackgroundNoise = "LIBRARY"
+	AgentConfigSettingsBackgroundNoiseNONE            AgentConfigSettingsBackgroundNoise = "NONE"
+	AgentConfigSettingsBackgroundNoiseOFFICE          AgentConfigSettingsBackgroundNoise = "OFFICE"
+	AgentConfigSettingsBackgroundNoiseTHUNDERSTORM    AgentConfigSettingsBackgroundNoise = "THUNDERSTORM"
+	AgentConfigSettingsBackgroundNoiseTRAIN           AgentConfigSettingsBackgroundNoise = "TRAIN"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsBackgroundNoise enum.
+func (e AgentConfigSettingsBackgroundNoise) Valid() bool {
+	switch e {
+	case AgentConfigSettingsBackgroundNoiseAIRPORT:
+		return true
+	case AgentConfigSettingsBackgroundNoiseCHILDRENPLAYING:
+		return true
+	case AgentConfigSettingsBackgroundNoiseCITY:
+		return true
+	case AgentConfigSettingsBackgroundNoiseCOFFEESHOP:
+		return true
+	case AgentConfigSettingsBackgroundNoiseCONSTRUCTION:
+		return true
+	case AgentConfigSettingsBackgroundNoiseCRYINGBABY:
+		return true
+	case AgentConfigSettingsBackgroundNoiseDRIVING:
+		return true
+	case AgentConfigSettingsBackgroundNoiseLIBRARY:
+		return true
+	case AgentConfigSettingsBackgroundNoiseNONE:
+		return true
+	case AgentConfigSettingsBackgroundNoiseOFFICE:
+		return true
+	case AgentConfigSettingsBackgroundNoiseTHUNDERSTORM:
+		return true
+	case AgentConfigSettingsBackgroundNoiseTRAIN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsDeviceToolSource.
+const (
+	AgentConfigSettingsDeviceToolSourceAGENT  AgentConfigSettingsDeviceToolSource = "AGENT"
+	AgentConfigSettingsDeviceToolSourceDEVICE AgentConfigSettingsDeviceToolSource = "DEVICE"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsDeviceToolSource enum.
+func (e AgentConfigSettingsDeviceToolSource) Valid() bool {
+	switch e {
+	case AgentConfigSettingsDeviceToolSourceAGENT:
+		return true
+	case AgentConfigSettingsDeviceToolSourceDEVICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsFirstMessageMode.
+const (
+	AgentConfigSettingsFirstMessageModePLAYAUDIO     AgentConfigSettingsFirstMessageMode = "PLAY_AUDIO"
+	AgentConfigSettingsFirstMessageModeSPEAKTEXT     AgentConfigSettingsFirstMessageMode = "SPEAK_TEXT"
+	AgentConfigSettingsFirstMessageModeWAITFORCALLER AgentConfigSettingsFirstMessageMode = "WAIT_FOR_CALLER"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsFirstMessageMode enum.
+func (e AgentConfigSettingsFirstMessageMode) Valid() bool {
+	switch e {
+	case AgentConfigSettingsFirstMessageModePLAYAUDIO:
+		return true
+	case AgentConfigSettingsFirstMessageModeSPEAKTEXT:
+		return true
+	case AgentConfigSettingsFirstMessageModeWAITFORCALLER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsInterruptionMode.
+const (
+	AgentConfigSettingsInterruptionModeALLOW AgentConfigSettingsInterruptionMode = "ALLOW"
+	AgentConfigSettingsInterruptionModeBLOCK AgentConfigSettingsInterruptionMode = "BLOCK"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsInterruptionMode enum.
+func (e AgentConfigSettingsInterruptionMode) Valid() bool {
+	switch e {
+	case AgentConfigSettingsInterruptionModeALLOW:
+		return true
+	case AgentConfigSettingsInterruptionModeBLOCK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsModalities.
+const (
+	AgentConfigSettingsModalitiesCall  AgentConfigSettingsModalities = "call"
+	AgentConfigSettingsModalitiesChat  AgentConfigSettingsModalities = "chat"
+	AgentConfigSettingsModalitiesVoice AgentConfigSettingsModalities = "voice"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsModalities enum.
+func (e AgentConfigSettingsModalities) Valid() bool {
+	switch e {
+	case AgentConfigSettingsModalitiesCall:
+		return true
+	case AgentConfigSettingsModalitiesChat:
+		return true
+	case AgentConfigSettingsModalitiesVoice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsSubAgentsHandoffsHistory.
+const (
+	AgentConfigSettingsSubAgentsHandoffsHistoryNONE   AgentConfigSettingsSubAgentsHandoffsHistory = "NONE"
+	AgentConfigSettingsSubAgentsHandoffsHistorySHARED AgentConfigSettingsSubAgentsHandoffsHistory = "SHARED"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsSubAgentsHandoffsHistory enum.
+func (e AgentConfigSettingsSubAgentsHandoffsHistory) Valid() bool {
+	switch e {
+	case AgentConfigSettingsSubAgentsHandoffsHistoryNONE:
+		return true
+	case AgentConfigSettingsSubAgentsHandoffsHistorySHARED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsSubAgentsModelConfigs0LlmProvider.
+const (
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderANTHROPIC  AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "ANTHROPIC"
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderAWS        AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "AWS"
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderAZURE      AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "AZURE"
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderELEVENLABS AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "ELEVENLABS"
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderGOOGLE     AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "GOOGLE"
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderGROQ       AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "GROQ"
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderMETA       AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "META"
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderOPENAI     AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "OPENAI"
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderPHONIC     AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "PHONIC"
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderRIME       AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "RIME"
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderSMALLEST   AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "SMALLEST"
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderULTRAVOX   AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "ULTRAVOX"
+	AgentConfigSettingsSubAgentsModelConfigs0LlmProviderXAI        AgentConfigSettingsSubAgentsModelConfigs0LlmProvider = "XAI"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsSubAgentsModelConfigs0LlmProvider enum.
+func (e AgentConfigSettingsSubAgentsModelConfigs0LlmProvider) Valid() bool {
+	switch e {
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderANTHROPIC:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderAWS:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderAZURE:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderELEVENLABS:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderGOOGLE:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderGROQ:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderMETA:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderOPENAI:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderPHONIC:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderRIME:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderSMALLEST:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderULTRAVOX:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0LlmProviderXAI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsSubAgentsModelConfigs0SttProvider.
+const (
+	AgentConfigSettingsSubAgentsModelConfigs0SttProviderAIRCAPS       AgentConfigSettingsSubAgentsModelConfigs0SttProvider = "AIRCAPS"
+	AgentConfigSettingsSubAgentsModelConfigs0SttProviderASSEMBLYAI    AgentConfigSettingsSubAgentsModelConfigs0SttProvider = "ASSEMBLYAI"
+	AgentConfigSettingsSubAgentsModelConfigs0SttProviderDEEPGRAM      AgentConfigSettingsSubAgentsModelConfigs0SttProvider = "DEEPGRAM"
+	AgentConfigSettingsSubAgentsModelConfigs0SttProviderELEVENLABS    AgentConfigSettingsSubAgentsModelConfigs0SttProvider = "ELEVENLABS"
+	AgentConfigSettingsSubAgentsModelConfigs0SttProviderOPENAIWHISPER AgentConfigSettingsSubAgentsModelConfigs0SttProvider = "OPENAI_WHISPER"
+	AgentConfigSettingsSubAgentsModelConfigs0SttProviderSMALLEST      AgentConfigSettingsSubAgentsModelConfigs0SttProvider = "SMALLEST"
+	AgentConfigSettingsSubAgentsModelConfigs0SttProviderSONIOX        AgentConfigSettingsSubAgentsModelConfigs0SttProvider = "SONIOX"
+	AgentConfigSettingsSubAgentsModelConfigs0SttProviderSPEECHMATICS  AgentConfigSettingsSubAgentsModelConfigs0SttProvider = "SPEECHMATICS"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsSubAgentsModelConfigs0SttProvider enum.
+func (e AgentConfigSettingsSubAgentsModelConfigs0SttProvider) Valid() bool {
+	switch e {
+	case AgentConfigSettingsSubAgentsModelConfigs0SttProviderAIRCAPS:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0SttProviderASSEMBLYAI:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0SttProviderDEEPGRAM:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0SttProviderELEVENLABS:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0SttProviderOPENAIWHISPER:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0SttProviderSMALLEST:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0SttProviderSONIOX:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0SttProviderSPEECHMATICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsSubAgentsModelConfigs0SttTurnDetection.
+const (
+	AgentConfigSettingsSubAgentsModelConfigs0SttTurnDetectionPipeline AgentConfigSettingsSubAgentsModelConfigs0SttTurnDetection = "pipeline"
+	AgentConfigSettingsSubAgentsModelConfigs0SttTurnDetectionProvider AgentConfigSettingsSubAgentsModelConfigs0SttTurnDetection = "provider"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsSubAgentsModelConfigs0SttTurnDetection enum.
+func (e AgentConfigSettingsSubAgentsModelConfigs0SttTurnDetection) Valid() bool {
+	switch e {
+	case AgentConfigSettingsSubAgentsModelConfigs0SttTurnDetectionPipeline:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0SttTurnDetectionProvider:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsSubAgentsModelConfigs0TtsProvider.
+const (
+	AgentConfigSettingsSubAgentsModelConfigs0TtsProviderASSEMBLYAI AgentConfigSettingsSubAgentsModelConfigs0TtsProvider = "ASSEMBLYAI"
+	AgentConfigSettingsSubAgentsModelConfigs0TtsProviderCARTESIA   AgentConfigSettingsSubAgentsModelConfigs0TtsProvider = "CARTESIA"
+	AgentConfigSettingsSubAgentsModelConfigs0TtsProviderDEEPGRAM   AgentConfigSettingsSubAgentsModelConfigs0TtsProvider = "DEEPGRAM"
+	AgentConfigSettingsSubAgentsModelConfigs0TtsProviderELEVENLABS AgentConfigSettingsSubAgentsModelConfigs0TtsProvider = "ELEVENLABS"
+	AgentConfigSettingsSubAgentsModelConfigs0TtsProviderFISHAUDIO  AgentConfigSettingsSubAgentsModelConfigs0TtsProvider = "FISH_AUDIO"
+	AgentConfigSettingsSubAgentsModelConfigs0TtsProviderOPENAI     AgentConfigSettingsSubAgentsModelConfigs0TtsProvider = "OPENAI"
+	AgentConfigSettingsSubAgentsModelConfigs0TtsProviderRIME       AgentConfigSettingsSubAgentsModelConfigs0TtsProvider = "RIME"
+	AgentConfigSettingsSubAgentsModelConfigs0TtsProviderSMALLEST   AgentConfigSettingsSubAgentsModelConfigs0TtsProvider = "SMALLEST"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsSubAgentsModelConfigs0TtsProvider enum.
+func (e AgentConfigSettingsSubAgentsModelConfigs0TtsProvider) Valid() bool {
+	switch e {
+	case AgentConfigSettingsSubAgentsModelConfigs0TtsProviderASSEMBLYAI:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0TtsProviderCARTESIA:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0TtsProviderDEEPGRAM:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0TtsProviderELEVENLABS:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0TtsProviderFISHAUDIO:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0TtsProviderOPENAI:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0TtsProviderRIME:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs0TtsProviderSMALLEST:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsSubAgentsModelConfigs0Type.
+const (
+	AgentConfigSettingsSubAgentsModelConfigs0TypeCASCADE AgentConfigSettingsSubAgentsModelConfigs0Type = "CASCADE"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsSubAgentsModelConfigs0Type enum.
+func (e AgentConfigSettingsSubAgentsModelConfigs0Type) Valid() bool {
+	switch e {
+	case AgentConfigSettingsSubAgentsModelConfigs0TypeCASCADE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort.
+const (
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortHigh   AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort = "high"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortLow    AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort = "low"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortMedium AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort enum.
+func (e AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort) Valid() bool {
+	switch e {
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortHigh:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortLow:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider.
+const (
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderANTHROPIC  AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "ANTHROPIC"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderAWS        AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "AWS"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderAZURE      AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "AZURE"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderELEVENLABS AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "ELEVENLABS"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderGOOGLE     AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "GOOGLE"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderGROQ       AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "GROQ"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderMETA       AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "META"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderOPENAI     AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "OPENAI"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderPHONIC     AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "PHONIC"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderRIME       AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "RIME"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderSMALLEST   AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "SMALLEST"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderULTRAVOX   AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "ULTRAVOX"
+	AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderXAI        AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "XAI"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider enum.
+func (e AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider) Valid() bool {
+	switch e {
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderANTHROPIC:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderAWS:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderAZURE:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderELEVENLABS:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderGOOGLE:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderGROQ:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderMETA:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderOPENAI:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderPHONIC:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderRIME:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderSMALLEST:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderULTRAVOX:
+		return true
+	case AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProviderXAI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsSubAgentsModelConfigs1Type.
+const (
+	AgentConfigSettingsSubAgentsModelConfigs1TypeSPEECHTOSPEECH AgentConfigSettingsSubAgentsModelConfigs1Type = "SPEECH_TO_SPEECH"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsSubAgentsModelConfigs1Type enum.
+func (e AgentConfigSettingsSubAgentsModelConfigs1Type) Valid() bool {
+	switch e {
+	case AgentConfigSettingsSubAgentsModelConfigs1TypeSPEECHTOSPEECH:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentConfigSttProvider.
 const (
 	AgentConfigSttProviderAIRCAPS       AgentConfigSttProvider = "AIRCAPS"
@@ -1642,6 +2029,129 @@ func (e AgentPromptResponseSource) Valid() bool {
 	}
 }
 
+// Defines values for AgentSettingsBackgroundNoise.
+const (
+	AgentSettingsBackgroundNoiseAIRPORT         AgentSettingsBackgroundNoise = "AIRPORT"
+	AgentSettingsBackgroundNoiseCHILDRENPLAYING AgentSettingsBackgroundNoise = "CHILDREN_PLAYING"
+	AgentSettingsBackgroundNoiseCITY            AgentSettingsBackgroundNoise = "CITY"
+	AgentSettingsBackgroundNoiseCOFFEESHOP      AgentSettingsBackgroundNoise = "COFFEE_SHOP"
+	AgentSettingsBackgroundNoiseCONSTRUCTION    AgentSettingsBackgroundNoise = "CONSTRUCTION"
+	AgentSettingsBackgroundNoiseCRYINGBABY      AgentSettingsBackgroundNoise = "CRYING_BABY"
+	AgentSettingsBackgroundNoiseDRIVING         AgentSettingsBackgroundNoise = "DRIVING"
+	AgentSettingsBackgroundNoiseLIBRARY         AgentSettingsBackgroundNoise = "LIBRARY"
+	AgentSettingsBackgroundNoiseNONE            AgentSettingsBackgroundNoise = "NONE"
+	AgentSettingsBackgroundNoiseOFFICE          AgentSettingsBackgroundNoise = "OFFICE"
+	AgentSettingsBackgroundNoiseTHUNDERSTORM    AgentSettingsBackgroundNoise = "THUNDERSTORM"
+	AgentSettingsBackgroundNoiseTRAIN           AgentSettingsBackgroundNoise = "TRAIN"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsBackgroundNoise enum.
+func (e AgentSettingsBackgroundNoise) Valid() bool {
+	switch e {
+	case AgentSettingsBackgroundNoiseAIRPORT:
+		return true
+	case AgentSettingsBackgroundNoiseCHILDRENPLAYING:
+		return true
+	case AgentSettingsBackgroundNoiseCITY:
+		return true
+	case AgentSettingsBackgroundNoiseCOFFEESHOP:
+		return true
+	case AgentSettingsBackgroundNoiseCONSTRUCTION:
+		return true
+	case AgentSettingsBackgroundNoiseCRYINGBABY:
+		return true
+	case AgentSettingsBackgroundNoiseDRIVING:
+		return true
+	case AgentSettingsBackgroundNoiseLIBRARY:
+		return true
+	case AgentSettingsBackgroundNoiseNONE:
+		return true
+	case AgentSettingsBackgroundNoiseOFFICE:
+		return true
+	case AgentSettingsBackgroundNoiseTHUNDERSTORM:
+		return true
+	case AgentSettingsBackgroundNoiseTRAIN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsDeviceToolSource.
+const (
+	AgentSettingsDeviceToolSourceAGENT  AgentSettingsDeviceToolSource = "AGENT"
+	AgentSettingsDeviceToolSourceDEVICE AgentSettingsDeviceToolSource = "DEVICE"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsDeviceToolSource enum.
+func (e AgentSettingsDeviceToolSource) Valid() bool {
+	switch e {
+	case AgentSettingsDeviceToolSourceAGENT:
+		return true
+	case AgentSettingsDeviceToolSourceDEVICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsFirstMessageMode.
+const (
+	AgentSettingsFirstMessageModePLAYAUDIO     AgentSettingsFirstMessageMode = "PLAY_AUDIO"
+	AgentSettingsFirstMessageModeSPEAKTEXT     AgentSettingsFirstMessageMode = "SPEAK_TEXT"
+	AgentSettingsFirstMessageModeWAITFORCALLER AgentSettingsFirstMessageMode = "WAIT_FOR_CALLER"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsFirstMessageMode enum.
+func (e AgentSettingsFirstMessageMode) Valid() bool {
+	switch e {
+	case AgentSettingsFirstMessageModePLAYAUDIO:
+		return true
+	case AgentSettingsFirstMessageModeSPEAKTEXT:
+		return true
+	case AgentSettingsFirstMessageModeWAITFORCALLER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsInterruptionMode.
+const (
+	AgentSettingsInterruptionModeALLOW AgentSettingsInterruptionMode = "ALLOW"
+	AgentSettingsInterruptionModeBLOCK AgentSettingsInterruptionMode = "BLOCK"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsInterruptionMode enum.
+func (e AgentSettingsInterruptionMode) Valid() bool {
+	switch e {
+	case AgentSettingsInterruptionModeALLOW:
+		return true
+	case AgentSettingsInterruptionModeBLOCK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsModalities.
+const (
+	AgentSettingsModalitiesChat  AgentSettingsModalities = "chat"
+	AgentSettingsModalitiesVoice AgentSettingsModalities = "voice"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsModalities enum.
+func (e AgentSettingsModalities) Valid() bool {
+	switch e {
+	case AgentSettingsModalitiesChat:
+		return true
+	case AgentSettingsModalitiesVoice:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentSpeechToSpeechConfigBackendReasoningEffort.
 const (
 	AgentSpeechToSpeechConfigBackendReasoningEffortHigh   AgentSpeechToSpeechConfigBackendReasoningEffort = "high"
@@ -1930,6 +2440,51 @@ func (e AgentTtsConfigProvider) Valid() bool {
 	}
 }
 
+// Defines values for AgentUpdateDraftOutcome.
+const (
+	AgentUpdateDraftOutcomeCARRIEDFORWARD AgentUpdateDraftOutcome = "CARRIED_FORWARD"
+	AgentUpdateDraftOutcomeNEEDSREVIEW    AgentUpdateDraftOutcome = "NEEDS_REVIEW"
+	AgentUpdateDraftOutcomeSAVED          AgentUpdateDraftOutcome = "SAVED"
+)
+
+// Valid indicates whether the value is a known member of the AgentUpdateDraftOutcome enum.
+func (e AgentUpdateDraftOutcome) Valid() bool {
+	switch e {
+	case AgentUpdateDraftOutcomeCARRIEDFORWARD:
+		return true
+	case AgentUpdateDraftOutcomeNEEDSREVIEW:
+		return true
+	case AgentUpdateDraftOutcomeSAVED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentUpdateOutcome.
+const (
+	AgentUpdateOutcomePUBLISHED    AgentUpdateOutcome = "PUBLISHED"
+	AgentUpdateOutcomeSAVEDASDRAFT AgentUpdateOutcome = "SAVED_AS_DRAFT"
+	AgentUpdateOutcomeUNCHANGED    AgentUpdateOutcome = "UNCHANGED"
+	AgentUpdateOutcomeUPDATED      AgentUpdateOutcome = "UPDATED"
+)
+
+// Valid indicates whether the value is a known member of the AgentUpdateOutcome enum.
+func (e AgentUpdateOutcome) Valid() bool {
+	switch e {
+	case AgentUpdateOutcomePUBLISHED:
+		return true
+	case AgentUpdateOutcomeSAVEDASDRAFT:
+		return true
+	case AgentUpdateOutcomeUNCHANGED:
+		return true
+	case AgentUpdateOutcomeUPDATED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentVersionHandoffHistory.
 const (
 	AgentVersionHandoffHistoryNONE   AgentVersionHandoffHistory = "NONE"
@@ -2146,6 +2701,48 @@ func (e AgentVersionResponseStatus) Valid() bool {
 	case AgentVersionResponseStatusDRAFT:
 		return true
 	case AgentVersionResponseStatusPUBLISHED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVoiceOptionAge.
+const (
+	AgentVoiceOptionAgeAdult  AgentVoiceOptionAge = "adult"
+	AgentVoiceOptionAgeChild  AgentVoiceOptionAge = "child"
+	AgentVoiceOptionAgeSenior AgentVoiceOptionAge = "senior"
+	AgentVoiceOptionAgeTeen   AgentVoiceOptionAge = "teen"
+)
+
+// Valid indicates whether the value is a known member of the AgentVoiceOptionAge enum.
+func (e AgentVoiceOptionAge) Valid() bool {
+	switch e {
+	case AgentVoiceOptionAgeAdult:
+		return true
+	case AgentVoiceOptionAgeChild:
+		return true
+	case AgentVoiceOptionAgeSenior:
+		return true
+	case AgentVoiceOptionAgeTeen:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVoiceOptionGender.
+const (
+	AgentVoiceOptionGenderFemale AgentVoiceOptionGender = "female"
+	AgentVoiceOptionGenderMale   AgentVoiceOptionGender = "male"
+)
+
+// Valid indicates whether the value is a known member of the AgentVoiceOptionGender enum.
+func (e AgentVoiceOptionGender) Valid() bool {
+	switch e {
+	case AgentVoiceOptionGenderFemale:
+		return true
+	case AgentVoiceOptionGenderMale:
 		return true
 	default:
 		return false
@@ -4612,6 +5209,54 @@ func (e CallCostLineSurface) Valid() bool {
 	}
 }
 
+// Defines values for CallCreateAgentModelsKind.
+const (
+	CallCreateAgentModelsKindLLM            CallCreateAgentModelsKind = "LLM"
+	CallCreateAgentModelsKindSPEECHTOSPEECH CallCreateAgentModelsKind = "SPEECH_TO_SPEECH"
+	CallCreateAgentModelsKindSTT            CallCreateAgentModelsKind = "STT"
+	CallCreateAgentModelsKindTTS            CallCreateAgentModelsKind = "TTS"
+)
+
+// Valid indicates whether the value is a known member of the CallCreateAgentModelsKind enum.
+func (e CallCreateAgentModelsKind) Valid() bool {
+	switch e {
+	case CallCreateAgentModelsKindLLM:
+		return true
+	case CallCreateAgentModelsKindSPEECHTOSPEECH:
+		return true
+	case CallCreateAgentModelsKindSTT:
+		return true
+	case CallCreateAgentModelsKindTTS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CallCreateAgentsModelsKind.
+const (
+	CallCreateAgentsModelsKindLLM            CallCreateAgentsModelsKind = "LLM"
+	CallCreateAgentsModelsKindSPEECHTOSPEECH CallCreateAgentsModelsKind = "SPEECH_TO_SPEECH"
+	CallCreateAgentsModelsKindSTT            CallCreateAgentsModelsKind = "STT"
+	CallCreateAgentsModelsKindTTS            CallCreateAgentsModelsKind = "TTS"
+)
+
+// Valid indicates whether the value is a known member of the CallCreateAgentsModelsKind enum.
+func (e CallCreateAgentsModelsKind) Valid() bool {
+	switch e {
+	case CallCreateAgentsModelsKindLLM:
+		return true
+	case CallCreateAgentsModelsKindSPEECHTOSPEECH:
+		return true
+	case CallCreateAgentsModelsKindSTT:
+		return true
+	case CallCreateAgentsModelsKindTTS:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for CallCreateCallDirection.
 const (
 	CallCreateCallDirectionINBOUND  CallCreateCallDirection = "INBOUND"
@@ -5245,6 +5890,54 @@ func (e ChatAnalysisFailedWebhookVersion) Valid() bool {
 	}
 }
 
+// Defines values for ChatCreateAgentModelsKind.
+const (
+	ChatCreateAgentModelsKindLLM            ChatCreateAgentModelsKind = "LLM"
+	ChatCreateAgentModelsKindSPEECHTOSPEECH ChatCreateAgentModelsKind = "SPEECH_TO_SPEECH"
+	ChatCreateAgentModelsKindSTT            ChatCreateAgentModelsKind = "STT"
+	ChatCreateAgentModelsKindTTS            ChatCreateAgentModelsKind = "TTS"
+)
+
+// Valid indicates whether the value is a known member of the ChatCreateAgentModelsKind enum.
+func (e ChatCreateAgentModelsKind) Valid() bool {
+	switch e {
+	case ChatCreateAgentModelsKindLLM:
+		return true
+	case ChatCreateAgentModelsKindSPEECHTOSPEECH:
+		return true
+	case ChatCreateAgentModelsKindSTT:
+		return true
+	case ChatCreateAgentModelsKindTTS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ChatCreateAgentsModelsKind.
+const (
+	ChatCreateAgentsModelsKindLLM            ChatCreateAgentsModelsKind = "LLM"
+	ChatCreateAgentsModelsKindSPEECHTOSPEECH ChatCreateAgentsModelsKind = "SPEECH_TO_SPEECH"
+	ChatCreateAgentsModelsKindSTT            ChatCreateAgentsModelsKind = "STT"
+	ChatCreateAgentsModelsKindTTS            ChatCreateAgentsModelsKind = "TTS"
+)
+
+// Valid indicates whether the value is a known member of the ChatCreateAgentsModelsKind enum.
+func (e ChatCreateAgentsModelsKind) Valid() bool {
+	switch e {
+	case ChatCreateAgentsModelsKindLLM:
+		return true
+	case ChatCreateAgentsModelsKindSPEECHTOSPEECH:
+		return true
+	case ChatCreateAgentsModelsKindSTT:
+		return true
+	case ChatCreateAgentsModelsKindTTS:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ChatCreateToolInvocationsParameters0Type.
 const (
 	ChatCreateToolInvocationsParameters0TypeBoolean ChatCreateToolInvocationsParameters0Type = "boolean"
@@ -5776,6 +6469,24 @@ func (e ConfigOffScriptThen) Valid() bool {
 	}
 }
 
+// Defines values for ConversationAgentsModelsSource.
+const (
+	ConversationAgentsModelsSourceREPORTED ConversationAgentsModelsSource = "REPORTED"
+	ConversationAgentsModelsSourceVERSION  ConversationAgentsModelsSource = "VERSION"
+)
+
+// Valid indicates whether the value is a known member of the ConversationAgentsModelsSource enum.
+func (e ConversationAgentsModelsSource) Valid() bool {
+	switch e {
+	case ConversationAgentsModelsSourceREPORTED:
+		return true
+	case ConversationAgentsModelsSourceVERSION:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ConversationModality.
 const (
 	ConversationModalityChat  ConversationModality = "chat"
@@ -5809,6 +6520,30 @@ func (e ConversationStatus) Valid() bool {
 	case ConversationStatusINPROGRESS:
 		return true
 	case ConversationStatusPENDING:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ConversationAgentModelKind.
+const (
+	ConversationAgentModelKindLLM            ConversationAgentModelKind = "LLM"
+	ConversationAgentModelKindSPEECHTOSPEECH ConversationAgentModelKind = "SPEECH_TO_SPEECH"
+	ConversationAgentModelKindSTT            ConversationAgentModelKind = "STT"
+	ConversationAgentModelKindTTS            ConversationAgentModelKind = "TTS"
+)
+
+// Valid indicates whether the value is a known member of the ConversationAgentModelKind enum.
+func (e ConversationAgentModelKind) Valid() bool {
+	switch e {
+	case ConversationAgentModelKindLLM:
+		return true
+	case ConversationAgentModelKindSPEECHTOSPEECH:
+		return true
+	case ConversationAgentModelKindSTT:
+		return true
+	case ConversationAgentModelKindTTS:
 		return true
 	default:
 		return false
@@ -14965,6 +15700,8 @@ const (
 	IssueSetupKindCALENDAR           IssueSetupKind = "CALENDAR"
 	IssueSetupKindCALENDARCREDENTIAL IssueSetupKind = "CALENDAR_CREDENTIAL"
 	IssueSetupKindCONNECTION         IssueSetupKind = "CONNECTION"
+	IssueSetupKindROOMCREATION       IssueSetupKind = "ROOM_CREATION"
+	IssueSetupKindTOOL               IssueSetupKind = "TOOL"
 )
 
 // Valid indicates whether the value is a known member of the IssueSetupKind enum.
@@ -14977,6 +15714,10 @@ func (e IssueSetupKind) Valid() bool {
 	case IssueSetupKindCALENDARCREDENTIAL:
 		return true
 	case IssueSetupKindCONNECTION:
+		return true
+	case IssueSetupKindROOMCREATION:
+		return true
+	case IssueSetupKindTOOL:
 		return true
 	default:
 		return false
@@ -32644,6 +33385,54 @@ func (e WriteManagedConfigRequestChannel) Valid() bool {
 	}
 }
 
+// Defines values for GetV1AgentParamsProvider.
+const (
+	GetV1AgentParamsProviderBland             GetV1AgentParamsProvider = "bland"
+	GetV1AgentParamsProviderCustom            GetV1AgentParamsProvider = "custom"
+	GetV1AgentParamsProviderElevenlabs        GetV1AgentParamsProvider = "elevenlabs"
+	GetV1AgentParamsProviderGoogleCes         GetV1AgentParamsProvider = "google-ces"
+	GetV1AgentParamsProviderKore              GetV1AgentParamsProvider = "kore"
+	GetV1AgentParamsProviderLivekit           GetV1AgentParamsProvider = "livekit"
+	GetV1AgentParamsProviderLivekitSelfHosted GetV1AgentParamsProvider = "livekit-self-hosted"
+	GetV1AgentParamsProviderPipecatCloud      GetV1AgentParamsProvider = "pipecat-cloud"
+	GetV1AgentParamsProviderPipecatSelfHosted GetV1AgentParamsProvider = "pipecat-self-hosted"
+	GetV1AgentParamsProviderRetell            GetV1AgentParamsProvider = "retell"
+	GetV1AgentParamsProviderRoark             GetV1AgentParamsProvider = "roark"
+	GetV1AgentParamsProviderVapi              GetV1AgentParamsProvider = "vapi"
+)
+
+// Valid indicates whether the value is a known member of the GetV1AgentParamsProvider enum.
+func (e GetV1AgentParamsProvider) Valid() bool {
+	switch e {
+	case GetV1AgentParamsProviderBland:
+		return true
+	case GetV1AgentParamsProviderCustom:
+		return true
+	case GetV1AgentParamsProviderElevenlabs:
+		return true
+	case GetV1AgentParamsProviderGoogleCes:
+		return true
+	case GetV1AgentParamsProviderKore:
+		return true
+	case GetV1AgentParamsProviderLivekit:
+		return true
+	case GetV1AgentParamsProviderLivekitSelfHosted:
+		return true
+	case GetV1AgentParamsProviderPipecatCloud:
+		return true
+	case GetV1AgentParamsProviderPipecatSelfHosted:
+		return true
+	case GetV1AgentParamsProviderRetell:
+		return true
+	case GetV1AgentParamsProviderRoark:
+		return true
+	case GetV1AgentParamsProviderVapi:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot.
 const (
 	GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot = "FIX_AND_GO_LIVE"
@@ -32857,6 +33646,195 @@ func (e GetV1Agent200JSONResponseBodyDataIndustry) Valid() bool {
 	}
 }
 
+// Defines values for GetV1Agent200JSONResponseBodyDataLlmProvider.
+const (
+	GetV1Agent200JSONResponseBodyDataLlmProviderANTHROPIC  GetV1Agent200JSONResponseBodyDataLlmProvider = "ANTHROPIC"
+	GetV1Agent200JSONResponseBodyDataLlmProviderAWS        GetV1Agent200JSONResponseBodyDataLlmProvider = "AWS"
+	GetV1Agent200JSONResponseBodyDataLlmProviderAZURE      GetV1Agent200JSONResponseBodyDataLlmProvider = "AZURE"
+	GetV1Agent200JSONResponseBodyDataLlmProviderELEVENLABS GetV1Agent200JSONResponseBodyDataLlmProvider = "ELEVENLABS"
+	GetV1Agent200JSONResponseBodyDataLlmProviderGOOGLE     GetV1Agent200JSONResponseBodyDataLlmProvider = "GOOGLE"
+	GetV1Agent200JSONResponseBodyDataLlmProviderGROQ       GetV1Agent200JSONResponseBodyDataLlmProvider = "GROQ"
+	GetV1Agent200JSONResponseBodyDataLlmProviderMETA       GetV1Agent200JSONResponseBodyDataLlmProvider = "META"
+	GetV1Agent200JSONResponseBodyDataLlmProviderOPENAI     GetV1Agent200JSONResponseBodyDataLlmProvider = "OPENAI"
+	GetV1Agent200JSONResponseBodyDataLlmProviderPHONIC     GetV1Agent200JSONResponseBodyDataLlmProvider = "PHONIC"
+	GetV1Agent200JSONResponseBodyDataLlmProviderRIME       GetV1Agent200JSONResponseBodyDataLlmProvider = "RIME"
+	GetV1Agent200JSONResponseBodyDataLlmProviderSMALLEST   GetV1Agent200JSONResponseBodyDataLlmProvider = "SMALLEST"
+	GetV1Agent200JSONResponseBodyDataLlmProviderULTRAVOX   GetV1Agent200JSONResponseBodyDataLlmProvider = "ULTRAVOX"
+	GetV1Agent200JSONResponseBodyDataLlmProviderXAI        GetV1Agent200JSONResponseBodyDataLlmProvider = "XAI"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Agent200JSONResponseBodyDataLlmProvider enum.
+func (e GetV1Agent200JSONResponseBodyDataLlmProvider) Valid() bool {
+	switch e {
+	case GetV1Agent200JSONResponseBodyDataLlmProviderANTHROPIC:
+		return true
+	case GetV1Agent200JSONResponseBodyDataLlmProviderAWS:
+		return true
+	case GetV1Agent200JSONResponseBodyDataLlmProviderAZURE:
+		return true
+	case GetV1Agent200JSONResponseBodyDataLlmProviderELEVENLABS:
+		return true
+	case GetV1Agent200JSONResponseBodyDataLlmProviderGOOGLE:
+		return true
+	case GetV1Agent200JSONResponseBodyDataLlmProviderGROQ:
+		return true
+	case GetV1Agent200JSONResponseBodyDataLlmProviderMETA:
+		return true
+	case GetV1Agent200JSONResponseBodyDataLlmProviderOPENAI:
+		return true
+	case GetV1Agent200JSONResponseBodyDataLlmProviderPHONIC:
+		return true
+	case GetV1Agent200JSONResponseBodyDataLlmProviderRIME:
+		return true
+	case GetV1Agent200JSONResponseBodyDataLlmProviderSMALLEST:
+		return true
+	case GetV1Agent200JSONResponseBodyDataLlmProviderULTRAVOX:
+		return true
+	case GetV1Agent200JSONResponseBodyDataLlmProviderXAI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1Agent200JSONResponseBodyDataModalities.
+const (
+	GetV1Agent200JSONResponseBodyDataModalitiesChat  GetV1Agent200JSONResponseBodyDataModalities = "chat"
+	GetV1Agent200JSONResponseBodyDataModalitiesVoice GetV1Agent200JSONResponseBodyDataModalities = "voice"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Agent200JSONResponseBodyDataModalities enum.
+func (e GetV1Agent200JSONResponseBodyDataModalities) Valid() bool {
+	switch e {
+	case GetV1Agent200JSONResponseBodyDataModalitiesChat:
+		return true
+	case GetV1Agent200JSONResponseBodyDataModalitiesVoice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1Agent200JSONResponseBodyDataProvider.
+const (
+	GetV1Agent200JSONResponseBodyDataProviderBland             GetV1Agent200JSONResponseBodyDataProvider = "bland"
+	GetV1Agent200JSONResponseBodyDataProviderCustom            GetV1Agent200JSONResponseBodyDataProvider = "custom"
+	GetV1Agent200JSONResponseBodyDataProviderElevenlabs        GetV1Agent200JSONResponseBodyDataProvider = "elevenlabs"
+	GetV1Agent200JSONResponseBodyDataProviderGoogleCes         GetV1Agent200JSONResponseBodyDataProvider = "google-ces"
+	GetV1Agent200JSONResponseBodyDataProviderKore              GetV1Agent200JSONResponseBodyDataProvider = "kore"
+	GetV1Agent200JSONResponseBodyDataProviderLivekit           GetV1Agent200JSONResponseBodyDataProvider = "livekit"
+	GetV1Agent200JSONResponseBodyDataProviderLivekitSelfHosted GetV1Agent200JSONResponseBodyDataProvider = "livekit-self-hosted"
+	GetV1Agent200JSONResponseBodyDataProviderPipecatCloud      GetV1Agent200JSONResponseBodyDataProvider = "pipecat-cloud"
+	GetV1Agent200JSONResponseBodyDataProviderPipecatSelfHosted GetV1Agent200JSONResponseBodyDataProvider = "pipecat-self-hosted"
+	GetV1Agent200JSONResponseBodyDataProviderRetell            GetV1Agent200JSONResponseBodyDataProvider = "retell"
+	GetV1Agent200JSONResponseBodyDataProviderRoark             GetV1Agent200JSONResponseBodyDataProvider = "roark"
+	GetV1Agent200JSONResponseBodyDataProviderVapi              GetV1Agent200JSONResponseBodyDataProvider = "vapi"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Agent200JSONResponseBodyDataProvider enum.
+func (e GetV1Agent200JSONResponseBodyDataProvider) Valid() bool {
+	switch e {
+	case GetV1Agent200JSONResponseBodyDataProviderBland:
+		return true
+	case GetV1Agent200JSONResponseBodyDataProviderCustom:
+		return true
+	case GetV1Agent200JSONResponseBodyDataProviderElevenlabs:
+		return true
+	case GetV1Agent200JSONResponseBodyDataProviderGoogleCes:
+		return true
+	case GetV1Agent200JSONResponseBodyDataProviderKore:
+		return true
+	case GetV1Agent200JSONResponseBodyDataProviderLivekit:
+		return true
+	case GetV1Agent200JSONResponseBodyDataProviderLivekitSelfHosted:
+		return true
+	case GetV1Agent200JSONResponseBodyDataProviderPipecatCloud:
+		return true
+	case GetV1Agent200JSONResponseBodyDataProviderPipecatSelfHosted:
+		return true
+	case GetV1Agent200JSONResponseBodyDataProviderRetell:
+		return true
+	case GetV1Agent200JSONResponseBodyDataProviderRoark:
+		return true
+	case GetV1Agent200JSONResponseBodyDataProviderVapi:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1Agent200JSONResponseBodyDataSttProvider.
+const (
+	GetV1Agent200JSONResponseBodyDataSttProviderAIRCAPS       GetV1Agent200JSONResponseBodyDataSttProvider = "AIRCAPS"
+	GetV1Agent200JSONResponseBodyDataSttProviderASSEMBLYAI    GetV1Agent200JSONResponseBodyDataSttProvider = "ASSEMBLYAI"
+	GetV1Agent200JSONResponseBodyDataSttProviderDEEPGRAM      GetV1Agent200JSONResponseBodyDataSttProvider = "DEEPGRAM"
+	GetV1Agent200JSONResponseBodyDataSttProviderELEVENLABS    GetV1Agent200JSONResponseBodyDataSttProvider = "ELEVENLABS"
+	GetV1Agent200JSONResponseBodyDataSttProviderOPENAIWHISPER GetV1Agent200JSONResponseBodyDataSttProvider = "OPENAI_WHISPER"
+	GetV1Agent200JSONResponseBodyDataSttProviderSMALLEST      GetV1Agent200JSONResponseBodyDataSttProvider = "SMALLEST"
+	GetV1Agent200JSONResponseBodyDataSttProviderSONIOX        GetV1Agent200JSONResponseBodyDataSttProvider = "SONIOX"
+	GetV1Agent200JSONResponseBodyDataSttProviderSPEECHMATICS  GetV1Agent200JSONResponseBodyDataSttProvider = "SPEECHMATICS"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Agent200JSONResponseBodyDataSttProvider enum.
+func (e GetV1Agent200JSONResponseBodyDataSttProvider) Valid() bool {
+	switch e {
+	case GetV1Agent200JSONResponseBodyDataSttProviderAIRCAPS:
+		return true
+	case GetV1Agent200JSONResponseBodyDataSttProviderASSEMBLYAI:
+		return true
+	case GetV1Agent200JSONResponseBodyDataSttProviderDEEPGRAM:
+		return true
+	case GetV1Agent200JSONResponseBodyDataSttProviderELEVENLABS:
+		return true
+	case GetV1Agent200JSONResponseBodyDataSttProviderOPENAIWHISPER:
+		return true
+	case GetV1Agent200JSONResponseBodyDataSttProviderSMALLEST:
+		return true
+	case GetV1Agent200JSONResponseBodyDataSttProviderSONIOX:
+		return true
+	case GetV1Agent200JSONResponseBodyDataSttProviderSPEECHMATICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1Agent200JSONResponseBodyDataTtsProvider.
+const (
+	GetV1Agent200JSONResponseBodyDataTtsProviderASSEMBLYAI GetV1Agent200JSONResponseBodyDataTtsProvider = "ASSEMBLYAI"
+	GetV1Agent200JSONResponseBodyDataTtsProviderCARTESIA   GetV1Agent200JSONResponseBodyDataTtsProvider = "CARTESIA"
+	GetV1Agent200JSONResponseBodyDataTtsProviderDEEPGRAM   GetV1Agent200JSONResponseBodyDataTtsProvider = "DEEPGRAM"
+	GetV1Agent200JSONResponseBodyDataTtsProviderELEVENLABS GetV1Agent200JSONResponseBodyDataTtsProvider = "ELEVENLABS"
+	GetV1Agent200JSONResponseBodyDataTtsProviderFISHAUDIO  GetV1Agent200JSONResponseBodyDataTtsProvider = "FISH_AUDIO"
+	GetV1Agent200JSONResponseBodyDataTtsProviderOPENAI     GetV1Agent200JSONResponseBodyDataTtsProvider = "OPENAI"
+	GetV1Agent200JSONResponseBodyDataTtsProviderRIME       GetV1Agent200JSONResponseBodyDataTtsProvider = "RIME"
+	GetV1Agent200JSONResponseBodyDataTtsProviderSMALLEST   GetV1Agent200JSONResponseBodyDataTtsProvider = "SMALLEST"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Agent200JSONResponseBodyDataTtsProvider enum.
+func (e GetV1Agent200JSONResponseBodyDataTtsProvider) Valid() bool {
+	switch e {
+	case GetV1Agent200JSONResponseBodyDataTtsProviderASSEMBLYAI:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTtsProviderCARTESIA:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTtsProviderDEEPGRAM:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTtsProviderELEVENLABS:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTtsProviderFISHAUDIO:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTtsProviderOPENAI:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTtsProviderRIME:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTtsProviderSMALLEST:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1AgentJSONBodyCapabilities.
 const (
 	PostV1AgentJSONBodyCapabilitiesACCOUNTMANAGEMENT    PostV1AgentJSONBodyCapabilities = "ACCOUNT_MANAGEMENT"
@@ -32959,6 +33937,600 @@ func (e PostV1AgentJSONBodyIndustry) Valid() bool {
 	case PostV1AgentJSONBodyIndustryTRAVELANDHOSPITALITY:
 		return true
 	case PostV1AgentJSONBodyIndustryUTILITIES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodyLlmProvider.
+const (
+	PostV1AgentJSONBodyLlmProviderANTHROPIC  PostV1AgentJSONBodyLlmProvider = "ANTHROPIC"
+	PostV1AgentJSONBodyLlmProviderAWS        PostV1AgentJSONBodyLlmProvider = "AWS"
+	PostV1AgentJSONBodyLlmProviderAZURE      PostV1AgentJSONBodyLlmProvider = "AZURE"
+	PostV1AgentJSONBodyLlmProviderELEVENLABS PostV1AgentJSONBodyLlmProvider = "ELEVENLABS"
+	PostV1AgentJSONBodyLlmProviderGOOGLE     PostV1AgentJSONBodyLlmProvider = "GOOGLE"
+	PostV1AgentJSONBodyLlmProviderGROQ       PostV1AgentJSONBodyLlmProvider = "GROQ"
+	PostV1AgentJSONBodyLlmProviderMETA       PostV1AgentJSONBodyLlmProvider = "META"
+	PostV1AgentJSONBodyLlmProviderOPENAI     PostV1AgentJSONBodyLlmProvider = "OPENAI"
+	PostV1AgentJSONBodyLlmProviderPHONIC     PostV1AgentJSONBodyLlmProvider = "PHONIC"
+	PostV1AgentJSONBodyLlmProviderRIME       PostV1AgentJSONBodyLlmProvider = "RIME"
+	PostV1AgentJSONBodyLlmProviderSMALLEST   PostV1AgentJSONBodyLlmProvider = "SMALLEST"
+	PostV1AgentJSONBodyLlmProviderULTRAVOX   PostV1AgentJSONBodyLlmProvider = "ULTRAVOX"
+	PostV1AgentJSONBodyLlmProviderXAI        PostV1AgentJSONBodyLlmProvider = "XAI"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodyLlmProvider enum.
+func (e PostV1AgentJSONBodyLlmProvider) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodyLlmProviderANTHROPIC:
+		return true
+	case PostV1AgentJSONBodyLlmProviderAWS:
+		return true
+	case PostV1AgentJSONBodyLlmProviderAZURE:
+		return true
+	case PostV1AgentJSONBodyLlmProviderELEVENLABS:
+		return true
+	case PostV1AgentJSONBodyLlmProviderGOOGLE:
+		return true
+	case PostV1AgentJSONBodyLlmProviderGROQ:
+		return true
+	case PostV1AgentJSONBodyLlmProviderMETA:
+		return true
+	case PostV1AgentJSONBodyLlmProviderOPENAI:
+		return true
+	case PostV1AgentJSONBodyLlmProviderPHONIC:
+		return true
+	case PostV1AgentJSONBodyLlmProviderRIME:
+		return true
+	case PostV1AgentJSONBodyLlmProviderSMALLEST:
+		return true
+	case PostV1AgentJSONBodyLlmProviderULTRAVOX:
+		return true
+	case PostV1AgentJSONBodyLlmProviderXAI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodyModalities.
+const (
+	PostV1AgentJSONBodyModalitiesCall  PostV1AgentJSONBodyModalities = "call"
+	PostV1AgentJSONBodyModalitiesChat  PostV1AgentJSONBodyModalities = "chat"
+	PostV1AgentJSONBodyModalitiesVoice PostV1AgentJSONBodyModalities = "voice"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodyModalities enum.
+func (e PostV1AgentJSONBodyModalities) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodyModalitiesCall:
+		return true
+	case PostV1AgentJSONBodyModalitiesChat:
+		return true
+	case PostV1AgentJSONBodyModalitiesVoice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodyProvider.
+const (
+	PostV1AgentJSONBodyProviderCustom PostV1AgentJSONBodyProvider = "custom"
+	PostV1AgentJSONBodyProviderRoark  PostV1AgentJSONBodyProvider = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodyProvider enum.
+func (e PostV1AgentJSONBodyProvider) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodyProviderCustom:
+		return true
+	case PostV1AgentJSONBodyProviderRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsBackgroundNoise.
+const (
+	PostV1AgentJSONBodySettingsBackgroundNoiseAIRPORT         PostV1AgentJSONBodySettingsBackgroundNoise = "AIRPORT"
+	PostV1AgentJSONBodySettingsBackgroundNoiseCHILDRENPLAYING PostV1AgentJSONBodySettingsBackgroundNoise = "CHILDREN_PLAYING"
+	PostV1AgentJSONBodySettingsBackgroundNoiseCITY            PostV1AgentJSONBodySettingsBackgroundNoise = "CITY"
+	PostV1AgentJSONBodySettingsBackgroundNoiseCOFFEESHOP      PostV1AgentJSONBodySettingsBackgroundNoise = "COFFEE_SHOP"
+	PostV1AgentJSONBodySettingsBackgroundNoiseCONSTRUCTION    PostV1AgentJSONBodySettingsBackgroundNoise = "CONSTRUCTION"
+	PostV1AgentJSONBodySettingsBackgroundNoiseCRYINGBABY      PostV1AgentJSONBodySettingsBackgroundNoise = "CRYING_BABY"
+	PostV1AgentJSONBodySettingsBackgroundNoiseDRIVING         PostV1AgentJSONBodySettingsBackgroundNoise = "DRIVING"
+	PostV1AgentJSONBodySettingsBackgroundNoiseLIBRARY         PostV1AgentJSONBodySettingsBackgroundNoise = "LIBRARY"
+	PostV1AgentJSONBodySettingsBackgroundNoiseNONE            PostV1AgentJSONBodySettingsBackgroundNoise = "NONE"
+	PostV1AgentJSONBodySettingsBackgroundNoiseOFFICE          PostV1AgentJSONBodySettingsBackgroundNoise = "OFFICE"
+	PostV1AgentJSONBodySettingsBackgroundNoiseTHUNDERSTORM    PostV1AgentJSONBodySettingsBackgroundNoise = "THUNDERSTORM"
+	PostV1AgentJSONBodySettingsBackgroundNoiseTRAIN           PostV1AgentJSONBodySettingsBackgroundNoise = "TRAIN"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsBackgroundNoise enum.
+func (e PostV1AgentJSONBodySettingsBackgroundNoise) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsBackgroundNoiseAIRPORT:
+		return true
+	case PostV1AgentJSONBodySettingsBackgroundNoiseCHILDRENPLAYING:
+		return true
+	case PostV1AgentJSONBodySettingsBackgroundNoiseCITY:
+		return true
+	case PostV1AgentJSONBodySettingsBackgroundNoiseCOFFEESHOP:
+		return true
+	case PostV1AgentJSONBodySettingsBackgroundNoiseCONSTRUCTION:
+		return true
+	case PostV1AgentJSONBodySettingsBackgroundNoiseCRYINGBABY:
+		return true
+	case PostV1AgentJSONBodySettingsBackgroundNoiseDRIVING:
+		return true
+	case PostV1AgentJSONBodySettingsBackgroundNoiseLIBRARY:
+		return true
+	case PostV1AgentJSONBodySettingsBackgroundNoiseNONE:
+		return true
+	case PostV1AgentJSONBodySettingsBackgroundNoiseOFFICE:
+		return true
+	case PostV1AgentJSONBodySettingsBackgroundNoiseTHUNDERSTORM:
+		return true
+	case PostV1AgentJSONBodySettingsBackgroundNoiseTRAIN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsDeviceToolSource.
+const (
+	PostV1AgentJSONBodySettingsDeviceToolSourceAGENT  PostV1AgentJSONBodySettingsDeviceToolSource = "AGENT"
+	PostV1AgentJSONBodySettingsDeviceToolSourceDEVICE PostV1AgentJSONBodySettingsDeviceToolSource = "DEVICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsDeviceToolSource enum.
+func (e PostV1AgentJSONBodySettingsDeviceToolSource) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsDeviceToolSourceAGENT:
+		return true
+	case PostV1AgentJSONBodySettingsDeviceToolSourceDEVICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsFirstMessageMode.
+const (
+	PostV1AgentJSONBodySettingsFirstMessageModePLAYAUDIO     PostV1AgentJSONBodySettingsFirstMessageMode = "PLAY_AUDIO"
+	PostV1AgentJSONBodySettingsFirstMessageModeSPEAKTEXT     PostV1AgentJSONBodySettingsFirstMessageMode = "SPEAK_TEXT"
+	PostV1AgentJSONBodySettingsFirstMessageModeWAITFORCALLER PostV1AgentJSONBodySettingsFirstMessageMode = "WAIT_FOR_CALLER"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsFirstMessageMode enum.
+func (e PostV1AgentJSONBodySettingsFirstMessageMode) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsFirstMessageModePLAYAUDIO:
+		return true
+	case PostV1AgentJSONBodySettingsFirstMessageModeSPEAKTEXT:
+		return true
+	case PostV1AgentJSONBodySettingsFirstMessageModeWAITFORCALLER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsInterruptionMode.
+const (
+	PostV1AgentJSONBodySettingsInterruptionModeALLOW PostV1AgentJSONBodySettingsInterruptionMode = "ALLOW"
+	PostV1AgentJSONBodySettingsInterruptionModeBLOCK PostV1AgentJSONBodySettingsInterruptionMode = "BLOCK"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsInterruptionMode enum.
+func (e PostV1AgentJSONBodySettingsInterruptionMode) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsInterruptionModeALLOW:
+		return true
+	case PostV1AgentJSONBodySettingsInterruptionModeBLOCK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsModalities.
+const (
+	PostV1AgentJSONBodySettingsModalitiesCall  PostV1AgentJSONBodySettingsModalities = "call"
+	PostV1AgentJSONBodySettingsModalitiesChat  PostV1AgentJSONBodySettingsModalities = "chat"
+	PostV1AgentJSONBodySettingsModalitiesVoice PostV1AgentJSONBodySettingsModalities = "voice"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsModalities enum.
+func (e PostV1AgentJSONBodySettingsModalities) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsModalitiesCall:
+		return true
+	case PostV1AgentJSONBodySettingsModalitiesChat:
+		return true
+	case PostV1AgentJSONBodySettingsModalitiesVoice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsSubAgentsHandoffsHistory.
+const (
+	PostV1AgentJSONBodySettingsSubAgentsHandoffsHistoryNONE   PostV1AgentJSONBodySettingsSubAgentsHandoffsHistory = "NONE"
+	PostV1AgentJSONBodySettingsSubAgentsHandoffsHistorySHARED PostV1AgentJSONBodySettingsSubAgentsHandoffsHistory = "SHARED"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsSubAgentsHandoffsHistory enum.
+func (e PostV1AgentJSONBodySettingsSubAgentsHandoffsHistory) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsSubAgentsHandoffsHistoryNONE:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsHandoffsHistorySHARED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0.
+const (
+	PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0Main PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0 = "main"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0 enum.
+func (e PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0Main:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsSubAgentsKey0.
+const (
+	PostV1AgentJSONBodySettingsSubAgentsKey0Main PostV1AgentJSONBodySettingsSubAgentsKey0 = "main"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsSubAgentsKey0 enum.
+func (e PostV1AgentJSONBodySettingsSubAgentsKey0) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsSubAgentsKey0Main:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider.
+const (
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderANTHROPIC  PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "ANTHROPIC"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderAWS        PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "AWS"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderAZURE      PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "AZURE"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderELEVENLABS PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "ELEVENLABS"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderGOOGLE     PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "GOOGLE"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderGROQ       PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "GROQ"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderMETA       PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "META"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderOPENAI     PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "OPENAI"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderPHONIC     PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "PHONIC"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderRIME       PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "RIME"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderSMALLEST   PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "SMALLEST"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderULTRAVOX   PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "ULTRAVOX"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderXAI        PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "XAI"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider enum.
+func (e PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderANTHROPIC:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderAWS:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderAZURE:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderELEVENLABS:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderGOOGLE:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderGROQ:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderMETA:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderOPENAI:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderPHONIC:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderRIME:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderSMALLEST:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderULTRAVOX:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProviderXAI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider.
+const (
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderAIRCAPS       PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider = "AIRCAPS"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderASSEMBLYAI    PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider = "ASSEMBLYAI"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderDEEPGRAM      PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider = "DEEPGRAM"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderELEVENLABS    PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider = "ELEVENLABS"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderOPENAIWHISPER PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider = "OPENAI_WHISPER"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderSMALLEST      PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider = "SMALLEST"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderSONIOX        PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider = "SONIOX"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderSPEECHMATICS  PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider = "SPEECHMATICS"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider enum.
+func (e PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderAIRCAPS:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderASSEMBLYAI:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderDEEPGRAM:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderELEVENLABS:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderOPENAIWHISPER:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderSMALLEST:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderSONIOX:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProviderSPEECHMATICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection.
+const (
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttTurnDetectionPipeline PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection = "pipeline"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttTurnDetectionProvider PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection = "provider"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection enum.
+func (e PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttTurnDetectionPipeline:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttTurnDetectionProvider:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider.
+const (
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderASSEMBLYAI PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "ASSEMBLYAI"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderCARTESIA   PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "CARTESIA"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderDEEPGRAM   PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "DEEPGRAM"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderELEVENLABS PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "ELEVENLABS"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderFISHAUDIO  PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "FISH_AUDIO"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderOPENAI     PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "OPENAI"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderRIME       PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "RIME"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderSMALLEST   PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "SMALLEST"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider enum.
+func (e PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderASSEMBLYAI:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderCARTESIA:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderDEEPGRAM:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderELEVENLABS:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderFISHAUDIO:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderOPENAI:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderRIME:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProviderSMALLEST:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsSubAgentsModelConfigs0Type.
+const (
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TypeCASCADE PostV1AgentJSONBodySettingsSubAgentsModelConfigs0Type = "CASCADE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsSubAgentsModelConfigs0Type enum.
+func (e PostV1AgentJSONBodySettingsSubAgentsModelConfigs0Type) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TypeCASCADE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort.
+const (
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortHigh   PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort = "high"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortLow    PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort = "low"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortMedium PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort enum.
+func (e PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortHigh:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortLow:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider.
+const (
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderANTHROPIC  PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "ANTHROPIC"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderAWS        PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "AWS"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderAZURE      PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "AZURE"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderELEVENLABS PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "ELEVENLABS"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderGOOGLE     PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "GOOGLE"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderGROQ       PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "GROQ"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderMETA       PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "META"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderOPENAI     PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "OPENAI"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderPHONIC     PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "PHONIC"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderRIME       PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "RIME"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderSMALLEST   PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "SMALLEST"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderULTRAVOX   PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "ULTRAVOX"
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderXAI        PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "XAI"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider enum.
+func (e PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderANTHROPIC:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderAWS:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderAZURE:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderELEVENLABS:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderGOOGLE:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderGROQ:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderMETA:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderOPENAI:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderPHONIC:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderRIME:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderSMALLEST:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderULTRAVOX:
+		return true
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderXAI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsSubAgentsModelConfigs1Type.
+const (
+	PostV1AgentJSONBodySettingsSubAgentsModelConfigs1TypeSPEECHTOSPEECH PostV1AgentJSONBodySettingsSubAgentsModelConfigs1Type = "SPEECH_TO_SPEECH"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsSubAgentsModelConfigs1Type enum.
+func (e PostV1AgentJSONBodySettingsSubAgentsModelConfigs1Type) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsSubAgentsModelConfigs1TypeSPEECHTOSPEECH:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySttProvider.
+const (
+	PostV1AgentJSONBodySttProviderAIRCAPS       PostV1AgentJSONBodySttProvider = "AIRCAPS"
+	PostV1AgentJSONBodySttProviderASSEMBLYAI    PostV1AgentJSONBodySttProvider = "ASSEMBLYAI"
+	PostV1AgentJSONBodySttProviderDEEPGRAM      PostV1AgentJSONBodySttProvider = "DEEPGRAM"
+	PostV1AgentJSONBodySttProviderELEVENLABS    PostV1AgentJSONBodySttProvider = "ELEVENLABS"
+	PostV1AgentJSONBodySttProviderOPENAIWHISPER PostV1AgentJSONBodySttProvider = "OPENAI_WHISPER"
+	PostV1AgentJSONBodySttProviderSMALLEST      PostV1AgentJSONBodySttProvider = "SMALLEST"
+	PostV1AgentJSONBodySttProviderSONIOX        PostV1AgentJSONBodySttProvider = "SONIOX"
+	PostV1AgentJSONBodySttProviderSPEECHMATICS  PostV1AgentJSONBodySttProvider = "SPEECHMATICS"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySttProvider enum.
+func (e PostV1AgentJSONBodySttProvider) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySttProviderAIRCAPS:
+		return true
+	case PostV1AgentJSONBodySttProviderASSEMBLYAI:
+		return true
+	case PostV1AgentJSONBodySttProviderDEEPGRAM:
+		return true
+	case PostV1AgentJSONBodySttProviderELEVENLABS:
+		return true
+	case PostV1AgentJSONBodySttProviderOPENAIWHISPER:
+		return true
+	case PostV1AgentJSONBodySttProviderSMALLEST:
+		return true
+	case PostV1AgentJSONBodySttProviderSONIOX:
+		return true
+	case PostV1AgentJSONBodySttProviderSPEECHMATICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodyTemplate.
+const (
+	PostV1AgentJSONBodyTemplateHOMEASSISTANT PostV1AgentJSONBodyTemplate = "HOME_ASSISTANT"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodyTemplate enum.
+func (e PostV1AgentJSONBodyTemplate) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodyTemplateHOMEASSISTANT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodyTtsProvider.
+const (
+	PostV1AgentJSONBodyTtsProviderASSEMBLYAI PostV1AgentJSONBodyTtsProvider = "ASSEMBLYAI"
+	PostV1AgentJSONBodyTtsProviderCARTESIA   PostV1AgentJSONBodyTtsProvider = "CARTESIA"
+	PostV1AgentJSONBodyTtsProviderDEEPGRAM   PostV1AgentJSONBodyTtsProvider = "DEEPGRAM"
+	PostV1AgentJSONBodyTtsProviderELEVENLABS PostV1AgentJSONBodyTtsProvider = "ELEVENLABS"
+	PostV1AgentJSONBodyTtsProviderFISHAUDIO  PostV1AgentJSONBodyTtsProvider = "FISH_AUDIO"
+	PostV1AgentJSONBodyTtsProviderOPENAI     PostV1AgentJSONBodyTtsProvider = "OPENAI"
+	PostV1AgentJSONBodyTtsProviderRIME       PostV1AgentJSONBodyTtsProvider = "RIME"
+	PostV1AgentJSONBodyTtsProviderSMALLEST   PostV1AgentJSONBodyTtsProvider = "SMALLEST"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodyTtsProvider enum.
+func (e PostV1AgentJSONBodyTtsProvider) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodyTtsProviderASSEMBLYAI:
+		return true
+	case PostV1AgentJSONBodyTtsProviderCARTESIA:
+		return true
+	case PostV1AgentJSONBodyTtsProviderDEEPGRAM:
+		return true
+	case PostV1AgentJSONBodyTtsProviderELEVENLABS:
+		return true
+	case PostV1AgentJSONBodyTtsProviderFISHAUDIO:
+		return true
+	case PostV1AgentJSONBodyTtsProviderOPENAI:
+		return true
+	case PostV1AgentJSONBodyTtsProviderRIME:
+		return true
+	case PostV1AgentJSONBodyTtsProviderSMALLEST:
 		return true
 	default:
 		return false
@@ -33178,459 +34750,219 @@ func (e PostV1Agent201JSONResponseBodyDataIndustry) Valid() bool {
 	}
 }
 
-// Defines values for PostV1AgentBuildJSONBodyCapabilities.
+// Defines values for PostV1Agent201JSONResponseBodyDataLlmProvider.
 const (
-	PostV1AgentBuildJSONBodyCapabilitiesACCOUNTMANAGEMENT    PostV1AgentBuildJSONBodyCapabilities = "ACCOUNT_MANAGEMENT"
-	PostV1AgentBuildJSONBodyCapabilitiesAPPOINTMENTBOOKING   PostV1AgentBuildJSONBodyCapabilities = "APPOINTMENT_BOOKING"
-	PostV1AgentBuildJSONBodyCapabilitiesBILLINGANDPAYMENTS   PostV1AgentBuildJSONBodyCapabilities = "BILLING_AND_PAYMENTS"
-	PostV1AgentBuildJSONBodyCapabilitiesCALLROUTING          PostV1AgentBuildJSONBodyCapabilities = "CALL_ROUTING"
-	PostV1AgentBuildJSONBodyCapabilitiesCOLLECTIONS          PostV1AgentBuildJSONBodyCapabilities = "COLLECTIONS"
-	PostV1AgentBuildJSONBodyCapabilitiesFAQ                  PostV1AgentBuildJSONBodyCapabilities = "FAQ"
-	PostV1AgentBuildJSONBodyCapabilitiesIDENTITYVERIFICATION PostV1AgentBuildJSONBodyCapabilities = "IDENTITY_VERIFICATION"
-	PostV1AgentBuildJSONBodyCapabilitiesLEADQUALIFICATION    PostV1AgentBuildJSONBodyCapabilities = "LEAD_QUALIFICATION"
-	PostV1AgentBuildJSONBodyCapabilitiesORDERMANAGEMENT      PostV1AgentBuildJSONBodyCapabilities = "ORDER_MANAGEMENT"
-	PostV1AgentBuildJSONBodyCapabilitiesOUTBOUNDCALLING      PostV1AgentBuildJSONBodyCapabilities = "OUTBOUND_CALLING"
-	PostV1AgentBuildJSONBodyCapabilitiesTROUBLESHOOTING      PostV1AgentBuildJSONBodyCapabilities = "TROUBLESHOOTING"
+	PostV1Agent201JSONResponseBodyDataLlmProviderANTHROPIC  PostV1Agent201JSONResponseBodyDataLlmProvider = "ANTHROPIC"
+	PostV1Agent201JSONResponseBodyDataLlmProviderAWS        PostV1Agent201JSONResponseBodyDataLlmProvider = "AWS"
+	PostV1Agent201JSONResponseBodyDataLlmProviderAZURE      PostV1Agent201JSONResponseBodyDataLlmProvider = "AZURE"
+	PostV1Agent201JSONResponseBodyDataLlmProviderELEVENLABS PostV1Agent201JSONResponseBodyDataLlmProvider = "ELEVENLABS"
+	PostV1Agent201JSONResponseBodyDataLlmProviderGOOGLE     PostV1Agent201JSONResponseBodyDataLlmProvider = "GOOGLE"
+	PostV1Agent201JSONResponseBodyDataLlmProviderGROQ       PostV1Agent201JSONResponseBodyDataLlmProvider = "GROQ"
+	PostV1Agent201JSONResponseBodyDataLlmProviderMETA       PostV1Agent201JSONResponseBodyDataLlmProvider = "META"
+	PostV1Agent201JSONResponseBodyDataLlmProviderOPENAI     PostV1Agent201JSONResponseBodyDataLlmProvider = "OPENAI"
+	PostV1Agent201JSONResponseBodyDataLlmProviderPHONIC     PostV1Agent201JSONResponseBodyDataLlmProvider = "PHONIC"
+	PostV1Agent201JSONResponseBodyDataLlmProviderRIME       PostV1Agent201JSONResponseBodyDataLlmProvider = "RIME"
+	PostV1Agent201JSONResponseBodyDataLlmProviderSMALLEST   PostV1Agent201JSONResponseBodyDataLlmProvider = "SMALLEST"
+	PostV1Agent201JSONResponseBodyDataLlmProviderULTRAVOX   PostV1Agent201JSONResponseBodyDataLlmProvider = "ULTRAVOX"
+	PostV1Agent201JSONResponseBodyDataLlmProviderXAI        PostV1Agent201JSONResponseBodyDataLlmProvider = "XAI"
 )
 
-// Valid indicates whether the value is a known member of the PostV1AgentBuildJSONBodyCapabilities enum.
-func (e PostV1AgentBuildJSONBodyCapabilities) Valid() bool {
+// Valid indicates whether the value is a known member of the PostV1Agent201JSONResponseBodyDataLlmProvider enum.
+func (e PostV1Agent201JSONResponseBodyDataLlmProvider) Valid() bool {
 	switch e {
-	case PostV1AgentBuildJSONBodyCapabilitiesACCOUNTMANAGEMENT:
+	case PostV1Agent201JSONResponseBodyDataLlmProviderANTHROPIC:
 		return true
-	case PostV1AgentBuildJSONBodyCapabilitiesAPPOINTMENTBOOKING:
+	case PostV1Agent201JSONResponseBodyDataLlmProviderAWS:
 		return true
-	case PostV1AgentBuildJSONBodyCapabilitiesBILLINGANDPAYMENTS:
+	case PostV1Agent201JSONResponseBodyDataLlmProviderAZURE:
 		return true
-	case PostV1AgentBuildJSONBodyCapabilitiesCALLROUTING:
+	case PostV1Agent201JSONResponseBodyDataLlmProviderELEVENLABS:
 		return true
-	case PostV1AgentBuildJSONBodyCapabilitiesCOLLECTIONS:
+	case PostV1Agent201JSONResponseBodyDataLlmProviderGOOGLE:
 		return true
-	case PostV1AgentBuildJSONBodyCapabilitiesFAQ:
+	case PostV1Agent201JSONResponseBodyDataLlmProviderGROQ:
 		return true
-	case PostV1AgentBuildJSONBodyCapabilitiesIDENTITYVERIFICATION:
+	case PostV1Agent201JSONResponseBodyDataLlmProviderMETA:
 		return true
-	case PostV1AgentBuildJSONBodyCapabilitiesLEADQUALIFICATION:
+	case PostV1Agent201JSONResponseBodyDataLlmProviderOPENAI:
 		return true
-	case PostV1AgentBuildJSONBodyCapabilitiesORDERMANAGEMENT:
+	case PostV1Agent201JSONResponseBodyDataLlmProviderPHONIC:
 		return true
-	case PostV1AgentBuildJSONBodyCapabilitiesOUTBOUNDCALLING:
+	case PostV1Agent201JSONResponseBodyDataLlmProviderRIME:
 		return true
-	case PostV1AgentBuildJSONBodyCapabilitiesTROUBLESHOOTING:
+	case PostV1Agent201JSONResponseBodyDataLlmProviderSMALLEST:
+		return true
+	case PostV1Agent201JSONResponseBodyDataLlmProviderULTRAVOX:
+		return true
+	case PostV1Agent201JSONResponseBodyDataLlmProviderXAI:
 		return true
 	default:
 		return false
 	}
 }
 
-// Defines values for PostV1AgentBuildJSONBodyIndustry.
+// Defines values for PostV1Agent201JSONResponseBodyDataModalities.
 const (
-	PostV1AgentBuildJSONBodyIndustryAUTOMOTIVE            PostV1AgentBuildJSONBodyIndustry = "AUTOMOTIVE"
-	PostV1AgentBuildJSONBodyIndustryDEBTCOLLECTION        PostV1AgentBuildJSONBodyIndustry = "DEBT_COLLECTION"
-	PostV1AgentBuildJSONBodyIndustryEDUCATION             PostV1AgentBuildJSONBodyIndustry = "EDUCATION"
-	PostV1AgentBuildJSONBodyIndustryFINANCIALSERVICES     PostV1AgentBuildJSONBodyIndustry = "FINANCIAL_SERVICES"
-	PostV1AgentBuildJSONBodyIndustryHEALTHCARE            PostV1AgentBuildJSONBodyIndustry = "HEALTHCARE"
-	PostV1AgentBuildJSONBodyIndustryHOMESERVICES          PostV1AgentBuildJSONBodyIndustry = "HOME_SERVICES"
-	PostV1AgentBuildJSONBodyIndustryINSURANCE             PostV1AgentBuildJSONBodyIndustry = "INSURANCE"
-	PostV1AgentBuildJSONBodyIndustryLOGISTICS             PostV1AgentBuildJSONBodyIndustry = "LOGISTICS"
-	PostV1AgentBuildJSONBodyIndustryOTHER                 PostV1AgentBuildJSONBodyIndustry = "OTHER"
-	PostV1AgentBuildJSONBodyIndustryPUBLICSECTOR          PostV1AgentBuildJSONBodyIndustry = "PUBLIC_SECTOR"
-	PostV1AgentBuildJSONBodyIndustryRECRUITINGANDSTAFFING PostV1AgentBuildJSONBodyIndustry = "RECRUITING_AND_STAFFING"
-	PostV1AgentBuildJSONBodyIndustryRESTAURANTS           PostV1AgentBuildJSONBodyIndustry = "RESTAURANTS"
-	PostV1AgentBuildJSONBodyIndustryRETAIL                PostV1AgentBuildJSONBodyIndustry = "RETAIL"
-	PostV1AgentBuildJSONBodyIndustryTECHNOLOGY            PostV1AgentBuildJSONBodyIndustry = "TECHNOLOGY"
-	PostV1AgentBuildJSONBodyIndustryTELECOMMUNICATIONS    PostV1AgentBuildJSONBodyIndustry = "TELECOMMUNICATIONS"
-	PostV1AgentBuildJSONBodyIndustryTRAVELANDHOSPITALITY  PostV1AgentBuildJSONBodyIndustry = "TRAVEL_AND_HOSPITALITY"
-	PostV1AgentBuildJSONBodyIndustryUTILITIES             PostV1AgentBuildJSONBodyIndustry = "UTILITIES"
+	PostV1Agent201JSONResponseBodyDataModalitiesChat  PostV1Agent201JSONResponseBodyDataModalities = "chat"
+	PostV1Agent201JSONResponseBodyDataModalitiesVoice PostV1Agent201JSONResponseBodyDataModalities = "voice"
 )
 
-// Valid indicates whether the value is a known member of the PostV1AgentBuildJSONBodyIndustry enum.
-func (e PostV1AgentBuildJSONBodyIndustry) Valid() bool {
+// Valid indicates whether the value is a known member of the PostV1Agent201JSONResponseBodyDataModalities enum.
+func (e PostV1Agent201JSONResponseBodyDataModalities) Valid() bool {
 	switch e {
-	case PostV1AgentBuildJSONBodyIndustryAUTOMOTIVE:
+	case PostV1Agent201JSONResponseBodyDataModalitiesChat:
 		return true
-	case PostV1AgentBuildJSONBodyIndustryDEBTCOLLECTION:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryEDUCATION:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryFINANCIALSERVICES:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryHEALTHCARE:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryHOMESERVICES:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryINSURANCE:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryLOGISTICS:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryOTHER:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryPUBLICSECTOR:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryRECRUITINGANDSTAFFING:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryRESTAURANTS:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryRETAIL:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryTECHNOLOGY:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryTELECOMMUNICATIONS:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryTRAVELANDHOSPITALITY:
-		return true
-	case PostV1AgentBuildJSONBodyIndustryUTILITIES:
+	case PostV1Agent201JSONResponseBodyDataModalitiesVoice:
 		return true
 	default:
 		return false
 	}
 }
 
-// Defines values for PostV1AgentBuildJSONBodyLlmProvider.
+// Defines values for PostV1Agent201JSONResponseBodyDataProvider.
 const (
-	PostV1AgentBuildJSONBodyLlmProviderANTHROPIC  PostV1AgentBuildJSONBodyLlmProvider = "ANTHROPIC"
-	PostV1AgentBuildJSONBodyLlmProviderAWS        PostV1AgentBuildJSONBodyLlmProvider = "AWS"
-	PostV1AgentBuildJSONBodyLlmProviderAZURE      PostV1AgentBuildJSONBodyLlmProvider = "AZURE"
-	PostV1AgentBuildJSONBodyLlmProviderELEVENLABS PostV1AgentBuildJSONBodyLlmProvider = "ELEVENLABS"
-	PostV1AgentBuildJSONBodyLlmProviderGOOGLE     PostV1AgentBuildJSONBodyLlmProvider = "GOOGLE"
-	PostV1AgentBuildJSONBodyLlmProviderGROQ       PostV1AgentBuildJSONBodyLlmProvider = "GROQ"
-	PostV1AgentBuildJSONBodyLlmProviderMETA       PostV1AgentBuildJSONBodyLlmProvider = "META"
-	PostV1AgentBuildJSONBodyLlmProviderOPENAI     PostV1AgentBuildJSONBodyLlmProvider = "OPENAI"
-	PostV1AgentBuildJSONBodyLlmProviderPHONIC     PostV1AgentBuildJSONBodyLlmProvider = "PHONIC"
-	PostV1AgentBuildJSONBodyLlmProviderRIME       PostV1AgentBuildJSONBodyLlmProvider = "RIME"
-	PostV1AgentBuildJSONBodyLlmProviderSMALLEST   PostV1AgentBuildJSONBodyLlmProvider = "SMALLEST"
-	PostV1AgentBuildJSONBodyLlmProviderULTRAVOX   PostV1AgentBuildJSONBodyLlmProvider = "ULTRAVOX"
-	PostV1AgentBuildJSONBodyLlmProviderXAI        PostV1AgentBuildJSONBodyLlmProvider = "XAI"
+	PostV1Agent201JSONResponseBodyDataProviderBland             PostV1Agent201JSONResponseBodyDataProvider = "bland"
+	PostV1Agent201JSONResponseBodyDataProviderCustom            PostV1Agent201JSONResponseBodyDataProvider = "custom"
+	PostV1Agent201JSONResponseBodyDataProviderElevenlabs        PostV1Agent201JSONResponseBodyDataProvider = "elevenlabs"
+	PostV1Agent201JSONResponseBodyDataProviderGoogleCes         PostV1Agent201JSONResponseBodyDataProvider = "google-ces"
+	PostV1Agent201JSONResponseBodyDataProviderKore              PostV1Agent201JSONResponseBodyDataProvider = "kore"
+	PostV1Agent201JSONResponseBodyDataProviderLivekit           PostV1Agent201JSONResponseBodyDataProvider = "livekit"
+	PostV1Agent201JSONResponseBodyDataProviderLivekitSelfHosted PostV1Agent201JSONResponseBodyDataProvider = "livekit-self-hosted"
+	PostV1Agent201JSONResponseBodyDataProviderPipecatCloud      PostV1Agent201JSONResponseBodyDataProvider = "pipecat-cloud"
+	PostV1Agent201JSONResponseBodyDataProviderPipecatSelfHosted PostV1Agent201JSONResponseBodyDataProvider = "pipecat-self-hosted"
+	PostV1Agent201JSONResponseBodyDataProviderRetell            PostV1Agent201JSONResponseBodyDataProvider = "retell"
+	PostV1Agent201JSONResponseBodyDataProviderRoark             PostV1Agent201JSONResponseBodyDataProvider = "roark"
+	PostV1Agent201JSONResponseBodyDataProviderVapi              PostV1Agent201JSONResponseBodyDataProvider = "vapi"
 )
 
-// Valid indicates whether the value is a known member of the PostV1AgentBuildJSONBodyLlmProvider enum.
-func (e PostV1AgentBuildJSONBodyLlmProvider) Valid() bool {
+// Valid indicates whether the value is a known member of the PostV1Agent201JSONResponseBodyDataProvider enum.
+func (e PostV1Agent201JSONResponseBodyDataProvider) Valid() bool {
 	switch e {
-	case PostV1AgentBuildJSONBodyLlmProviderANTHROPIC:
+	case PostV1Agent201JSONResponseBodyDataProviderBland:
 		return true
-	case PostV1AgentBuildJSONBodyLlmProviderAWS:
+	case PostV1Agent201JSONResponseBodyDataProviderCustom:
 		return true
-	case PostV1AgentBuildJSONBodyLlmProviderAZURE:
+	case PostV1Agent201JSONResponseBodyDataProviderElevenlabs:
 		return true
-	case PostV1AgentBuildJSONBodyLlmProviderELEVENLABS:
+	case PostV1Agent201JSONResponseBodyDataProviderGoogleCes:
 		return true
-	case PostV1AgentBuildJSONBodyLlmProviderGOOGLE:
+	case PostV1Agent201JSONResponseBodyDataProviderKore:
 		return true
-	case PostV1AgentBuildJSONBodyLlmProviderGROQ:
+	case PostV1Agent201JSONResponseBodyDataProviderLivekit:
 		return true
-	case PostV1AgentBuildJSONBodyLlmProviderMETA:
+	case PostV1Agent201JSONResponseBodyDataProviderLivekitSelfHosted:
 		return true
-	case PostV1AgentBuildJSONBodyLlmProviderOPENAI:
+	case PostV1Agent201JSONResponseBodyDataProviderPipecatCloud:
 		return true
-	case PostV1AgentBuildJSONBodyLlmProviderPHONIC:
+	case PostV1Agent201JSONResponseBodyDataProviderPipecatSelfHosted:
 		return true
-	case PostV1AgentBuildJSONBodyLlmProviderRIME:
+	case PostV1Agent201JSONResponseBodyDataProviderRetell:
 		return true
-	case PostV1AgentBuildJSONBodyLlmProviderSMALLEST:
+	case PostV1Agent201JSONResponseBodyDataProviderRoark:
 		return true
-	case PostV1AgentBuildJSONBodyLlmProviderULTRAVOX:
-		return true
-	case PostV1AgentBuildJSONBodyLlmProviderXAI:
+	case PostV1Agent201JSONResponseBodyDataProviderVapi:
 		return true
 	default:
 		return false
 	}
 }
 
-// Defines values for PostV1AgentBuildJSONBodySttProvider.
+// Defines values for PostV1Agent201JSONResponseBodyDataSetupTestsStatus.
 const (
-	PostV1AgentBuildJSONBodySttProviderAIRCAPS       PostV1AgentBuildJSONBodySttProvider = "AIRCAPS"
-	PostV1AgentBuildJSONBodySttProviderASSEMBLYAI    PostV1AgentBuildJSONBodySttProvider = "ASSEMBLYAI"
-	PostV1AgentBuildJSONBodySttProviderDEEPGRAM      PostV1AgentBuildJSONBodySttProvider = "DEEPGRAM"
-	PostV1AgentBuildJSONBodySttProviderELEVENLABS    PostV1AgentBuildJSONBodySttProvider = "ELEVENLABS"
-	PostV1AgentBuildJSONBodySttProviderOPENAIWHISPER PostV1AgentBuildJSONBodySttProvider = "OPENAI_WHISPER"
-	PostV1AgentBuildJSONBodySttProviderSMALLEST      PostV1AgentBuildJSONBodySttProvider = "SMALLEST"
-	PostV1AgentBuildJSONBodySttProviderSONIOX        PostV1AgentBuildJSONBodySttProvider = "SONIOX"
-	PostV1AgentBuildJSONBodySttProviderSPEECHMATICS  PostV1AgentBuildJSONBodySttProvider = "SPEECHMATICS"
+	PostV1Agent201JSONResponseBodyDataSetupTestsStatusCANCELLED  PostV1Agent201JSONResponseBodyDataSetupTestsStatus = "CANCELLED"
+	PostV1Agent201JSONResponseBodyDataSetupTestsStatusCOMPLETED  PostV1Agent201JSONResponseBodyDataSetupTestsStatus = "COMPLETED"
+	PostV1Agent201JSONResponseBodyDataSetupTestsStatusFAILED     PostV1Agent201JSONResponseBodyDataSetupTestsStatus = "FAILED"
+	PostV1Agent201JSONResponseBodyDataSetupTestsStatusNEEDSINPUT PostV1Agent201JSONResponseBodyDataSetupTestsStatus = "NEEDS_INPUT"
+	PostV1Agent201JSONResponseBodyDataSetupTestsStatusPENDING    PostV1Agent201JSONResponseBodyDataSetupTestsStatus = "PENDING"
+	PostV1Agent201JSONResponseBodyDataSetupTestsStatusRUNNING    PostV1Agent201JSONResponseBodyDataSetupTestsStatus = "RUNNING"
 )
 
-// Valid indicates whether the value is a known member of the PostV1AgentBuildJSONBodySttProvider enum.
-func (e PostV1AgentBuildJSONBodySttProvider) Valid() bool {
+// Valid indicates whether the value is a known member of the PostV1Agent201JSONResponseBodyDataSetupTestsStatus enum.
+func (e PostV1Agent201JSONResponseBodyDataSetupTestsStatus) Valid() bool {
 	switch e {
-	case PostV1AgentBuildJSONBodySttProviderAIRCAPS:
+	case PostV1Agent201JSONResponseBodyDataSetupTestsStatusCANCELLED:
 		return true
-	case PostV1AgentBuildJSONBodySttProviderASSEMBLYAI:
+	case PostV1Agent201JSONResponseBodyDataSetupTestsStatusCOMPLETED:
 		return true
-	case PostV1AgentBuildJSONBodySttProviderDEEPGRAM:
+	case PostV1Agent201JSONResponseBodyDataSetupTestsStatusFAILED:
 		return true
-	case PostV1AgentBuildJSONBodySttProviderELEVENLABS:
+	case PostV1Agent201JSONResponseBodyDataSetupTestsStatusNEEDSINPUT:
 		return true
-	case PostV1AgentBuildJSONBodySttProviderOPENAIWHISPER:
+	case PostV1Agent201JSONResponseBodyDataSetupTestsStatusPENDING:
 		return true
-	case PostV1AgentBuildJSONBodySttProviderSMALLEST:
-		return true
-	case PostV1AgentBuildJSONBodySttProviderSONIOX:
-		return true
-	case PostV1AgentBuildJSONBodySttProviderSPEECHMATICS:
+	case PostV1Agent201JSONResponseBodyDataSetupTestsStatusRUNNING:
 		return true
 	default:
 		return false
 	}
 }
 
-// Defines values for PostV1AgentBuildJSONBodyTemplate.
+// Defines values for PostV1Agent201JSONResponseBodyDataSttProvider.
 const (
-	PostV1AgentBuildJSONBodyTemplateHOMEASSISTANT PostV1AgentBuildJSONBodyTemplate = "HOME_ASSISTANT"
+	PostV1Agent201JSONResponseBodyDataSttProviderAIRCAPS       PostV1Agent201JSONResponseBodyDataSttProvider = "AIRCAPS"
+	PostV1Agent201JSONResponseBodyDataSttProviderASSEMBLYAI    PostV1Agent201JSONResponseBodyDataSttProvider = "ASSEMBLYAI"
+	PostV1Agent201JSONResponseBodyDataSttProviderDEEPGRAM      PostV1Agent201JSONResponseBodyDataSttProvider = "DEEPGRAM"
+	PostV1Agent201JSONResponseBodyDataSttProviderELEVENLABS    PostV1Agent201JSONResponseBodyDataSttProvider = "ELEVENLABS"
+	PostV1Agent201JSONResponseBodyDataSttProviderOPENAIWHISPER PostV1Agent201JSONResponseBodyDataSttProvider = "OPENAI_WHISPER"
+	PostV1Agent201JSONResponseBodyDataSttProviderSMALLEST      PostV1Agent201JSONResponseBodyDataSttProvider = "SMALLEST"
+	PostV1Agent201JSONResponseBodyDataSttProviderSONIOX        PostV1Agent201JSONResponseBodyDataSttProvider = "SONIOX"
+	PostV1Agent201JSONResponseBodyDataSttProviderSPEECHMATICS  PostV1Agent201JSONResponseBodyDataSttProvider = "SPEECHMATICS"
 )
 
-// Valid indicates whether the value is a known member of the PostV1AgentBuildJSONBodyTemplate enum.
-func (e PostV1AgentBuildJSONBodyTemplate) Valid() bool {
+// Valid indicates whether the value is a known member of the PostV1Agent201JSONResponseBodyDataSttProvider enum.
+func (e PostV1Agent201JSONResponseBodyDataSttProvider) Valid() bool {
 	switch e {
-	case PostV1AgentBuildJSONBodyTemplateHOMEASSISTANT:
+	case PostV1Agent201JSONResponseBodyDataSttProviderAIRCAPS:
+		return true
+	case PostV1Agent201JSONResponseBodyDataSttProviderASSEMBLYAI:
+		return true
+	case PostV1Agent201JSONResponseBodyDataSttProviderDEEPGRAM:
+		return true
+	case PostV1Agent201JSONResponseBodyDataSttProviderELEVENLABS:
+		return true
+	case PostV1Agent201JSONResponseBodyDataSttProviderOPENAIWHISPER:
+		return true
+	case PostV1Agent201JSONResponseBodyDataSttProviderSMALLEST:
+		return true
+	case PostV1Agent201JSONResponseBodyDataSttProviderSONIOX:
+		return true
+	case PostV1Agent201JSONResponseBodyDataSttProviderSPEECHMATICS:
 		return true
 	default:
 		return false
 	}
 }
 
-// Defines values for PostV1AgentBuildJSONBodyTtsProvider.
+// Defines values for PostV1Agent201JSONResponseBodyDataTtsProvider.
 const (
-	PostV1AgentBuildJSONBodyTtsProviderASSEMBLYAI PostV1AgentBuildJSONBodyTtsProvider = "ASSEMBLYAI"
-	PostV1AgentBuildJSONBodyTtsProviderCARTESIA   PostV1AgentBuildJSONBodyTtsProvider = "CARTESIA"
-	PostV1AgentBuildJSONBodyTtsProviderDEEPGRAM   PostV1AgentBuildJSONBodyTtsProvider = "DEEPGRAM"
-	PostV1AgentBuildJSONBodyTtsProviderELEVENLABS PostV1AgentBuildJSONBodyTtsProvider = "ELEVENLABS"
-	PostV1AgentBuildJSONBodyTtsProviderFISHAUDIO  PostV1AgentBuildJSONBodyTtsProvider = "FISH_AUDIO"
-	PostV1AgentBuildJSONBodyTtsProviderOPENAI     PostV1AgentBuildJSONBodyTtsProvider = "OPENAI"
-	PostV1AgentBuildJSONBodyTtsProviderRIME       PostV1AgentBuildJSONBodyTtsProvider = "RIME"
-	PostV1AgentBuildJSONBodyTtsProviderSMALLEST   PostV1AgentBuildJSONBodyTtsProvider = "SMALLEST"
+	PostV1Agent201JSONResponseBodyDataTtsProviderASSEMBLYAI PostV1Agent201JSONResponseBodyDataTtsProvider = "ASSEMBLYAI"
+	PostV1Agent201JSONResponseBodyDataTtsProviderCARTESIA   PostV1Agent201JSONResponseBodyDataTtsProvider = "CARTESIA"
+	PostV1Agent201JSONResponseBodyDataTtsProviderDEEPGRAM   PostV1Agent201JSONResponseBodyDataTtsProvider = "DEEPGRAM"
+	PostV1Agent201JSONResponseBodyDataTtsProviderELEVENLABS PostV1Agent201JSONResponseBodyDataTtsProvider = "ELEVENLABS"
+	PostV1Agent201JSONResponseBodyDataTtsProviderFISHAUDIO  PostV1Agent201JSONResponseBodyDataTtsProvider = "FISH_AUDIO"
+	PostV1Agent201JSONResponseBodyDataTtsProviderOPENAI     PostV1Agent201JSONResponseBodyDataTtsProvider = "OPENAI"
+	PostV1Agent201JSONResponseBodyDataTtsProviderRIME       PostV1Agent201JSONResponseBodyDataTtsProvider = "RIME"
+	PostV1Agent201JSONResponseBodyDataTtsProviderSMALLEST   PostV1Agent201JSONResponseBodyDataTtsProvider = "SMALLEST"
 )
 
-// Valid indicates whether the value is a known member of the PostV1AgentBuildJSONBodyTtsProvider enum.
-func (e PostV1AgentBuildJSONBodyTtsProvider) Valid() bool {
+// Valid indicates whether the value is a known member of the PostV1Agent201JSONResponseBodyDataTtsProvider enum.
+func (e PostV1Agent201JSONResponseBodyDataTtsProvider) Valid() bool {
 	switch e {
-	case PostV1AgentBuildJSONBodyTtsProviderASSEMBLYAI:
+	case PostV1Agent201JSONResponseBodyDataTtsProviderASSEMBLYAI:
 		return true
-	case PostV1AgentBuildJSONBodyTtsProviderCARTESIA:
+	case PostV1Agent201JSONResponseBodyDataTtsProviderCARTESIA:
 		return true
-	case PostV1AgentBuildJSONBodyTtsProviderDEEPGRAM:
+	case PostV1Agent201JSONResponseBodyDataTtsProviderDEEPGRAM:
 		return true
-	case PostV1AgentBuildJSONBodyTtsProviderELEVENLABS:
+	case PostV1Agent201JSONResponseBodyDataTtsProviderELEVENLABS:
 		return true
-	case PostV1AgentBuildJSONBodyTtsProviderFISHAUDIO:
+	case PostV1Agent201JSONResponseBodyDataTtsProviderFISHAUDIO:
 		return true
-	case PostV1AgentBuildJSONBodyTtsProviderOPENAI:
+	case PostV1Agent201JSONResponseBodyDataTtsProviderOPENAI:
 		return true
-	case PostV1AgentBuildJSONBodyTtsProviderRIME:
+	case PostV1Agent201JSONResponseBodyDataTtsProviderRIME:
 		return true
-	case PostV1AgentBuildJSONBodyTtsProviderSMALLEST:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot.
-const (
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot = "FIX_AND_GO_LIVE"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotOFF          PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot = "OFF"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotPREPARE      PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot = "PREPARE"
-)
-
-// Valid indicates whether the value is a known member of the PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot enum.
-func (e PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot) Valid() bool {
-	switch e {
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotFIXANDGOLIVE:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotOFF:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotPREPARE:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive.
-const (
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive = "DEPLOY_SKIP_TESTS"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYTHENTEST  PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive = "DEPLOY_THEN_TEST"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLiveTESTTHENDEPLOY  PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive = "TEST_THEN_DEPLOY"
-)
-
-// Valid indicates whether the value is a known member of the PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive enum.
-func (e PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive) Valid() bool {
-	switch e {
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYSKIPTESTS:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLiveDEPLOYTHENTEST:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLiveTESTTHENDEPLOY:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive.
-const (
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_SKIP_TESTS"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveDEPLOYTHENTEST  PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive = "DEPLOY_THEN_TEST"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveTESTTHENDEPLOY  PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive = "TEST_THEN_DEPLOY"
-)
-
-// Valid indicates whether the value is a known member of the PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive enum.
-func (e PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive) Valid() bool {
-	switch e {
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveDEPLOYSKIPTESTS:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveDEPLOYTHENTEST:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLiveTESTTHENDEPLOY:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked.
-const (
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedCALLSETTINGS PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "CALL_SETTINGS"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedLANGUAGE     PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "LANGUAGE"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedLLMMODEL     PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "LLM_MODEL"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedOTHER        PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "OTHER"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedPROMPT       PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "PROMPT"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedSUBAGENTS    PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "SUB_AGENTS"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedTOOLS        PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "TOOLS"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedTRANSCRIBER  PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "TRANSCRIBER"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedTURNTAKING   PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "TURN_TAKING"
-	PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedVOICE        PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked = "VOICE"
-)
-
-// Valid indicates whether the value is a known member of the PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked enum.
-func (e PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked) Valid() bool {
-	switch e {
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedCALLSETTINGS:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedLANGUAGE:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedLLMMODEL:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedOTHER:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedPROMPT:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedSUBAGENTS:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedTOOLS:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedTRANSCRIBER:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedTURNTAKING:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataAutoimproveLockedVOICE:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for PostV1AgentBuild201JSONResponseBodyDataCapabilities.
-const (
-	PostV1AgentBuild201JSONResponseBodyDataCapabilitiesACCOUNTMANAGEMENT    PostV1AgentBuild201JSONResponseBodyDataCapabilities = "ACCOUNT_MANAGEMENT"
-	PostV1AgentBuild201JSONResponseBodyDataCapabilitiesAPPOINTMENTBOOKING   PostV1AgentBuild201JSONResponseBodyDataCapabilities = "APPOINTMENT_BOOKING"
-	PostV1AgentBuild201JSONResponseBodyDataCapabilitiesBILLINGANDPAYMENTS   PostV1AgentBuild201JSONResponseBodyDataCapabilities = "BILLING_AND_PAYMENTS"
-	PostV1AgentBuild201JSONResponseBodyDataCapabilitiesCALLROUTING          PostV1AgentBuild201JSONResponseBodyDataCapabilities = "CALL_ROUTING"
-	PostV1AgentBuild201JSONResponseBodyDataCapabilitiesCOLLECTIONS          PostV1AgentBuild201JSONResponseBodyDataCapabilities = "COLLECTIONS"
-	PostV1AgentBuild201JSONResponseBodyDataCapabilitiesFAQ                  PostV1AgentBuild201JSONResponseBodyDataCapabilities = "FAQ"
-	PostV1AgentBuild201JSONResponseBodyDataCapabilitiesIDENTITYVERIFICATION PostV1AgentBuild201JSONResponseBodyDataCapabilities = "IDENTITY_VERIFICATION"
-	PostV1AgentBuild201JSONResponseBodyDataCapabilitiesLEADQUALIFICATION    PostV1AgentBuild201JSONResponseBodyDataCapabilities = "LEAD_QUALIFICATION"
-	PostV1AgentBuild201JSONResponseBodyDataCapabilitiesORDERMANAGEMENT      PostV1AgentBuild201JSONResponseBodyDataCapabilities = "ORDER_MANAGEMENT"
-	PostV1AgentBuild201JSONResponseBodyDataCapabilitiesOUTBOUNDCALLING      PostV1AgentBuild201JSONResponseBodyDataCapabilities = "OUTBOUND_CALLING"
-	PostV1AgentBuild201JSONResponseBodyDataCapabilitiesTROUBLESHOOTING      PostV1AgentBuild201JSONResponseBodyDataCapabilities = "TROUBLESHOOTING"
-)
-
-// Valid indicates whether the value is a known member of the PostV1AgentBuild201JSONResponseBodyDataCapabilities enum.
-func (e PostV1AgentBuild201JSONResponseBodyDataCapabilities) Valid() bool {
-	switch e {
-	case PostV1AgentBuild201JSONResponseBodyDataCapabilitiesACCOUNTMANAGEMENT:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataCapabilitiesAPPOINTMENTBOOKING:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataCapabilitiesBILLINGANDPAYMENTS:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataCapabilitiesCALLROUTING:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataCapabilitiesCOLLECTIONS:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataCapabilitiesFAQ:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataCapabilitiesIDENTITYVERIFICATION:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataCapabilitiesLEADQUALIFICATION:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataCapabilitiesORDERMANAGEMENT:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataCapabilitiesOUTBOUNDCALLING:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataCapabilitiesTROUBLESHOOTING:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for PostV1AgentBuild201JSONResponseBodyDataIndustry.
-const (
-	PostV1AgentBuild201JSONResponseBodyDataIndustryAUTOMOTIVE            PostV1AgentBuild201JSONResponseBodyDataIndustry = "AUTOMOTIVE"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryDEBTCOLLECTION        PostV1AgentBuild201JSONResponseBodyDataIndustry = "DEBT_COLLECTION"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryEDUCATION             PostV1AgentBuild201JSONResponseBodyDataIndustry = "EDUCATION"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryFINANCIALSERVICES     PostV1AgentBuild201JSONResponseBodyDataIndustry = "FINANCIAL_SERVICES"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryHEALTHCARE            PostV1AgentBuild201JSONResponseBodyDataIndustry = "HEALTHCARE"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryHOMESERVICES          PostV1AgentBuild201JSONResponseBodyDataIndustry = "HOME_SERVICES"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryINSURANCE             PostV1AgentBuild201JSONResponseBodyDataIndustry = "INSURANCE"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryLOGISTICS             PostV1AgentBuild201JSONResponseBodyDataIndustry = "LOGISTICS"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryOTHER                 PostV1AgentBuild201JSONResponseBodyDataIndustry = "OTHER"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryPUBLICSECTOR          PostV1AgentBuild201JSONResponseBodyDataIndustry = "PUBLIC_SECTOR"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryRECRUITINGANDSTAFFING PostV1AgentBuild201JSONResponseBodyDataIndustry = "RECRUITING_AND_STAFFING"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryRESTAURANTS           PostV1AgentBuild201JSONResponseBodyDataIndustry = "RESTAURANTS"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryRETAIL                PostV1AgentBuild201JSONResponseBodyDataIndustry = "RETAIL"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryTECHNOLOGY            PostV1AgentBuild201JSONResponseBodyDataIndustry = "TECHNOLOGY"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryTELECOMMUNICATIONS    PostV1AgentBuild201JSONResponseBodyDataIndustry = "TELECOMMUNICATIONS"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryTRAVELANDHOSPITALITY  PostV1AgentBuild201JSONResponseBodyDataIndustry = "TRAVEL_AND_HOSPITALITY"
-	PostV1AgentBuild201JSONResponseBodyDataIndustryUTILITIES             PostV1AgentBuild201JSONResponseBodyDataIndustry = "UTILITIES"
-)
-
-// Valid indicates whether the value is a known member of the PostV1AgentBuild201JSONResponseBodyDataIndustry enum.
-func (e PostV1AgentBuild201JSONResponseBodyDataIndustry) Valid() bool {
-	switch e {
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryAUTOMOTIVE:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryDEBTCOLLECTION:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryEDUCATION:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryFINANCIALSERVICES:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryHEALTHCARE:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryHOMESERVICES:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryINSURANCE:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryLOGISTICS:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryOTHER:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryPUBLICSECTOR:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryRECRUITINGANDSTAFFING:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryRESTAURANTS:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryRETAIL:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryTECHNOLOGY:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryTELECOMMUNICATIONS:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryTRAVELANDHOSPITALITY:
-		return true
-	case PostV1AgentBuild201JSONResponseBodyDataIndustryUTILITIES:
+	case PostV1Agent201JSONResponseBodyDataTtsProviderSMALLEST:
 		return true
 	default:
 		return false
@@ -33865,6 +35197,195 @@ func (e GetV1AgentByAgentId200JSONResponseBodyDataIndustry) Valid() bool {
 	}
 }
 
+// Defines values for GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider.
+const (
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderANTHROPIC  GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "ANTHROPIC"
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderAWS        GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "AWS"
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderAZURE      GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "AZURE"
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderELEVENLABS GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "ELEVENLABS"
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderGOOGLE     GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "GOOGLE"
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderGROQ       GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "GROQ"
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderMETA       GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "META"
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderOPENAI     GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "OPENAI"
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderPHONIC     GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "PHONIC"
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderRIME       GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "RIME"
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderSMALLEST   GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "SMALLEST"
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderULTRAVOX   GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "ULTRAVOX"
+	GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderXAI        GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "XAI"
+)
+
+// Valid indicates whether the value is a known member of the GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider enum.
+func (e GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider) Valid() bool {
+	switch e {
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderANTHROPIC:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderAWS:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderAZURE:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderELEVENLABS:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderGOOGLE:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderGROQ:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderMETA:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderOPENAI:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderPHONIC:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderRIME:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderSMALLEST:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderULTRAVOX:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataLlmProviderXAI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1AgentByAgentId200JSONResponseBodyDataModalities.
+const (
+	GetV1AgentByAgentId200JSONResponseBodyDataModalitiesChat  GetV1AgentByAgentId200JSONResponseBodyDataModalities = "chat"
+	GetV1AgentByAgentId200JSONResponseBodyDataModalitiesVoice GetV1AgentByAgentId200JSONResponseBodyDataModalities = "voice"
+)
+
+// Valid indicates whether the value is a known member of the GetV1AgentByAgentId200JSONResponseBodyDataModalities enum.
+func (e GetV1AgentByAgentId200JSONResponseBodyDataModalities) Valid() bool {
+	switch e {
+	case GetV1AgentByAgentId200JSONResponseBodyDataModalitiesChat:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataModalitiesVoice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1AgentByAgentId200JSONResponseBodyDataProvider.
+const (
+	GetV1AgentByAgentId200JSONResponseBodyDataProviderBland             GetV1AgentByAgentId200JSONResponseBodyDataProvider = "bland"
+	GetV1AgentByAgentId200JSONResponseBodyDataProviderCustom            GetV1AgentByAgentId200JSONResponseBodyDataProvider = "custom"
+	GetV1AgentByAgentId200JSONResponseBodyDataProviderElevenlabs        GetV1AgentByAgentId200JSONResponseBodyDataProvider = "elevenlabs"
+	GetV1AgentByAgentId200JSONResponseBodyDataProviderGoogleCes         GetV1AgentByAgentId200JSONResponseBodyDataProvider = "google-ces"
+	GetV1AgentByAgentId200JSONResponseBodyDataProviderKore              GetV1AgentByAgentId200JSONResponseBodyDataProvider = "kore"
+	GetV1AgentByAgentId200JSONResponseBodyDataProviderLivekit           GetV1AgentByAgentId200JSONResponseBodyDataProvider = "livekit"
+	GetV1AgentByAgentId200JSONResponseBodyDataProviderLivekitSelfHosted GetV1AgentByAgentId200JSONResponseBodyDataProvider = "livekit-self-hosted"
+	GetV1AgentByAgentId200JSONResponseBodyDataProviderPipecatCloud      GetV1AgentByAgentId200JSONResponseBodyDataProvider = "pipecat-cloud"
+	GetV1AgentByAgentId200JSONResponseBodyDataProviderPipecatSelfHosted GetV1AgentByAgentId200JSONResponseBodyDataProvider = "pipecat-self-hosted"
+	GetV1AgentByAgentId200JSONResponseBodyDataProviderRetell            GetV1AgentByAgentId200JSONResponseBodyDataProvider = "retell"
+	GetV1AgentByAgentId200JSONResponseBodyDataProviderRoark             GetV1AgentByAgentId200JSONResponseBodyDataProvider = "roark"
+	GetV1AgentByAgentId200JSONResponseBodyDataProviderVapi              GetV1AgentByAgentId200JSONResponseBodyDataProvider = "vapi"
+)
+
+// Valid indicates whether the value is a known member of the GetV1AgentByAgentId200JSONResponseBodyDataProvider enum.
+func (e GetV1AgentByAgentId200JSONResponseBodyDataProvider) Valid() bool {
+	switch e {
+	case GetV1AgentByAgentId200JSONResponseBodyDataProviderBland:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataProviderCustom:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataProviderElevenlabs:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataProviderGoogleCes:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataProviderKore:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataProviderLivekit:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataProviderLivekitSelfHosted:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataProviderPipecatCloud:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataProviderPipecatSelfHosted:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataProviderRetell:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataProviderRoark:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataProviderVapi:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1AgentByAgentId200JSONResponseBodyDataSttProvider.
+const (
+	GetV1AgentByAgentId200JSONResponseBodyDataSttProviderAIRCAPS       GetV1AgentByAgentId200JSONResponseBodyDataSttProvider = "AIRCAPS"
+	GetV1AgentByAgentId200JSONResponseBodyDataSttProviderASSEMBLYAI    GetV1AgentByAgentId200JSONResponseBodyDataSttProvider = "ASSEMBLYAI"
+	GetV1AgentByAgentId200JSONResponseBodyDataSttProviderDEEPGRAM      GetV1AgentByAgentId200JSONResponseBodyDataSttProvider = "DEEPGRAM"
+	GetV1AgentByAgentId200JSONResponseBodyDataSttProviderELEVENLABS    GetV1AgentByAgentId200JSONResponseBodyDataSttProvider = "ELEVENLABS"
+	GetV1AgentByAgentId200JSONResponseBodyDataSttProviderOPENAIWHISPER GetV1AgentByAgentId200JSONResponseBodyDataSttProvider = "OPENAI_WHISPER"
+	GetV1AgentByAgentId200JSONResponseBodyDataSttProviderSMALLEST      GetV1AgentByAgentId200JSONResponseBodyDataSttProvider = "SMALLEST"
+	GetV1AgentByAgentId200JSONResponseBodyDataSttProviderSONIOX        GetV1AgentByAgentId200JSONResponseBodyDataSttProvider = "SONIOX"
+	GetV1AgentByAgentId200JSONResponseBodyDataSttProviderSPEECHMATICS  GetV1AgentByAgentId200JSONResponseBodyDataSttProvider = "SPEECHMATICS"
+)
+
+// Valid indicates whether the value is a known member of the GetV1AgentByAgentId200JSONResponseBodyDataSttProvider enum.
+func (e GetV1AgentByAgentId200JSONResponseBodyDataSttProvider) Valid() bool {
+	switch e {
+	case GetV1AgentByAgentId200JSONResponseBodyDataSttProviderAIRCAPS:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataSttProviderASSEMBLYAI:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataSttProviderDEEPGRAM:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataSttProviderELEVENLABS:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataSttProviderOPENAIWHISPER:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataSttProviderSMALLEST:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataSttProviderSONIOX:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataSttProviderSPEECHMATICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider.
+const (
+	GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderASSEMBLYAI GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "ASSEMBLYAI"
+	GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderCARTESIA   GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "CARTESIA"
+	GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderDEEPGRAM   GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "DEEPGRAM"
+	GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderELEVENLABS GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "ELEVENLABS"
+	GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderFISHAUDIO  GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "FISH_AUDIO"
+	GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderOPENAI     GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "OPENAI"
+	GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderRIME       GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "RIME"
+	GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderSMALLEST   GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "SMALLEST"
+)
+
+// Valid indicates whether the value is a known member of the GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider enum.
+func (e GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider) Valid() bool {
+	switch e {
+	case GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderASSEMBLYAI:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderCARTESIA:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderDEEPGRAM:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderELEVENLABS:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderFISHAUDIO:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderOPENAI:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderRIME:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderSMALLEST:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot.
 const (
 	PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotFIXANDGOLIVE PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot = "FIX_AND_GO_LIVE"
@@ -34072,6 +35593,615 @@ func (e PutV1AgentByAgentIdJSONBodyIndustry) Valid() bool {
 	case PutV1AgentByAgentIdJSONBodyIndustryTRAVELANDHOSPITALITY:
 		return true
 	case PutV1AgentByAgentIdJSONBodyIndustryUTILITIES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodyLlmProvider.
+const (
+	PutV1AgentByAgentIdJSONBodyLlmProviderANTHROPIC  PutV1AgentByAgentIdJSONBodyLlmProvider = "ANTHROPIC"
+	PutV1AgentByAgentIdJSONBodyLlmProviderAWS        PutV1AgentByAgentIdJSONBodyLlmProvider = "AWS"
+	PutV1AgentByAgentIdJSONBodyLlmProviderAZURE      PutV1AgentByAgentIdJSONBodyLlmProvider = "AZURE"
+	PutV1AgentByAgentIdJSONBodyLlmProviderELEVENLABS PutV1AgentByAgentIdJSONBodyLlmProvider = "ELEVENLABS"
+	PutV1AgentByAgentIdJSONBodyLlmProviderGOOGLE     PutV1AgentByAgentIdJSONBodyLlmProvider = "GOOGLE"
+	PutV1AgentByAgentIdJSONBodyLlmProviderGROQ       PutV1AgentByAgentIdJSONBodyLlmProvider = "GROQ"
+	PutV1AgentByAgentIdJSONBodyLlmProviderMETA       PutV1AgentByAgentIdJSONBodyLlmProvider = "META"
+	PutV1AgentByAgentIdJSONBodyLlmProviderOPENAI     PutV1AgentByAgentIdJSONBodyLlmProvider = "OPENAI"
+	PutV1AgentByAgentIdJSONBodyLlmProviderPHONIC     PutV1AgentByAgentIdJSONBodyLlmProvider = "PHONIC"
+	PutV1AgentByAgentIdJSONBodyLlmProviderRIME       PutV1AgentByAgentIdJSONBodyLlmProvider = "RIME"
+	PutV1AgentByAgentIdJSONBodyLlmProviderSMALLEST   PutV1AgentByAgentIdJSONBodyLlmProvider = "SMALLEST"
+	PutV1AgentByAgentIdJSONBodyLlmProviderULTRAVOX   PutV1AgentByAgentIdJSONBodyLlmProvider = "ULTRAVOX"
+	PutV1AgentByAgentIdJSONBodyLlmProviderXAI        PutV1AgentByAgentIdJSONBodyLlmProvider = "XAI"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodyLlmProvider enum.
+func (e PutV1AgentByAgentIdJSONBodyLlmProvider) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodyLlmProviderANTHROPIC:
+		return true
+	case PutV1AgentByAgentIdJSONBodyLlmProviderAWS:
+		return true
+	case PutV1AgentByAgentIdJSONBodyLlmProviderAZURE:
+		return true
+	case PutV1AgentByAgentIdJSONBodyLlmProviderELEVENLABS:
+		return true
+	case PutV1AgentByAgentIdJSONBodyLlmProviderGOOGLE:
+		return true
+	case PutV1AgentByAgentIdJSONBodyLlmProviderGROQ:
+		return true
+	case PutV1AgentByAgentIdJSONBodyLlmProviderMETA:
+		return true
+	case PutV1AgentByAgentIdJSONBodyLlmProviderOPENAI:
+		return true
+	case PutV1AgentByAgentIdJSONBodyLlmProviderPHONIC:
+		return true
+	case PutV1AgentByAgentIdJSONBodyLlmProviderRIME:
+		return true
+	case PutV1AgentByAgentIdJSONBodyLlmProviderSMALLEST:
+		return true
+	case PutV1AgentByAgentIdJSONBodyLlmProviderULTRAVOX:
+		return true
+	case PutV1AgentByAgentIdJSONBodyLlmProviderXAI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodyModalities.
+const (
+	PutV1AgentByAgentIdJSONBodyModalitiesCall  PutV1AgentByAgentIdJSONBodyModalities = "call"
+	PutV1AgentByAgentIdJSONBodyModalitiesChat  PutV1AgentByAgentIdJSONBodyModalities = "chat"
+	PutV1AgentByAgentIdJSONBodyModalitiesVoice PutV1AgentByAgentIdJSONBodyModalities = "voice"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodyModalities enum.
+func (e PutV1AgentByAgentIdJSONBodyModalities) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodyModalitiesCall:
+		return true
+	case PutV1AgentByAgentIdJSONBodyModalitiesChat:
+		return true
+	case PutV1AgentByAgentIdJSONBodyModalitiesVoice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodyProvider.
+const (
+	PutV1AgentByAgentIdJSONBodyProviderBland             PutV1AgentByAgentIdJSONBodyProvider = "bland"
+	PutV1AgentByAgentIdJSONBodyProviderCustom            PutV1AgentByAgentIdJSONBodyProvider = "custom"
+	PutV1AgentByAgentIdJSONBodyProviderElevenlabs        PutV1AgentByAgentIdJSONBodyProvider = "elevenlabs"
+	PutV1AgentByAgentIdJSONBodyProviderGoogleCes         PutV1AgentByAgentIdJSONBodyProvider = "google-ces"
+	PutV1AgentByAgentIdJSONBodyProviderKore              PutV1AgentByAgentIdJSONBodyProvider = "kore"
+	PutV1AgentByAgentIdJSONBodyProviderLivekit           PutV1AgentByAgentIdJSONBodyProvider = "livekit"
+	PutV1AgentByAgentIdJSONBodyProviderLivekitSelfHosted PutV1AgentByAgentIdJSONBodyProvider = "livekit-self-hosted"
+	PutV1AgentByAgentIdJSONBodyProviderPipecatCloud      PutV1AgentByAgentIdJSONBodyProvider = "pipecat-cloud"
+	PutV1AgentByAgentIdJSONBodyProviderPipecatSelfHosted PutV1AgentByAgentIdJSONBodyProvider = "pipecat-self-hosted"
+	PutV1AgentByAgentIdJSONBodyProviderRetell            PutV1AgentByAgentIdJSONBodyProvider = "retell"
+	PutV1AgentByAgentIdJSONBodyProviderRoark             PutV1AgentByAgentIdJSONBodyProvider = "roark"
+	PutV1AgentByAgentIdJSONBodyProviderVapi              PutV1AgentByAgentIdJSONBodyProvider = "vapi"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodyProvider enum.
+func (e PutV1AgentByAgentIdJSONBodyProvider) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodyProviderBland:
+		return true
+	case PutV1AgentByAgentIdJSONBodyProviderCustom:
+		return true
+	case PutV1AgentByAgentIdJSONBodyProviderElevenlabs:
+		return true
+	case PutV1AgentByAgentIdJSONBodyProviderGoogleCes:
+		return true
+	case PutV1AgentByAgentIdJSONBodyProviderKore:
+		return true
+	case PutV1AgentByAgentIdJSONBodyProviderLivekit:
+		return true
+	case PutV1AgentByAgentIdJSONBodyProviderLivekitSelfHosted:
+		return true
+	case PutV1AgentByAgentIdJSONBodyProviderPipecatCloud:
+		return true
+	case PutV1AgentByAgentIdJSONBodyProviderPipecatSelfHosted:
+		return true
+	case PutV1AgentByAgentIdJSONBodyProviderRetell:
+		return true
+	case PutV1AgentByAgentIdJSONBodyProviderRoark:
+		return true
+	case PutV1AgentByAgentIdJSONBodyProviderVapi:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseAIRPORT         PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise = "AIRPORT"
+	PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseCHILDRENPLAYING PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise = "CHILDREN_PLAYING"
+	PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseCITY            PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise = "CITY"
+	PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseCOFFEESHOP      PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise = "COFFEE_SHOP"
+	PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseCONSTRUCTION    PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise = "CONSTRUCTION"
+	PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseCRYINGBABY      PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise = "CRYING_BABY"
+	PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseDRIVING         PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise = "DRIVING"
+	PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseLIBRARY         PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise = "LIBRARY"
+	PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseNONE            PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise = "NONE"
+	PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseOFFICE          PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise = "OFFICE"
+	PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseTHUNDERSTORM    PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise = "THUNDERSTORM"
+	PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseTRAIN           PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise = "TRAIN"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseAIRPORT:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseCHILDRENPLAYING:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseCITY:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseCOFFEESHOP:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseCONSTRUCTION:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseCRYINGBABY:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseDRIVING:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseLIBRARY:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseNONE:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseOFFICE:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseTHUNDERSTORM:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsBackgroundNoiseTRAIN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsDeviceToolSourceAGENT  PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource = "AGENT"
+	PutV1AgentByAgentIdJSONBodySettingsDeviceToolSourceDEVICE PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource = "DEVICE"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsDeviceToolSourceAGENT:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsDeviceToolSourceDEVICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsFirstMessageModePLAYAUDIO     PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode = "PLAY_AUDIO"
+	PutV1AgentByAgentIdJSONBodySettingsFirstMessageModeSPEAKTEXT     PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode = "SPEAK_TEXT"
+	PutV1AgentByAgentIdJSONBodySettingsFirstMessageModeWAITFORCALLER PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode = "WAIT_FOR_CALLER"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsFirstMessageModePLAYAUDIO:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsFirstMessageModeSPEAKTEXT:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsFirstMessageModeWAITFORCALLER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsInterruptionMode.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsInterruptionModeALLOW PutV1AgentByAgentIdJSONBodySettingsInterruptionMode = "ALLOW"
+	PutV1AgentByAgentIdJSONBodySettingsInterruptionModeBLOCK PutV1AgentByAgentIdJSONBodySettingsInterruptionMode = "BLOCK"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsInterruptionMode enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsInterruptionMode) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsInterruptionModeALLOW:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsInterruptionModeBLOCK:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsModalities.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsModalitiesCall  PutV1AgentByAgentIdJSONBodySettingsModalities = "call"
+	PutV1AgentByAgentIdJSONBodySettingsModalitiesChat  PutV1AgentByAgentIdJSONBodySettingsModalities = "chat"
+	PutV1AgentByAgentIdJSONBodySettingsModalitiesVoice PutV1AgentByAgentIdJSONBodySettingsModalities = "voice"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsModalities enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsModalities) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsModalitiesCall:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsModalitiesChat:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsModalitiesVoice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsHistory.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsHistoryNONE   PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsHistory = "NONE"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsHistorySHARED PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsHistory = "SHARED"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsHistory enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsHistory) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsHistoryNONE:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsHistorySHARED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0Main PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0 = "main"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0 enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0Main:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0Main PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0 = "main"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0 enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0Main:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderANTHROPIC  PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "ANTHROPIC"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderAWS        PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "AWS"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderAZURE      PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "AZURE"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderELEVENLABS PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "ELEVENLABS"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderGOOGLE     PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "GOOGLE"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderGROQ       PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "GROQ"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderMETA       PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "META"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderOPENAI     PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "OPENAI"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderPHONIC     PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "PHONIC"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderRIME       PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "RIME"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderSMALLEST   PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "SMALLEST"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderULTRAVOX   PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "ULTRAVOX"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderXAI        PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider = "XAI"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderANTHROPIC:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderAWS:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderAZURE:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderELEVENLABS:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderGOOGLE:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderGROQ:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderMETA:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderOPENAI:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderPHONIC:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderRIME:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderSMALLEST:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderULTRAVOX:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProviderXAI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderAIRCAPS       PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider = "AIRCAPS"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderASSEMBLYAI    PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider = "ASSEMBLYAI"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderDEEPGRAM      PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider = "DEEPGRAM"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderELEVENLABS    PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider = "ELEVENLABS"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderOPENAIWHISPER PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider = "OPENAI_WHISPER"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderSMALLEST      PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider = "SMALLEST"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderSONIOX        PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider = "SONIOX"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderSPEECHMATICS  PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider = "SPEECHMATICS"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderAIRCAPS:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderASSEMBLYAI:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderDEEPGRAM:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderELEVENLABS:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderOPENAIWHISPER:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderSMALLEST:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderSONIOX:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProviderSPEECHMATICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttTurnDetectionPipeline PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection = "pipeline"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttTurnDetectionProvider PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection = "provider"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttTurnDetectionPipeline:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttTurnDetectionProvider:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderASSEMBLYAI PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "ASSEMBLYAI"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderCARTESIA   PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "CARTESIA"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderDEEPGRAM   PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "DEEPGRAM"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderELEVENLABS PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "ELEVENLABS"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderFISHAUDIO  PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "FISH_AUDIO"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderOPENAI     PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "OPENAI"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderRIME       PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "RIME"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderSMALLEST   PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider = "SMALLEST"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderASSEMBLYAI:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderCARTESIA:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderDEEPGRAM:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderELEVENLABS:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderFISHAUDIO:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderOPENAI:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderRIME:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProviderSMALLEST:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0Type.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TypeCASCADE PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0Type = "CASCADE"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0Type enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0Type) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TypeCASCADE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortHigh   PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort = "high"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortLow    PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort = "low"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortMedium PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortHigh:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortLow:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffortMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderANTHROPIC  PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "ANTHROPIC"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderAWS        PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "AWS"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderAZURE      PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "AZURE"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderELEVENLABS PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "ELEVENLABS"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderGOOGLE     PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "GOOGLE"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderGROQ       PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "GROQ"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderMETA       PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "META"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderOPENAI     PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "OPENAI"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderPHONIC     PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "PHONIC"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderRIME       PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "RIME"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderSMALLEST   PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "SMALLEST"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderULTRAVOX   PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "ULTRAVOX"
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderXAI        PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider = "XAI"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderANTHROPIC:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderAWS:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderAZURE:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderELEVENLABS:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderGOOGLE:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderGROQ:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderMETA:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderOPENAI:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderPHONIC:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderRIME:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderSMALLEST:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderULTRAVOX:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProviderXAI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1Type.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1TypeSPEECHTOSPEECH PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1Type = "SPEECH_TO_SPEECH"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1Type enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1Type) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1TypeSPEECHTOSPEECH:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySttProvider.
+const (
+	PutV1AgentByAgentIdJSONBodySttProviderAIRCAPS       PutV1AgentByAgentIdJSONBodySttProvider = "AIRCAPS"
+	PutV1AgentByAgentIdJSONBodySttProviderASSEMBLYAI    PutV1AgentByAgentIdJSONBodySttProvider = "ASSEMBLYAI"
+	PutV1AgentByAgentIdJSONBodySttProviderDEEPGRAM      PutV1AgentByAgentIdJSONBodySttProvider = "DEEPGRAM"
+	PutV1AgentByAgentIdJSONBodySttProviderELEVENLABS    PutV1AgentByAgentIdJSONBodySttProvider = "ELEVENLABS"
+	PutV1AgentByAgentIdJSONBodySttProviderOPENAIWHISPER PutV1AgentByAgentIdJSONBodySttProvider = "OPENAI_WHISPER"
+	PutV1AgentByAgentIdJSONBodySttProviderSMALLEST      PutV1AgentByAgentIdJSONBodySttProvider = "SMALLEST"
+	PutV1AgentByAgentIdJSONBodySttProviderSONIOX        PutV1AgentByAgentIdJSONBodySttProvider = "SONIOX"
+	PutV1AgentByAgentIdJSONBodySttProviderSPEECHMATICS  PutV1AgentByAgentIdJSONBodySttProvider = "SPEECHMATICS"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySttProvider enum.
+func (e PutV1AgentByAgentIdJSONBodySttProvider) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySttProviderAIRCAPS:
+		return true
+	case PutV1AgentByAgentIdJSONBodySttProviderASSEMBLYAI:
+		return true
+	case PutV1AgentByAgentIdJSONBodySttProviderDEEPGRAM:
+		return true
+	case PutV1AgentByAgentIdJSONBodySttProviderELEVENLABS:
+		return true
+	case PutV1AgentByAgentIdJSONBodySttProviderOPENAIWHISPER:
+		return true
+	case PutV1AgentByAgentIdJSONBodySttProviderSMALLEST:
+		return true
+	case PutV1AgentByAgentIdJSONBodySttProviderSONIOX:
+		return true
+	case PutV1AgentByAgentIdJSONBodySttProviderSPEECHMATICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodyTtsProvider.
+const (
+	PutV1AgentByAgentIdJSONBodyTtsProviderASSEMBLYAI PutV1AgentByAgentIdJSONBodyTtsProvider = "ASSEMBLYAI"
+	PutV1AgentByAgentIdJSONBodyTtsProviderCARTESIA   PutV1AgentByAgentIdJSONBodyTtsProvider = "CARTESIA"
+	PutV1AgentByAgentIdJSONBodyTtsProviderDEEPGRAM   PutV1AgentByAgentIdJSONBodyTtsProvider = "DEEPGRAM"
+	PutV1AgentByAgentIdJSONBodyTtsProviderELEVENLABS PutV1AgentByAgentIdJSONBodyTtsProvider = "ELEVENLABS"
+	PutV1AgentByAgentIdJSONBodyTtsProviderFISHAUDIO  PutV1AgentByAgentIdJSONBodyTtsProvider = "FISH_AUDIO"
+	PutV1AgentByAgentIdJSONBodyTtsProviderOPENAI     PutV1AgentByAgentIdJSONBodyTtsProvider = "OPENAI"
+	PutV1AgentByAgentIdJSONBodyTtsProviderRIME       PutV1AgentByAgentIdJSONBodyTtsProvider = "RIME"
+	PutV1AgentByAgentIdJSONBodyTtsProviderSMALLEST   PutV1AgentByAgentIdJSONBodyTtsProvider = "SMALLEST"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodyTtsProvider enum.
+func (e PutV1AgentByAgentIdJSONBodyTtsProvider) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodyTtsProviderASSEMBLYAI:
+		return true
+	case PutV1AgentByAgentIdJSONBodyTtsProviderCARTESIA:
+		return true
+	case PutV1AgentByAgentIdJSONBodyTtsProviderDEEPGRAM:
+		return true
+	case PutV1AgentByAgentIdJSONBodyTtsProviderELEVENLABS:
+		return true
+	case PutV1AgentByAgentIdJSONBodyTtsProviderFISHAUDIO:
+		return true
+	case PutV1AgentByAgentIdJSONBodyTtsProviderOPENAI:
+		return true
+	case PutV1AgentByAgentIdJSONBodyTtsProviderRIME:
+		return true
+	case PutV1AgentByAgentIdJSONBodyTtsProviderSMALLEST:
 		return true
 	default:
 		return false
@@ -34291,6 +36421,195 @@ func (e PutV1AgentByAgentId200JSONResponseBodyDataIndustry) Valid() bool {
 	}
 }
 
+// Defines values for PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider.
+const (
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderANTHROPIC  PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "ANTHROPIC"
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderAWS        PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "AWS"
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderAZURE      PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "AZURE"
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderELEVENLABS PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "ELEVENLABS"
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderGOOGLE     PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "GOOGLE"
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderGROQ       PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "GROQ"
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderMETA       PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "META"
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderOPENAI     PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "OPENAI"
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderPHONIC     PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "PHONIC"
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderRIME       PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "RIME"
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderSMALLEST   PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "SMALLEST"
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderULTRAVOX   PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "ULTRAVOX"
+	PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderXAI        PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider = "XAI"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider enum.
+func (e PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderANTHROPIC:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderAWS:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderAZURE:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderELEVENLABS:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderGOOGLE:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderGROQ:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderMETA:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderOPENAI:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderPHONIC:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderRIME:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderSMALLEST:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderULTRAVOX:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataLlmProviderXAI:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentId200JSONResponseBodyDataModalities.
+const (
+	PutV1AgentByAgentId200JSONResponseBodyDataModalitiesChat  PutV1AgentByAgentId200JSONResponseBodyDataModalities = "chat"
+	PutV1AgentByAgentId200JSONResponseBodyDataModalitiesVoice PutV1AgentByAgentId200JSONResponseBodyDataModalities = "voice"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentId200JSONResponseBodyDataModalities enum.
+func (e PutV1AgentByAgentId200JSONResponseBodyDataModalities) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentId200JSONResponseBodyDataModalitiesChat:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataModalitiesVoice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentId200JSONResponseBodyDataProvider.
+const (
+	PutV1AgentByAgentId200JSONResponseBodyDataProviderBland             PutV1AgentByAgentId200JSONResponseBodyDataProvider = "bland"
+	PutV1AgentByAgentId200JSONResponseBodyDataProviderCustom            PutV1AgentByAgentId200JSONResponseBodyDataProvider = "custom"
+	PutV1AgentByAgentId200JSONResponseBodyDataProviderElevenlabs        PutV1AgentByAgentId200JSONResponseBodyDataProvider = "elevenlabs"
+	PutV1AgentByAgentId200JSONResponseBodyDataProviderGoogleCes         PutV1AgentByAgentId200JSONResponseBodyDataProvider = "google-ces"
+	PutV1AgentByAgentId200JSONResponseBodyDataProviderKore              PutV1AgentByAgentId200JSONResponseBodyDataProvider = "kore"
+	PutV1AgentByAgentId200JSONResponseBodyDataProviderLivekit           PutV1AgentByAgentId200JSONResponseBodyDataProvider = "livekit"
+	PutV1AgentByAgentId200JSONResponseBodyDataProviderLivekitSelfHosted PutV1AgentByAgentId200JSONResponseBodyDataProvider = "livekit-self-hosted"
+	PutV1AgentByAgentId200JSONResponseBodyDataProviderPipecatCloud      PutV1AgentByAgentId200JSONResponseBodyDataProvider = "pipecat-cloud"
+	PutV1AgentByAgentId200JSONResponseBodyDataProviderPipecatSelfHosted PutV1AgentByAgentId200JSONResponseBodyDataProvider = "pipecat-self-hosted"
+	PutV1AgentByAgentId200JSONResponseBodyDataProviderRetell            PutV1AgentByAgentId200JSONResponseBodyDataProvider = "retell"
+	PutV1AgentByAgentId200JSONResponseBodyDataProviderRoark             PutV1AgentByAgentId200JSONResponseBodyDataProvider = "roark"
+	PutV1AgentByAgentId200JSONResponseBodyDataProviderVapi              PutV1AgentByAgentId200JSONResponseBodyDataProvider = "vapi"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentId200JSONResponseBodyDataProvider enum.
+func (e PutV1AgentByAgentId200JSONResponseBodyDataProvider) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentId200JSONResponseBodyDataProviderBland:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataProviderCustom:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataProviderElevenlabs:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataProviderGoogleCes:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataProviderKore:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataProviderLivekit:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataProviderLivekitSelfHosted:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataProviderPipecatCloud:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataProviderPipecatSelfHosted:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataProviderRetell:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataProviderRoark:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataProviderVapi:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentId200JSONResponseBodyDataSttProvider.
+const (
+	PutV1AgentByAgentId200JSONResponseBodyDataSttProviderAIRCAPS       PutV1AgentByAgentId200JSONResponseBodyDataSttProvider = "AIRCAPS"
+	PutV1AgentByAgentId200JSONResponseBodyDataSttProviderASSEMBLYAI    PutV1AgentByAgentId200JSONResponseBodyDataSttProvider = "ASSEMBLYAI"
+	PutV1AgentByAgentId200JSONResponseBodyDataSttProviderDEEPGRAM      PutV1AgentByAgentId200JSONResponseBodyDataSttProvider = "DEEPGRAM"
+	PutV1AgentByAgentId200JSONResponseBodyDataSttProviderELEVENLABS    PutV1AgentByAgentId200JSONResponseBodyDataSttProvider = "ELEVENLABS"
+	PutV1AgentByAgentId200JSONResponseBodyDataSttProviderOPENAIWHISPER PutV1AgentByAgentId200JSONResponseBodyDataSttProvider = "OPENAI_WHISPER"
+	PutV1AgentByAgentId200JSONResponseBodyDataSttProviderSMALLEST      PutV1AgentByAgentId200JSONResponseBodyDataSttProvider = "SMALLEST"
+	PutV1AgentByAgentId200JSONResponseBodyDataSttProviderSONIOX        PutV1AgentByAgentId200JSONResponseBodyDataSttProvider = "SONIOX"
+	PutV1AgentByAgentId200JSONResponseBodyDataSttProviderSPEECHMATICS  PutV1AgentByAgentId200JSONResponseBodyDataSttProvider = "SPEECHMATICS"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentId200JSONResponseBodyDataSttProvider enum.
+func (e PutV1AgentByAgentId200JSONResponseBodyDataSttProvider) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentId200JSONResponseBodyDataSttProviderAIRCAPS:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataSttProviderASSEMBLYAI:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataSttProviderDEEPGRAM:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataSttProviderELEVENLABS:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataSttProviderOPENAIWHISPER:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataSttProviderSMALLEST:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataSttProviderSONIOX:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataSttProviderSPEECHMATICS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider.
+const (
+	PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderASSEMBLYAI PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "ASSEMBLYAI"
+	PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderCARTESIA   PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "CARTESIA"
+	PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderDEEPGRAM   PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "DEEPGRAM"
+	PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderELEVENLABS PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "ELEVENLABS"
+	PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderFISHAUDIO  PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "FISH_AUDIO"
+	PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderOPENAI     PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "OPENAI"
+	PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderRIME       PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "RIME"
+	PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderSMALLEST   PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider = "SMALLEST"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider enum.
+func (e PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderASSEMBLYAI:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderCARTESIA:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderDEEPGRAM:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderELEVENLABS:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderFISHAUDIO:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderOPENAI:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderRIME:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderSMALLEST:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1AutoimproveJobByJobIdAnswer200JSONResponseBodyDataAccepted.
 const (
 	PostV1AutoimproveJobByJobIdAnswer200JSONResponseBodyDataAcceptedTrue PostV1AutoimproveJobByJobIdAnswer200JSONResponseBodyDataAccepted = true
@@ -34459,6 +36778,24 @@ func (e GetV1CallParamsExcludeHiddenRuns) Valid() bool {
 	}
 }
 
+// Defines values for GetV1Call200JSONResponseBodyDataAgentsModelsSource.
+const (
+	GetV1Call200JSONResponseBodyDataAgentsModelsSourceREPORTED GetV1Call200JSONResponseBodyDataAgentsModelsSource = "REPORTED"
+	GetV1Call200JSONResponseBodyDataAgentsModelsSourceVERSION  GetV1Call200JSONResponseBodyDataAgentsModelsSource = "VERSION"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Call200JSONResponseBodyDataAgentsModelsSource enum.
+func (e GetV1Call200JSONResponseBodyDataAgentsModelsSource) Valid() bool {
+	switch e {
+	case GetV1Call200JSONResponseBodyDataAgentsModelsSourceREPORTED:
+		return true
+	case GetV1Call200JSONResponseBodyDataAgentsModelsSourceVERSION:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1Call200JSONResponseBodyDataCallDirection.
 const (
 	GetV1Call200JSONResponseBodyDataCallDirectionINBOUND  GetV1Call200JSONResponseBodyDataCallDirection = "INBOUND"
@@ -34612,6 +36949,24 @@ func (e GetV1Call200JSONResponseBodyDataStatus) Valid() bool {
 	}
 }
 
+// Defines values for PostV1Call200JSONResponseBodyDataAgentsModelsSource.
+const (
+	PostV1Call200JSONResponseBodyDataAgentsModelsSourceREPORTED PostV1Call200JSONResponseBodyDataAgentsModelsSource = "REPORTED"
+	PostV1Call200JSONResponseBodyDataAgentsModelsSourceVERSION  PostV1Call200JSONResponseBodyDataAgentsModelsSource = "VERSION"
+)
+
+// Valid indicates whether the value is a known member of the PostV1Call200JSONResponseBodyDataAgentsModelsSource enum.
+func (e PostV1Call200JSONResponseBodyDataAgentsModelsSource) Valid() bool {
+	switch e {
+	case PostV1Call200JSONResponseBodyDataAgentsModelsSourceREPORTED:
+		return true
+	case PostV1Call200JSONResponseBodyDataAgentsModelsSourceVERSION:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1Call200JSONResponseBodyDataCallDirection.
 const (
 	PostV1Call200JSONResponseBodyDataCallDirectionINBOUND  PostV1Call200JSONResponseBodyDataCallDirection = "INBOUND"
@@ -34660,6 +37015,24 @@ const (
 func (e DeleteV1CallByCallId200JSONResponseBodyDataDeleted) Valid() bool {
 	switch e {
 	case DeleteV1CallByCallId200JSONResponseBodyDataDeletedTrue:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSource.
+const (
+	GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSourceREPORTED GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSource = "REPORTED"
+	GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSourceVERSION  GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSource = "VERSION"
+)
+
+// Valid indicates whether the value is a known member of the GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSource enum.
+func (e GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSource) Valid() bool {
+	switch e {
+	case GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSourceREPORTED:
+		return true
+	case GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSourceVERSION:
 		return true
 	default:
 		return false
@@ -35290,6 +37663,24 @@ func (e GetV1ChatParamsSortDirection) Valid() bool {
 	}
 }
 
+// Defines values for GetV1Chat200JSONResponseBodyDataAgentsModelsSource.
+const (
+	GetV1Chat200JSONResponseBodyDataAgentsModelsSourceREPORTED GetV1Chat200JSONResponseBodyDataAgentsModelsSource = "REPORTED"
+	GetV1Chat200JSONResponseBodyDataAgentsModelsSourceVERSION  GetV1Chat200JSONResponseBodyDataAgentsModelsSource = "VERSION"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Chat200JSONResponseBodyDataAgentsModelsSource enum.
+func (e GetV1Chat200JSONResponseBodyDataAgentsModelsSource) Valid() bool {
+	switch e {
+	case GetV1Chat200JSONResponseBodyDataAgentsModelsSourceREPORTED:
+		return true
+	case GetV1Chat200JSONResponseBodyDataAgentsModelsSourceVERSION:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1Chat200JSONResponseBodyDataStatus.
 const (
 	GetV1Chat200JSONResponseBodyDataStatusENDED      GetV1Chat200JSONResponseBodyDataStatus = "ENDED"
@@ -35311,6 +37702,24 @@ func (e GetV1Chat200JSONResponseBodyDataStatus) Valid() bool {
 	}
 }
 
+// Defines values for PostV1Chat200JSONResponseBodyDataAgentsModelsSource.
+const (
+	PostV1Chat200JSONResponseBodyDataAgentsModelsSourceREPORTED PostV1Chat200JSONResponseBodyDataAgentsModelsSource = "REPORTED"
+	PostV1Chat200JSONResponseBodyDataAgentsModelsSourceVERSION  PostV1Chat200JSONResponseBodyDataAgentsModelsSource = "VERSION"
+)
+
+// Valid indicates whether the value is a known member of the PostV1Chat200JSONResponseBodyDataAgentsModelsSource enum.
+func (e PostV1Chat200JSONResponseBodyDataAgentsModelsSource) Valid() bool {
+	switch e {
+	case PostV1Chat200JSONResponseBodyDataAgentsModelsSourceREPORTED:
+		return true
+	case PostV1Chat200JSONResponseBodyDataAgentsModelsSourceVERSION:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1Chat200JSONResponseBodyDataStatus.
 const (
 	PostV1Chat200JSONResponseBodyDataStatusENDED      PostV1Chat200JSONResponseBodyDataStatus = "ENDED"
@@ -35326,6 +37735,24 @@ func (e PostV1Chat200JSONResponseBodyDataStatus) Valid() bool {
 	case PostV1Chat200JSONResponseBodyDataStatusINPROGRESS:
 		return true
 	case PostV1Chat200JSONResponseBodyDataStatusPENDING:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1ChatById200JSONResponseBodyDataAgentsModelsSource.
+const (
+	GetV1ChatById200JSONResponseBodyDataAgentsModelsSourceREPORTED GetV1ChatById200JSONResponseBodyDataAgentsModelsSource = "REPORTED"
+	GetV1ChatById200JSONResponseBodyDataAgentsModelsSourceVERSION  GetV1ChatById200JSONResponseBodyDataAgentsModelsSource = "VERSION"
+)
+
+// Valid indicates whether the value is a known member of the GetV1ChatById200JSONResponseBodyDataAgentsModelsSource enum.
+func (e GetV1ChatById200JSONResponseBodyDataAgentsModelsSource) Valid() bool {
+	switch e {
+	case GetV1ChatById200JSONResponseBodyDataAgentsModelsSourceREPORTED:
+		return true
+	case GetV1ChatById200JSONResponseBodyDataAgentsModelsSourceVERSION:
 		return true
 	default:
 		return false
@@ -41621,19 +44048,64 @@ type AgentConfig struct {
 	JobDescription *string         `json:"jobDescription,omitempty"`
 	Kind           AgentConfigKind `json:"kind"`
 	KnowledgeBases *[]string       `json:"knowledgeBases,omitempty"`
+	Language       *string         `json:"language,omitempty"`
 	Llm            *struct {
 		Model    string                 `json:"model"`
 		Provider AgentConfigLlmProvider `json:"provider"`
 	} `json:"llm,omitempty"`
-	Modalities *[]AgentConfigModalities `json:"modalities,omitempty"`
-	Name       string                   `json:"name"`
-	Prompt     *string                  `json:"prompt,omitempty"`
-	Provider   *AgentConfigProvider     `json:"provider,omitempty"`
-	Stt        *struct {
+	Modalities   *[]AgentConfigModalities `json:"modalities,omitempty"`
+	Name         string                   `json:"name"`
+	Prompt       *string                  `json:"prompt,omitempty"`
+	Provider     *AgentConfigProvider     `json:"provider,omitempty"`
+	SetUpMetrics *bool                    `json:"setUpMetrics,omitempty"`
+	SetUpTests   *bool                    `json:"setUpTests,omitempty"`
+	Settings     *struct {
+		BackgroundNoise              *AgentConfigSettingsBackgroundNoise  `json:"backgroundNoise,omitempty"`
+		BackgroundNoiseUrl           *string                              `json:"backgroundNoiseUrl,omitempty"`
+		BackgroundNoiseVolume        *float64                             `json:"backgroundNoiseVolume,omitempty"`
+		CallMaxDurationSeconds       *int                                 `json:"callMaxDurationSeconds,omitempty"`
+		CallSilenceTimeoutSeconds    *int                                 `json:"callSilenceTimeoutSeconds,omitempty"`
+		ChatInactivityTimeoutSeconds *int                                 `json:"chatInactivityTimeoutSeconds,omitempty"`
+		ChatMaxDurationSeconds       *int                                 `json:"chatMaxDurationSeconds,omitempty"`
+		DeviceToolSource             *AgentConfigSettingsDeviceToolSource `json:"deviceToolSource,omitempty"`
+		EndCallGoodbyeMessage        *string                              `json:"endCallGoodbyeMessage,omitempty"`
+		EndDetectionPhrases          *[]string                            `json:"endDetectionPhrases,omitempty"`
+		EndDetectionReasons          *[]string                            `json:"endDetectionReasons,omitempty"`
+		FirstMessage                 *string                              `json:"firstMessage,omitempty"`
+		FirstMessageAudioUrl         *string                              `json:"firstMessageAudioUrl,omitempty"`
+		FirstMessageMode             *AgentConfigSettingsFirstMessageMode `json:"firstMessageMode,omitempty"`
+		IdleMaxCount                 *int                                 `json:"idleMaxCount,omitempty"`
+		IdleMessages                 *[]string                            `json:"idleMessages,omitempty"`
+		IdleTimeoutSeconds           *int                                 `json:"idleTimeoutSeconds,omitempty"`
+		InterruptionMode             *AgentConfigSettingsInterruptionMode `json:"interruptionMode,omitempty"`
+		KnowledgeBases               *[]string                            `json:"knowledgeBases,omitempty"`
+		Language                     *string                              `json:"language,omitempty"`
+		Modalities                   *[]AgentConfigSettingsModalities     `json:"modalities,omitempty"`
+		SubAgents                    *[]struct {
+			Handoffs *[]struct {
+				Description string                                       `json:"description"`
+				History     *AgentConfigSettingsSubAgentsHandoffsHistory `json:"history,omitempty"`
+				Note        *string                                      `json:"note,omitempty"`
+				Once        *bool                                        `json:"once,omitempty"`
+				To          string                                       `json:"to"`
+			} `json:"handoffs,omitempty"`
+			IsInitial    *bool                                               `json:"isInitial,omitempty"`
+			Key          string                                              `json:"key"`
+			ModelConfigs *[]AgentConfig_Settings_SubAgents_ModelConfigs_Item `json:"modelConfigs,omitempty"`
+			Name         *string                                             `json:"name,omitempty"`
+			SystemPrompt *string                                             `json:"systemPrompt,omitempty"`
+			Tools        *[]string                                           `json:"tools,omitempty"`
+		} `json:"subAgents,omitempty"`
+		VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs,omitempty"`
+		VadStartSecs      *float64 `json:"vadStartSecs,omitempty"`
+		VadStopSecs       *float64 `json:"vadStopSecs,omitempty"`
+	} `json:"settings,omitempty"`
+	Stt *struct {
 		Model    string                 `json:"model"`
 		Provider AgentConfigSttProvider `json:"provider"`
 	} `json:"stt,omitempty"`
-	Tts *struct {
+	Tools *[]string `json:"tools,omitempty"`
+	Tts   *struct {
 		Model    *string                `json:"model,omitempty"`
 		Provider AgentConfigTtsProvider `json:"provider"`
 		VoiceId  string                 `json:"voiceId"`
@@ -41667,6 +44139,94 @@ type AgentConfigModalities string
 
 // AgentConfigProvider defines model for AgentConfig.Provider.
 type AgentConfigProvider string
+
+// AgentConfigSettingsBackgroundNoise defines model for AgentConfig.Settings.BackgroundNoise.
+type AgentConfigSettingsBackgroundNoise string
+
+// AgentConfigSettingsDeviceToolSource defines model for AgentConfig.Settings.DeviceToolSource.
+type AgentConfigSettingsDeviceToolSource string
+
+// AgentConfigSettingsFirstMessageMode defines model for AgentConfig.Settings.FirstMessageMode.
+type AgentConfigSettingsFirstMessageMode string
+
+// AgentConfigSettingsInterruptionMode defines model for AgentConfig.Settings.InterruptionMode.
+type AgentConfigSettingsInterruptionMode string
+
+// AgentConfigSettingsModalities defines model for AgentConfig.Settings.Modalities.
+type AgentConfigSettingsModalities string
+
+// AgentConfigSettingsSubAgentsHandoffsHistory defines model for AgentConfig.Settings.SubAgents.Handoffs.History.
+type AgentConfigSettingsSubAgentsHandoffsHistory string
+
+// AgentConfigSettingsSubAgentsModelConfigs0 defines model for AgentConfig.Settings.SubAgents.ModelConfigs.0.
+type AgentConfigSettingsSubAgentsModelConfigs0 struct {
+	Llm []struct {
+		MaxTokens   *int                                                 `json:"maxTokens,omitempty"`
+		Model       string                                               `json:"model"`
+		Provider    AgentConfigSettingsSubAgentsModelConfigs0LlmProvider `json:"provider"`
+		Temperature *float64                                             `json:"temperature,omitempty"`
+	} `json:"llm"`
+	Stt []struct {
+		EndpointingMs *int                                                       `json:"endpointingMs,omitempty"`
+		Keyterms      *[]string                                                  `json:"keyterms,omitempty"`
+		Model         string                                                     `json:"model"`
+		Provider      AgentConfigSettingsSubAgentsModelConfigs0SttProvider       `json:"provider"`
+		SmartFormat   *bool                                                      `json:"smartFormat,omitempty"`
+		TurnDetection *AgentConfigSettingsSubAgentsModelConfigs0SttTurnDetection `json:"turnDetection,omitempty"`
+	} `json:"stt"`
+	Tts []struct {
+		Model           string                                               `json:"model"`
+		Provider        AgentConfigSettingsSubAgentsModelConfigs0TtsProvider `json:"provider"`
+		SimilarityBoost *float64                                             `json:"similarityBoost,omitempty"`
+		Speed           *float64                                             `json:"speed,omitempty"`
+		Stability       *float64                                             `json:"stability,omitempty"`
+		VoiceId         string                                               `json:"voiceId"`
+	} `json:"tts"`
+	Type AgentConfigSettingsSubAgentsModelConfigs0Type `json:"type"`
+}
+
+// AgentConfigSettingsSubAgentsModelConfigs0LlmProvider defines model for AgentConfig.Settings.SubAgents.ModelConfigs.0.Llm.Provider.
+type AgentConfigSettingsSubAgentsModelConfigs0LlmProvider string
+
+// AgentConfigSettingsSubAgentsModelConfigs0SttProvider defines model for AgentConfig.Settings.SubAgents.ModelConfigs.0.Stt.Provider.
+type AgentConfigSettingsSubAgentsModelConfigs0SttProvider string
+
+// AgentConfigSettingsSubAgentsModelConfigs0SttTurnDetection defines model for AgentConfig.Settings.SubAgents.ModelConfigs.0.Stt.TurnDetection.
+type AgentConfigSettingsSubAgentsModelConfigs0SttTurnDetection string
+
+// AgentConfigSettingsSubAgentsModelConfigs0TtsProvider defines model for AgentConfig.Settings.SubAgents.ModelConfigs.0.Tts.Provider.
+type AgentConfigSettingsSubAgentsModelConfigs0TtsProvider string
+
+// AgentConfigSettingsSubAgentsModelConfigs0Type defines model for AgentConfig.Settings.SubAgents.ModelConfigs.0.Type.
+type AgentConfigSettingsSubAgentsModelConfigs0Type string
+
+// AgentConfigSettingsSubAgentsModelConfigs1 defines model for AgentConfig.Settings.SubAgents.ModelConfigs.1.
+type AgentConfigSettingsSubAgentsModelConfigs1 struct {
+	SpeechToSpeech struct {
+		BackendModel           *string                                                                        `json:"backendModel,omitempty"`
+		BackendReasoningEffort *AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort `json:"backendReasoningEffort,omitempty"`
+		MaxOutputTokens        *int                                                                           `json:"maxOutputTokens,omitempty"`
+		Model                  string                                                                         `json:"model"`
+		Provider               AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider                `json:"provider"`
+		Temperature            *float64                                                                       `json:"temperature,omitempty"`
+		Voice                  *string                                                                        `json:"voice,omitempty"`
+	} `json:"speechToSpeech"`
+	Type AgentConfigSettingsSubAgentsModelConfigs1Type `json:"type"`
+}
+
+// AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort defines model for AgentConfig.Settings.SubAgents.ModelConfigs.1.SpeechToSpeech.BackendReasoningEffort.
+type AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort string
+
+// AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider defines model for AgentConfig.Settings.SubAgents.ModelConfigs.1.SpeechToSpeech.Provider.
+type AgentConfigSettingsSubAgentsModelConfigs1SpeechToSpeechProvider string
+
+// AgentConfigSettingsSubAgentsModelConfigs1Type defines model for AgentConfig.Settings.SubAgents.ModelConfigs.1.Type.
+type AgentConfigSettingsSubAgentsModelConfigs1Type string
+
+// AgentConfig_Settings_SubAgents_ModelConfigs_Item defines model for AgentConfig.settings.subAgents.modelConfigs.Item.
+type AgentConfig_Settings_SubAgents_ModelConfigs_Item struct {
+	union json.RawMessage
+}
 
 // AgentConfigSttProvider defines model for AgentConfig.Stt.Provider.
 type AgentConfigSttProvider string
@@ -42815,6 +45375,21 @@ type AgentDeviceSessionTool struct {
 // AgentDeviceSessionToolParametersType defines model for AgentDeviceSessionTool.Parameters.Type.
 type AgentDeviceSessionToolParametersType string
 
+// AgentDraftState Where the agent's unpublished draft stands.
+type AgentDraftState struct {
+	// BaseVersionId The published version the draft builds on.
+	BaseVersionId *openapi_types.UUID `json:"baseVersionId"`
+
+	// BehindLive Another version went live since, and the draft was not moved onto it because both changed the same settings. It cannot be published until it is brought up to date, which is done in the Roark app. Over the API, discard it with `DELETE /v1/agent/{agentId}/draft` and send the settings you want to keep again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`: the new draft starts from the live version.
+	BehindLive bool `json:"behindLive"`
+
+	// NeedsReview The settings that the draft and the live version both changed, to different values. The draft still holds its own. Empty unless `behindLive`.
+	NeedsReview []string `json:"needsReview"`
+
+	// Revision Increases with every edit. Send it back as `expectedRevision` when you publish the draft.
+	Revision int `json:"revision"`
+}
+
 // AgentEndpointById defines model for AgentEndpointById.
 type AgentEndpointById struct {
 	// Id Existing Roark endpoint ID
@@ -42946,6 +45521,87 @@ type AgentModelConfig struct {
 	union json.RawMessage
 }
 
+// AgentOptions What an agent Roark runs can be made of in this project.
+type AgentOptions struct {
+	// Llm The models an agent can think with
+	Llm []struct {
+		// Label Its name as people know it
+		Label  string `json:"label"`
+		Models []struct {
+			// Cascade Runs between a transcriber and a voice, so it can be sent as `llm`
+			Cascade bool `json:"cascade"`
+
+			// Chat Can run chats
+			Chat bool `json:"chat"`
+
+			// Id Sent as `llm.model`
+			Id string `json:"id"`
+
+			// Label Its name as people know it
+			Label string `json:"label"`
+
+			// Realtime Hears and speaks by itself, so it can be a speech-to-speech model config in `settings.subAgents`
+			Realtime bool `json:"realtime"`
+
+			// Voices A speech-to-speech model's own voices. Empty for the others.
+			Voices []AgentVoiceOption `json:"voices"`
+		} `json:"models"`
+
+		// Provider Sent as `llm.provider`
+		Provider string `json:"provider"`
+	} `json:"llm"`
+
+	// Stt The transcribers an agent can hear with
+	Stt []struct {
+		// DefaultModel The id of the provider's current model
+		DefaultModel string `json:"defaultModel"`
+
+		// Label Its name as people know it
+		Label  string `json:"label"`
+		Models []struct {
+			// Id Sent as `stt.model`
+			Id string `json:"id"`
+
+			// Label Its name as people know it
+			Label string `json:"label"`
+		} `json:"models"`
+
+		// Provider Sent as `stt.provider`
+		Provider string `json:"provider"`
+	} `json:"stt"`
+
+	// Tts The voices an agent can speak with
+	Tts []struct {
+		// DefaultModel The id of the provider's current voice model
+		DefaultModel string `json:"defaultModel"`
+
+		// DefaultVoice The id of the voice to start with
+		DefaultVoice string `json:"defaultVoice"`
+
+		// Label Its name as people know it
+		Label  string `json:"label"`
+		Models []struct {
+			// Id Sent as `tts.model`
+			Id string `json:"id"`
+
+			// Label Its name as people know it
+			Label string `json:"label"`
+
+			// Speed The speeds the model takes. Null when its speed cannot be changed.
+			Speed *struct {
+				Max float64 `json:"max"`
+				Min float64 `json:"min"`
+			} `json:"speed"`
+		} `json:"models"`
+
+		// Provider Sent as `tts.provider`
+		Provider string `json:"provider"`
+
+		// Voices Voices to choose from. Your own voices with the provider work too, by their id.
+		Voices []AgentVoiceOption `json:"voices"`
+	} `json:"tts"`
+}
+
 // AgentPromptResponse A prompt lineage on an agent.
 type AgentPromptResponse struct {
 	// CreatedAt When this prompt lineage was first created (ISO 8601).
@@ -42978,6 +45634,82 @@ type AgentPromptVersionResponse struct {
 	// VersionNumber Version number: 1-based and increasing.
 	VersionNumber int `json:"versionNumber"`
 }
+
+// AgentSettings Every setting of the version the agent runs.
+type AgentSettings struct {
+	// BackgroundNoise A background preset.
+	BackgroundNoise *AgentSettingsBackgroundNoise `json:"backgroundNoise"`
+
+	// BackgroundNoiseUrl A custom background recording, instead of a preset.
+	BackgroundNoiseUrl *string `json:"backgroundNoiseUrl"`
+
+	// BackgroundNoiseVolume 0 to 1.
+	BackgroundNoiseVolume        *float64 `json:"backgroundNoiseVolume"`
+	CallMaxDurationSeconds       *int     `json:"callMaxDurationSeconds"`
+	CallSilenceTimeoutSeconds    *int     `json:"callSilenceTimeoutSeconds"`
+	ChatInactivityTimeoutSeconds *int     `json:"chatInactivityTimeoutSeconds"`
+	ChatMaxDurationSeconds       *int     `json:"chatMaxDurationSeconds"`
+
+	// DeviceToolSource Where a device conversation's device tools come from. `AGENT` (or null): the agent's own. `DEVICE`: the device sends its own as `tools` when it starts or connects the conversation, and they are used in place of the agent's.
+	DeviceToolSource      *AgentSettingsDeviceToolSource `json:"deviceToolSource"`
+	EndCallGoodbyeMessage *string                        `json:"endCallGoodbyeMessage"`
+
+	// EndDetectionPhrases Phrases that end the call when the caller says them, matched anywhere in what they say.
+	EndDetectionPhrases []string `json:"endDetectionPhrases"`
+
+	// EndDetectionReasons When the agent may decide to end the call itself.
+	EndDetectionReasons []string `json:"endDetectionReasons"`
+
+	// FirstMessage What the agent says first, with firstMessageMode SPEAK_TEXT.
+	FirstMessage *string `json:"firstMessage"`
+
+	// FirstMessageAudioUrl The audio a call opens with, with firstMessageMode PLAY_AUDIO.
+	FirstMessageAudioUrl *string                        `json:"firstMessageAudioUrl"`
+	FirstMessageMode     *AgentSettingsFirstMessageMode `json:"firstMessageMode"`
+	IdleMaxCount         *int                           `json:"idleMaxCount"`
+	IdleMessages         []string                       `json:"idleMessages"`
+	IdleTimeoutSeconds   *int                           `json:"idleTimeoutSeconds"`
+	InterruptionMode     *AgentSettingsInterruptionMode `json:"interruptionMode"`
+
+	// KnowledgeBases The knowledge bases the agent answers from, and the copy of each it reads.
+	KnowledgeBases []struct {
+		KnowledgeBaseId   openapi_types.UUID `json:"knowledgeBaseId"`
+		PinnedContentHash *string            `json:"pinnedContentHash"`
+	} `json:"knowledgeBases"`
+
+	// Language ISO 639-1, e.g. en.
+	Language *string `json:"language"`
+
+	// Modalities Whether the agent talks by voice, in chats, or both: `voice`, `chat`. A new agent takes both, or voice alone when its model cannot run a chat or its template starts with voice.
+	Modalities []AgentSettingsModalities `json:"modalities"`
+
+	// SubAgents The main agent (key `main`) first, then the sub-agents it can hand the call to.
+	SubAgents []AgentVersionSubAgent `json:"subAgents"`
+
+	// VadMaxSilenceSecs The longest silence the agent waits through when the caller sounds unfinished, never shorter than vadStopSecs. Null uses vadStopSecs when that is set, else the default.
+	VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs"`
+
+	// VadStartSecs Seconds of speech before it counts as the caller talking. Null uses the default.
+	VadStartSecs *float64 `json:"vadStartSecs"`
+
+	// VadStopSecs Seconds of silence before the agent checks whether the caller has finished. Null uses the default.
+	VadStopSecs *float64 `json:"vadStopSecs"`
+}
+
+// AgentSettingsBackgroundNoise A background preset.
+type AgentSettingsBackgroundNoise string
+
+// AgentSettingsDeviceToolSource Where a device conversation's device tools come from. `AGENT` (or null): the agent's own. `DEVICE`: the device sends its own as `tools` when it starts or connects the conversation, and they are used in place of the agent's.
+type AgentSettingsDeviceToolSource string
+
+// AgentSettingsFirstMessageMode defines model for AgentSettings.FirstMessageMode.
+type AgentSettingsFirstMessageMode string
+
+// AgentSettingsInterruptionMode defines model for AgentSettings.InterruptionMode.
+type AgentSettingsInterruptionMode string
+
+// AgentSettingsModalities defines model for AgentSettings.Modalities.
+type AgentSettingsModalities string
 
 // AgentSpeechToSpeechConfig A model that hears the caller and speaks with its own voice. Null settings use the default.
 type AgentSpeechToSpeechConfig struct {
@@ -43121,6 +45853,30 @@ type AgentTtsConfig struct {
 // AgentTtsConfigProvider defines model for AgentTtsConfig.Provider.
 type AgentTtsConfigProvider string
 
+// AgentUpdate What the update did.
+type AgentUpdate struct {
+	// Changed The name of everything that changed. A setting without a field of its own is `settings.<name>`, and a sub-agent is `settings.subAgents.<key>`.
+	Changed []string `json:"changed"`
+
+	// Draft What happened to the agent's draft. Null when it has none, or it was not involved.
+	Draft *struct {
+		// Outcome SAVED: this update is on it. CARRIED_FORWARD: it now builds on the new version and keeps its own changes. NEEDS_REVIEW: it holds other values than this update for the settings in `review`, and was left as it was.
+		Outcome AgentUpdateDraftOutcome `json:"outcome"`
+
+		// Review The settings where the draft kept a value of its own that differs from the one you sent.
+		Review []string `json:"review"`
+	} `json:"draft"`
+
+	// Outcome PUBLISHED: a new version is live. SAVED_AS_DRAFT: the settings are on the draft and nothing went live. UPDATED: only fields without versions changed, such as the name. UNCHANGED: the agent already had every value sent.
+	Outcome AgentUpdateOutcome `json:"outcome"`
+}
+
+// AgentUpdateDraftOutcome SAVED: this update is on it. CARRIED_FORWARD: it now builds on the new version and keeps its own changes. NEEDS_REVIEW: it holds other values than this update for the settings in `review`, and was left as it was.
+type AgentUpdateDraftOutcome string
+
+// AgentUpdateOutcome PUBLISHED: a new version is live. SAVED_AS_DRAFT: the settings are on the draft and nothing went live. UPDATED: only fields without versions changed, such as the name. UNCHANGED: the agent already had every value sent.
+type AgentUpdateOutcome string
+
 // AgentVersionHandoff defines model for AgentVersionHandoff.
 type AgentVersionHandoff struct {
 	// Description When to hand off, in the words the model is given.
@@ -43226,7 +45982,7 @@ type AgentVersionResponse struct {
 	// Language ISO 639-1, e.g. en.
 	Language *string `json:"language"`
 
-	// Modalities Whether the agent talks by voice, in chats, or both: `voice`, `chat`.
+	// Modalities Whether the agent talks by voice, in chats, or both: `voice`, `chat`. A new agent takes both, or voice alone when its model cannot run a chat or its template starts with voice.
 	Modalities []AgentVersionResponseModalities `json:"modalities"`
 
 	// PublishedAt ISO 8601.
@@ -43318,6 +46074,32 @@ type AgentVersionTool struct {
 	PinnedVersion    *int               `json:"pinnedVersion"`
 	ToolDefinitionId openapi_types.UUID `json:"toolDefinitionId"`
 }
+
+// AgentVoiceOption A voice an agent can speak with.
+type AgentVoiceOption struct {
+	Accent      *string                 `json:"accent"`
+	Age         AgentVoiceOptionAge     `json:"age"`
+	Description *string                 `json:"description"`
+	Gender      *AgentVoiceOptionGender `json:"gender"`
+
+	// Id The provider's id for the voice, sent as `tts.voiceId`
+	Id string `json:"id"`
+
+	// Label Its name as people know it
+	Label string `json:"label"`
+
+	// Languages The languages it speaks, as ISO 639-1
+	Languages []string `json:"languages"`
+
+	// PreviewUrl A recording of the voice. Null when there is none.
+	PreviewUrl *string `json:"previewUrl"`
+}
+
+// AgentVoiceOptionAge defines model for AgentVoiceOption.Age.
+type AgentVoiceOptionAge string
+
+// AgentVoiceOptionGender defines model for AgentVoiceOption.Gender.
+type AgentVoiceOptionGender string
 
 // AgentWebConversationCreated defines model for AgentWebConversationCreated.
 type AgentWebConversationCreated struct {
@@ -43936,6 +46718,9 @@ type AppendToolInvocationsRequest struct {
 
 		// EndOffsetMs Offset in milliseconds from the start of the call when the tool execution completed. Used to calculate duration of the tool execution
 		EndOffsetMs *int `json:"endOffsetMs,omitempty"`
+
+		// IsError Whether the tool failed. Leave it out when you do not know: a result with an `error`, a `status` of "error", an `isError` of true, or text that starts with "error" then counts as failed.
+		IsError *bool `json:"isError,omitempty"`
 
 		// Name Name of the tool that was invoked
 		Name string `json:"name"`
@@ -44948,6 +47733,9 @@ type CallCreate struct {
 		// EndOffsetMs Offset in milliseconds from the start of the call when the tool execution completed. Used to calculate duration of the tool execution
 		EndOffsetMs *int `json:"endOffsetMs,omitempty"`
 
+		// IsError Whether the tool failed. Leave it out when you do not know: a result with an `error`, a `status` of "error", an `isError` of true, or text that starts with "error" then counts as failed.
+		IsError *bool `json:"isError,omitempty"`
+
 		// Name Name of the tool that was invoked
 		Name string `json:"name"`
 
@@ -44973,10 +47761,33 @@ type CallCreate_Agent_Endpoint struct {
 	union json.RawMessage
 }
 
+// CallCreateAgentModelsKind What the model does: `LLM` writes the replies, `STT` transcribes the caller, `TTS` speaks, and `SPEECH_TO_SPEECH` does all three
+type CallCreateAgentModelsKind string
+
 // CallCreate_Agent Single agent participating in the call. Use this for simpler API when you have only one agent.
 type CallCreate_Agent struct {
 	// Endpoint Endpoint configuration for this agent (optional)
 	Endpoint *CallCreate_Agent_Endpoint `json:"endpoint,omitempty"`
+
+	// Models The models the agent ran on in this conversation, each once, in any order. Read back on the conversation with `modelsSource` set to `REPORTED`.
+	//
+	// Example: [{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"},{"kind":"STT","model":"nova-3","provider":"DEEPGRAM"},{"kind":"TTS","model":"sonic-3","provider":"CARTESIA","voiceId":"a0e99841-438c-4a64-b679-ae501e7d6091"}]
+	Models *[]struct {
+		// Failover Whether it is a backup that took over after another model of its kind failed
+		Failover *bool `json:"failover,omitempty"`
+
+		// Kind What the model does: `LLM` writes the replies, `STT` transcribes the caller, `TTS` speaks, and `SPEECH_TO_SPEECH` does all three
+		Kind CallCreateAgentModelsKind `json:"kind"`
+
+		// Model The model id, stored as sent without spaces around it
+		Model string `json:"model"`
+
+		// Provider Who serves the model, such as `OPENAI`. Required: for a model your platform runs without naming a provider, send the platform. Any name is accepted, and stored in upper case with underscores, so `Together AI` reads back as `TOGETHER_AI`
+		Provider string `json:"provider"`
+
+		// VoiceId The voice, on a `TTS` or `SPEECH_TO_SPEECH` model only
+		VoiceId *string `json:"voiceId,omitempty"`
+	} `json:"models,omitempty"`
 
 	// Prompt Agent's prompt configuration (optional)
 	Prompt *struct {
@@ -44991,10 +47802,33 @@ type CallCreate_Agents_Endpoint struct {
 	union json.RawMessage
 }
 
+// CallCreateAgentsModelsKind What the model does: `LLM` writes the replies, `STT` transcribes the caller, `TTS` speaks, and `SPEECH_TO_SPEECH` does all three
+type CallCreateAgentsModelsKind string
+
 // CallCreate_Agents_Item Agent participating in the call with their endpoint and prompt
 type CallCreate_Agents_Item struct {
 	// Endpoint Endpoint configuration for this agent (optional)
 	Endpoint *CallCreate_Agents_Endpoint `json:"endpoint,omitempty"`
+
+	// Models The models the agent ran on in this conversation, each once, in any order. Read back on the conversation with `modelsSource` set to `REPORTED`.
+	//
+	// Example: [{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"},{"kind":"STT","model":"nova-3","provider":"DEEPGRAM"},{"kind":"TTS","model":"sonic-3","provider":"CARTESIA","voiceId":"a0e99841-438c-4a64-b679-ae501e7d6091"}]
+	Models *[]struct {
+		// Failover Whether it is a backup that took over after another model of its kind failed
+		Failover *bool `json:"failover,omitempty"`
+
+		// Kind What the model does: `LLM` writes the replies, `STT` transcribes the caller, `TTS` speaks, and `SPEECH_TO_SPEECH` does all three
+		Kind CallCreateAgentsModelsKind `json:"kind"`
+
+		// Model The model id, stored as sent without spaces around it
+		Model string `json:"model"`
+
+		// Provider Who serves the model, such as `OPENAI`. Required: for a model your platform runs without naming a provider, send the platform. Any name is accepted, and stored in upper case with underscores, so `Together AI` reads back as `TOGETHER_AI`
+		Provider string `json:"provider"`
+
+		// VoiceId The voice, on a `TTS` or `SPEECH_TO_SPEECH` model only
+		VoiceId *string `json:"voiceId,omitempty"`
+	} `json:"models,omitempty"`
 
 	// Prompt Agent's prompt configuration (optional)
 	Prompt *struct {
@@ -45642,6 +48476,9 @@ type ChatCreate struct {
 		// EndTimestamp When the tool execution completed (ISO 8601). Used to calculate duration of the tool execution.
 		EndTimestamp *string `json:"endTimestamp,omitempty"`
 
+		// IsError Whether the tool failed. Leave it out when you do not know: a result with an `error`, a `status` of "error", an `isError` of true, or text that starts with "error" then counts as failed.
+		IsError *bool `json:"isError,omitempty"`
+
 		// Name Name of the tool that was invoked
 		Name string `json:"name"`
 
@@ -45661,8 +48498,31 @@ type ChatCreate struct {
 	TraceId *string `json:"traceId,omitempty"`
 }
 
+// ChatCreateAgentModelsKind What the model does: `LLM` writes the replies, `STT` transcribes the caller, `TTS` speaks, and `SPEECH_TO_SPEECH` does all three
+type ChatCreateAgentModelsKind string
+
 // ChatCreate_Agent Single agent participating in the chat. Use this for the simpler API when you have only one agent.
 type ChatCreate_Agent struct {
+	// Models The models the agent ran on in this conversation, each once, in any order. Read back on the conversation with `modelsSource` set to `REPORTED`.
+	//
+	// Example: [{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"},{"kind":"STT","model":"nova-3","provider":"DEEPGRAM"},{"kind":"TTS","model":"sonic-3","provider":"CARTESIA","voiceId":"a0e99841-438c-4a64-b679-ae501e7d6091"}]
+	Models *[]struct {
+		// Failover Whether it is a backup that took over after another model of its kind failed
+		Failover *bool `json:"failover,omitempty"`
+
+		// Kind What the model does: `LLM` writes the replies, `STT` transcribes the caller, `TTS` speaks, and `SPEECH_TO_SPEECH` does all three
+		Kind ChatCreateAgentModelsKind `json:"kind"`
+
+		// Model The model id, stored as sent without spaces around it
+		Model string `json:"model"`
+
+		// Provider Who serves the model, such as `OPENAI`. Required: for a model your platform runs without naming a provider, send the platform. Any name is accepted, and stored in upper case with underscores, so `Together AI` reads back as `TOGETHER_AI`
+		Provider string `json:"provider"`
+
+		// VoiceId The voice, on a `TTS` or `SPEECH_TO_SPEECH` model only
+		VoiceId *string `json:"voiceId,omitempty"`
+	} `json:"models,omitempty"`
+
 	// Prompt Agent's prompt configuration (optional)
 	Prompt *struct {
 		// ResolvedPrompt The agent's system prompt used during this chat
@@ -45671,8 +48531,31 @@ type ChatCreate_Agent struct {
 	union json.RawMessage
 }
 
+// ChatCreateAgentsModelsKind What the model does: `LLM` writes the replies, `STT` transcribes the caller, `TTS` speaks, and `SPEECH_TO_SPEECH` does all three
+type ChatCreateAgentsModelsKind string
+
 // ChatCreate_Agents_Item Agent participating in the chat with their identification and prompt
 type ChatCreate_Agents_Item struct {
+	// Models The models the agent ran on in this conversation, each once, in any order. Read back on the conversation with `modelsSource` set to `REPORTED`.
+	//
+	// Example: [{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"},{"kind":"STT","model":"nova-3","provider":"DEEPGRAM"},{"kind":"TTS","model":"sonic-3","provider":"CARTESIA","voiceId":"a0e99841-438c-4a64-b679-ae501e7d6091"}]
+	Models *[]struct {
+		// Failover Whether it is a backup that took over after another model of its kind failed
+		Failover *bool `json:"failover,omitempty"`
+
+		// Kind What the model does: `LLM` writes the replies, `STT` transcribes the caller, `TTS` speaks, and `SPEECH_TO_SPEECH` does all three
+		Kind ChatCreateAgentsModelsKind `json:"kind"`
+
+		// Model The model id, stored as sent without spaces around it
+		Model string `json:"model"`
+
+		// Provider Who serves the model, such as `OPENAI`. Required: for a model your platform runs without naming a provider, send the platform. Any name is accepted, and stored in upper case with underscores, so `Together AI` reads back as `TOGETHER_AI`
+		Provider string `json:"provider"`
+
+		// VoiceId The voice, on a `TTS` or `SPEECH_TO_SPEECH` model only
+		VoiceId *string `json:"voiceId,omitempty"`
+	} `json:"models,omitempty"`
+
 	// Prompt Agent's prompt configuration (optional)
 	Prompt *struct {
 		// ResolvedPrompt The agent's system prompt used during this chat
@@ -45906,8 +48789,9 @@ type ConfigApplySummary struct {
 
 // ConfigBundle defines model for ConfigBundle.
 type ConfigBundle struct {
-	Prune     *bool                         `json:"prune,omitempty"`
-	Resources []ConfigBundle_Resources_Item `json:"resources"`
+	Prune       *bool                         `json:"prune,omitempty"`
+	Resources   []ConfigBundle_Resources_Item `json:"resources"`
+	SaveAsDraft *bool                         `json:"saveAsDraft,omitempty"`
 }
 
 // ConfigBundleResources0 defines model for ConfigBundle.Resources.0.
@@ -46008,6 +48892,20 @@ type ConfigOffScriptThen string
 
 // Conversation defines model for Conversation.
 type Conversation struct {
+	// Agents The agents that handled it, and what each ran on.
+	Agents []struct {
+		// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
+		AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
+		Id             openapi_types.UUID  `json:"id"`
+
+		// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+		Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+		// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+		//
+		// Example: REPORTED
+		ModelsSource *ConversationAgentsModelsSource `json:"modelsSource,omitempty"`
+	} `json:"agents"`
 	CreatedAt string `json:"createdAt"`
 
 	// DurationMs How long it ran. Null until it ends.
@@ -46039,6 +48937,11 @@ type Conversation struct {
 	Title   *string            `json:"title"`
 }
 
+// ConversationAgentsModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+//
+// Example: REPORTED
+type ConversationAgentsModelsSource string
+
 // ConversationModality `voice` or `chat`. A voice conversation is recorded as a call (`/v1/call/{callId}`), a chat as a chat (`/v1/chat/{id}`).
 //
 // Example: voice
@@ -46048,6 +48951,35 @@ type ConversationModality string
 //
 // Example: ENDED
 type ConversationStatus string
+
+// ConversationAgentModel defines model for ConversationAgentModel.
+type ConversationAgentModel struct {
+	// Failover Present and true when this model is a backup that took over after another of its kind failed
+	Failover *bool `json:"failover,omitempty"`
+
+	// Kind What the model does: `LLM` writes the replies, `STT` transcribes the caller, `TTS` speaks, and `SPEECH_TO_SPEECH` does all three.
+	//
+	// Example: LLM
+	Kind ConversationAgentModelKind `json:"kind"`
+
+	// Model The model id, as reported
+	//
+	// Example: gpt-4.1
+	Model string `json:"model"`
+
+	// Provider Who serves the model, in upper case with underscores. Always set.
+	//
+	// Example: OPENAI
+	Provider string `json:"provider"`
+
+	// VoiceId The voice of a `TTS` or `SPEECH_TO_SPEECH` model
+	VoiceId *string `json:"voiceId,omitempty"`
+}
+
+// ConversationAgentModelKind What the model does: `LLM` writes the replies, `STT` transcribes the caller, `TTS` speaks, and `SPEECH_TO_SPEECH` does all three.
+//
+// Example: LLM
+type ConversationAgentModelKind string
 
 // ConversationList defines model for ConversationList.
 type ConversationList struct {
@@ -51640,7 +54572,7 @@ type Issue struct {
 	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
 	Scope *IssueScope `json:"scope"`
 
-	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`, which brings in no new calls. `AGENT_SYNC`: let the connection `connectionId` read the agents the issue names, or choose others. `CALENDAR_CREDENTIAL`: reconnect the calendar `agentId` books on. Null for every other issue.
+	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`, which brings in no new calls. `AGENT_SYNC`: let the connection `connectionId` read the agents the issue names, or choose others. `CALENDAR_CREDENTIAL`: reconnect the calendar `agentId` books on. `TOOL`: fix the tool `toolId`, or the service it calls, as it fails every time an agent uses it, or on some of its conversations. `ROOM_CREATION`: fix the endpoint of `agentId` that creates the LiveKit room of a simulated call, as it refused to. Null for every other issue.
 	Setup *IssueSetup `json:"setup"`
 
 	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
@@ -51953,7 +54885,7 @@ type IssueDetail struct {
 	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
 	Scope *IssueDetailScope `json:"scope"`
 
-	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`, which brings in no new calls. `AGENT_SYNC`: let the connection `connectionId` read the agents the issue names, or choose others. `CALENDAR_CREDENTIAL`: reconnect the calendar `agentId` books on. Null for every other issue.
+	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`, which brings in no new calls. `AGENT_SYNC`: let the connection `connectionId` read the agents the issue names, or choose others. `CALENDAR_CREDENTIAL`: reconnect the calendar `agentId` books on. `TOOL`: fix the tool `toolId`, or the service it calls, as it fails every time an agent uses it, or on some of its conversations. `ROOM_CREATION`: fix the endpoint of `agentId` that creates the LiveKit room of a simulated call, as it refused to. Null for every other issue.
 	Setup *IssueSetup `json:"setup"`
 
 	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
@@ -52074,7 +55006,7 @@ type IssueMarkedNotAnIssue struct {
 	// Scope For an issue grouped by cause: whether its calls are live or simulated. Null otherwise.
 	Scope *IssueMarkedNotAnIssueScope `json:"scope"`
 
-	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`, which brings in no new calls. `AGENT_SYNC`: let the connection `connectionId` read the agents the issue names, or choose others. `CALENDAR_CREDENTIAL`: reconnect the calendar `agentId` books on. Null for every other issue.
+	// Setup Set when the issue waits on something only you can do. `CALENDAR`: connect a calendar to `agentId`. `CONNECTION`: fix the agent connection `connectionId`, which brings in no new calls. `AGENT_SYNC`: let the connection `connectionId` read the agents the issue names, or choose others. `CALENDAR_CREDENTIAL`: reconnect the calendar `agentId` books on. `TOOL`: fix the tool `toolId`, or the service it calls, as it fails every time an agent uses it, or on some of its conversations. `ROOM_CREATION`: fix the endpoint of `agentId` that creates the LiveKit room of a simulated call, as it refused to. Null for every other issue.
 	Setup *IssueSetup `json:"setup"`
 
 	// Severity Coarse priority — LOW / MEDIUM / HIGH / CRITICAL
@@ -52303,12 +55235,15 @@ type IssueResolvedWebhookVersion string
 
 // IssueSetup What an issue waits for you to do
 type IssueSetup struct {
-	// AgentId For `CALENDAR` and `CALENDAR_CREDENTIAL`: the agent whose calendar it is about. Null for every other kind.
+	// AgentId For `CALENDAR` and `CALENDAR_CREDENTIAL`: the agent whose calendar it is about. For `ROOM_CREATION`: the agent whose endpoint it is about. Null for every other kind.
 	AgentId *openapi_types.UUID `json:"agentId"`
 
 	// ConnectionId For `CONNECTION` and `AGENT_SYNC`: the agent connection to fix. Null for every other kind.
 	ConnectionId *openapi_types.UUID `json:"connectionId"`
 	Kind         IssueSetupKind      `json:"kind"`
+
+	// ToolId For `TOOL`: the tool that keeps failing. Null for every other kind.
+	ToolId *openapi_types.UUID `json:"toolId"`
 }
 
 // IssueSetupKind defines model for IssueSetup.Kind.
@@ -59880,7 +62815,7 @@ type SimulationJobResponse struct {
 	// Enrichment What happened to this run's live-conversation enrichment, and what scoring fell back to when none arrived.
 	Enrichment SimulationJobEnrichment `json:"enrichment"`
 
-	// FailureOwner Who a FAILED or TIMED_OUT job failed because of. Null when the job did not fail. `AGENT`: your agent under test did not answer, was busy, declined, hung up or went silent, or its outbound-dial HTTP endpoint refused. This is a real result. `ROARK`: the simulation itself failed on the Roark platform (pipeline, capacity or analysis). It says nothing about your agent, and the run report leaves these jobs out of every count.
+	// FailureOwner Who a FAILED or TIMED_OUT job failed because of. Null when the job did not fail. `AGENT`: your agent under test did not answer, was busy, declined, hung up or went silent, or your endpoint that sets up the call (the outbound dial request, or the one that creates a LiveKit room) refused. This is a real result. `ROARK`: the simulation itself failed on the Roark platform (pipeline, capacity or analysis). It says nothing about your agent, and the run report leaves these jobs out of every count.
 	FailureOwner *SimulationJobResponseFailureOwner `json:"failureOwner"`
 
 	// FlowSequence Where this job sits in a flow sequence. Null for a job outside one.
@@ -60012,7 +62947,7 @@ type SimulationJobResponse struct {
 	Status string `json:"status"`
 }
 
-// SimulationJobResponseFailureOwner Who a FAILED or TIMED_OUT job failed because of. Null when the job did not fail. `AGENT`: your agent under test did not answer, was busy, declined, hung up or went silent, or its outbound-dial HTTP endpoint refused. This is a real result. `ROARK`: the simulation itself failed on the Roark platform (pipeline, capacity or analysis). It says nothing about your agent, and the run report leaves these jobs out of every count.
+// SimulationJobResponseFailureOwner Who a FAILED or TIMED_OUT job failed because of. Null when the job did not fail. `AGENT`: your agent under test did not answer, was busy, declined, hung up or went silent, or your endpoint that sets up the call (the outbound dial request, or the one that creates a LiveKit room) refused. This is a real result. `ROARK`: the simulation itself failed on the Roark platform (pipeline, capacity or analysis). It says nothing about your agent, and the run report leaves these jobs out of every count.
 type SimulationJobResponseFailureOwner string
 
 // SimulationJobResponsePersonaAccent Accent of the persona, defined using ISO 3166-1 alpha-2 country codes with optional variants
@@ -65633,10 +68568,14 @@ type WriteManagedConfigRequestChannel string
 
 // GetV1AgentParams defines parameters for GetV1Agent.
 type GetV1AgentParams struct {
-	Limit      *int    `form:"limit,omitempty" json:"limit,omitempty"`
-	After      *string `form:"after,omitempty" json:"after,omitempty"`
-	SearchText *string `form:"searchText,omitempty" json:"searchText,omitempty"`
+	Limit      *int                      `form:"limit,omitempty" json:"limit,omitempty"`
+	After      *string                   `form:"after,omitempty" json:"after,omitempty"`
+	SearchText *string                   `form:"searchText,omitempty" json:"searchText,omitempty"`
+	Provider   *GetV1AgentParamsProvider `form:"provider,omitempty" json:"provider,omitempty"`
 }
+
+// GetV1AgentParamsProvider defines parameters for GetV1Agent.
+type GetV1AgentParamsProvider string
 
 // GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot defines parameters for GetV1Agent.
 type GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot string
@@ -65656,6 +68595,21 @@ type GetV1Agent200JSONResponseBodyDataCapabilities string
 // GetV1Agent200JSONResponseBodyDataIndustry defines parameters for GetV1Agent.
 type GetV1Agent200JSONResponseBodyDataIndustry string
 
+// GetV1Agent200JSONResponseBodyDataLlmProvider defines parameters for GetV1Agent.
+type GetV1Agent200JSONResponseBodyDataLlmProvider string
+
+// GetV1Agent200JSONResponseBodyDataModalities defines parameters for GetV1Agent.
+type GetV1Agent200JSONResponseBodyDataModalities string
+
+// GetV1Agent200JSONResponseBodyDataProvider defines parameters for GetV1Agent.
+type GetV1Agent200JSONResponseBodyDataProvider string
+
+// GetV1Agent200JSONResponseBodyDataSttProvider defines parameters for GetV1Agent.
+type GetV1Agent200JSONResponseBodyDataSttProvider string
+
+// GetV1Agent200JSONResponseBodyDataTtsProvider defines parameters for GetV1Agent.
+type GetV1Agent200JSONResponseBodyDataTtsProvider string
+
 // PostV1AgentJSONBody defines parameters for PostV1Agent.
 type PostV1AgentJSONBody struct {
 	// Capabilities What the agent handles. Simulation setup tests each one.
@@ -65667,25 +68621,133 @@ type PostV1AgentJSONBody struct {
 	// Description Description of the agent
 	Description *string `json:"description,omitempty"`
 
-	// Endpoint The phone number Roark calls to test the agent.
+	// Endpoint The phone number Roark calls to test the agent. Not for `provider: roark`: Roark already reaches that agent.
 	Endpoint *NewAgentEndpointInput `json:"endpoint,omitempty"`
 
-	// Industry The industry the agent serves.
+	// Greeting With `provider: roark` only. The line the agent opens a conversation with.
+	Greeting *string `json:"greeting,omitempty"`
+
+	// Industry The industry the agent serves. With `provider: roark` it also picks the models recommended for whichever of `stt`, `llm` and `tts` you leave out.
 	Industry *PostV1AgentJSONBodyIndustry `json:"industry,omitempty"`
 
 	// IndustryDescription The industry in your own words, when none of the listed ones fits. Use it with industry OTHER.
 	IndustryDescription *string `json:"industryDescription,omitempty"`
 
+	// JobDescription With `provider: roark` only. What the agent should do, in plain sentences. When you send no `prompt`, Roark writes the prompt and the greeting from it, which can take up to a minute. It is also the agent's description unless you send one.
+	JobDescription *string `json:"jobDescription,omitempty"`
+
+	// KnowledgeBases With `provider: roark` only. The ids of the project's knowledge bases the agent answers from.
+	KnowledgeBases *[]openapi_types.UUID `json:"knowledgeBases,omitempty"`
+
+	// Language With `provider: roark` only. The language the agent speaks, as ISO 639-1, for example en.
+	Language *string `json:"language,omitempty"`
+
+	// Llm With `provider: roark` only. The text model the agent thinks with. The one recommended for the agent's industry when omitted. `GET /v1/agent/options` lists them.
+	Llm *struct {
+		// Model The provider's model id, for example gpt-4.1
+		Model string `json:"model"`
+
+		// Provider Text model provider, for example OPENAI
+		Provider PostV1AgentJSONBodyLlmProvider `json:"provider"`
+	} `json:"llm,omitempty"`
+
+	// Modalities With `provider: roark` only. Whether the agent talks by voice, in chats, or both: `voice`, `chat`. Left out, both, or voice alone when its `llm` cannot run a chat (chats run on OPENAI and ANTHROPIC models) or its `template` starts with voice.
+	Modalities *[]PostV1AgentJSONBodyModalities `json:"modalities,omitempty"`
+
 	// Name Name of the agent
 	Name string `json:"name"`
 
-	// Prompt The agent's system prompt.
+	// Prompt The agent's system prompt. With `provider: roark` it is the prompt the agent runs, word for word without the blank space around it, at most 100,000 characters. Otherwise Roark keeps it for reference.
 	Prompt *string `json:"prompt,omitempty"`
 
-	// SetUpTests Set up the agent's tests once it is created. Off by default. Roark reads the agent's prompt, description and website and writes flows, checks and a run plan, usually within a few minutes. It places no calls to the agent, so nothing is billed per minute. To have Roark call the agent to explore it afterwards, request a resource generation (POST /v1/simulation/generations/resources) with explore enabled. Setup needs the 'simulation:create' and 'metric:create' permissions and is left out for keys without them.
+	// Provider Who runs the agent. `roark`: Roark does, and its first version is live once it is created. `custom`, or left out: you do, and Roark tests and monitors it. To add agents from a voice platform you already use, connect that platform instead.
+	Provider *PostV1AgentJSONBodyProvider `json:"provider,omitempty"`
+
+	// SetUpMetrics With `provider: roark` only. Turn on Roark's starter metrics for the agent's live calls. Off by default, and billed for each call they run on. It creates a metric policy you can change or delete, for this agent, or for every agent when this is the project's first. A project gets one: when it already had it, nothing is added. It needs the 'metric:create' permission and is refused with 403 without it.
+	SetUpMetrics *bool `json:"setUpMetrics,omitempty"`
+
+	// SetUpTests Set up the agent's tests once it is created. Off by default. With `provider: roark` the tests run by voice, so an agent that takes only chats is refused with 400. Roark reads the agent's prompt, description and website and writes flows, checks and a run plan, usually within a few minutes. It places no calls to the agent, so nothing is billed per minute. To have Roark call the agent to explore it afterwards, request a resource generation (POST /v1/simulation/generations/resources) with explore enabled. It needs the 'simulation:create' and 'metric:create' permissions. For a key without them, a connected agent is created without its tests and `provider: roark` is refused with 403.
 	SetUpTests *bool `json:"setUpTests,omitempty"`
 
-	// WebsiteUrl The business's website. Simulation setup reads it.
+	// Settings With `provider: roark` only. Every other setting of the agent's first version, such as sub-agents, handoffs, fallback models, turn taking and limits. A setting sent both here and in its own field above is refused. When `subAgents` is sent it must include `main`, and whatever `main` leaves empty comes from the fields above.
+	Settings *struct {
+		BackgroundNoise              *PostV1AgentJSONBodySettingsBackgroundNoise  `json:"backgroundNoise,omitempty"`
+		BackgroundNoiseUrl           *string                                      `json:"backgroundNoiseUrl,omitempty"`
+		BackgroundNoiseVolume        *float64                                     `json:"backgroundNoiseVolume,omitempty"`
+		CallMaxDurationSeconds       *int                                         `json:"callMaxDurationSeconds,omitempty"`
+		CallSilenceTimeoutSeconds    *int                                         `json:"callSilenceTimeoutSeconds,omitempty"`
+		ChatInactivityTimeoutSeconds *int                                         `json:"chatInactivityTimeoutSeconds,omitempty"`
+		ChatMaxDurationSeconds       *int                                         `json:"chatMaxDurationSeconds,omitempty"`
+		DeviceToolSource             *PostV1AgentJSONBodySettingsDeviceToolSource `json:"deviceToolSource,omitempty"`
+		EndCallGoodbyeMessage        *string                                      `json:"endCallGoodbyeMessage,omitempty"`
+		EndDetectionPhrases          *[]string                                    `json:"endDetectionPhrases,omitempty"`
+		EndDetectionReasons          *[]string                                    `json:"endDetectionReasons,omitempty"`
+		FirstMessage                 *string                                      `json:"firstMessage,omitempty"`
+		FirstMessageAudioUrl         *string                                      `json:"firstMessageAudioUrl,omitempty"`
+		FirstMessageMode             *PostV1AgentJSONBodySettingsFirstMessageMode `json:"firstMessageMode,omitempty"`
+		IdleMaxCount                 *int                                         `json:"idleMaxCount,omitempty"`
+		IdleMessages                 *[]string                                    `json:"idleMessages,omitempty"`
+		IdleTimeoutSeconds           *int                                         `json:"idleTimeoutSeconds,omitempty"`
+		InterruptionMode             *PostV1AgentJSONBodySettingsInterruptionMode `json:"interruptionMode,omitempty"`
+
+		// KnowledgeBases Replaces every knowledge base, at most 20.
+		KnowledgeBases *[]AgentKnowledgeBaseInput               `json:"knowledgeBases,omitempty"`
+		Language       *string                                  `json:"language,omitempty"`
+		Modalities     *[]PostV1AgentJSONBodySettingsModalities `json:"modalities,omitempty"`
+		SubAgents      *[]struct {
+			Handoffs []struct {
+				Description string                                              `json:"description"`
+				History     PostV1AgentJSONBodySettingsSubAgentsHandoffsHistory `json:"history"`
+				Note        *string                                             `json:"note"`
+				Once        bool                                                `json:"once"`
+				To          PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To  `json:"to"`
+			} `json:"handoffs"`
+			IsInitial    bool                                                       `json:"isInitial"`
+			Key          PostV1AgentJSONBody_Settings_SubAgents_Key                 `json:"key"`
+			ModelConfigs []PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item `json:"modelConfigs"`
+			Name         *string                                                    `json:"name"`
+			SystemPrompt *string                                                    `json:"systemPrompt"`
+			Tools        []struct {
+				PinnedVersion    *int               `json:"pinnedVersion"`
+				ToolDefinitionId openapi_types.UUID `json:"toolDefinitionId"`
+			} `json:"tools"`
+		} `json:"subAgents,omitempty"`
+		VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs,omitempty"`
+		VadStartSecs      *float64 `json:"vadStartSecs,omitempty"`
+		VadStopSecs       *float64 `json:"vadStopSecs,omitempty"`
+	} `json:"settings,omitempty"`
+
+	// Stt With `provider: roark` only. The transcriber the agent hears with. The one recommended for the agent's industry when omitted. `GET /v1/agent/options` lists them.
+	Stt *struct {
+		// Model The provider's model id, for example nova-3
+		Model string `json:"model"`
+
+		// Provider Speech-to-text provider, for example DEEPGRAM
+		Provider PostV1AgentJSONBodySttProvider `json:"provider"`
+	} `json:"stt,omitempty"`
+
+	// Template With `provider: roark` only. Build from a template. HOME_ASSISTANT: a voice assistant for a device at home, such as a Raspberry Pi with a wake word. The agent runs a fixed starter prompt, or the `prompt` you send, with no opening line unless you send a `greeting`. It gets industry OTHER and the device tools get_time and get_weather as its own tools. It takes voice alone unless you send `modalities`, because device tools do not run in chats. It replaces `industry` and `industryDescription`, and its prompt is not written from `jobDescription` or `websiteUrl`.
+	Template *PostV1AgentJSONBodyTemplate `json:"template,omitempty"`
+
+	// Tools With `provider: roark` only. The ids of the project's tools the agent can call.
+	Tools *[]openapi_types.UUID `json:"tools,omitempty"`
+
+	// Tts With `provider: roark` only. The voice the agent speaks with. When omitted along with `voice`, a voice on the model recommended for the agent's industry. `GET /v1/agent/options` lists the voices.
+	Tts *struct {
+		// Model The provider's voice model, for example eleven_flash_v2_5. When omitted, the one recommended for the agent's industry if it is this provider's, otherwise the provider's current one
+		Model *string `json:"model,omitempty"`
+
+		// Provider Text-to-speech provider, for example ELEVENLABS
+		Provider PostV1AgentJSONBodyTtsProvider `json:"provider"`
+
+		// VoiceId The provider's id for the voice
+		VoiceId string `json:"voiceId"`
+	} `json:"tts,omitempty"`
+
+	// Voice With `provider: roark` only. The display name of the voice. A prompt Roark writes matches its delivery to it. Choose the voice itself with `tts`.
+	Voice *string `json:"voice,omitempty"`
+
+	// WebsiteUrl The business's website. Simulation setup reads it, and so does Roark when it writes the agent's prompt.
 	WebsiteUrl *string `json:"websiteUrl,omitempty"`
 }
 
@@ -65694,6 +68756,134 @@ type PostV1AgentJSONBodyCapabilities string
 
 // PostV1AgentJSONBodyIndustry defines parameters for PostV1Agent.
 type PostV1AgentJSONBodyIndustry string
+
+// PostV1AgentJSONBodyLlmProvider defines parameters for PostV1Agent.
+type PostV1AgentJSONBodyLlmProvider string
+
+// PostV1AgentJSONBodyModalities defines parameters for PostV1Agent.
+type PostV1AgentJSONBodyModalities string
+
+// PostV1AgentJSONBodyProvider defines parameters for PostV1Agent.
+type PostV1AgentJSONBodyProvider string
+
+// PostV1AgentJSONBodySettingsBackgroundNoise defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsBackgroundNoise string
+
+// PostV1AgentJSONBodySettingsDeviceToolSource defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsDeviceToolSource string
+
+// PostV1AgentJSONBodySettingsFirstMessageMode defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsFirstMessageMode string
+
+// PostV1AgentJSONBodySettingsInterruptionMode defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsInterruptionMode string
+
+// PostV1AgentJSONBodySettingsModalities defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsModalities string
+
+// PostV1AgentJSONBodySettingsSubAgentsHandoffsHistory defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsHandoffsHistory string
+
+// PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0 defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0 string
+
+// PostV1AgentJSONBodySettingsSubAgentsHandoffsTo1 defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsHandoffsTo1 = string
+
+// PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To defines parameters for PostV1Agent.
+type PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To struct {
+	union json.RawMessage
+}
+
+// PostV1AgentJSONBodySettingsSubAgentsKey0 defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsKey0 string
+
+// PostV1AgentJSONBodySettingsSubAgentsKey1 defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsKey1 = string
+
+// PostV1AgentJSONBody_Settings_SubAgents_Key defines parameters for PostV1Agent.
+type PostV1AgentJSONBody_Settings_SubAgents_Key struct {
+	union json.RawMessage
+}
+
+// PostV1AgentJSONBodySettingsSubAgentsModelConfigs0 defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsModelConfigs0 struct {
+	Llm []struct {
+		MaxTokens   *int                                                         `json:"maxTokens,omitempty"`
+		Model       string                                                       `json:"model"`
+		Provider    PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider `json:"provider"`
+		Temperature *float64                                                     `json:"temperature,omitempty"`
+	} `json:"llm"`
+	Stt []struct {
+		EndpointingMs *int                                                               `json:"endpointingMs,omitempty"`
+		Keyterms      *[]string                                                          `json:"keyterms,omitempty"`
+		Model         string                                                             `json:"model"`
+		Provider      PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider       `json:"provider"`
+		SmartFormat   *bool                                                              `json:"smartFormat,omitempty"`
+		TurnDetection *PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection `json:"turnDetection,omitempty"`
+	} `json:"stt"`
+	Tts []struct {
+		Model           string                                                       `json:"model"`
+		Provider        PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider `json:"provider"`
+		SimilarityBoost *float64                                                     `json:"similarityBoost,omitempty"`
+		Speed           *float64                                                     `json:"speed,omitempty"`
+		Stability       *float64                                                     `json:"stability,omitempty"`
+		VoiceId         string                                                       `json:"voiceId"`
+	} `json:"tts"`
+	Type PostV1AgentJSONBodySettingsSubAgentsModelConfigs0Type `json:"type"`
+}
+
+// PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsModelConfigs0LlmProvider string
+
+// PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttProvider string
+
+// PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection string
+
+// PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsModelConfigs0TtsProvider string
+
+// PostV1AgentJSONBodySettingsSubAgentsModelConfigs0Type defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsModelConfigs0Type string
+
+// PostV1AgentJSONBodySettingsSubAgentsModelConfigs1 defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsModelConfigs1 struct {
+	SpeechToSpeech struct {
+		BackendModel           *string                                                                                `json:"backendModel,omitempty"`
+		BackendReasoningEffort *PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort `json:"backendReasoningEffort,omitempty"`
+		MaxOutputTokens        *int                                                                                   `json:"maxOutputTokens,omitempty"`
+		Model                  string                                                                                 `json:"model"`
+		Provider               PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider                `json:"provider"`
+		Temperature            *float64                                                                               `json:"temperature,omitempty"`
+		Voice                  *string                                                                                `json:"voice,omitempty"`
+	} `json:"speechToSpeech"`
+	Type PostV1AgentJSONBodySettingsSubAgentsModelConfigs1Type `json:"type"`
+}
+
+// PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort string
+
+// PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider string
+
+// PostV1AgentJSONBodySettingsSubAgentsModelConfigs1Type defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsSubAgentsModelConfigs1Type string
+
+// PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item defines parameters for PostV1Agent.
+type PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item struct {
+	union json.RawMessage
+}
+
+// PostV1AgentJSONBodySttProvider defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySttProvider string
+
+// PostV1AgentJSONBodyTemplate defines parameters for PostV1Agent.
+type PostV1AgentJSONBodyTemplate string
+
+// PostV1AgentJSONBodyTtsProvider defines parameters for PostV1Agent.
+type PostV1AgentJSONBodyTtsProvider string
 
 // PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot defines parameters for PostV1Agent.
 type PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot string
@@ -65713,101 +68903,23 @@ type PostV1Agent201JSONResponseBodyDataCapabilities string
 // PostV1Agent201JSONResponseBodyDataIndustry defines parameters for PostV1Agent.
 type PostV1Agent201JSONResponseBodyDataIndustry string
 
-// PostV1AgentBuildJSONBody defines parameters for PostV1AgentBuild.
-type PostV1AgentBuildJSONBody struct {
-	// Capabilities What the agent handles. Recorded on the agent, so its simulation setup tests each.
-	Capabilities *[]PostV1AgentBuildJSONBodyCapabilities `json:"capabilities,omitempty"`
+// PostV1Agent201JSONResponseBodyDataLlmProvider defines parameters for PostV1Agent.
+type PostV1Agent201JSONResponseBodyDataLlmProvider string
 
-	// Industry The industry the agent serves. Recorded on the agent, so its simulation setup starts from that industry. It also picks the models recommended for whichever of `stt`, `llm` and `tts` you leave out.
-	Industry *PostV1AgentBuildJSONBodyIndustry `json:"industry,omitempty"`
+// PostV1Agent201JSONResponseBodyDataModalities defines parameters for PostV1Agent.
+type PostV1Agent201JSONResponseBodyDataModalities string
 
-	// IndustryDescription The industry in your own words, when none of the listed ones fits. Use it with industry OTHER.
-	IndustryDescription *string `json:"industryDescription,omitempty"`
+// PostV1Agent201JSONResponseBodyDataProvider defines parameters for PostV1Agent.
+type PostV1Agent201JSONResponseBodyDataProvider string
 
-	// JobDescription One-line description of what the agent should do. Roark authors the system prompt from this.
-	JobDescription string `json:"jobDescription"`
+// PostV1Agent201JSONResponseBodyDataSetupTestsStatus defines parameters for PostV1Agent.
+type PostV1Agent201JSONResponseBodyDataSetupTestsStatus string
 
-	// Llm Optional text model the hosted agent thinks with. The one recommended for the agent's industry when omitted
-	Llm *struct {
-		// Model The provider's model id, for example gpt-4.1
-		Model string `json:"model"`
+// PostV1Agent201JSONResponseBodyDataSttProvider defines parameters for PostV1Agent.
+type PostV1Agent201JSONResponseBodyDataSttProvider string
 
-		// Provider Text model provider, for example OPENAI
-		Provider PostV1AgentBuildJSONBodyLlmProvider `json:"provider"`
-	} `json:"llm,omitempty"`
-
-	// Name Name of the agent
-	Name string `json:"name"`
-
-	// SkipTestSetup Leave the agent without generated tests. By default Roark sets them up once the agent is live. Roark reads the agent's prompt, description and website and writes flows, checks and a run plan, usually within a few minutes. It places no calls to the agent, so nothing is billed per minute. To have Roark call the agent to explore it afterwards, request a resource generation (POST /v1/simulation/generations/resources) with explore enabled. Setup needs the 'simulation:create' and 'metric:create' permissions and is left out for keys without them. Set it to true when you build agents in bulk.
-	SkipTestSetup *bool `json:"skipTestSetup,omitempty"`
-
-	// Stt Optional transcriber the hosted agent hears with. The one recommended for the agent's industry when omitted
-	Stt *struct {
-		// Model The provider's model id, for example nova-3
-		Model string `json:"model"`
-
-		// Provider Speech-to-text provider, for example DEEPGRAM
-		Provider PostV1AgentBuildJSONBodySttProvider `json:"provider"`
-	} `json:"stt,omitempty"`
-
-	// Template Build from a template. HOME_ASSISTANT: a voice assistant for a device at home, such as a Raspberry Pi with a wake word. The agent runs a fixed starter prompt with no opening line, in industry OTHER, with the device tools get_time and get_weather as its own tools. It replaces `industry` and `industryDescription`, and its prompt is not written from `jobDescription` or `websiteUrl`.
-	Template *PostV1AgentBuildJSONBodyTemplate `json:"template,omitempty"`
-
-	// Tts Optional provider voice the hosted agent speaks with. When omitted along with `voice`, a voice on the model recommended for the agent's industry
-	Tts *struct {
-		// Model The provider's voice model, for example eleven_flash_v2_5. When omitted, the one recommended for the agent's industry if it is this provider's, otherwise the provider's current one
-		Model *string `json:"model,omitempty"`
-
-		// Provider Text-to-speech provider, for example ELEVENLABS
-		Provider PostV1AgentBuildJSONBodyTtsProvider `json:"provider"`
-
-		// VoiceId The provider's id for the voice
-		VoiceId string `json:"voiceId"`
-	} `json:"tts,omitempty"`
-
-	// Voice Optional display name of the agent's voice. The authored prompt matches its delivery to it.
-	Voice *string `json:"voice,omitempty"`
-
-	// WebsiteUrl The business's website. The agent's prompt is written from the facts it states.
-	WebsiteUrl *string `json:"websiteUrl,omitempty"`
-}
-
-// PostV1AgentBuildJSONBodyCapabilities defines parameters for PostV1AgentBuild.
-type PostV1AgentBuildJSONBodyCapabilities string
-
-// PostV1AgentBuildJSONBodyIndustry defines parameters for PostV1AgentBuild.
-type PostV1AgentBuildJSONBodyIndustry string
-
-// PostV1AgentBuildJSONBodyLlmProvider defines parameters for PostV1AgentBuild.
-type PostV1AgentBuildJSONBodyLlmProvider string
-
-// PostV1AgentBuildJSONBodySttProvider defines parameters for PostV1AgentBuild.
-type PostV1AgentBuildJSONBodySttProvider string
-
-// PostV1AgentBuildJSONBodyTemplate defines parameters for PostV1AgentBuild.
-type PostV1AgentBuildJSONBodyTemplate string
-
-// PostV1AgentBuildJSONBodyTtsProvider defines parameters for PostV1AgentBuild.
-type PostV1AgentBuildJSONBodyTtsProvider string
-
-// PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot defines parameters for PostV1AgentBuild.
-type PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot string
-
-// PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive defines parameters for PostV1AgentBuild.
-type PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive string
-
-// PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive defines parameters for PostV1AgentBuild.
-type PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive string
-
-// PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked defines parameters for PostV1AgentBuild.
-type PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked string
-
-// PostV1AgentBuild201JSONResponseBodyDataCapabilities defines parameters for PostV1AgentBuild.
-type PostV1AgentBuild201JSONResponseBodyDataCapabilities string
-
-// PostV1AgentBuild201JSONResponseBodyDataIndustry defines parameters for PostV1AgentBuild.
-type PostV1AgentBuild201JSONResponseBodyDataIndustry string
+// PostV1Agent201JSONResponseBodyDataTtsProvider defines parameters for PostV1Agent.
+type PostV1Agent201JSONResponseBodyDataTtsProvider string
 
 // GetV1AgentEndpointParams defines parameters for GetV1AgentEndpoint.
 type GetV1AgentEndpointParams struct {
@@ -65838,8 +68950,29 @@ type GetV1AgentByAgentId200JSONResponseBodyDataCapabilities string
 // GetV1AgentByAgentId200JSONResponseBodyDataIndustry defines parameters for GetV1AgentByAgentId.
 type GetV1AgentByAgentId200JSONResponseBodyDataIndustry string
 
+// GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider defines parameters for GetV1AgentByAgentId.
+type GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider string
+
+// GetV1AgentByAgentId200JSONResponseBodyDataModalities defines parameters for GetV1AgentByAgentId.
+type GetV1AgentByAgentId200JSONResponseBodyDataModalities string
+
+// GetV1AgentByAgentId200JSONResponseBodyDataProvider defines parameters for GetV1AgentByAgentId.
+type GetV1AgentByAgentId200JSONResponseBodyDataProvider string
+
+// GetV1AgentByAgentId200JSONResponseBodyDataSttProvider defines parameters for GetV1AgentByAgentId.
+type GetV1AgentByAgentId200JSONResponseBodyDataSttProvider string
+
+// GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider defines parameters for GetV1AgentByAgentId.
+type GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider string
+
 // PutV1AgentByAgentIdJSONBody defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBody struct {
+	// AddKnowledgeBases For an agent Roark runs only. Knowledge bases to give the agent, keeping the ones it has. Not together with `knowledgeBases`. An id alone keeps the version the agent already has of it, and starts a new one on the latest.
+	AddKnowledgeBases *[]PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item `json:"addKnowledgeBases,omitempty"`
+
+	// AddTools For an agent Roark runs only. Tools to give the main agent, keeping the ones it has. Not together with `tools`. An id alone keeps the version the agent already has of it, and starts a new one on the latest.
+	AddTools *[]PutV1AgentByAgentIdJSONBody_AddTools_Item `json:"addTools,omitempty"`
+
 	// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself. A field left out stays as it is.
 	Autoimprove *struct {
 		// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Null goes back to the project's default. FIX_AND_GO_LIVE is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
@@ -65858,8 +68991,17 @@ type PutV1AgentByAgentIdJSONBody struct {
 	// Capabilities What the agent handles. Simulation setup tests each one.
 	Capabilities *[]PutV1AgentByAgentIdJSONBodyCapabilities `json:"capabilities,omitempty"`
 
+	// CustomId Custom identifier for the agent. Must be unique in the project. Null clears it.
+	CustomId *string `json:"customId,omitempty"`
+
 	// Description Description of the agent
 	Description *string `json:"description,omitempty"`
+
+	// ExpectedLiveVersionId For an agent Roark runs only. The `liveVersion.id` you read. When sent, a change to the settings is refused with 409 `agent_live_version_changed` if another version went live since. A request that changes no setting is not refused.
+	ExpectedLiveVersionId *openapi_types.UUID `json:"expectedLiveVersionId,omitempty"`
+
+	// Greeting For an agent Roark runs only. The line the agent opens a conversation with. Null leaves the opening to the default.
+	Greeting *string `json:"greeting,omitempty"`
 
 	// Industry The industry the agent serves.
 	Industry *PutV1AgentByAgentIdJSONBodyIndustry `json:"industry,omitempty"`
@@ -65867,11 +69009,153 @@ type PutV1AgentByAgentIdJSONBody struct {
 	// IndustryDescription The industry in your own words, when none of the listed ones fits. Use it with industry OTHER.
 	IndustryDescription *string `json:"industryDescription,omitempty"`
 
+	// KnowledgeBases For an agent Roark runs only. The knowledge bases the agent answers from. Replaces the list: send [] to remove them all. An id alone keeps the version the agent already has of it, and starts a new one on the latest. Null is taken only where it is what you read.
+	KnowledgeBases *[]PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item `json:"knowledgeBases,omitempty"`
+
+	// Language For an agent Roark runs only. The language the agent speaks, as ISO 639-1, for example en. Null uses the default.
+	Language *string `json:"language,omitempty"`
+
+	// Llm For an agent Roark runs only. The text model the main agent thinks with, and the one chats run on. On the same provider its tuning stays. Null is taken only where it is what you read.
+	Llm *struct {
+		// Model The provider's model id, for example gpt-4.1
+		Model string `json:"model"`
+
+		// Provider Text model provider, for example OPENAI
+		Provider PutV1AgentByAgentIdJSONBodyLlmProvider `json:"provider"`
+	} `json:"llm,omitempty"`
+
+	// Modalities For an agent Roark runs only. Whether the agent talks by voice, in chats, or both: `voice`, `chat`. Null is taken only where it is what you read.
+	Modalities *[]PutV1AgentByAgentIdJSONBodyModalities `json:"modalities,omitempty"`
+
 	// Name Name of the agent
 	Name *string `json:"name,omitempty"`
 
+	// Prompt The agent's system prompt. For an agent Roark runs it is the main agent's, at most 100,000 characters. Otherwise Roark keeps it for reference. Null is taken only where it is what you read.
+	Prompt *string `json:"prompt,omitempty"`
+
+	// Provider Who runs the agent. It cannot be changed: leave it out, or send it back as you read it.
+	Provider *PutV1AgentByAgentIdJSONBodyProvider `json:"provider,omitempty"`
+
+	// RemoveKnowledgeBases For an agent Roark runs only. The ids of knowledge bases to take from the agent. One it does not have is ignored. Not together with `knowledgeBases`.
+	RemoveKnowledgeBases *[]openapi_types.UUID `json:"removeKnowledgeBases,omitempty"`
+
+	// RemoveTools For an agent Roark runs only. The ids of tools to take from the main agent. One it does not have is ignored. Not together with `tools`.
+	RemoveTools *[]openapi_types.UUID `json:"removeTools,omitempty"`
+
+	// SaveAsDraft For an agent Roark runs only. Save the settings on the agent's draft instead of making them live. The name, the description and the other fields that have no versions are saved at once either way. A value the live version already has is not a change, so a draft that holds another one keeps it and `update.draft.review` names it. Off by default.
+	SaveAsDraft *bool `json:"saveAsDraft,omitempty"`
+
+	// Settings For an agent Roark runs only. Any other setting, such as sub-agents, fallback models, turn taking and limits. Each one you send is replaced and the others stay; null uses the default. `subAgents` replaces every speaker, so send all of them, `main` included. A setting with a field of its own above can be sent in either place; two different changes to it are refused.
+	Settings *struct {
+		BackgroundNoise              *PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise  `json:"backgroundNoise,omitempty"`
+		BackgroundNoiseUrl           *string                                              `json:"backgroundNoiseUrl,omitempty"`
+		BackgroundNoiseVolume        *float64                                             `json:"backgroundNoiseVolume,omitempty"`
+		CallMaxDurationSeconds       *int                                                 `json:"callMaxDurationSeconds,omitempty"`
+		CallSilenceTimeoutSeconds    *int                                                 `json:"callSilenceTimeoutSeconds,omitempty"`
+		ChatInactivityTimeoutSeconds *int                                                 `json:"chatInactivityTimeoutSeconds,omitempty"`
+		ChatMaxDurationSeconds       *int                                                 `json:"chatMaxDurationSeconds,omitempty"`
+		DeviceToolSource             *PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource `json:"deviceToolSource,omitempty"`
+		EndCallGoodbyeMessage        *string                                              `json:"endCallGoodbyeMessage,omitempty"`
+		EndDetectionPhrases          *[]string                                            `json:"endDetectionPhrases,omitempty"`
+		EndDetectionReasons          *[]string                                            `json:"endDetectionReasons,omitempty"`
+		FirstMessage                 *string                                              `json:"firstMessage,omitempty"`
+		FirstMessageAudioUrl         *string                                              `json:"firstMessageAudioUrl,omitempty"`
+		FirstMessageMode             *PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode `json:"firstMessageMode,omitempty"`
+		IdleMaxCount                 *int                                                 `json:"idleMaxCount,omitempty"`
+		IdleMessages                 *[]string                                            `json:"idleMessages,omitempty"`
+		IdleTimeoutSeconds           *int                                                 `json:"idleTimeoutSeconds,omitempty"`
+		InterruptionMode             *PutV1AgentByAgentIdJSONBodySettingsInterruptionMode `json:"interruptionMode,omitempty"`
+
+		// KnowledgeBases Replaces every knowledge base, at most 20.
+		KnowledgeBases *[]AgentKnowledgeBaseInput                       `json:"knowledgeBases,omitempty"`
+		Language       *string                                          `json:"language,omitempty"`
+		Modalities     *[]PutV1AgentByAgentIdJSONBodySettingsModalities `json:"modalities,omitempty"`
+		SubAgents      *[]struct {
+			Handoffs []struct {
+				Description string                                                      `json:"description"`
+				History     PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsHistory `json:"history"`
+				Note        *string                                                     `json:"note"`
+				Once        bool                                                        `json:"once"`
+				To          PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To  `json:"to"`
+			} `json:"handoffs"`
+			IsInitial    bool                                                               `json:"isInitial"`
+			Key          PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key                 `json:"key"`
+			ModelConfigs []PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item `json:"modelConfigs"`
+			Name         *string                                                            `json:"name"`
+			SystemPrompt *string                                                            `json:"systemPrompt"`
+			Tools        []struct {
+				PinnedVersion    *int               `json:"pinnedVersion"`
+				ToolDefinitionId openapi_types.UUID `json:"toolDefinitionId"`
+			} `json:"tools"`
+		} `json:"subAgents,omitempty"`
+		VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs,omitempty"`
+		VadStartSecs      *float64 `json:"vadStartSecs,omitempty"`
+		VadStopSecs       *float64 `json:"vadStopSecs,omitempty"`
+	} `json:"settings,omitempty"`
+
+	// Stt For an agent Roark runs only. The transcriber the main agent hears with. On the same provider its tuning stays. Null is taken only where it is what you read.
+	Stt *struct {
+		// Model The provider's model id, for example nova-3
+		Model string `json:"model"`
+
+		// Provider Speech-to-text provider, for example DEEPGRAM
+		Provider PutV1AgentByAgentIdJSONBodySttProvider `json:"provider"`
+	} `json:"stt,omitempty"`
+
+	// Summary For an agent Roark runs only. What changed, kept on the new version.
+	Summary *string `json:"summary,omitempty"`
+
+	// Tools For an agent Roark runs only. The project's tools the main agent can call. Replaces the list: send [] to remove them all. An id alone keeps the version the agent already has of it, and starts a new one on the latest. Null is taken only where it is what you read.
+	Tools *[]PutV1AgentByAgentIdJSONBody_Tools_Item `json:"tools,omitempty"`
+
+	// Tts For an agent Roark runs only. The voice the main agent speaks with. On the same provider its tuning stays. Null is taken only where it is what you read.
+	Tts *struct {
+		// Model The provider's voice model. Left out, the agent keeps the one it has, or takes the current one of a new provider.
+		Model *string `json:"model,omitempty"`
+
+		// Provider Text-to-speech provider, for example ELEVENLABS
+		Provider PutV1AgentByAgentIdJSONBodyTtsProvider `json:"provider"`
+
+		// VoiceId The provider's id for the voice
+		VoiceId string `json:"voiceId"`
+	} `json:"tts,omitempty"`
+
 	// WebsiteUrl The business's website. Simulation setup reads it.
 	WebsiteUrl *string `json:"websiteUrl,omitempty"`
+}
+
+// PutV1AgentByAgentIdJSONBodyAddKnowledgeBases0 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyAddKnowledgeBases0 = openapi_types.UUID
+
+// PutV1AgentByAgentIdJSONBodyAddKnowledgeBases1 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyAddKnowledgeBases1 struct {
+	// KnowledgeBaseId The knowledge base's id.
+	KnowledgeBaseId openapi_types.UUID `json:"knowledgeBaseId"`
+
+	// PinnedContentHash The copy of its content the agent reads. Null or left out moves it to the newest.
+	PinnedContentHash *string `json:"pinnedContentHash,omitempty"`
+}
+
+// PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item struct {
+	union json.RawMessage
+}
+
+// PutV1AgentByAgentIdJSONBodyAddTools0 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyAddTools0 = openapi_types.UUID
+
+// PutV1AgentByAgentIdJSONBodyAddTools1 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyAddTools1 struct {
+	// PinnedVersion The version of the tool the agent runs. Null or left out moves it to the latest.
+	PinnedVersion *int `json:"pinnedVersion,omitempty"`
+
+	// ToolDefinitionId The tool's id.
+	ToolDefinitionId openapi_types.UUID `json:"toolDefinitionId"`
+}
+
+// PutV1AgentByAgentIdJSONBody_AddTools_Item defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBody_AddTools_Item struct {
+	union json.RawMessage
 }
 
 // PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot defines parameters for PutV1AgentByAgentId.
@@ -65892,6 +69176,165 @@ type PutV1AgentByAgentIdJSONBodyCapabilities string
 // PutV1AgentByAgentIdJSONBodyIndustry defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodyIndustry string
 
+// PutV1AgentByAgentIdJSONBodyKnowledgeBases0 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyKnowledgeBases0 = openapi_types.UUID
+
+// PutV1AgentByAgentIdJSONBodyKnowledgeBases1 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyKnowledgeBases1 struct {
+	// KnowledgeBaseId The knowledge base's id.
+	KnowledgeBaseId openapi_types.UUID `json:"knowledgeBaseId"`
+
+	// PinnedContentHash The copy of its content the agent reads. Null or left out moves it to the newest.
+	PinnedContentHash *string `json:"pinnedContentHash,omitempty"`
+}
+
+// PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item struct {
+	union json.RawMessage
+}
+
+// PutV1AgentByAgentIdJSONBodyLlmProvider defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyLlmProvider string
+
+// PutV1AgentByAgentIdJSONBodyModalities defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyModalities string
+
+// PutV1AgentByAgentIdJSONBodyProvider defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyProvider string
+
+// PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise string
+
+// PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource string
+
+// PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode string
+
+// PutV1AgentByAgentIdJSONBodySettingsInterruptionMode defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsInterruptionMode string
+
+// PutV1AgentByAgentIdJSONBodySettingsModalities defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsModalities string
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsHistory defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsHistory string
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0 string
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1 = string
+
+// PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To struct {
+	union json.RawMessage
+}
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0 string
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1 = string
+
+// PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key struct {
+	union json.RawMessage
+}
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0 struct {
+	Llm []struct {
+		MaxTokens   *int                                                                 `json:"maxTokens,omitempty"`
+		Model       string                                                               `json:"model"`
+		Provider    PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider `json:"provider"`
+		Temperature *float64                                                             `json:"temperature,omitempty"`
+	} `json:"llm"`
+	Stt []struct {
+		EndpointingMs *int                                                                       `json:"endpointingMs,omitempty"`
+		Keyterms      *[]string                                                                  `json:"keyterms,omitempty"`
+		Model         string                                                                     `json:"model"`
+		Provider      PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider       `json:"provider"`
+		SmartFormat   *bool                                                                      `json:"smartFormat,omitempty"`
+		TurnDetection *PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection `json:"turnDetection,omitempty"`
+	} `json:"stt"`
+	Tts []struct {
+		Model           string                                                               `json:"model"`
+		Provider        PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider `json:"provider"`
+		SimilarityBoost *float64                                                             `json:"similarityBoost,omitempty"`
+		Speed           *float64                                                             `json:"speed,omitempty"`
+		Stability       *float64                                                             `json:"stability,omitempty"`
+		VoiceId         string                                                               `json:"voiceId"`
+	} `json:"tts"`
+	Type PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0Type `json:"type"`
+}
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0LlmProvider string
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttProvider string
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0SttTurnDetection string
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0TtsProvider string
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0Type defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0Type string
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1 struct {
+	SpeechToSpeech struct {
+		BackendModel           *string                                                                                        `json:"backendModel,omitempty"`
+		BackendReasoningEffort *PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort `json:"backendReasoningEffort,omitempty"`
+		MaxOutputTokens        *int                                                                                           `json:"maxOutputTokens,omitempty"`
+		Model                  string                                                                                         `json:"model"`
+		Provider               PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider                `json:"provider"`
+		Temperature            *float64                                                                                       `json:"temperature,omitempty"`
+		Voice                  *string                                                                                        `json:"voice,omitempty"`
+	} `json:"speechToSpeech"`
+	Type PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1Type `json:"type"`
+}
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechBackendReasoningEffort string
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1SpeechToSpeechProvider string
+
+// PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1Type defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1Type string
+
+// PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item struct {
+	union json.RawMessage
+}
+
+// PutV1AgentByAgentIdJSONBodySttProvider defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySttProvider string
+
+// PutV1AgentByAgentIdJSONBodyTools0 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyTools0 = openapi_types.UUID
+
+// PutV1AgentByAgentIdJSONBodyTools1 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyTools1 struct {
+	// PinnedVersion The version of the tool the agent runs. Null or left out moves it to the latest.
+	PinnedVersion *int `json:"pinnedVersion,omitempty"`
+
+	// ToolDefinitionId The tool's id.
+	ToolDefinitionId openapi_types.UUID `json:"toolDefinitionId"`
+}
+
+// PutV1AgentByAgentIdJSONBody_Tools_Item defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBody_Tools_Item struct {
+	union json.RawMessage
+}
+
+// PutV1AgentByAgentIdJSONBodyTtsProvider defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodyTtsProvider string
+
 // PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot string
 
@@ -65909,6 +69352,21 @@ type PutV1AgentByAgentId200JSONResponseBodyDataCapabilities string
 
 // PutV1AgentByAgentId200JSONResponseBodyDataIndustry defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentId200JSONResponseBodyDataIndustry string
+
+// PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider string
+
+// PutV1AgentByAgentId200JSONResponseBodyDataModalities defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentId200JSONResponseBodyDataModalities string
+
+// PutV1AgentByAgentId200JSONResponseBodyDataProvider defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentId200JSONResponseBodyDataProvider string
+
+// PutV1AgentByAgentId200JSONResponseBodyDataSttProvider defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentId200JSONResponseBodyDataSttProvider string
+
+// PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider string
 
 // GetV1AgentByAgentIdTimelineParams defines parameters for GetV1AgentByAgentIdTimeline.
 type GetV1AgentByAgentIdTimelineParams struct {
@@ -66016,6 +69474,9 @@ type GetV1CallParamsCountedInResults string
 // GetV1CallParamsExcludeHiddenRuns defines parameters for GetV1Call.
 type GetV1CallParamsExcludeHiddenRuns string
 
+// GetV1Call200JSONResponseBodyDataAgentsModelsSource defines parameters for GetV1Call.
+type GetV1Call200JSONResponseBodyDataAgentsModelsSource string
+
 // GetV1Call200JSONResponseBodyDataCallDirection defines parameters for GetV1Call.
 type GetV1Call200JSONResponseBodyDataCallDirection string
 
@@ -66030,6 +69491,9 @@ type GetV1Call200JSONResponseBodyDataRecordingUrlAccess string
 
 // GetV1Call200JSONResponseBodyDataStatus defines parameters for GetV1Call.
 type GetV1Call200JSONResponseBodyDataStatus string
+
+// PostV1Call200JSONResponseBodyDataAgentsModelsSource defines parameters for PostV1Call.
+type PostV1Call200JSONResponseBodyDataAgentsModelsSource string
 
 // PostV1Call200JSONResponseBodyDataCallDirection defines parameters for PostV1Call.
 type PostV1Call200JSONResponseBodyDataCallDirection string
@@ -66047,6 +69511,9 @@ type PostV1CallBatchDeleteJSONBody struct {
 
 // DeleteV1CallByCallId200JSONResponseBodyDataDeleted defines parameters for DeleteV1CallByCallId.
 type DeleteV1CallByCallId200JSONResponseBodyDataDeleted bool
+
+// GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSource defines parameters for GetV1CallByCallId.
+type GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSource string
 
 // GetV1CallByCallId200JSONResponseBodyDataCallDirection defines parameters for GetV1CallByCallId.
 type GetV1CallByCallId200JSONResponseBodyDataCallDirection string
@@ -66495,11 +69962,20 @@ type GetV1ChatParamsSortBy string
 // GetV1ChatParamsSortDirection defines parameters for GetV1Chat.
 type GetV1ChatParamsSortDirection string
 
+// GetV1Chat200JSONResponseBodyDataAgentsModelsSource defines parameters for GetV1Chat.
+type GetV1Chat200JSONResponseBodyDataAgentsModelsSource string
+
 // GetV1Chat200JSONResponseBodyDataStatus defines parameters for GetV1Chat.
 type GetV1Chat200JSONResponseBodyDataStatus string
 
+// PostV1Chat200JSONResponseBodyDataAgentsModelsSource defines parameters for PostV1Chat.
+type PostV1Chat200JSONResponseBodyDataAgentsModelsSource string
+
 // PostV1Chat200JSONResponseBodyDataStatus defines parameters for PostV1Chat.
 type PostV1Chat200JSONResponseBodyDataStatus string
+
+// GetV1ChatById200JSONResponseBodyDataAgentsModelsSource defines parameters for GetV1ChatById.
+type GetV1ChatById200JSONResponseBodyDataAgentsModelsSource string
 
 // GetV1ChatById200JSONResponseBodyDataStatus defines parameters for GetV1ChatById.
 type GetV1ChatById200JSONResponseBodyDataStatus string
@@ -68368,9 +71844,6 @@ type PutV1AgentConfigByKeyJSONRequestBody = WriteManagedConfigRequest
 // PostV1AgentConfigByKeyResolveJSONRequestBody defines body for PostV1AgentConfigByKeyResolve for application/json ContentType.
 type PostV1AgentConfigByKeyResolveJSONRequestBody = ResolveManagedConfigRequest
 
-// PostV1AgentBuildJSONRequestBody defines body for PostV1AgentBuild for application/json ContentType.
-type PostV1AgentBuildJSONRequestBody PostV1AgentBuildJSONBody
-
 // PostV1AgentEndpointJSONRequestBody defines body for PostV1AgentEndpoint for application/json ContentType.
 type PostV1AgentEndpointJSONRequestBody = CreateAgentEndpointInput
 
@@ -68726,6 +72199,68 @@ type HttpRequestMetricCheckJSONRequestBody = HttpRequestMetricPayload
 
 // WebhookEventJSONRequestBody defines body for WebhookEvent for application/json ContentType.
 type WebhookEventJSONRequestBody WebhookEventJSONBody
+
+// AsAgentConfigSettingsSubAgentsModelConfigs0 returns the union data inside the AgentConfig_Settings_SubAgents_ModelConfigs_Item as a AgentConfigSettingsSubAgentsModelConfigs0
+func (t AgentConfig_Settings_SubAgents_ModelConfigs_Item) AsAgentConfigSettingsSubAgentsModelConfigs0() (AgentConfigSettingsSubAgentsModelConfigs0, error) {
+	var body AgentConfigSettingsSubAgentsModelConfigs0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentConfigSettingsSubAgentsModelConfigs0 overwrites any union data inside the AgentConfig_Settings_SubAgents_ModelConfigs_Item as the provided AgentConfigSettingsSubAgentsModelConfigs0
+func (t *AgentConfig_Settings_SubAgents_ModelConfigs_Item) FromAgentConfigSettingsSubAgentsModelConfigs0(v AgentConfigSettingsSubAgentsModelConfigs0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentConfigSettingsSubAgentsModelConfigs0 performs a merge with any union data inside the AgentConfig_Settings_SubAgents_ModelConfigs_Item, using the provided AgentConfigSettingsSubAgentsModelConfigs0
+func (t *AgentConfig_Settings_SubAgents_ModelConfigs_Item) MergeAgentConfigSettingsSubAgentsModelConfigs0(v AgentConfigSettingsSubAgentsModelConfigs0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAgentConfigSettingsSubAgentsModelConfigs1 returns the union data inside the AgentConfig_Settings_SubAgents_ModelConfigs_Item as a AgentConfigSettingsSubAgentsModelConfigs1
+func (t AgentConfig_Settings_SubAgents_ModelConfigs_Item) AsAgentConfigSettingsSubAgentsModelConfigs1() (AgentConfigSettingsSubAgentsModelConfigs1, error) {
+	var body AgentConfigSettingsSubAgentsModelConfigs1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentConfigSettingsSubAgentsModelConfigs1 overwrites any union data inside the AgentConfig_Settings_SubAgents_ModelConfigs_Item as the provided AgentConfigSettingsSubAgentsModelConfigs1
+func (t *AgentConfig_Settings_SubAgents_ModelConfigs_Item) FromAgentConfigSettingsSubAgentsModelConfigs1(v AgentConfigSettingsSubAgentsModelConfigs1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentConfigSettingsSubAgentsModelConfigs1 performs a merge with any union data inside the AgentConfig_Settings_SubAgents_ModelConfigs_Item, using the provided AgentConfigSettingsSubAgentsModelConfigs1
+func (t *AgentConfig_Settings_SubAgents_ModelConfigs_Item) MergeAgentConfigSettingsSubAgentsModelConfigs1(v AgentConfigSettingsSubAgentsModelConfigs1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t AgentConfig_Settings_SubAgents_ModelConfigs_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *AgentConfig_Settings_SubAgents_ModelConfigs_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
 
 // AsAgentConnectionCreateRetell returns the union data inside the AgentConnectionCreateBody as a AgentConnectionCreateRetell
 func (t AgentConnectionCreateBody) AsAgentConnectionCreateRetell() (AgentConnectionCreateRetell, error) {
@@ -70728,6 +74263,13 @@ func (t CallCreate_Agent) MarshalJSON() ([]byte, error) {
 		}
 	}
 
+	if t.Models != nil {
+		object["models"], err = json.Marshal(t.Models)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'models': %w", err)
+		}
+	}
+
 	if t.Prompt != nil {
 		object["prompt"], err = json.Marshal(t.Prompt)
 		if err != nil {
@@ -70753,6 +74295,13 @@ func (t *CallCreate_Agent) UnmarshalJSON(b []byte) error {
 		err = json.Unmarshal(raw, &t.Endpoint)
 		if err != nil {
 			return fmt.Errorf("error reading 'endpoint': %w", err)
+		}
+	}
+
+	if raw, found := object["models"]; found {
+		err = json.Unmarshal(raw, &t.Models)
+		if err != nil {
+			return fmt.Errorf("error reading 'models': %w", err)
 		}
 	}
 
@@ -70926,6 +74475,13 @@ func (t CallCreate_Agents_Item) MarshalJSON() ([]byte, error) {
 		}
 	}
 
+	if t.Models != nil {
+		object["models"], err = json.Marshal(t.Models)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'models': %w", err)
+		}
+	}
+
 	if t.Prompt != nil {
 		object["prompt"], err = json.Marshal(t.Prompt)
 		if err != nil {
@@ -70951,6 +74507,13 @@ func (t *CallCreate_Agents_Item) UnmarshalJSON(b []byte) error {
 		err = json.Unmarshal(raw, &t.Endpoint)
 		if err != nil {
 			return fmt.Errorf("error reading 'endpoint': %w", err)
+		}
+	}
+
+	if raw, found := object["models"]; found {
+		err = json.Unmarshal(raw, &t.Models)
+		if err != nil {
+			return fmt.Errorf("error reading 'models': %w", err)
 		}
 	}
 
@@ -71427,6 +74990,13 @@ func (t ChatCreate_Agent) MarshalJSON() ([]byte, error) {
 		}
 	}
 
+	if t.Models != nil {
+		object["models"], err = json.Marshal(t.Models)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'models': %w", err)
+		}
+	}
+
 	if t.Prompt != nil {
 		object["prompt"], err = json.Marshal(t.Prompt)
 		if err != nil {
@@ -71446,6 +75016,13 @@ func (t *ChatCreate_Agent) UnmarshalJSON(b []byte) error {
 	err = json.Unmarshal(b, &object)
 	if err != nil {
 		return err
+	}
+
+	if raw, found := object["models"]; found {
+		err = json.Unmarshal(raw, &t.Models)
+		if err != nil {
+			return fmt.Errorf("error reading 'models': %w", err)
+		}
 	}
 
 	if raw, found := object["prompt"]; found {
@@ -71549,6 +75126,13 @@ func (t ChatCreate_Agents_Item) MarshalJSON() ([]byte, error) {
 		}
 	}
 
+	if t.Models != nil {
+		object["models"], err = json.Marshal(t.Models)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'models': %w", err)
+		}
+	}
+
 	if t.Prompt != nil {
 		object["prompt"], err = json.Marshal(t.Prompt)
 		if err != nil {
@@ -71568,6 +75152,13 @@ func (t *ChatCreate_Agents_Item) UnmarshalJSON(b []byte) error {
 	err = json.Unmarshal(b, &object)
 	if err != nil {
 		return err
+	}
+
+	if raw, found := object["models"]; found {
+		err = json.Unmarshal(raw, &t.Models)
+		if err != nil {
+			return fmt.Errorf("error reading 'models': %w", err)
+		}
 	}
 
 	if raw, found := object["prompt"]; found {
@@ -81997,6 +85588,626 @@ func (t *WebVoiceIceServer_Urls) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsPostV1AgentJSONBodySettingsSubAgentsHandoffsTo0 returns the union data inside the PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To as a PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0
+func (t PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To) AsPostV1AgentJSONBodySettingsSubAgentsHandoffsTo0() (PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0, error) {
+	var body PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1AgentJSONBodySettingsSubAgentsHandoffsTo0 overwrites any union data inside the PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To as the provided PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0
+func (t *PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To) FromPostV1AgentJSONBodySettingsSubAgentsHandoffsTo0(v PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1AgentJSONBodySettingsSubAgentsHandoffsTo0 performs a merge with any union data inside the PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To, using the provided PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0
+func (t *PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To) MergePostV1AgentJSONBodySettingsSubAgentsHandoffsTo0(v PostV1AgentJSONBodySettingsSubAgentsHandoffsTo0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1AgentJSONBodySettingsSubAgentsHandoffsTo1 returns the union data inside the PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To as a PostV1AgentJSONBodySettingsSubAgentsHandoffsTo1
+func (t PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To) AsPostV1AgentJSONBodySettingsSubAgentsHandoffsTo1() (PostV1AgentJSONBodySettingsSubAgentsHandoffsTo1, error) {
+	var body PostV1AgentJSONBodySettingsSubAgentsHandoffsTo1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1AgentJSONBodySettingsSubAgentsHandoffsTo1 overwrites any union data inside the PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To as the provided PostV1AgentJSONBodySettingsSubAgentsHandoffsTo1
+func (t *PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To) FromPostV1AgentJSONBodySettingsSubAgentsHandoffsTo1(v PostV1AgentJSONBodySettingsSubAgentsHandoffsTo1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1AgentJSONBodySettingsSubAgentsHandoffsTo1 performs a merge with any union data inside the PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To, using the provided PostV1AgentJSONBodySettingsSubAgentsHandoffsTo1
+func (t *PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To) MergePostV1AgentJSONBodySettingsSubAgentsHandoffsTo1(v PostV1AgentJSONBodySettingsSubAgentsHandoffsTo1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1AgentJSONBody_Settings_SubAgents_Handoffs_To) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1AgentJSONBodySettingsSubAgentsKey0 returns the union data inside the PostV1AgentJSONBody_Settings_SubAgents_Key as a PostV1AgentJSONBodySettingsSubAgentsKey0
+func (t PostV1AgentJSONBody_Settings_SubAgents_Key) AsPostV1AgentJSONBodySettingsSubAgentsKey0() (PostV1AgentJSONBodySettingsSubAgentsKey0, error) {
+	var body PostV1AgentJSONBodySettingsSubAgentsKey0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1AgentJSONBodySettingsSubAgentsKey0 overwrites any union data inside the PostV1AgentJSONBody_Settings_SubAgents_Key as the provided PostV1AgentJSONBodySettingsSubAgentsKey0
+func (t *PostV1AgentJSONBody_Settings_SubAgents_Key) FromPostV1AgentJSONBodySettingsSubAgentsKey0(v PostV1AgentJSONBodySettingsSubAgentsKey0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1AgentJSONBodySettingsSubAgentsKey0 performs a merge with any union data inside the PostV1AgentJSONBody_Settings_SubAgents_Key, using the provided PostV1AgentJSONBodySettingsSubAgentsKey0
+func (t *PostV1AgentJSONBody_Settings_SubAgents_Key) MergePostV1AgentJSONBodySettingsSubAgentsKey0(v PostV1AgentJSONBodySettingsSubAgentsKey0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1AgentJSONBodySettingsSubAgentsKey1 returns the union data inside the PostV1AgentJSONBody_Settings_SubAgents_Key as a PostV1AgentJSONBodySettingsSubAgentsKey1
+func (t PostV1AgentJSONBody_Settings_SubAgents_Key) AsPostV1AgentJSONBodySettingsSubAgentsKey1() (PostV1AgentJSONBodySettingsSubAgentsKey1, error) {
+	var body PostV1AgentJSONBodySettingsSubAgentsKey1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1AgentJSONBodySettingsSubAgentsKey1 overwrites any union data inside the PostV1AgentJSONBody_Settings_SubAgents_Key as the provided PostV1AgentJSONBodySettingsSubAgentsKey1
+func (t *PostV1AgentJSONBody_Settings_SubAgents_Key) FromPostV1AgentJSONBodySettingsSubAgentsKey1(v PostV1AgentJSONBodySettingsSubAgentsKey1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1AgentJSONBodySettingsSubAgentsKey1 performs a merge with any union data inside the PostV1AgentJSONBody_Settings_SubAgents_Key, using the provided PostV1AgentJSONBodySettingsSubAgentsKey1
+func (t *PostV1AgentJSONBody_Settings_SubAgents_Key) MergePostV1AgentJSONBodySettingsSubAgentsKey1(v PostV1AgentJSONBodySettingsSubAgentsKey1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1AgentJSONBody_Settings_SubAgents_Key) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1AgentJSONBody_Settings_SubAgents_Key) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1AgentJSONBodySettingsSubAgentsModelConfigs0 returns the union data inside the PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item as a PostV1AgentJSONBodySettingsSubAgentsModelConfigs0
+func (t PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item) AsPostV1AgentJSONBodySettingsSubAgentsModelConfigs0() (PostV1AgentJSONBodySettingsSubAgentsModelConfigs0, error) {
+	var body PostV1AgentJSONBodySettingsSubAgentsModelConfigs0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1AgentJSONBodySettingsSubAgentsModelConfigs0 overwrites any union data inside the PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item as the provided PostV1AgentJSONBodySettingsSubAgentsModelConfigs0
+func (t *PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item) FromPostV1AgentJSONBodySettingsSubAgentsModelConfigs0(v PostV1AgentJSONBodySettingsSubAgentsModelConfigs0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1AgentJSONBodySettingsSubAgentsModelConfigs0 performs a merge with any union data inside the PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item, using the provided PostV1AgentJSONBodySettingsSubAgentsModelConfigs0
+func (t *PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item) MergePostV1AgentJSONBodySettingsSubAgentsModelConfigs0(v PostV1AgentJSONBodySettingsSubAgentsModelConfigs0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1AgentJSONBodySettingsSubAgentsModelConfigs1 returns the union data inside the PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item as a PostV1AgentJSONBodySettingsSubAgentsModelConfigs1
+func (t PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item) AsPostV1AgentJSONBodySettingsSubAgentsModelConfigs1() (PostV1AgentJSONBodySettingsSubAgentsModelConfigs1, error) {
+	var body PostV1AgentJSONBodySettingsSubAgentsModelConfigs1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1AgentJSONBodySettingsSubAgentsModelConfigs1 overwrites any union data inside the PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item as the provided PostV1AgentJSONBodySettingsSubAgentsModelConfigs1
+func (t *PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item) FromPostV1AgentJSONBodySettingsSubAgentsModelConfigs1(v PostV1AgentJSONBodySettingsSubAgentsModelConfigs1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1AgentJSONBodySettingsSubAgentsModelConfigs1 performs a merge with any union data inside the PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item, using the provided PostV1AgentJSONBodySettingsSubAgentsModelConfigs1
+func (t *PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item) MergePostV1AgentJSONBodySettingsSubAgentsModelConfigs1(v PostV1AgentJSONBodySettingsSubAgentsModelConfigs1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodyAddKnowledgeBases0 returns the union data inside the PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item as a PutV1AgentByAgentIdJSONBodyAddKnowledgeBases0
+func (t PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item) AsPutV1AgentByAgentIdJSONBodyAddKnowledgeBases0() (PutV1AgentByAgentIdJSONBodyAddKnowledgeBases0, error) {
+	var body PutV1AgentByAgentIdJSONBodyAddKnowledgeBases0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodyAddKnowledgeBases0 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item as the provided PutV1AgentByAgentIdJSONBodyAddKnowledgeBases0
+func (t *PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item) FromPutV1AgentByAgentIdJSONBodyAddKnowledgeBases0(v PutV1AgentByAgentIdJSONBodyAddKnowledgeBases0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodyAddKnowledgeBases0 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item, using the provided PutV1AgentByAgentIdJSONBodyAddKnowledgeBases0
+func (t *PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item) MergePutV1AgentByAgentIdJSONBodyAddKnowledgeBases0(v PutV1AgentByAgentIdJSONBodyAddKnowledgeBases0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodyAddKnowledgeBases1 returns the union data inside the PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item as a PutV1AgentByAgentIdJSONBodyAddKnowledgeBases1
+func (t PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item) AsPutV1AgentByAgentIdJSONBodyAddKnowledgeBases1() (PutV1AgentByAgentIdJSONBodyAddKnowledgeBases1, error) {
+	var body PutV1AgentByAgentIdJSONBodyAddKnowledgeBases1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodyAddKnowledgeBases1 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item as the provided PutV1AgentByAgentIdJSONBodyAddKnowledgeBases1
+func (t *PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item) FromPutV1AgentByAgentIdJSONBodyAddKnowledgeBases1(v PutV1AgentByAgentIdJSONBodyAddKnowledgeBases1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodyAddKnowledgeBases1 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item, using the provided PutV1AgentByAgentIdJSONBodyAddKnowledgeBases1
+func (t *PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item) MergePutV1AgentByAgentIdJSONBodyAddKnowledgeBases1(v PutV1AgentByAgentIdJSONBodyAddKnowledgeBases1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodyAddTools0 returns the union data inside the PutV1AgentByAgentIdJSONBody_AddTools_Item as a PutV1AgentByAgentIdJSONBodyAddTools0
+func (t PutV1AgentByAgentIdJSONBody_AddTools_Item) AsPutV1AgentByAgentIdJSONBodyAddTools0() (PutV1AgentByAgentIdJSONBodyAddTools0, error) {
+	var body PutV1AgentByAgentIdJSONBodyAddTools0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodyAddTools0 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_AddTools_Item as the provided PutV1AgentByAgentIdJSONBodyAddTools0
+func (t *PutV1AgentByAgentIdJSONBody_AddTools_Item) FromPutV1AgentByAgentIdJSONBodyAddTools0(v PutV1AgentByAgentIdJSONBodyAddTools0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodyAddTools0 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_AddTools_Item, using the provided PutV1AgentByAgentIdJSONBodyAddTools0
+func (t *PutV1AgentByAgentIdJSONBody_AddTools_Item) MergePutV1AgentByAgentIdJSONBodyAddTools0(v PutV1AgentByAgentIdJSONBodyAddTools0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodyAddTools1 returns the union data inside the PutV1AgentByAgentIdJSONBody_AddTools_Item as a PutV1AgentByAgentIdJSONBodyAddTools1
+func (t PutV1AgentByAgentIdJSONBody_AddTools_Item) AsPutV1AgentByAgentIdJSONBodyAddTools1() (PutV1AgentByAgentIdJSONBodyAddTools1, error) {
+	var body PutV1AgentByAgentIdJSONBodyAddTools1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodyAddTools1 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_AddTools_Item as the provided PutV1AgentByAgentIdJSONBodyAddTools1
+func (t *PutV1AgentByAgentIdJSONBody_AddTools_Item) FromPutV1AgentByAgentIdJSONBodyAddTools1(v PutV1AgentByAgentIdJSONBodyAddTools1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodyAddTools1 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_AddTools_Item, using the provided PutV1AgentByAgentIdJSONBodyAddTools1
+func (t *PutV1AgentByAgentIdJSONBody_AddTools_Item) MergePutV1AgentByAgentIdJSONBodyAddTools1(v PutV1AgentByAgentIdJSONBodyAddTools1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PutV1AgentByAgentIdJSONBody_AddTools_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PutV1AgentByAgentIdJSONBody_AddTools_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodyKnowledgeBases0 returns the union data inside the PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item as a PutV1AgentByAgentIdJSONBodyKnowledgeBases0
+func (t PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item) AsPutV1AgentByAgentIdJSONBodyKnowledgeBases0() (PutV1AgentByAgentIdJSONBodyKnowledgeBases0, error) {
+	var body PutV1AgentByAgentIdJSONBodyKnowledgeBases0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodyKnowledgeBases0 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item as the provided PutV1AgentByAgentIdJSONBodyKnowledgeBases0
+func (t *PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item) FromPutV1AgentByAgentIdJSONBodyKnowledgeBases0(v PutV1AgentByAgentIdJSONBodyKnowledgeBases0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodyKnowledgeBases0 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item, using the provided PutV1AgentByAgentIdJSONBodyKnowledgeBases0
+func (t *PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item) MergePutV1AgentByAgentIdJSONBodyKnowledgeBases0(v PutV1AgentByAgentIdJSONBodyKnowledgeBases0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodyKnowledgeBases1 returns the union data inside the PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item as a PutV1AgentByAgentIdJSONBodyKnowledgeBases1
+func (t PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item) AsPutV1AgentByAgentIdJSONBodyKnowledgeBases1() (PutV1AgentByAgentIdJSONBodyKnowledgeBases1, error) {
+	var body PutV1AgentByAgentIdJSONBodyKnowledgeBases1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodyKnowledgeBases1 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item as the provided PutV1AgentByAgentIdJSONBodyKnowledgeBases1
+func (t *PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item) FromPutV1AgentByAgentIdJSONBodyKnowledgeBases1(v PutV1AgentByAgentIdJSONBodyKnowledgeBases1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodyKnowledgeBases1 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item, using the provided PutV1AgentByAgentIdJSONBodyKnowledgeBases1
+func (t *PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item) MergePutV1AgentByAgentIdJSONBodyKnowledgeBases1(v PutV1AgentByAgentIdJSONBodyKnowledgeBases1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PutV1AgentByAgentIdJSONBody_KnowledgeBases_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0 returns the union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To as a PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0
+func (t PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To) AsPutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0() (PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0, error) {
+	var body PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To as the provided PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To) FromPutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0(v PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To, using the provided PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To) MergePutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0(v PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1 returns the union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To as a PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1
+func (t PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To) AsPutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1() (PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1, error) {
+	var body PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To as the provided PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To) FromPutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1(v PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To, using the provided PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To) MergePutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1(v PutV1AgentByAgentIdJSONBodySettingsSubAgentsHandoffsTo1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Handoffs_To) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0 returns the union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key as a PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0
+func (t PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key) AsPutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0() (PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0, error) {
+	var body PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key as the provided PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key) FromPutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0(v PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key, using the provided PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key) MergePutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0(v PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1 returns the union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key as a PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1
+func (t PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key) AsPutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1() (PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1, error) {
+	var body PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key as the provided PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key) FromPutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1(v PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key, using the provided PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key) MergePutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1(v PutV1AgentByAgentIdJSONBodySettingsSubAgentsKey1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_Key) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0 returns the union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item as a PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0
+func (t PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item) AsPutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0() (PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0, error) {
+	var body PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item as the provided PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item) FromPutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0(v PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item, using the provided PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item) MergePutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0(v PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1 returns the union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item as a PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1
+func (t PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item) AsPutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1() (PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1, error) {
+	var body PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item as the provided PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item) FromPutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1(v PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item, using the provided PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item) MergePutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1(v PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodyTools0 returns the union data inside the PutV1AgentByAgentIdJSONBody_Tools_Item as a PutV1AgentByAgentIdJSONBodyTools0
+func (t PutV1AgentByAgentIdJSONBody_Tools_Item) AsPutV1AgentByAgentIdJSONBodyTools0() (PutV1AgentByAgentIdJSONBodyTools0, error) {
+	var body PutV1AgentByAgentIdJSONBodyTools0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodyTools0 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_Tools_Item as the provided PutV1AgentByAgentIdJSONBodyTools0
+func (t *PutV1AgentByAgentIdJSONBody_Tools_Item) FromPutV1AgentByAgentIdJSONBodyTools0(v PutV1AgentByAgentIdJSONBodyTools0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodyTools0 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_Tools_Item, using the provided PutV1AgentByAgentIdJSONBodyTools0
+func (t *PutV1AgentByAgentIdJSONBody_Tools_Item) MergePutV1AgentByAgentIdJSONBodyTools0(v PutV1AgentByAgentIdJSONBodyTools0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodyTools1 returns the union data inside the PutV1AgentByAgentIdJSONBody_Tools_Item as a PutV1AgentByAgentIdJSONBodyTools1
+func (t PutV1AgentByAgentIdJSONBody_Tools_Item) AsPutV1AgentByAgentIdJSONBodyTools1() (PutV1AgentByAgentIdJSONBodyTools1, error) {
+	var body PutV1AgentByAgentIdJSONBodyTools1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodyTools1 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_Tools_Item as the provided PutV1AgentByAgentIdJSONBodyTools1
+func (t *PutV1AgentByAgentIdJSONBody_Tools_Item) FromPutV1AgentByAgentIdJSONBodyTools1(v PutV1AgentByAgentIdJSONBodyTools1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodyTools1 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_Tools_Item, using the provided PutV1AgentByAgentIdJSONBodyTools1
+func (t *PutV1AgentByAgentIdJSONBody_Tools_Item) MergePutV1AgentByAgentIdJSONBodyTools1(v PutV1AgentByAgentIdJSONBodyTools1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PutV1AgentByAgentIdJSONBody_Tools_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PutV1AgentByAgentIdJSONBody_Tools_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsGetV1CallByCallIdMetrics200JSONResponseBodyDataValues0Value0 returns the union data inside the GetV1CallByCallIdMetrics200JSONResponseBody_Data_Values_0_Value as a GetV1CallByCallIdMetrics200JSONResponseBodyDataValues0Value0
 func (t GetV1CallByCallIdMetrics200JSONResponseBody_Data_Values_0_Value) AsGetV1CallByCallIdMetrics200JSONResponseBodyDataValues0Value0() (GetV1CallByCallIdMetrics200JSONResponseBodyDataValues0Value0, error) {
 	var body GetV1CallByCallIdMetrics200JSONResponseBodyDataValues0Value0
@@ -84140,7 +88351,7 @@ type ClientInterface interface {
 
 	// PostV1AgentWithBody Create an agent
 	//
-	// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+	// Creates a new agent for the authenticated project. With `provider: roark`, Roark runs the agent: send its `prompt`, a `template`, or a `jobDescription` for Roark to write a prompt from, and its first version is live when the request returns. It takes voice and chat, or voice alone when it cannot chat, unless `modalities` says otherwise. Nobody can reach it until you give it a phone number or start a conversation with it. Left out, you run the agent and Roark tests and monitors it. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: `setup.tests` in the response says which generation to follow. Send an `Idempotency-Key` header, so a retry gets the agent the first request created.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -84149,7 +88360,7 @@ type ClientInterface interface {
 
 	// PostV1Agent Create an agent
 	//
-	// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+	// Creates a new agent for the authenticated project. With `provider: roark`, Roark runs the agent: send its `prompt`, a `template`, or a `jobDescription` for Roark to write a prompt from, and its first version is live when the request returns. It takes voice and chat, or voice alone when it cannot chat, unless `modalities` says otherwise. Nobody can reach it until you give it a phone number or start a conversation with it. Left out, you run the agent and Roark tests and monitors it. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: `setup.tests` in the response says which generation to follow. Send an `Idempotency-Key` header, so a retry gets the agent the first request created.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -84228,24 +88439,6 @@ type ClientInterface interface {
 	// Corresponds with DELETE /v1/agent-config/{key}/staging (the `DeleteV1AgentConfigByKeyStaging` operationId).
 	DeleteV1AgentConfigByKeyStaging(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// PostV1AgentBuildWithBody Build a Roark-hosted agent
-	//
-	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
-	//
-	// Takes any type of body and a specified content type.
-	//
-	// Corresponds with POST /v1/agent/build (the `PostV1AgentBuild` operationId).
-	PostV1AgentBuildWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// PostV1AgentBuild Build a Roark-hosted agent
-	//
-	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
-	//
-	// Takes a body of the `application/json` content type.
-	//
-	// Corresponds with POST /v1/agent/build (the `PostV1AgentBuild` operationId).
-	PostV1AgentBuild(ctx context.Context, body PostV1AgentBuildJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
-
 	// GetV1AgentEndpoint List agent endpoints
 	//
 	// Returns a paginated list of agent endpoints for the authenticated project.
@@ -84303,6 +88496,13 @@ type ClientInterface interface {
 	// Corresponds with PUT /v1/agent/endpoint/{endpointId} (the `PutV1AgentEndpointByEndpointId` operationId).
 	PutV1AgentEndpointByEndpointId(ctx context.Context, endpointId string, body PutV1AgentEndpointByEndpointIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// GetV1AgentOptions List agent options
+	//
+	// Returns the models, transcribers and voices an agent Roark runs can use in this project: what you can send as `llm`, `stt` and `tts` when you create an agent with `provider: roark`.
+	//
+	// Corresponds with GET /v1/agent/options (the `GetV1AgentOptions` operationId).
+	GetV1AgentOptions(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DeleteV1AgentByAgentId Delete an agent
 	//
 	// Soft-deletes an agent by its ID. The agent is hidden from all reads and stops being attributed to new calls, but its record and history are retained. Fails with 409 if the agent is still used by saved simulation run plans; the error names each one with its id. Remove the agent from those plans or delete them first (GET /v1/simulation/plan?agentId=... lists them). Runs started without `saveAsPlan` never block deletion. Note: if the agent syncs from a provider integration, also exclude it in the integration settings (or delete the integration) so its calls stop reaching Roark.
@@ -84312,14 +88512,14 @@ type ClientInterface interface {
 
 	// GetV1AgentByAgentId Get an agent
 	//
-	// Returns a specific agent by its ID.
+	// Returns a specific agent by its ID. For an agent Roark runs it includes the settings of the live version, by the names an update takes: read it, change what you want and send it back with `PUT /v1/agent/{agentId}`.
 	//
 	// Corresponds with GET /v1/agent/{agentId} (the `GetV1AgentByAgentId` operationId).
 	GetV1AgentByAgentId(ctx context.Context, agentId string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PutV1AgentByAgentIdWithBody Update an agent
 	//
-	// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
+	// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -84328,7 +88528,7 @@ type ClientInterface interface {
 
 	// PutV1AgentByAgentId Update an agent
 	//
-	// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
+	// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -84424,7 +88624,7 @@ type ClientInterface interface {
 
 	// PostV1AgentByAgentIdDraftPublishWithBody Publish the draft
 	//
-	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version was published since the draft started, or if it changes nothing; with 400 and the issues if the version cannot run.
+	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -84433,7 +88633,7 @@ type ClientInterface interface {
 
 	// PostV1AgentByAgentIdDraftPublish Publish the draft
 	//
-	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version was published since the draft started, or if it changes nothing; with 400 and the issues if the version cannot run.
+	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -84449,7 +88649,7 @@ type ClientInterface interface {
 
 	// PutV1AgentByAgentIdPromptsWithBody Set an agent's prompt
 	//
-	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). Roark does not run your agent and no metric reads this prompt: it is stored and versioned for your reference.
+	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -84458,7 +88658,7 @@ type ClientInterface interface {
 
 	// PutV1AgentByAgentIdPrompts Set an agent's prompt
 	//
-	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). Roark does not run your agent and no metric reads this prompt: it is stored and versioned for your reference.
+	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -84495,7 +88695,7 @@ type ClientInterface interface {
 
 	// PostV1AgentByAgentIdVersionsByVersionIdRollbackWithBody Roll an agent back to a version
 	//
-	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft started before this is kept but can no longer be published (409 `agent_draft_base_changed`); discard it or start a new one. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -84504,7 +88704,7 @@ type ClientInterface interface {
 
 	// PostV1AgentByAgentIdVersionsByVersionIdRollback Roll an agent back to a version
 	//
-	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft started before this is kept but can no longer be published (409 `agent_draft_base_changed`); discard it or start a new one. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -88100,7 +92300,7 @@ func (c *Client) GetV1Agent(ctx context.Context, params *GetV1AgentParams, reqEd
 
 // PostV1AgentWithBody Create an agent
 //
-// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+// Creates a new agent for the authenticated project. With `provider: roark`, Roark runs the agent: send its `prompt`, a `template`, or a `jobDescription` for Roark to write a prompt from, and its first version is live when the request returns. It takes voice and chat, or voice alone when it cannot chat, unless `modalities` says otherwise. Nobody can reach it until you give it a phone number or start a conversation with it. Left out, you run the agent and Roark tests and monitors it. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: `setup.tests` in the response says which generation to follow. Send an `Idempotency-Key` header, so a retry gets the agent the first request created.
 //
 // Takes any type of body and a specified content type.
 //
@@ -88119,7 +92319,7 @@ func (c *Client) PostV1AgentWithBody(ctx context.Context, contentType string, bo
 
 // PostV1Agent Create an agent
 //
-// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+// Creates a new agent for the authenticated project. With `provider: roark`, Roark runs the agent: send its `prompt`, a `template`, or a `jobDescription` for Roark to write a prompt from, and its first version is live when the request returns. It takes voice and chat, or voice alone when it cannot chat, unless `modalities` says otherwise. Nobody can reach it until you give it a phone number or start a conversation with it. Left out, you run the agent and Roark tests and monitors it. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: `setup.tests` in the response says which generation to follow. Send an `Idempotency-Key` header, so a retry gets the agent the first request created.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -88288,44 +92488,6 @@ func (c *Client) DeleteV1AgentConfigByKeyStaging(ctx context.Context, key string
 	return c.Client.Do(req)
 }
 
-// PostV1AgentBuildWithBody Build a Roark-hosted agent
-//
-// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
-//
-// Takes any type of body and a specified content type.
-//
-// Corresponds with POST /v1/agent/build (the `PostV1AgentBuild` operationId).
-func (c *Client) PostV1AgentBuildWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewPostV1AgentBuildRequestWithBody(c.Server, contentType, body)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// PostV1AgentBuild Build a Roark-hosted agent
-//
-// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
-//
-// Takes a body of the `application/json` content type.
-//
-// Corresponds with POST /v1/agent/build (the `PostV1AgentBuild` operationId).
-func (c *Client) PostV1AgentBuild(ctx context.Context, body PostV1AgentBuildJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewPostV1AgentBuildRequest(c.Server, body)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
 // GetV1AgentEndpoint List agent endpoints
 //
 // Returns a paginated list of agent endpoints for the authenticated project.
@@ -88453,6 +92615,23 @@ func (c *Client) PutV1AgentEndpointByEndpointId(ctx context.Context, endpointId 
 	return c.Client.Do(req)
 }
 
+// GetV1AgentOptions List agent options
+//
+// Returns the models, transcribers and voices an agent Roark runs can use in this project: what you can send as `llm`, `stt` and `tts` when you create an agent with `provider: roark`.
+//
+// Corresponds with GET /v1/agent/options (the `GetV1AgentOptions` operationId).
+func (c *Client) GetV1AgentOptions(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1AgentOptionsRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // DeleteV1AgentByAgentId Delete an agent
 //
 // Soft-deletes an agent by its ID. The agent is hidden from all reads and stops being attributed to new calls, but its record and history are retained. Fails with 409 if the agent is still used by saved simulation run plans; the error names each one with its id. Remove the agent from those plans or delete them first (GET /v1/simulation/plan?agentId=... lists them). Runs started without `saveAsPlan` never block deletion. Note: if the agent syncs from a provider integration, also exclude it in the integration settings (or delete the integration) so its calls stop reaching Roark.
@@ -88472,7 +92651,7 @@ func (c *Client) DeleteV1AgentByAgentId(ctx context.Context, agentId string, req
 
 // GetV1AgentByAgentId Get an agent
 //
-// Returns a specific agent by its ID.
+// Returns a specific agent by its ID. For an agent Roark runs it includes the settings of the live version, by the names an update takes: read it, change what you want and send it back with `PUT /v1/agent/{agentId}`.
 //
 // Corresponds with GET /v1/agent/{agentId} (the `GetV1AgentByAgentId` operationId).
 func (c *Client) GetV1AgentByAgentId(ctx context.Context, agentId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -88489,7 +92668,7 @@ func (c *Client) GetV1AgentByAgentId(ctx context.Context, agentId string, reqEdi
 
 // PutV1AgentByAgentIdWithBody Update an agent
 //
-// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
+// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 //
 // Takes any type of body and a specified content type.
 //
@@ -88508,7 +92687,7 @@ func (c *Client) PutV1AgentByAgentIdWithBody(ctx context.Context, agentId string
 
 // PutV1AgentByAgentId Update an agent
 //
-// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
+// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -88704,7 +92883,7 @@ func (c *Client) PutV1AgentByAgentIdDraft(ctx context.Context, agentId openapi_t
 
 // PostV1AgentByAgentIdDraftPublishWithBody Publish the draft
 //
-// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version was published since the draft started, or if it changes nothing; with 400 and the issues if the version cannot run.
+// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
 //
 // Takes any type of body and a specified content type.
 //
@@ -88723,7 +92902,7 @@ func (c *Client) PostV1AgentByAgentIdDraftPublishWithBody(ctx context.Context, a
 
 // PostV1AgentByAgentIdDraftPublish Publish the draft
 //
-// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version was published since the draft started, or if it changes nothing; with 400 and the issues if the version cannot run.
+// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -88759,7 +92938,7 @@ func (c *Client) GetV1AgentByAgentIdPrompts(ctx context.Context, agentId openapi
 
 // PutV1AgentByAgentIdPromptsWithBody Set an agent's prompt
 //
-// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). Roark does not run your agent and no metric reads this prompt: it is stored and versioned for your reference.
+// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
 //
 // Takes any type of body and a specified content type.
 //
@@ -88778,7 +92957,7 @@ func (c *Client) PutV1AgentByAgentIdPromptsWithBody(ctx context.Context, agentId
 
 // PutV1AgentByAgentIdPrompts Set an agent's prompt
 //
-// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). Roark does not run your agent and no metric reads this prompt: it is stored and versioned for your reference.
+// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -88865,7 +93044,7 @@ func (c *Client) GetV1AgentByAgentIdVersionsByVersionId(ctx context.Context, age
 
 // PostV1AgentByAgentIdVersionsByVersionIdRollbackWithBody Roll an agent back to a version
 //
-// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft started before this is kept but can no longer be published (409 `agent_draft_base_changed`); discard it or start a new one. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
 //
 // Takes any type of body and a specified content type.
 //
@@ -88884,7 +93063,7 @@ func (c *Client) PostV1AgentByAgentIdVersionsByVersionIdRollbackWithBody(ctx con
 
 // PostV1AgentByAgentIdVersionsByVersionIdRollback Roll an agent back to a version
 //
-// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft started before this is kept but can no longer be published (409 `agent_draft_base_changed`); discard it or start a new one. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -96382,6 +100561,18 @@ func NewGetV1AgentRequest(server string, params *GetV1AgentParams) (*http.Reques
 
 		}
 
+		if params.Provider != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "provider", *params.Provider, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
 		if encoded := queryValues.Encode(); encoded != "" {
 			rawQueryFragments = append(rawQueryFragments, encoded)
 		}
@@ -96659,46 +100850,6 @@ func NewDeleteV1AgentConfigByKeyStagingRequest(server string, key string) (*http
 	return req, nil
 }
 
-// NewPostV1AgentBuildRequest calls the generic PostV1AgentBuild builder with application/json body
-func NewPostV1AgentBuildRequest(server string, body PostV1AgentBuildJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewPostV1AgentBuildRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewPostV1AgentBuildRequestWithBody constructs an http.Request for the PostV1AgentBuild method, with any body, and a specified content type
-func NewPostV1AgentBuildRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/agent/build")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
 // NewGetV1AgentEndpointRequest constructs an http.Request for the GetV1AgentEndpoint method
 func NewGetV1AgentEndpointRequest(server string, params *GetV1AgentEndpointParams) (*http.Request, error) {
 	var err error
@@ -96940,6 +101091,33 @@ func NewPutV1AgentEndpointByEndpointIdRequestWithBody(server string, endpointId 
 	}
 
 	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewGetV1AgentOptionsRequest constructs an http.Request for the GetV1AgentOptions method
+func NewGetV1AgentOptionsRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/agent/options")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
 
 	return req, nil
 }
@@ -110692,7 +114870,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentWithBodyWithResponse Create an agent
 	//
-	// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+	// Creates a new agent for the authenticated project. With `provider: roark`, Roark runs the agent: send its `prompt`, a `template`, or a `jobDescription` for Roark to write a prompt from, and its first version is live when the request returns. It takes voice and chat, or voice alone when it cannot chat, unless `modalities` says otherwise. Nobody can reach it until you give it a phone number or start a conversation with it. Left out, you run the agent and Roark tests and monitors it. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: `setup.tests` in the response says which generation to follow. Send an `Idempotency-Key` header, so a retry gets the agent the first request created.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -110701,7 +114879,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentWithResponse Create an agent
 	//
-	// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+	// Creates a new agent for the authenticated project. With `provider: roark`, Roark runs the agent: send its `prompt`, a `template`, or a `jobDescription` for Roark to write a prompt from, and its first version is live when the request returns. It takes voice and chat, or voice alone when it cannot chat, unless `modalities` says otherwise. Nobody can reach it until you give it a phone number or start a conversation with it. Left out, you run the agent and Roark tests and monitors it. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: `setup.tests` in the response says which generation to follow. Send an `Idempotency-Key` header, so a retry gets the agent the first request created.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -110788,24 +114966,6 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with DELETE /v1/agent-config/{key}/staging (the `DeleteV1AgentConfigByKeyStaging` operationId).
 	DeleteV1AgentConfigByKeyStagingWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*DeleteV1AgentConfigByKeyStagingResponse, error)
 
-	// PostV1AgentBuildWithBodyWithResponse Build a Roark-hosted agent
-	//
-	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
-	//
-	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with POST /v1/agent/build (the `PostV1AgentBuild` operationId).
-	PostV1AgentBuildWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1AgentBuildResponse, error)
-
-	// PostV1AgentBuildWithResponse Build a Roark-hosted agent
-	//
-	// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
-	//
-	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with POST /v1/agent/build (the `PostV1AgentBuild` operationId).
-	PostV1AgentBuildWithResponse(ctx context.Context, body PostV1AgentBuildJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1AgentBuildResponse, error)
-
 	// GetV1AgentEndpointWithResponse List agent endpoints
 	//
 	// Returns a paginated list of agent endpoints for the authenticated project.
@@ -110869,6 +115029,15 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with PUT /v1/agent/endpoint/{endpointId} (the `PutV1AgentEndpointByEndpointId` operationId).
 	PutV1AgentEndpointByEndpointIdWithResponse(ctx context.Context, endpointId string, body PutV1AgentEndpointByEndpointIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1AgentEndpointByEndpointIdResponse, error)
 
+	// GetV1AgentOptionsWithResponse List agent options
+	//
+	// Returns the models, transcribers and voices an agent Roark runs can use in this project: what you can send as `llm`, `stt` and `tts` when you create an agent with `provider: roark`.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/agent/options (the `GetV1AgentOptions` operationId).
+	GetV1AgentOptionsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1AgentOptionsResponse, error)
+
 	// DeleteV1AgentByAgentIdWithResponse Delete an agent
 	//
 	// Soft-deletes an agent by its ID. The agent is hidden from all reads and stops being attributed to new calls, but its record and history are retained. Fails with 409 if the agent is still used by saved simulation run plans; the error names each one with its id. Remove the agent from those plans or delete them first (GET /v1/simulation/plan?agentId=... lists them). Runs started without `saveAsPlan` never block deletion. Note: if the agent syncs from a provider integration, also exclude it in the integration settings (or delete the integration) so its calls stop reaching Roark.
@@ -110880,7 +115049,7 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1AgentByAgentIdWithResponse Get an agent
 	//
-	// Returns a specific agent by its ID.
+	// Returns a specific agent by its ID. For an agent Roark runs it includes the settings of the live version, by the names an update takes: read it, change what you want and send it back with `PUT /v1/agent/{agentId}`.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -110889,7 +115058,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentByAgentIdWithBodyWithResponse Update an agent
 	//
-	// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
+	// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -110898,7 +115067,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentByAgentIdWithResponse Update an agent
 	//
-	// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
+	// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -111000,7 +115169,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentByAgentIdDraftPublishWithBodyWithResponse Publish the draft
 	//
-	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version was published since the draft started, or if it changes nothing; with 400 and the issues if the version cannot run.
+	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -111009,7 +115178,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentByAgentIdDraftPublishWithResponse Publish the draft
 	//
-	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version was published since the draft started, or if it changes nothing; with 400 and the issues if the version cannot run.
+	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -111027,7 +115196,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentByAgentIdPromptsWithBodyWithResponse Set an agent's prompt
 	//
-	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). Roark does not run your agent and no metric reads this prompt: it is stored and versioned for your reference.
+	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -111036,7 +115205,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentByAgentIdPromptsWithResponse Set an agent's prompt
 	//
-	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). Roark does not run your agent and no metric reads this prompt: it is stored and versioned for your reference.
+	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -111081,7 +115250,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentByAgentIdVersionsByVersionIdRollbackWithBodyWithResponse Roll an agent back to a version
 	//
-	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft started before this is kept but can no longer be published (409 `agent_draft_base_changed`); discard it or start a new one. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -111090,7 +115259,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentByAgentIdVersionsByVersionIdRollbackWithResponse Roll an agent back to a version
 	//
-	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft started before this is kept but can no longer be published (409 `agent_draft_base_changed`); discard it or start a new one. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -115088,6 +119257,15 @@ type GetV1AgentResponse struct {
 			// Description Description of the agent
 			Description *string `json:"description"`
 
+			// Draft The edits that are not published yet. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or without a draft.
+			Draft *AgentDraftState `json:"draft,omitempty"`
+
+			// Greeting The line the agent opens a conversation with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it opens another way (see `settings.firstMessageMode`).
+			Greeting *string `json:"greeting,omitempty"`
+
+			// HasDraft Whether the agent has edits that are not published yet. Always false for an agent Roark does not host.
+			HasDraft bool `json:"hasDraft"`
+
 			// Id Unique identifier of the agent
 			Id openapi_types.UUID `json:"id"`
 
@@ -115097,11 +119275,73 @@ type GetV1AgentResponse struct {
 			// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
 			IndustryDescription *string `json:"industryDescription"`
 
+			// KnowledgeBases The knowledge bases the agent answers from. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			KnowledgeBases *[]AgentVersionKnowledgeBase `json:"knowledgeBases,omitempty"`
+
+			// Language The language the agent speaks, as ISO 639-1. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when none is set.
+			Language *string `json:"language,omitempty"`
+
+			// LiveVersion The version the agent runs. Null for an agent Roark does not host.
+			LiveVersion *struct {
+				// Id The version
+				Id openapi_types.UUID `json:"id"`
+
+				// PublishedAt When it went live, in ISO 8601 format
+				PublishedAt string `json:"publishedAt"`
+
+				// VersionNumber 1 for the first version published, then 2 and up
+				VersionNumber int `json:"versionNumber"`
+			} `json:"liveVersion"`
+
+			// Llm The text model the agent thinks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+			Llm *struct {
+				// Model The provider's model id, for example gpt-4.1
+				Model string `json:"model"`
+
+				// Provider Text model provider, for example OPENAI
+				Provider GetV1Agent200JSONResponseBodyDataLlmProvider `json:"provider"`
+			} `json:"llm,omitempty"`
+
+			// Modalities Whether the live version talks by voice, in chats, or both: `voice`, `chat`. Null for an agent Roark does not host.
+			Modalities *[]GetV1Agent200JSONResponseBodyDataModalities `json:"modalities"`
+
 			// Name Name of the agent
 			Name string `json:"name"`
 
+			// Prompt The prompt the agent runs. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			Prompt *string `json:"prompt,omitempty"`
+
+			// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
+			Provider GetV1Agent200JSONResponseBodyDataProvider `json:"provider"`
+
 			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
+			// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			Settings *AgentSettings `json:"settings,omitempty"`
+
+			// Stt The transcriber the agent hears with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+			Stt *struct {
+				// Model The provider's model id, for example nova-3
+				Model string `json:"model"`
+
+				// Provider Speech-to-text provider, for example DEEPGRAM
+				Provider GetV1Agent200JSONResponseBodyDataSttProvider `json:"provider"`
+			} `json:"stt,omitempty"`
+
+			// Tools The project's tools the main agent can call. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			Tools *[]AgentVersionTool `json:"tools,omitempty"`
+
+			// Tts The voice the agent speaks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+			Tts *struct {
+				Model string `json:"model"`
+
+				// Provider Text-to-speech provider, for example ELEVENLABS
+				Provider GetV1Agent200JSONResponseBodyDataTtsProvider `json:"provider"`
+
+				// VoiceId The provider's id for the voice
+				VoiceId string `json:"voiceId"`
+			} `json:"tts,omitempty"`
 
 			// UpdatedAt Last update timestamp in ISO 8601 format
 			UpdatedAt string `json:"updatedAt"`
@@ -115120,6 +119360,8 @@ type GetV1AgentResponse struct {
 			Total float64 `json:"total"`
 		} `json:"pagination"`
 	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -115156,6 +119398,15 @@ func (r GetV1AgentResponse) GetJSON200() *struct {
 		// Description Description of the agent
 		Description *string `json:"description"`
 
+		// Draft The edits that are not published yet. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or without a draft.
+		Draft *AgentDraftState `json:"draft,omitempty"`
+
+		// Greeting The line the agent opens a conversation with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it opens another way (see `settings.firstMessageMode`).
+		Greeting *string `json:"greeting,omitempty"`
+
+		// HasDraft Whether the agent has edits that are not published yet. Always false for an agent Roark does not host.
+		HasDraft bool `json:"hasDraft"`
+
 		// Id Unique identifier of the agent
 		Id openapi_types.UUID `json:"id"`
 
@@ -115165,11 +119416,73 @@ func (r GetV1AgentResponse) GetJSON200() *struct {
 		// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
 		IndustryDescription *string `json:"industryDescription"`
 
+		// KnowledgeBases The knowledge bases the agent answers from. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		KnowledgeBases *[]AgentVersionKnowledgeBase `json:"knowledgeBases,omitempty"`
+
+		// Language The language the agent speaks, as ISO 639-1. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when none is set.
+		Language *string `json:"language,omitempty"`
+
+		// LiveVersion The version the agent runs. Null for an agent Roark does not host.
+		LiveVersion *struct {
+			// Id The version
+			Id openapi_types.UUID `json:"id"`
+
+			// PublishedAt When it went live, in ISO 8601 format
+			PublishedAt string `json:"publishedAt"`
+
+			// VersionNumber 1 for the first version published, then 2 and up
+			VersionNumber int `json:"versionNumber"`
+		} `json:"liveVersion"`
+
+		// Llm The text model the agent thinks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+		Llm *struct {
+			// Model The provider's model id, for example gpt-4.1
+			Model string `json:"model"`
+
+			// Provider Text model provider, for example OPENAI
+			Provider GetV1Agent200JSONResponseBodyDataLlmProvider `json:"provider"`
+		} `json:"llm,omitempty"`
+
+		// Modalities Whether the live version talks by voice, in chats, or both: `voice`, `chat`. Null for an agent Roark does not host.
+		Modalities *[]GetV1Agent200JSONResponseBodyDataModalities `json:"modalities"`
+
 		// Name Name of the agent
 		Name string `json:"name"`
 
+		// Prompt The prompt the agent runs. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		Prompt *string `json:"prompt,omitempty"`
+
+		// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
+		Provider GetV1Agent200JSONResponseBodyDataProvider `json:"provider"`
+
 		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
+		// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		Settings *AgentSettings `json:"settings,omitempty"`
+
+		// Stt The transcriber the agent hears with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+		Stt *struct {
+			// Model The provider's model id, for example nova-3
+			Model string `json:"model"`
+
+			// Provider Speech-to-text provider, for example DEEPGRAM
+			Provider GetV1Agent200JSONResponseBodyDataSttProvider `json:"provider"`
+		} `json:"stt,omitempty"`
+
+		// Tools The project's tools the main agent can call. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		Tools *[]AgentVersionTool `json:"tools,omitempty"`
+
+		// Tts The voice the agent speaks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+		Tts *struct {
+			Model string `json:"model"`
+
+			// Provider Text-to-speech provider, for example ELEVENLABS
+			Provider GetV1Agent200JSONResponseBodyDataTtsProvider `json:"provider"`
+
+			// VoiceId The provider's id for the voice
+			VoiceId string `json:"voiceId"`
+		} `json:"tts,omitempty"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
@@ -115189,6 +119502,11 @@ func (r GetV1AgentResponse) GetJSON200() *struct {
 	} `json:"pagination"`
 } {
 	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1AgentResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
 }
 
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
@@ -115263,6 +119581,15 @@ type PostV1AgentResponse struct {
 			// Description Description of the agent
 			Description *string `json:"description"`
 
+			// Draft The edits that are not published yet. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or without a draft.
+			Draft *AgentDraftState `json:"draft,omitempty"`
+
+			// Greeting The line the agent opens a conversation with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it opens another way (see `settings.firstMessageMode`).
+			Greeting *string `json:"greeting,omitempty"`
+
+			// HasDraft Whether the agent has edits that are not published yet. Always false for an agent Roark does not host.
+			HasDraft bool `json:"hasDraft"`
+
 			// Id Unique identifier of the agent
 			Id openapi_types.UUID `json:"id"`
 
@@ -115272,11 +119599,91 @@ type PostV1AgentResponse struct {
 			// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
 			IndustryDescription *string `json:"industryDescription"`
 
+			// KnowledgeBases The knowledge bases the agent answers from. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			KnowledgeBases *[]AgentVersionKnowledgeBase `json:"knowledgeBases,omitempty"`
+
+			// Language The language the agent speaks, as ISO 639-1. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when none is set.
+			Language *string `json:"language,omitempty"`
+
+			// LiveVersion The version the agent runs. Null for an agent Roark does not host.
+			LiveVersion *struct {
+				// Id The version
+				Id openapi_types.UUID `json:"id"`
+
+				// PublishedAt When it went live, in ISO 8601 format
+				PublishedAt string `json:"publishedAt"`
+
+				// VersionNumber 1 for the first version published, then 2 and up
+				VersionNumber int `json:"versionNumber"`
+			} `json:"liveVersion"`
+
+			// Llm The text model the agent thinks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+			Llm *struct {
+				// Model The provider's model id, for example gpt-4.1
+				Model string `json:"model"`
+
+				// Provider Text model provider, for example OPENAI
+				Provider PostV1Agent201JSONResponseBodyDataLlmProvider `json:"provider"`
+			} `json:"llm,omitempty"`
+
+			// Modalities Whether the live version talks by voice, in chats, or both: `voice`, `chat`. Null for an agent Roark does not host.
+			Modalities *[]PostV1Agent201JSONResponseBodyDataModalities `json:"modalities"`
+
 			// Name Name of the agent
 			Name string `json:"name"`
 
+			// Prompt The prompt the agent runs. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			Prompt *string `json:"prompt,omitempty"`
+
+			// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
+			Provider PostV1Agent201JSONResponseBodyDataProvider `json:"provider"`
+
 			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
+			// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			Settings *AgentSettings `json:"settings,omitempty"`
+
+			// Setup What creating the agent started.
+			Setup struct {
+				// Metrics The metric policy that `setUpMetrics` created. Null when it was not asked for, when the project already had one, or when it could not be created.
+				Metrics *struct {
+					// MetricPolicyId The metric policy that runs the starter metrics on live calls. Change or delete it like any other.
+					MetricPolicyId openapi_types.UUID `json:"metricPolicyId"`
+				} `json:"metrics"`
+
+				// Tests The test setup that `setUpTests` started. Null when it was not asked for, or could not be started: request one with `POST /v1/simulation/generations/resources`.
+				Tests *struct {
+					// GenerationId Follow it with `GET /v1/simulation/generations/resources/{generationId}`
+					GenerationId openapi_types.UUID `json:"generationId"`
+
+					// Status Where it stands
+					Status PostV1Agent201JSONResponseBodyDataSetupTestsStatus `json:"status"`
+				} `json:"tests"`
+			} `json:"setup"`
+
+			// Stt The transcriber the agent hears with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+			Stt *struct {
+				// Model The provider's model id, for example nova-3
+				Model string `json:"model"`
+
+				// Provider Speech-to-text provider, for example DEEPGRAM
+				Provider PostV1Agent201JSONResponseBodyDataSttProvider `json:"provider"`
+			} `json:"stt,omitempty"`
+
+			// Tools The project's tools the main agent can call. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			Tools *[]AgentVersionTool `json:"tools,omitempty"`
+
+			// Tts The voice the agent speaks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+			Tts *struct {
+				Model string `json:"model"`
+
+				// Provider Text-to-speech provider, for example ELEVENLABS
+				Provider PostV1Agent201JSONResponseBodyDataTtsProvider `json:"provider"`
+
+				// VoiceId The provider's id for the voice
+				VoiceId string `json:"voiceId"`
+			} `json:"tts,omitempty"`
 
 			// UpdatedAt Last update timestamp in ISO 8601 format
 			UpdatedAt string `json:"updatedAt"`
@@ -115327,6 +119734,15 @@ func (r PostV1AgentResponse) GetJSON201() *struct {
 		// Description Description of the agent
 		Description *string `json:"description"`
 
+		// Draft The edits that are not published yet. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or without a draft.
+		Draft *AgentDraftState `json:"draft,omitempty"`
+
+		// Greeting The line the agent opens a conversation with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it opens another way (see `settings.firstMessageMode`).
+		Greeting *string `json:"greeting,omitempty"`
+
+		// HasDraft Whether the agent has edits that are not published yet. Always false for an agent Roark does not host.
+		HasDraft bool `json:"hasDraft"`
+
 		// Id Unique identifier of the agent
 		Id openapi_types.UUID `json:"id"`
 
@@ -115336,11 +119752,91 @@ func (r PostV1AgentResponse) GetJSON201() *struct {
 		// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
 		IndustryDescription *string `json:"industryDescription"`
 
+		// KnowledgeBases The knowledge bases the agent answers from. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		KnowledgeBases *[]AgentVersionKnowledgeBase `json:"knowledgeBases,omitempty"`
+
+		// Language The language the agent speaks, as ISO 639-1. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when none is set.
+		Language *string `json:"language,omitempty"`
+
+		// LiveVersion The version the agent runs. Null for an agent Roark does not host.
+		LiveVersion *struct {
+			// Id The version
+			Id openapi_types.UUID `json:"id"`
+
+			// PublishedAt When it went live, in ISO 8601 format
+			PublishedAt string `json:"publishedAt"`
+
+			// VersionNumber 1 for the first version published, then 2 and up
+			VersionNumber int `json:"versionNumber"`
+		} `json:"liveVersion"`
+
+		// Llm The text model the agent thinks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+		Llm *struct {
+			// Model The provider's model id, for example gpt-4.1
+			Model string `json:"model"`
+
+			// Provider Text model provider, for example OPENAI
+			Provider PostV1Agent201JSONResponseBodyDataLlmProvider `json:"provider"`
+		} `json:"llm,omitempty"`
+
+		// Modalities Whether the live version talks by voice, in chats, or both: `voice`, `chat`. Null for an agent Roark does not host.
+		Modalities *[]PostV1Agent201JSONResponseBodyDataModalities `json:"modalities"`
+
 		// Name Name of the agent
 		Name string `json:"name"`
 
+		// Prompt The prompt the agent runs. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		Prompt *string `json:"prompt,omitempty"`
+
+		// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
+		Provider PostV1Agent201JSONResponseBodyDataProvider `json:"provider"`
+
 		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
+		// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		Settings *AgentSettings `json:"settings,omitempty"`
+
+		// Setup What creating the agent started.
+		Setup struct {
+			// Metrics The metric policy that `setUpMetrics` created. Null when it was not asked for, when the project already had one, or when it could not be created.
+			Metrics *struct {
+				// MetricPolicyId The metric policy that runs the starter metrics on live calls. Change or delete it like any other.
+				MetricPolicyId openapi_types.UUID `json:"metricPolicyId"`
+			} `json:"metrics"`
+
+			// Tests The test setup that `setUpTests` started. Null when it was not asked for, or could not be started: request one with `POST /v1/simulation/generations/resources`.
+			Tests *struct {
+				// GenerationId Follow it with `GET /v1/simulation/generations/resources/{generationId}`
+				GenerationId openapi_types.UUID `json:"generationId"`
+
+				// Status Where it stands
+				Status PostV1Agent201JSONResponseBodyDataSetupTestsStatus `json:"status"`
+			} `json:"tests"`
+		} `json:"setup"`
+
+		// Stt The transcriber the agent hears with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+		Stt *struct {
+			// Model The provider's model id, for example nova-3
+			Model string `json:"model"`
+
+			// Provider Speech-to-text provider, for example DEEPGRAM
+			Provider PostV1Agent201JSONResponseBodyDataSttProvider `json:"provider"`
+		} `json:"stt,omitempty"`
+
+		// Tools The project's tools the main agent can call. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		Tools *[]AgentVersionTool `json:"tools,omitempty"`
+
+		// Tts The voice the agent speaks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+		Tts *struct {
+			Model string `json:"model"`
+
+			// Provider Text-to-speech provider, for example ELEVENLABS
+			Provider PostV1Agent201JSONResponseBodyDataTtsProvider `json:"provider"`
+
+			// VoiceId The provider's id for the voice
+			VoiceId string `json:"voiceId"`
+		} `json:"tts,omitempty"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
@@ -115927,175 +120423,6 @@ func (r DeleteV1AgentConfigByKeyStagingResponse) ContentType() string {
 	return ""
 }
 
-type PostV1AgentBuildResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON201 the response for an HTTP 201 `application/json` response
-	JSON201 *struct {
-		Data struct {
-			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
-			Autoimprove struct {
-				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
-				Autopilot PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
-
-				// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
-				AutopilotGoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
-
-				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
-				GoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
-
-				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
-				Locked []PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
-			} `json:"autoimprove"`
-
-			// Capabilities What the agent handles. Null until it has been said.
-			Capabilities *[]PostV1AgentBuild201JSONResponseBodyDataCapabilities `json:"capabilities"`
-
-			// CreatedAt Creation timestamp in ISO 8601 format
-			CreatedAt string `json:"createdAt"`
-
-			// CustomId Custom identifier for the agent
-			CustomId *string `json:"customId"`
-
-			// Description Description of the agent
-			Description *string `json:"description"`
-
-			// Id Unique identifier of the agent
-			Id openapi_types.UUID `json:"id"`
-
-			// Industry The industry the agent serves
-			Industry *PostV1AgentBuild201JSONResponseBodyDataIndustry `json:"industry"`
-
-			// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
-			IndustryDescription *string `json:"industryDescription"`
-
-			// Name Name of the agent
-			Name string `json:"name"`
-
-			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
-			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
-
-			// UpdatedAt Last update timestamp in ISO 8601 format
-			UpdatedAt string `json:"updatedAt"`
-
-			// WebsiteUrl The business's website, which simulation setup reads
-			WebsiteUrl *string `json:"websiteUrl"`
-		} `json:"data"`
-	}
-	// JSON400 the response for an HTTP 400 `application/json` response
-	JSON400 *ErrorResponse
-	// JSON401 the response for an HTTP 401 `application/json` response
-	JSON401 *ErrorResponse
-	// JSON403 the response for an HTTP 403 `application/json` response
-	JSON403 *ErrorResponse
-	// JSON500 the response for an HTTP 500 `application/json` response
-	JSON500 *ErrorResponse
-}
-
-// GetJSON201 returns the response for an HTTP 201 `application/json` response
-func (r PostV1AgentBuildResponse) GetJSON201() *struct {
-	Data struct {
-		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
-		Autoimprove struct {
-			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
-			Autopilot PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
-
-			// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
-			AutopilotGoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
-
-			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
-			GoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
-
-			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
-			Locked []PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
-		} `json:"autoimprove"`
-
-		// Capabilities What the agent handles. Null until it has been said.
-		Capabilities *[]PostV1AgentBuild201JSONResponseBodyDataCapabilities `json:"capabilities"`
-
-		// CreatedAt Creation timestamp in ISO 8601 format
-		CreatedAt string `json:"createdAt"`
-
-		// CustomId Custom identifier for the agent
-		CustomId *string `json:"customId"`
-
-		// Description Description of the agent
-		Description *string `json:"description"`
-
-		// Id Unique identifier of the agent
-		Id openapi_types.UUID `json:"id"`
-
-		// Industry The industry the agent serves
-		Industry *PostV1AgentBuild201JSONResponseBodyDataIndustry `json:"industry"`
-
-		// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
-		IndustryDescription *string `json:"industryDescription"`
-
-		// Name Name of the agent
-		Name string `json:"name"`
-
-		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
-		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
-
-		// UpdatedAt Last update timestamp in ISO 8601 format
-		UpdatedAt string `json:"updatedAt"`
-
-		// WebsiteUrl The business's website, which simulation setup reads
-		WebsiteUrl *string `json:"websiteUrl"`
-	} `json:"data"`
-} {
-	return r.JSON201
-}
-
-// GetJSON400 returns the response for an HTTP 400 `application/json` response
-func (r PostV1AgentBuildResponse) GetJSON400() *ErrorResponse {
-	return r.JSON400
-}
-
-// GetJSON401 returns the response for an HTTP 401 `application/json` response
-func (r PostV1AgentBuildResponse) GetJSON401() *ErrorResponse {
-	return r.JSON401
-}
-
-// GetJSON403 returns the response for an HTTP 403 `application/json` response
-func (r PostV1AgentBuildResponse) GetJSON403() *ErrorResponse {
-	return r.JSON403
-}
-
-// GetJSON500 returns the response for an HTTP 500 `application/json` response
-func (r PostV1AgentBuildResponse) GetJSON500() *ErrorResponse {
-	return r.JSON500
-}
-
-// GetBody returns the raw response body bytes
-func (r PostV1AgentBuildResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r PostV1AgentBuildResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r PostV1AgentBuildResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r PostV1AgentBuildResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
 type GetV1AgentEndpointResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -116489,6 +120816,74 @@ func (r PutV1AgentEndpointByEndpointIdResponse) ContentType() string {
 	return ""
 }
 
+type GetV1AgentOptionsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Data What an agent Roark runs can be made of in this project.
+		Data AgentOptions `json:"data"`
+	}
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1AgentOptionsResponse) GetJSON200() *struct {
+	// Data What an agent Roark runs can be made of in this project.
+	Data AgentOptions `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1AgentOptionsResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1AgentOptionsResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1AgentOptionsResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1AgentOptionsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1AgentOptionsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1AgentOptionsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1AgentOptionsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type DeleteV1AgentByAgentIdResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -116607,6 +121002,15 @@ type GetV1AgentByAgentIdResponse struct {
 			// Description Description of the agent
 			Description *string `json:"description"`
 
+			// Draft The edits that are not published yet. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or without a draft.
+			Draft *AgentDraftState `json:"draft,omitempty"`
+
+			// Greeting The line the agent opens a conversation with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it opens another way (see `settings.firstMessageMode`).
+			Greeting *string `json:"greeting,omitempty"`
+
+			// HasDraft Whether the agent has edits that are not published yet. Always false for an agent Roark does not host.
+			HasDraft bool `json:"hasDraft"`
+
 			// Id Unique identifier of the agent
 			Id openapi_types.UUID `json:"id"`
 
@@ -116616,11 +121020,73 @@ type GetV1AgentByAgentIdResponse struct {
 			// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
 			IndustryDescription *string `json:"industryDescription"`
 
+			// KnowledgeBases The knowledge bases the agent answers from. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			KnowledgeBases *[]AgentVersionKnowledgeBase `json:"knowledgeBases,omitempty"`
+
+			// Language The language the agent speaks, as ISO 639-1. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when none is set.
+			Language *string `json:"language,omitempty"`
+
+			// LiveVersion The version the agent runs. Null for an agent Roark does not host.
+			LiveVersion *struct {
+				// Id The version
+				Id openapi_types.UUID `json:"id"`
+
+				// PublishedAt When it went live, in ISO 8601 format
+				PublishedAt string `json:"publishedAt"`
+
+				// VersionNumber 1 for the first version published, then 2 and up
+				VersionNumber int `json:"versionNumber"`
+			} `json:"liveVersion"`
+
+			// Llm The text model the agent thinks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+			Llm *struct {
+				// Model The provider's model id, for example gpt-4.1
+				Model string `json:"model"`
+
+				// Provider Text model provider, for example OPENAI
+				Provider GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider `json:"provider"`
+			} `json:"llm,omitempty"`
+
+			// Modalities Whether the live version talks by voice, in chats, or both: `voice`, `chat`. Null for an agent Roark does not host.
+			Modalities *[]GetV1AgentByAgentId200JSONResponseBodyDataModalities `json:"modalities"`
+
 			// Name Name of the agent
 			Name string `json:"name"`
 
+			// Prompt The prompt the agent runs. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			Prompt *string `json:"prompt,omitempty"`
+
+			// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
+			Provider GetV1AgentByAgentId200JSONResponseBodyDataProvider `json:"provider"`
+
 			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
+			// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			Settings *AgentSettings `json:"settings,omitempty"`
+
+			// Stt The transcriber the agent hears with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+			Stt *struct {
+				// Model The provider's model id, for example nova-3
+				Model string `json:"model"`
+
+				// Provider Speech-to-text provider, for example DEEPGRAM
+				Provider GetV1AgentByAgentId200JSONResponseBodyDataSttProvider `json:"provider"`
+			} `json:"stt,omitempty"`
+
+			// Tools The project's tools the main agent can call. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			Tools *[]AgentVersionTool `json:"tools,omitempty"`
+
+			// Tts The voice the agent speaks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+			Tts *struct {
+				Model string `json:"model"`
+
+				// Provider Text-to-speech provider, for example ELEVENLABS
+				Provider GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider `json:"provider"`
+
+				// VoiceId The provider's id for the voice
+				VoiceId string `json:"voiceId"`
+			} `json:"tts,omitempty"`
 
 			// UpdatedAt Last update timestamp in ISO 8601 format
 			UpdatedAt string `json:"updatedAt"`
@@ -116667,6 +121133,15 @@ func (r GetV1AgentByAgentIdResponse) GetJSON200() *struct {
 		// Description Description of the agent
 		Description *string `json:"description"`
 
+		// Draft The edits that are not published yet. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or without a draft.
+		Draft *AgentDraftState `json:"draft,omitempty"`
+
+		// Greeting The line the agent opens a conversation with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it opens another way (see `settings.firstMessageMode`).
+		Greeting *string `json:"greeting,omitempty"`
+
+		// HasDraft Whether the agent has edits that are not published yet. Always false for an agent Roark does not host.
+		HasDraft bool `json:"hasDraft"`
+
 		// Id Unique identifier of the agent
 		Id openapi_types.UUID `json:"id"`
 
@@ -116676,11 +121151,73 @@ func (r GetV1AgentByAgentIdResponse) GetJSON200() *struct {
 		// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
 		IndustryDescription *string `json:"industryDescription"`
 
+		// KnowledgeBases The knowledge bases the agent answers from. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		KnowledgeBases *[]AgentVersionKnowledgeBase `json:"knowledgeBases,omitempty"`
+
+		// Language The language the agent speaks, as ISO 639-1. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when none is set.
+		Language *string `json:"language,omitempty"`
+
+		// LiveVersion The version the agent runs. Null for an agent Roark does not host.
+		LiveVersion *struct {
+			// Id The version
+			Id openapi_types.UUID `json:"id"`
+
+			// PublishedAt When it went live, in ISO 8601 format
+			PublishedAt string `json:"publishedAt"`
+
+			// VersionNumber 1 for the first version published, then 2 and up
+			VersionNumber int `json:"versionNumber"`
+		} `json:"liveVersion"`
+
+		// Llm The text model the agent thinks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+		Llm *struct {
+			// Model The provider's model id, for example gpt-4.1
+			Model string `json:"model"`
+
+			// Provider Text model provider, for example OPENAI
+			Provider GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider `json:"provider"`
+		} `json:"llm,omitempty"`
+
+		// Modalities Whether the live version talks by voice, in chats, or both: `voice`, `chat`. Null for an agent Roark does not host.
+		Modalities *[]GetV1AgentByAgentId200JSONResponseBodyDataModalities `json:"modalities"`
+
 		// Name Name of the agent
 		Name string `json:"name"`
 
+		// Prompt The prompt the agent runs. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		Prompt *string `json:"prompt,omitempty"`
+
+		// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
+		Provider GetV1AgentByAgentId200JSONResponseBodyDataProvider `json:"provider"`
+
 		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
+		// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		Settings *AgentSettings `json:"settings,omitempty"`
+
+		// Stt The transcriber the agent hears with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+		Stt *struct {
+			// Model The provider's model id, for example nova-3
+			Model string `json:"model"`
+
+			// Provider Speech-to-text provider, for example DEEPGRAM
+			Provider GetV1AgentByAgentId200JSONResponseBodyDataSttProvider `json:"provider"`
+		} `json:"stt,omitempty"`
+
+		// Tools The project's tools the main agent can call. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		Tools *[]AgentVersionTool `json:"tools,omitempty"`
+
+		// Tts The voice the agent speaks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+		Tts *struct {
+			Model string `json:"model"`
+
+			// Provider Text-to-speech provider, for example ELEVENLABS
+			Provider GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider `json:"provider"`
+
+			// VoiceId The provider's id for the voice
+			VoiceId string `json:"voiceId"`
+		} `json:"tts,omitempty"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
@@ -116769,6 +121306,15 @@ type PutV1AgentByAgentIdResponse struct {
 			// Description Description of the agent
 			Description *string `json:"description"`
 
+			// Draft The edits that are not published yet. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or without a draft.
+			Draft *AgentDraftState `json:"draft,omitempty"`
+
+			// Greeting The line the agent opens a conversation with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it opens another way (see `settings.firstMessageMode`).
+			Greeting *string `json:"greeting,omitempty"`
+
+			// HasDraft Whether the agent has edits that are not published yet. Always false for an agent Roark does not host.
+			HasDraft bool `json:"hasDraft"`
+
 			// Id Unique identifier of the agent
 			Id openapi_types.UUID `json:"id"`
 
@@ -116778,11 +121324,76 @@ type PutV1AgentByAgentIdResponse struct {
 			// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
 			IndustryDescription *string `json:"industryDescription"`
 
+			// KnowledgeBases The knowledge bases the agent answers from. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			KnowledgeBases *[]AgentVersionKnowledgeBase `json:"knowledgeBases,omitempty"`
+
+			// Language The language the agent speaks, as ISO 639-1. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when none is set.
+			Language *string `json:"language,omitempty"`
+
+			// LiveVersion The version the agent runs. Null for an agent Roark does not host.
+			LiveVersion *struct {
+				// Id The version
+				Id openapi_types.UUID `json:"id"`
+
+				// PublishedAt When it went live, in ISO 8601 format
+				PublishedAt string `json:"publishedAt"`
+
+				// VersionNumber 1 for the first version published, then 2 and up
+				VersionNumber int `json:"versionNumber"`
+			} `json:"liveVersion"`
+
+			// Llm The text model the agent thinks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+			Llm *struct {
+				// Model The provider's model id, for example gpt-4.1
+				Model string `json:"model"`
+
+				// Provider Text model provider, for example OPENAI
+				Provider PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider `json:"provider"`
+			} `json:"llm,omitempty"`
+
+			// Modalities Whether the live version talks by voice, in chats, or both: `voice`, `chat`. Null for an agent Roark does not host.
+			Modalities *[]PutV1AgentByAgentId200JSONResponseBodyDataModalities `json:"modalities"`
+
 			// Name Name of the agent
 			Name string `json:"name"`
 
+			// Prompt The prompt the agent runs. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			Prompt *string `json:"prompt,omitempty"`
+
+			// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
+			Provider PutV1AgentByAgentId200JSONResponseBodyDataProvider `json:"provider"`
+
 			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
+			// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			Settings *AgentSettings `json:"settings,omitempty"`
+
+			// Stt The transcriber the agent hears with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+			Stt *struct {
+				// Model The provider's model id, for example nova-3
+				Model string `json:"model"`
+
+				// Provider Speech-to-text provider, for example DEEPGRAM
+				Provider PutV1AgentByAgentId200JSONResponseBodyDataSttProvider `json:"provider"`
+			} `json:"stt,omitempty"`
+
+			// Tools The project's tools the main agent can call. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+			Tools *[]AgentVersionTool `json:"tools,omitempty"`
+
+			// Tts The voice the agent speaks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+			Tts *struct {
+				Model string `json:"model"`
+
+				// Provider Text-to-speech provider, for example ELEVENLABS
+				Provider PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider `json:"provider"`
+
+				// VoiceId The provider's id for the voice
+				VoiceId string `json:"voiceId"`
+			} `json:"tts,omitempty"`
+
+			// Update What the update did.
+			Update AgentUpdate `json:"update"`
 
 			// UpdatedAt Last update timestamp in ISO 8601 format
 			UpdatedAt string `json:"updatedAt"`
@@ -116795,8 +121406,12 @@ type PutV1AgentByAgentIdResponse struct {
 	JSON400 *ErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
 	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
 }
@@ -116831,6 +121446,15 @@ func (r PutV1AgentByAgentIdResponse) GetJSON200() *struct {
 		// Description Description of the agent
 		Description *string `json:"description"`
 
+		// Draft The edits that are not published yet. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or without a draft.
+		Draft *AgentDraftState `json:"draft,omitempty"`
+
+		// Greeting The line the agent opens a conversation with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it opens another way (see `settings.firstMessageMode`).
+		Greeting *string `json:"greeting,omitempty"`
+
+		// HasDraft Whether the agent has edits that are not published yet. Always false for an agent Roark does not host.
+		HasDraft bool `json:"hasDraft"`
+
 		// Id Unique identifier of the agent
 		Id openapi_types.UUID `json:"id"`
 
@@ -116840,11 +121464,76 @@ func (r PutV1AgentByAgentIdResponse) GetJSON200() *struct {
 		// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
 		IndustryDescription *string `json:"industryDescription"`
 
+		// KnowledgeBases The knowledge bases the agent answers from. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		KnowledgeBases *[]AgentVersionKnowledgeBase `json:"knowledgeBases,omitempty"`
+
+		// Language The language the agent speaks, as ISO 639-1. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when none is set.
+		Language *string `json:"language,omitempty"`
+
+		// LiveVersion The version the agent runs. Null for an agent Roark does not host.
+		LiveVersion *struct {
+			// Id The version
+			Id openapi_types.UUID `json:"id"`
+
+			// PublishedAt When it went live, in ISO 8601 format
+			PublishedAt string `json:"publishedAt"`
+
+			// VersionNumber 1 for the first version published, then 2 and up
+			VersionNumber int `json:"versionNumber"`
+		} `json:"liveVersion"`
+
+		// Llm The text model the agent thinks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+		Llm *struct {
+			// Model The provider's model id, for example gpt-4.1
+			Model string `json:"model"`
+
+			// Provider Text model provider, for example OPENAI
+			Provider PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider `json:"provider"`
+		} `json:"llm,omitempty"`
+
+		// Modalities Whether the live version talks by voice, in chats, or both: `voice`, `chat`. Null for an agent Roark does not host.
+		Modalities *[]PutV1AgentByAgentId200JSONResponseBodyDataModalities `json:"modalities"`
+
 		// Name Name of the agent
 		Name string `json:"name"`
 
+		// Prompt The prompt the agent runs. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		Prompt *string `json:"prompt,omitempty"`
+
+		// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
+		Provider PutV1AgentByAgentId200JSONResponseBodyDataProvider `json:"provider"`
+
 		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
+		// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		Settings *AgentSettings `json:"settings,omitempty"`
+
+		// Stt The transcriber the agent hears with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+		Stt *struct {
+			// Model The provider's model id, for example nova-3
+			Model string `json:"model"`
+
+			// Provider Speech-to-text provider, for example DEEPGRAM
+			Provider PutV1AgentByAgentId200JSONResponseBodyDataSttProvider `json:"provider"`
+		} `json:"stt,omitempty"`
+
+		// Tools The project's tools the main agent can call. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+		Tools *[]AgentVersionTool `json:"tools,omitempty"`
+
+		// Tts The voice the agent speaks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+		Tts *struct {
+			Model string `json:"model"`
+
+			// Provider Text-to-speech provider, for example ELEVENLABS
+			Provider PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider `json:"provider"`
+
+			// VoiceId The provider's id for the voice
+			VoiceId string `json:"voiceId"`
+		} `json:"tts,omitempty"`
+
+		// Update What the update did.
+		Update AgentUpdate `json:"update"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
@@ -116866,9 +121555,19 @@ func (r PutV1AgentByAgentIdResponse) GetJSON401() *ErrorResponse {
 	return r.JSON401
 }
 
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PutV1AgentByAgentIdResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
 // GetJSON404 returns the response for an HTTP 404 `application/json` response
 func (r PutV1AgentByAgentIdResponse) GetJSON404() *ErrorResponse {
 	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PutV1AgentByAgentIdResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
@@ -117572,6 +122271,8 @@ type PutV1AgentByAgentIdPromptsResponse struct {
 	JSON200 *struct {
 		Data SetAgentPromptResponse `json:"data"`
 	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
@@ -117585,6 +122286,11 @@ func (r PutV1AgentByAgentIdPromptsResponse) GetJSON200() *struct {
 	Data SetAgentPromptResponse `json:"data"`
 } {
 	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PutV1AgentByAgentIdPromptsResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
 }
 
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
@@ -119472,9 +124178,9 @@ type GetV1CallResponse struct {
 		Data []struct {
 			// Agents Agent information
 			//
-			// Example: [{"endpoint":{"environment":"Production","id":"550e8400-e29b-41d4-a716-446655440000","phoneNumberE164":"+1234567890"},"id":"550e8400-e29b-41d4-a716-446655440000"}]
+			// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","endpoint":{"environment":"Production","id":"550e8400-e29b-41d4-a716-446655440000","phoneNumberE164":"+1234567890"},"id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"},{"kind":"STT","model":"nova-3","provider":"DEEPGRAM"},{"kind":"TTS","model":"sonic-3","provider":"CARTESIA","voiceId":"a0e99841-438c-4a64-b679-ae501e7d6091"}],"modelsSource":"REPORTED"}]
 			Agents *[]struct {
-				// AgentVersionId For an agent hosted on Roark, the version of it that handled the call
+				// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 				AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
 				Endpoint       *struct {
 					Environment     string             `json:"environment"`
@@ -119482,6 +124188,14 @@ type GetV1CallResponse struct {
 					PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
 				} `json:"endpoint,omitempty"`
 				Id openapi_types.UUID `json:"id"`
+
+				// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+				Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+				// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+				//
+				// Example: REPORTED
+				ModelsSource *GetV1Call200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 			} `json:"agents,omitempty"`
 
 			// CallDirection Direction of the call (inbound or outbound)
@@ -119617,9 +124331,9 @@ func (r GetV1CallResponse) GetJSON200() *struct {
 	Data []struct {
 		// Agents Agent information
 		//
-		// Example: [{"endpoint":{"environment":"Production","id":"550e8400-e29b-41d4-a716-446655440000","phoneNumberE164":"+1234567890"},"id":"550e8400-e29b-41d4-a716-446655440000"}]
+		// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","endpoint":{"environment":"Production","id":"550e8400-e29b-41d4-a716-446655440000","phoneNumberE164":"+1234567890"},"id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"},{"kind":"STT","model":"nova-3","provider":"DEEPGRAM"},{"kind":"TTS","model":"sonic-3","provider":"CARTESIA","voiceId":"a0e99841-438c-4a64-b679-ae501e7d6091"}],"modelsSource":"REPORTED"}]
 		Agents *[]struct {
-			// AgentVersionId For an agent hosted on Roark, the version of it that handled the call
+			// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 			AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
 			Endpoint       *struct {
 				Environment     string             `json:"environment"`
@@ -119627,6 +124341,14 @@ func (r GetV1CallResponse) GetJSON200() *struct {
 				PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
 			} `json:"endpoint,omitempty"`
 			Id openapi_types.UUID `json:"id"`
+
+			// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+			Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+			// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+			//
+			// Example: REPORTED
+			ModelsSource *GetV1Call200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 		} `json:"agents,omitempty"`
 
 		// CallDirection Direction of the call (inbound or outbound)
@@ -119804,7 +124526,7 @@ type PostV1CallResponse struct {
 		// Data Response after creating a call
 		Data struct {
 			Agents *[]struct {
-				// AgentVersionId For an agent hosted on Roark, the version of it that handled the call
+				// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 				AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
 				Endpoint       *struct {
 					Environment     string             `json:"environment"`
@@ -119812,6 +124534,14 @@ type PostV1CallResponse struct {
 					PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
 				} `json:"endpoint,omitempty"`
 				Id openapi_types.UUID `json:"id"`
+
+				// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+				Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+				// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+				//
+				// Example: REPORTED
+				ModelsSource *PostV1Call200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 			} `json:"agents"`
 
 			// CallDirection Direction of the call (inbound or outbound)
@@ -119862,7 +124592,7 @@ func (r PostV1CallResponse) GetJSON200() *struct {
 	// Data Response after creating a call
 	Data struct {
 		Agents *[]struct {
-			// AgentVersionId For an agent hosted on Roark, the version of it that handled the call
+			// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 			AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
 			Endpoint       *struct {
 				Environment     string             `json:"environment"`
@@ -119870,6 +124600,14 @@ func (r PostV1CallResponse) GetJSON200() *struct {
 				PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
 			} `json:"endpoint,omitempty"`
 			Id openapi_types.UUID `json:"id"`
+
+			// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+			Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+			// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+			//
+			// Example: REPORTED
+			ModelsSource *PostV1Call200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 		} `json:"agents"`
 
 		// CallDirection Direction of the call (inbound or outbound)
@@ -120171,9 +124909,9 @@ type GetV1CallByCallIdResponse struct {
 		Data struct {
 			// Agents Agent information
 			//
-			// Example: [{"endpoint":{"environment":"Production","id":"550e8400-e29b-41d4-a716-446655440000","phoneNumberE164":"+1234567890"},"id":"550e8400-e29b-41d4-a716-446655440000"}]
+			// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","endpoint":{"environment":"Production","id":"550e8400-e29b-41d4-a716-446655440000","phoneNumberE164":"+1234567890"},"id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"},{"kind":"STT","model":"nova-3","provider":"DEEPGRAM"},{"kind":"TTS","model":"sonic-3","provider":"CARTESIA","voiceId":"a0e99841-438c-4a64-b679-ae501e7d6091"}],"modelsSource":"REPORTED"}]
 			Agents *[]struct {
-				// AgentVersionId For an agent hosted on Roark, the version of it that handled the call
+				// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 				AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
 				Endpoint       *struct {
 					Environment     string             `json:"environment"`
@@ -120181,6 +124919,14 @@ type GetV1CallByCallIdResponse struct {
 					PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
 				} `json:"endpoint,omitempty"`
 				Id openapi_types.UUID `json:"id"`
+
+				// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+				Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+				// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+				//
+				// Example: REPORTED
+				ModelsSource *GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 			} `json:"agents,omitempty"`
 
 			// CallDirection Direction of the call (inbound or outbound)
@@ -120311,9 +125057,9 @@ func (r GetV1CallByCallIdResponse) GetJSON200() *struct {
 	Data struct {
 		// Agents Agent information
 		//
-		// Example: [{"endpoint":{"environment":"Production","id":"550e8400-e29b-41d4-a716-446655440000","phoneNumberE164":"+1234567890"},"id":"550e8400-e29b-41d4-a716-446655440000"}]
+		// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","endpoint":{"environment":"Production","id":"550e8400-e29b-41d4-a716-446655440000","phoneNumberE164":"+1234567890"},"id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"},{"kind":"STT","model":"nova-3","provider":"DEEPGRAM"},{"kind":"TTS","model":"sonic-3","provider":"CARTESIA","voiceId":"a0e99841-438c-4a64-b679-ae501e7d6091"}],"modelsSource":"REPORTED"}]
 		Agents *[]struct {
-			// AgentVersionId For an agent hosted on Roark, the version of it that handled the call
+			// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 			AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
 			Endpoint       *struct {
 				Environment     string             `json:"environment"`
@@ -120321,6 +125067,14 @@ func (r GetV1CallByCallIdResponse) GetJSON200() *struct {
 				PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
 			} `json:"endpoint,omitempty"`
 			Id openapi_types.UUID `json:"id"`
+
+			// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+			Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+			// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+			//
+			// Example: REPORTED
+			ModelsSource *GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 		} `json:"agents,omitempty"`
 
 		// CallDirection Direction of the call (inbound or outbound)
@@ -121220,9 +125974,19 @@ type GetV1ChatResponse struct {
 		Data []struct {
 			// Agents Agent information
 			//
-			// Example: [{"id":"550e8400-e29b-41d4-a716-446655440000"}]
+			// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"}],"modelsSource":"REPORTED"}]
 			Agents *[]struct {
-				Id openapi_types.UUID `json:"id"`
+				// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
+				AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
+				Id             openapi_types.UUID  `json:"id"`
+
+				// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+				Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+				// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+				//
+				// Example: REPORTED
+				ModelsSource *GetV1Chat200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 			} `json:"agents,omitempty"`
 
 			// CreatedAt Timestamp when the chat record was created
@@ -121341,9 +126105,19 @@ func (r GetV1ChatResponse) GetJSON200() *struct {
 	Data []struct {
 		// Agents Agent information
 		//
-		// Example: [{"id":"550e8400-e29b-41d4-a716-446655440000"}]
+		// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"}],"modelsSource":"REPORTED"}]
 		Agents *[]struct {
-			Id openapi_types.UUID `json:"id"`
+			// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
+			AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
+			Id             openapi_types.UUID  `json:"id"`
+
+			// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+			Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+			// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+			//
+			// Example: REPORTED
+			ModelsSource *GetV1Chat200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 		} `json:"agents,omitempty"`
 
 		// CreatedAt Timestamp when the chat record was created
@@ -121502,9 +126276,19 @@ type PostV1ChatResponse struct {
 		Data struct {
 			// Agents Agent information
 			//
-			// Example: [{"id":"550e8400-e29b-41d4-a716-446655440000"}]
+			// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"}],"modelsSource":"REPORTED"}]
 			Agents *[]struct {
-				Id openapi_types.UUID `json:"id"`
+				// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
+				AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
+				Id             openapi_types.UUID  `json:"id"`
+
+				// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+				Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+				// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+				//
+				// Example: REPORTED
+				ModelsSource *PostV1Chat200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 			} `json:"agents,omitempty"`
 
 			// CreatedAt Timestamp when the chat record was created
@@ -121622,9 +126406,19 @@ func (r PostV1ChatResponse) GetJSON200() *struct {
 	Data struct {
 		// Agents Agent information
 		//
-		// Example: [{"id":"550e8400-e29b-41d4-a716-446655440000"}]
+		// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"}],"modelsSource":"REPORTED"}]
 		Agents *[]struct {
-			Id openapi_types.UUID `json:"id"`
+			// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
+			AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
+			Id             openapi_types.UUID  `json:"id"`
+
+			// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+			Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+			// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+			//
+			// Example: REPORTED
+			ModelsSource *PostV1Chat200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 		} `json:"agents,omitempty"`
 
 		// CreatedAt Timestamp when the chat record was created
@@ -121793,9 +126587,19 @@ type GetV1ChatByIdResponse struct {
 		Data struct {
 			// Agents Agent information
 			//
-			// Example: [{"id":"550e8400-e29b-41d4-a716-446655440000"}]
+			// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"}],"modelsSource":"REPORTED"}]
 			Agents *[]struct {
-				Id openapi_types.UUID `json:"id"`
+				// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
+				AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
+				Id             openapi_types.UUID  `json:"id"`
+
+				// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+				Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+				// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+				//
+				// Example: REPORTED
+				ModelsSource *GetV1ChatById200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 			} `json:"agents,omitempty"`
 
 			// CreatedAt Timestamp when the chat record was created
@@ -121911,9 +126715,19 @@ func (r GetV1ChatByIdResponse) GetJSON200() *struct {
 	Data struct {
 		// Agents Agent information
 		//
-		// Example: [{"id":"550e8400-e29b-41d4-a716-446655440000"}]
+		// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"}],"modelsSource":"REPORTED"}]
 		Agents *[]struct {
-			Id openapi_types.UUID `json:"id"`
+			// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
+			AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
+			Id             openapi_types.UUID  `json:"id"`
+
+			// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+			Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+			// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+			//
+			// Example: REPORTED
+			ModelsSource *GetV1ChatById200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 		} `json:"agents,omitempty"`
 
 		// CreatedAt Timestamp when the chat record was created
@@ -145393,7 +150207,7 @@ func (c *ClientWithResponses) GetV1AgentWithResponse(ctx context.Context, params
 
 // PostV1AgentWithBodyWithResponse Create an agent
 //
-// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+// Creates a new agent for the authenticated project. With `provider: roark`, Roark runs the agent: send its `prompt`, a `template`, or a `jobDescription` for Roark to write a prompt from, and its first version is live when the request returns. It takes voice and chat, or voice alone when it cannot chat, unless `modalities` says otherwise. Nobody can reach it until you give it a phone number or start a conversation with it. Left out, you run the agent and Roark tests and monitors it. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: `setup.tests` in the response says which generation to follow. Send an `Idempotency-Key` header, so a retry gets the agent the first request created.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -145408,7 +150222,7 @@ func (c *ClientWithResponses) PostV1AgentWithBodyWithResponse(ctx context.Contex
 
 // PostV1AgentWithResponse Create an agent
 //
-// Creates a new agent for the authenticated project. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`.
+// Creates a new agent for the authenticated project. With `provider: roark`, Roark runs the agent: send its `prompt`, a `template`, or a `jobDescription` for Roark to write a prompt from, and its first version is live when the request returns. It takes voice and chat, or voice alone when it cannot chat, unless `modalities` says otherwise. Nobody can reach it until you give it a phone number or start a conversation with it. Left out, you run the agent and Roark tests and monitors it. Roark sets up its tests only when `setUpTests` is true, in the background and with no calls to it: `setup.tests` in the response says which generation to follow. Send an `Idempotency-Key` header, so a retry gets the agent the first request created.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -145549,36 +150363,6 @@ func (c *ClientWithResponses) DeleteV1AgentConfigByKeyStagingWithResponse(ctx co
 	return ParseDeleteV1AgentConfigByKeyStagingResponse(rsp)
 }
 
-// PostV1AgentBuildWithBodyWithResponse Build a Roark-hosted agent
-//
-// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
-//
-// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
-//
-// Corresponds with POST /v1/agent/build (the `PostV1AgentBuild` operationId).
-func (c *ClientWithResponses) PostV1AgentBuildWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1AgentBuildResponse, error) {
-	rsp, err := c.PostV1AgentBuildWithBody(ctx, contentType, body, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParsePostV1AgentBuildResponse(rsp)
-}
-
-// PostV1AgentBuildWithResponse Build a Roark-hosted agent
-//
-// Creates a new Roark-hosted agent from a one-line job description. Roark authors the system prompt and hosts the config, so the agent is live and self-improvable from creation. Its tests are then set up in the background unless `skipTestSetup` is true: follow it with `GET /v1/simulation/generations/resources?agentIds={agentId}`. The setup places no calls to the agent; to explore it with calls, request a resource generation with explore enabled.
-//
-// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
-//
-// Corresponds with POST /v1/agent/build (the `PostV1AgentBuild` operationId).
-func (c *ClientWithResponses) PostV1AgentBuildWithResponse(ctx context.Context, body PostV1AgentBuildJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1AgentBuildResponse, error) {
-	rsp, err := c.PostV1AgentBuild(ctx, body, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParsePostV1AgentBuildResponse(rsp)
-}
-
 // GetV1AgentEndpointWithResponse List agent endpoints
 //
 // Returns a paginated list of agent endpoints for the authenticated project.
@@ -145684,6 +150468,21 @@ func (c *ClientWithResponses) PutV1AgentEndpointByEndpointIdWithResponse(ctx con
 	return ParsePutV1AgentEndpointByEndpointIdResponse(rsp)
 }
 
+// GetV1AgentOptionsWithResponse List agent options
+//
+// Returns the models, transcribers and voices an agent Roark runs can use in this project: what you can send as `llm`, `stt` and `tts` when you create an agent with `provider: roark`.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/agent/options (the `GetV1AgentOptions` operationId).
+func (c *ClientWithResponses) GetV1AgentOptionsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1AgentOptionsResponse, error) {
+	rsp, err := c.GetV1AgentOptions(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1AgentOptionsResponse(rsp)
+}
+
 // DeleteV1AgentByAgentIdWithResponse Delete an agent
 //
 // Soft-deletes an agent by its ID. The agent is hidden from all reads and stops being attributed to new calls, but its record and history are retained. Fails with 409 if the agent is still used by saved simulation run plans; the error names each one with its id. Remove the agent from those plans or delete them first (GET /v1/simulation/plan?agentId=... lists them). Runs started without `saveAsPlan` never block deletion. Note: if the agent syncs from a provider integration, also exclude it in the integration settings (or delete the integration) so its calls stop reaching Roark.
@@ -145701,7 +150500,7 @@ func (c *ClientWithResponses) DeleteV1AgentByAgentIdWithResponse(ctx context.Con
 
 // GetV1AgentByAgentIdWithResponse Get an agent
 //
-// Returns a specific agent by its ID.
+// Returns a specific agent by its ID. For an agent Roark runs it includes the settings of the live version, by the names an update takes: read it, change what you want and send it back with `PUT /v1/agent/{agentId}`.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -145716,7 +150515,7 @@ func (c *ClientWithResponses) GetV1AgentByAgentIdWithResponse(ctx context.Contex
 
 // PutV1AgentByAgentIdWithBodyWithResponse Update an agent
 //
-// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
+// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -145731,7 +150530,7 @@ func (c *ClientWithResponses) PutV1AgentByAgentIdWithBodyWithResponse(ctx contex
 
 // PutV1AgentByAgentIdWithResponse Update an agent
 //
-// Updates an existing agent by its ID. Fields left out keep their values, `autoimprove` included.
+// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -145893,7 +150692,7 @@ func (c *ClientWithResponses) PutV1AgentByAgentIdDraftWithResponse(ctx context.C
 
 // PostV1AgentByAgentIdDraftPublishWithBodyWithResponse Publish the draft
 //
-// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version was published since the draft started, or if it changes nothing; with 400 and the issues if the version cannot run.
+// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -145908,7 +150707,7 @@ func (c *ClientWithResponses) PostV1AgentByAgentIdDraftPublishWithBodyWithRespon
 
 // PostV1AgentByAgentIdDraftPublishWithResponse Publish the draft
 //
-// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version was published since the draft started, or if it changes nothing; with 400 and the issues if the version cannot run.
+// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -145938,7 +150737,7 @@ func (c *ClientWithResponses) GetV1AgentByAgentIdPromptsWithResponse(ctx context
 
 // PutV1AgentByAgentIdPromptsWithBodyWithResponse Set an agent's prompt
 //
-// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). Roark does not run your agent and no metric reads this prompt: it is stored and versioned for your reference.
+// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -145953,7 +150752,7 @@ func (c *ClientWithResponses) PutV1AgentByAgentIdPromptsWithBodyWithResponse(ctx
 
 // PutV1AgentByAgentIdPromptsWithResponse Set an agent's prompt
 //
-// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). Roark does not run your agent and no metric reads this prompt: it is stored and versioned for your reference.
+// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -146028,7 +150827,7 @@ func (c *ClientWithResponses) GetV1AgentByAgentIdVersionsByVersionIdWithResponse
 
 // PostV1AgentByAgentIdVersionsByVersionIdRollbackWithBodyWithResponse Roll an agent back to a version
 //
-// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft started before this is kept but can no longer be published (409 `agent_draft_base_changed`); discard it or start a new one. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -146043,7 +150842,7 @@ func (c *ClientWithResponses) PostV1AgentByAgentIdVersionsByVersionIdRollbackWit
 
 // PostV1AgentByAgentIdVersionsByVersionIdRollbackWithResponse Roll an agent back to a version
 //
-// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft started before this is kept but can no longer be published (409 `agent_draft_base_changed`); discard it or start a new one. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152343,6 +157142,15 @@ func ParseGetV1AgentResponse(rsp *http.Response) (*GetV1AgentResponse, error) {
 				// Description Description of the agent
 				Description *string `json:"description"`
 
+				// Draft The edits that are not published yet. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or without a draft.
+				Draft *AgentDraftState `json:"draft,omitempty"`
+
+				// Greeting The line the agent opens a conversation with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it opens another way (see `settings.firstMessageMode`).
+				Greeting *string `json:"greeting,omitempty"`
+
+				// HasDraft Whether the agent has edits that are not published yet. Always false for an agent Roark does not host.
+				HasDraft bool `json:"hasDraft"`
+
 				// Id Unique identifier of the agent
 				Id openapi_types.UUID `json:"id"`
 
@@ -152352,11 +157160,73 @@ func ParseGetV1AgentResponse(rsp *http.Response) (*GetV1AgentResponse, error) {
 				// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
 				IndustryDescription *string `json:"industryDescription"`
 
+				// KnowledgeBases The knowledge bases the agent answers from. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				KnowledgeBases *[]AgentVersionKnowledgeBase `json:"knowledgeBases,omitempty"`
+
+				// Language The language the agent speaks, as ISO 639-1. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when none is set.
+				Language *string `json:"language,omitempty"`
+
+				// LiveVersion The version the agent runs. Null for an agent Roark does not host.
+				LiveVersion *struct {
+					// Id The version
+					Id openapi_types.UUID `json:"id"`
+
+					// PublishedAt When it went live, in ISO 8601 format
+					PublishedAt string `json:"publishedAt"`
+
+					// VersionNumber 1 for the first version published, then 2 and up
+					VersionNumber int `json:"versionNumber"`
+				} `json:"liveVersion"`
+
+				// Llm The text model the agent thinks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+				Llm *struct {
+					// Model The provider's model id, for example gpt-4.1
+					Model string `json:"model"`
+
+					// Provider Text model provider, for example OPENAI
+					Provider GetV1Agent200JSONResponseBodyDataLlmProvider `json:"provider"`
+				} `json:"llm,omitempty"`
+
+				// Modalities Whether the live version talks by voice, in chats, or both: `voice`, `chat`. Null for an agent Roark does not host.
+				Modalities *[]GetV1Agent200JSONResponseBodyDataModalities `json:"modalities"`
+
 				// Name Name of the agent
 				Name string `json:"name"`
 
+				// Prompt The prompt the agent runs. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				Prompt *string `json:"prompt,omitempty"`
+
+				// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
+				Provider GetV1Agent200JSONResponseBodyDataProvider `json:"provider"`
+
 				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
+				// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				Settings *AgentSettings `json:"settings,omitempty"`
+
+				// Stt The transcriber the agent hears with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+				Stt *struct {
+					// Model The provider's model id, for example nova-3
+					Model string `json:"model"`
+
+					// Provider Speech-to-text provider, for example DEEPGRAM
+					Provider GetV1Agent200JSONResponseBodyDataSttProvider `json:"provider"`
+				} `json:"stt,omitempty"`
+
+				// Tools The project's tools the main agent can call. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				Tools *[]AgentVersionTool `json:"tools,omitempty"`
+
+				// Tts The voice the agent speaks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+				Tts *struct {
+					Model string `json:"model"`
+
+					// Provider Text-to-speech provider, for example ELEVENLABS
+					Provider GetV1Agent200JSONResponseBodyDataTtsProvider `json:"provider"`
+
+					// VoiceId The provider's id for the voice
+					VoiceId string `json:"voiceId"`
+				} `json:"tts,omitempty"`
 
 				// UpdatedAt Last update timestamp in ISO 8601 format
 				UpdatedAt string `json:"updatedAt"`
@@ -152379,6 +157249,13 @@ func ParseGetV1AgentResponse(rsp *http.Response) (*GetV1AgentResponse, error) {
 			return nil, err
 		}
 		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
 		var dest ErrorResponse
@@ -152443,6 +157320,15 @@ func ParsePostV1AgentResponse(rsp *http.Response) (*PostV1AgentResponse, error) 
 				// Description Description of the agent
 				Description *string `json:"description"`
 
+				// Draft The edits that are not published yet. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or without a draft.
+				Draft *AgentDraftState `json:"draft,omitempty"`
+
+				// Greeting The line the agent opens a conversation with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it opens another way (see `settings.firstMessageMode`).
+				Greeting *string `json:"greeting,omitempty"`
+
+				// HasDraft Whether the agent has edits that are not published yet. Always false for an agent Roark does not host.
+				HasDraft bool `json:"hasDraft"`
+
 				// Id Unique identifier of the agent
 				Id openapi_types.UUID `json:"id"`
 
@@ -152452,11 +157338,91 @@ func ParsePostV1AgentResponse(rsp *http.Response) (*PostV1AgentResponse, error) 
 				// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
 				IndustryDescription *string `json:"industryDescription"`
 
+				// KnowledgeBases The knowledge bases the agent answers from. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				KnowledgeBases *[]AgentVersionKnowledgeBase `json:"knowledgeBases,omitempty"`
+
+				// Language The language the agent speaks, as ISO 639-1. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when none is set.
+				Language *string `json:"language,omitempty"`
+
+				// LiveVersion The version the agent runs. Null for an agent Roark does not host.
+				LiveVersion *struct {
+					// Id The version
+					Id openapi_types.UUID `json:"id"`
+
+					// PublishedAt When it went live, in ISO 8601 format
+					PublishedAt string `json:"publishedAt"`
+
+					// VersionNumber 1 for the first version published, then 2 and up
+					VersionNumber int `json:"versionNumber"`
+				} `json:"liveVersion"`
+
+				// Llm The text model the agent thinks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+				Llm *struct {
+					// Model The provider's model id, for example gpt-4.1
+					Model string `json:"model"`
+
+					// Provider Text model provider, for example OPENAI
+					Provider PostV1Agent201JSONResponseBodyDataLlmProvider `json:"provider"`
+				} `json:"llm,omitempty"`
+
+				// Modalities Whether the live version talks by voice, in chats, or both: `voice`, `chat`. Null for an agent Roark does not host.
+				Modalities *[]PostV1Agent201JSONResponseBodyDataModalities `json:"modalities"`
+
 				// Name Name of the agent
 				Name string `json:"name"`
 
+				// Prompt The prompt the agent runs. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				Prompt *string `json:"prompt,omitempty"`
+
+				// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
+				Provider PostV1Agent201JSONResponseBodyDataProvider `json:"provider"`
+
 				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
+				// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				Settings *AgentSettings `json:"settings,omitempty"`
+
+				// Setup What creating the agent started.
+				Setup struct {
+					// Metrics The metric policy that `setUpMetrics` created. Null when it was not asked for, when the project already had one, or when it could not be created.
+					Metrics *struct {
+						// MetricPolicyId The metric policy that runs the starter metrics on live calls. Change or delete it like any other.
+						MetricPolicyId openapi_types.UUID `json:"metricPolicyId"`
+					} `json:"metrics"`
+
+					// Tests The test setup that `setUpTests` started. Null when it was not asked for, or could not be started: request one with `POST /v1/simulation/generations/resources`.
+					Tests *struct {
+						// GenerationId Follow it with `GET /v1/simulation/generations/resources/{generationId}`
+						GenerationId openapi_types.UUID `json:"generationId"`
+
+						// Status Where it stands
+						Status PostV1Agent201JSONResponseBodyDataSetupTestsStatus `json:"status"`
+					} `json:"tests"`
+				} `json:"setup"`
+
+				// Stt The transcriber the agent hears with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+				Stt *struct {
+					// Model The provider's model id, for example nova-3
+					Model string `json:"model"`
+
+					// Provider Speech-to-text provider, for example DEEPGRAM
+					Provider PostV1Agent201JSONResponseBodyDataSttProvider `json:"provider"`
+				} `json:"stt,omitempty"`
+
+				// Tools The project's tools the main agent can call. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				Tools *[]AgentVersionTool `json:"tools,omitempty"`
+
+				// Tts The voice the agent speaks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+				Tts *struct {
+					Model string `json:"model"`
+
+					// Provider Text-to-speech provider, for example ELEVENLABS
+					Provider PostV1Agent201JSONResponseBodyDataTtsProvider `json:"provider"`
+
+					// VoiceId The provider's id for the voice
+					VoiceId string `json:"voiceId"`
+				} `json:"tts,omitempty"`
 
 				// UpdatedAt Last update timestamp in ISO 8601 format
 				UpdatedAt string `json:"updatedAt"`
@@ -152926,110 +157892,6 @@ func ParseDeleteV1AgentConfigByKeyStagingResponse(rsp *http.Response) (*DeleteV1
 	return response, nil
 }
 
-// ParsePostV1AgentBuildResponse parses an HTTP response from a PostV1AgentBuildWithResponse call
-func ParsePostV1AgentBuildResponse(rsp *http.Response) (*PostV1AgentBuildResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &PostV1AgentBuildResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
-		var dest struct {
-			Data struct {
-				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
-				Autoimprove struct {
-					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
-					Autopilot PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
-
-					// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
-					AutopilotGoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
-
-					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
-					GoLive *PostV1AgentBuild201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
-
-					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
-					Locked []PostV1AgentBuild201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
-				} `json:"autoimprove"`
-
-				// Capabilities What the agent handles. Null until it has been said.
-				Capabilities *[]PostV1AgentBuild201JSONResponseBodyDataCapabilities `json:"capabilities"`
-
-				// CreatedAt Creation timestamp in ISO 8601 format
-				CreatedAt string `json:"createdAt"`
-
-				// CustomId Custom identifier for the agent
-				CustomId *string `json:"customId"`
-
-				// Description Description of the agent
-				Description *string `json:"description"`
-
-				// Id Unique identifier of the agent
-				Id openapi_types.UUID `json:"id"`
-
-				// Industry The industry the agent serves
-				Industry *PostV1AgentBuild201JSONResponseBodyDataIndustry `json:"industry"`
-
-				// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
-				IndustryDescription *string `json:"industryDescription"`
-
-				// Name Name of the agent
-				Name string `json:"name"`
-
-				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
-				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
-
-				// UpdatedAt Last update timestamp in ISO 8601 format
-				UpdatedAt string `json:"updatedAt"`
-
-				// WebsiteUrl The business's website, which simulation setup reads
-				WebsiteUrl *string `json:"websiteUrl"`
-			} `json:"data"`
-		}
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON201 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
-		var dest ErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON400 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
-		var dest ErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON401 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
-		var dest ErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON403 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
-		var dest ErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON500 = &dest
-
-	}
-
-	return response, nil
-}
-
 // ParseGetV1AgentEndpointResponse parses an HTTP response from a GetV1AgentEndpointWithResponse call
 func ParseGetV1AgentEndpointResponse(rsp *http.Response) (*GetV1AgentEndpointResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -153324,6 +158186,56 @@ func ParsePutV1AgentEndpointByEndpointIdResponse(rsp *http.Response) (*PutV1Agen
 	return response, nil
 }
 
+// ParseGetV1AgentOptionsResponse parses an HTTP response from a GetV1AgentOptionsWithResponse call
+func ParseGetV1AgentOptionsResponse(rsp *http.Response) (*GetV1AgentOptionsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1AgentOptionsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Data What an agent Roark runs can be made of in this project.
+			Data AgentOptions `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDeleteV1AgentByAgentIdResponse parses an HTTP response from a DeleteV1AgentByAgentIdWithResponse call
 func ParseDeleteV1AgentByAgentIdResponse(rsp *http.Response) (*DeleteV1AgentByAgentIdResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -153430,6 +158342,15 @@ func ParseGetV1AgentByAgentIdResponse(rsp *http.Response) (*GetV1AgentByAgentIdR
 				// Description Description of the agent
 				Description *string `json:"description"`
 
+				// Draft The edits that are not published yet. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or without a draft.
+				Draft *AgentDraftState `json:"draft,omitempty"`
+
+				// Greeting The line the agent opens a conversation with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it opens another way (see `settings.firstMessageMode`).
+				Greeting *string `json:"greeting,omitempty"`
+
+				// HasDraft Whether the agent has edits that are not published yet. Always false for an agent Roark does not host.
+				HasDraft bool `json:"hasDraft"`
+
 				// Id Unique identifier of the agent
 				Id openapi_types.UUID `json:"id"`
 
@@ -153439,11 +158360,73 @@ func ParseGetV1AgentByAgentIdResponse(rsp *http.Response) (*GetV1AgentByAgentIdR
 				// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
 				IndustryDescription *string `json:"industryDescription"`
 
+				// KnowledgeBases The knowledge bases the agent answers from. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				KnowledgeBases *[]AgentVersionKnowledgeBase `json:"knowledgeBases,omitempty"`
+
+				// Language The language the agent speaks, as ISO 639-1. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when none is set.
+				Language *string `json:"language,omitempty"`
+
+				// LiveVersion The version the agent runs. Null for an agent Roark does not host.
+				LiveVersion *struct {
+					// Id The version
+					Id openapi_types.UUID `json:"id"`
+
+					// PublishedAt When it went live, in ISO 8601 format
+					PublishedAt string `json:"publishedAt"`
+
+					// VersionNumber 1 for the first version published, then 2 and up
+					VersionNumber int `json:"versionNumber"`
+				} `json:"liveVersion"`
+
+				// Llm The text model the agent thinks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+				Llm *struct {
+					// Model The provider's model id, for example gpt-4.1
+					Model string `json:"model"`
+
+					// Provider Text model provider, for example OPENAI
+					Provider GetV1AgentByAgentId200JSONResponseBodyDataLlmProvider `json:"provider"`
+				} `json:"llm,omitempty"`
+
+				// Modalities Whether the live version talks by voice, in chats, or both: `voice`, `chat`. Null for an agent Roark does not host.
+				Modalities *[]GetV1AgentByAgentId200JSONResponseBodyDataModalities `json:"modalities"`
+
 				// Name Name of the agent
 				Name string `json:"name"`
 
+				// Prompt The prompt the agent runs. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				Prompt *string `json:"prompt,omitempty"`
+
+				// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
+				Provider GetV1AgentByAgentId200JSONResponseBodyDataProvider `json:"provider"`
+
 				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
+				// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				Settings *AgentSettings `json:"settings,omitempty"`
+
+				// Stt The transcriber the agent hears with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+				Stt *struct {
+					// Model The provider's model id, for example nova-3
+					Model string `json:"model"`
+
+					// Provider Speech-to-text provider, for example DEEPGRAM
+					Provider GetV1AgentByAgentId200JSONResponseBodyDataSttProvider `json:"provider"`
+				} `json:"stt,omitempty"`
+
+				// Tools The project's tools the main agent can call. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				Tools *[]AgentVersionTool `json:"tools,omitempty"`
+
+				// Tts The voice the agent speaks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+				Tts *struct {
+					Model string `json:"model"`
+
+					// Provider Text-to-speech provider, for example ELEVENLABS
+					Provider GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider `json:"provider"`
+
+					// VoiceId The provider's id for the voice
+					VoiceId string `json:"voiceId"`
+				} `json:"tts,omitempty"`
 
 				// UpdatedAt Last update timestamp in ISO 8601 format
 				UpdatedAt string `json:"updatedAt"`
@@ -153527,6 +158510,15 @@ func ParsePutV1AgentByAgentIdResponse(rsp *http.Response) (*PutV1AgentByAgentIdR
 				// Description Description of the agent
 				Description *string `json:"description"`
 
+				// Draft The edits that are not published yet. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or without a draft.
+				Draft *AgentDraftState `json:"draft,omitempty"`
+
+				// Greeting The line the agent opens a conversation with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it opens another way (see `settings.firstMessageMode`).
+				Greeting *string `json:"greeting,omitempty"`
+
+				// HasDraft Whether the agent has edits that are not published yet. Always false for an agent Roark does not host.
+				HasDraft bool `json:"hasDraft"`
+
 				// Id Unique identifier of the agent
 				Id openapi_types.UUID `json:"id"`
 
@@ -153536,11 +158528,76 @@ func ParsePutV1AgentByAgentIdResponse(rsp *http.Response) (*PutV1AgentByAgentIdR
 				// IndustryDescription The industry in the customer's own words, when none of the listed ones fits (industry OTHER)
 				IndustryDescription *string `json:"industryDescription"`
 
+				// KnowledgeBases The knowledge bases the agent answers from. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				KnowledgeBases *[]AgentVersionKnowledgeBase `json:"knowledgeBases,omitempty"`
+
+				// Language The language the agent speaks, as ISO 639-1. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when none is set.
+				Language *string `json:"language,omitempty"`
+
+				// LiveVersion The version the agent runs. Null for an agent Roark does not host.
+				LiveVersion *struct {
+					// Id The version
+					Id openapi_types.UUID `json:"id"`
+
+					// PublishedAt When it went live, in ISO 8601 format
+					PublishedAt string `json:"publishedAt"`
+
+					// VersionNumber 1 for the first version published, then 2 and up
+					VersionNumber int `json:"versionNumber"`
+				} `json:"liveVersion"`
+
+				// Llm The text model the agent thinks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+				Llm *struct {
+					// Model The provider's model id, for example gpt-4.1
+					Model string `json:"model"`
+
+					// Provider Text model provider, for example OPENAI
+					Provider PutV1AgentByAgentId200JSONResponseBodyDataLlmProvider `json:"provider"`
+				} `json:"llm,omitempty"`
+
+				// Modalities Whether the live version talks by voice, in chats, or both: `voice`, `chat`. Null for an agent Roark does not host.
+				Modalities *[]PutV1AgentByAgentId200JSONResponseBodyDataModalities `json:"modalities"`
+
 				// Name Name of the agent
 				Name string `json:"name"`
 
+				// Prompt The prompt the agent runs. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				Prompt *string `json:"prompt,omitempty"`
+
+				// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
+				Provider PutV1AgentByAgentId200JSONResponseBodyDataProvider `json:"provider"`
+
 				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
+
+				// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				Settings *AgentSettings `json:"settings,omitempty"`
+
+				// Stt The transcriber the agent hears with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+				Stt *struct {
+					// Model The provider's model id, for example nova-3
+					Model string `json:"model"`
+
+					// Provider Speech-to-text provider, for example DEEPGRAM
+					Provider PutV1AgentByAgentId200JSONResponseBodyDataSttProvider `json:"provider"`
+				} `json:"stt,omitempty"`
+
+				// Tools The project's tools the main agent can call. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
+				Tools *[]AgentVersionTool `json:"tools,omitempty"`
+
+				// Tts The voice the agent speaks with. Returned when reading, creating or updating one agent. Null for an agent Roark does not run, or when it runs on a speech-to-speech model.
+				Tts *struct {
+					Model string `json:"model"`
+
+					// Provider Text-to-speech provider, for example ELEVENLABS
+					Provider PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider `json:"provider"`
+
+					// VoiceId The provider's id for the voice
+					VoiceId string `json:"voiceId"`
+				} `json:"tts,omitempty"`
+
+				// Update What the update did.
+				Update AgentUpdate `json:"update"`
 
 				// UpdatedAt Last update timestamp in ISO 8601 format
 				UpdatedAt string `json:"updatedAt"`
@@ -153568,12 +158625,26 @@ func ParsePutV1AgentByAgentIdResponse(rsp *http.Response) (*PutV1AgentByAgentIdR
 		}
 		response.JSON401 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
 		var dest ErrorResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
 		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
 		var dest ErrorResponse
@@ -154130,6 +159201,13 @@ func ParsePutV1AgentByAgentIdPromptsResponse(rsp *http.Response) (*PutV1AgentByA
 			return nil, err
 		}
 		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
 		var dest ErrorResponse
@@ -155609,9 +160687,9 @@ func ParseGetV1CallResponse(rsp *http.Response) (*GetV1CallResponse, error) {
 			Data []struct {
 				// Agents Agent information
 				//
-				// Example: [{"endpoint":{"environment":"Production","id":"550e8400-e29b-41d4-a716-446655440000","phoneNumberE164":"+1234567890"},"id":"550e8400-e29b-41d4-a716-446655440000"}]
+				// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","endpoint":{"environment":"Production","id":"550e8400-e29b-41d4-a716-446655440000","phoneNumberE164":"+1234567890"},"id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"},{"kind":"STT","model":"nova-3","provider":"DEEPGRAM"},{"kind":"TTS","model":"sonic-3","provider":"CARTESIA","voiceId":"a0e99841-438c-4a64-b679-ae501e7d6091"}],"modelsSource":"REPORTED"}]
 				Agents *[]struct {
-					// AgentVersionId For an agent hosted on Roark, the version of it that handled the call
+					// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 					AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
 					Endpoint       *struct {
 						Environment     string             `json:"environment"`
@@ -155619,6 +160697,14 @@ func ParseGetV1CallResponse(rsp *http.Response) (*GetV1CallResponse, error) {
 						PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
 					} `json:"endpoint,omitempty"`
 					Id openapi_types.UUID `json:"id"`
+
+					// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+					Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+					// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+					//
+					// Example: REPORTED
+					ModelsSource *GetV1Call200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 				} `json:"agents,omitempty"`
 
 				// CallDirection Direction of the call (inbound or outbound)
@@ -155791,7 +160877,7 @@ func ParsePostV1CallResponse(rsp *http.Response) (*PostV1CallResponse, error) {
 			// Data Response after creating a call
 			Data struct {
 				Agents *[]struct {
-					// AgentVersionId For an agent hosted on Roark, the version of it that handled the call
+					// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 					AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
 					Endpoint       *struct {
 						Environment     string             `json:"environment"`
@@ -155799,6 +160885,14 @@ func ParsePostV1CallResponse(rsp *http.Response) (*PostV1CallResponse, error) {
 						PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
 					} `json:"endpoint,omitempty"`
 					Id openapi_types.UUID `json:"id"`
+
+					// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+					Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+					// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+					//
+					// Example: REPORTED
+					ModelsSource *PostV1Call200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 				} `json:"agents"`
 
 				// CallDirection Direction of the call (inbound or outbound)
@@ -156051,9 +161145,9 @@ func ParseGetV1CallByCallIdResponse(rsp *http.Response) (*GetV1CallByCallIdRespo
 			Data struct {
 				// Agents Agent information
 				//
-				// Example: [{"endpoint":{"environment":"Production","id":"550e8400-e29b-41d4-a716-446655440000","phoneNumberE164":"+1234567890"},"id":"550e8400-e29b-41d4-a716-446655440000"}]
+				// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","endpoint":{"environment":"Production","id":"550e8400-e29b-41d4-a716-446655440000","phoneNumberE164":"+1234567890"},"id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"},{"kind":"STT","model":"nova-3","provider":"DEEPGRAM"},{"kind":"TTS","model":"sonic-3","provider":"CARTESIA","voiceId":"a0e99841-438c-4a64-b679-ae501e7d6091"}],"modelsSource":"REPORTED"}]
 				Agents *[]struct {
-					// AgentVersionId For an agent hosted on Roark, the version of it that handled the call
+					// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 					AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
 					Endpoint       *struct {
 						Environment     string             `json:"environment"`
@@ -156061,6 +161155,14 @@ func ParseGetV1CallByCallIdResponse(rsp *http.Response) (*GetV1CallByCallIdRespo
 						PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
 					} `json:"endpoint,omitempty"`
 					Id openapi_types.UUID `json:"id"`
+
+					// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+					Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+					// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+					//
+					// Example: REPORTED
+					ModelsSource *GetV1CallByCallId200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 				} `json:"agents,omitempty"`
 
 				// CallDirection Direction of the call (inbound or outbound)
@@ -156750,9 +161852,19 @@ func ParseGetV1ChatResponse(rsp *http.Response) (*GetV1ChatResponse, error) {
 			Data []struct {
 				// Agents Agent information
 				//
-				// Example: [{"id":"550e8400-e29b-41d4-a716-446655440000"}]
+				// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"}],"modelsSource":"REPORTED"}]
 				Agents *[]struct {
-					Id openapi_types.UUID `json:"id"`
+					// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
+					AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
+					Id             openapi_types.UUID  `json:"id"`
+
+					// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+					Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+					// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+					//
+					// Example: REPORTED
+					ModelsSource *GetV1Chat200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 				} `json:"agents,omitempty"`
 
 				// CreatedAt Timestamp when the chat record was created
@@ -156904,9 +162016,19 @@ func ParsePostV1ChatResponse(rsp *http.Response) (*PostV1ChatResponse, error) {
 			Data struct {
 				// Agents Agent information
 				//
-				// Example: [{"id":"550e8400-e29b-41d4-a716-446655440000"}]
+				// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"}],"modelsSource":"REPORTED"}]
 				Agents *[]struct {
-					Id openapi_types.UUID `json:"id"`
+					// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
+					AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
+					Id             openapi_types.UUID  `json:"id"`
+
+					// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+					Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+					// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+					//
+					// Example: REPORTED
+					ModelsSource *PostV1Chat200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 				} `json:"agents,omitempty"`
 
 				// CreatedAt Timestamp when the chat record was created
@@ -157076,9 +162198,19 @@ func ParseGetV1ChatByIdResponse(rsp *http.Response) (*GetV1ChatByIdResponse, err
 			Data struct {
 				// Agents Agent information
 				//
-				// Example: [{"id":"550e8400-e29b-41d4-a716-446655440000"}]
+				// Example: [{"agentVersionId":"6e5d4c3b-2a19-487f-8e5d-4c3b2a19087f","id":"550e8400-e29b-41d4-a716-446655440000","models":[{"kind":"LLM","model":"gpt-4.1","provider":"OPENAI"}],"modelsSource":"REPORTED"}]
 				Agents *[]struct {
-					Id openapi_types.UUID `json:"id"`
+					// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
+					AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
+					Id             openapi_types.UUID  `json:"id"`
+
+					// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
+					Models *[]ConversationAgentModel `json:"models,omitempty"`
+
+					// ModelsSource Where `models` comes from. `REPORTED`: the models the conversation ran on. `VERSION`: nothing was reported, so these are the models the agent version is configured with, which a failover or a test of unsaved changes can differ from. Null when neither is known.
+					//
+					// Example: REPORTED
+					ModelsSource *GetV1ChatById200JSONResponseBodyDataAgentsModelsSource `json:"modelsSource,omitempty"`
 				} `json:"agents,omitempty"`
 
 				// CreatedAt Timestamp when the chat record was created

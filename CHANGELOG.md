@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.44.0, 2026-12-29
+
+- Removed `PostV1AgentBuild` and `PostV1AgentBuildWithBody` on `Client`, `PostV1AgentBuildWithResponse` and `PostV1AgentBuildWithBodyWithResponse` on `ClientWithResponses`, the same methods on `ClientInterface` and `ClientWithResponsesInterface`, plus `NewPostV1AgentBuildRequest`, `NewPostV1AgentBuildRequestWithBody`, `ParsePostV1AgentBuildResponse`, `PostV1AgentBuildJSONBody` and the related `PostV1AgentBuild201...` and `PostV1AgentBuildJSONBody...` enum types. The agent build endpoint is gone.
+- Added `GetV1AgentOptions` and `GetV1AgentOptionsWithResponse` with the `AgentOptions` and `AgentVoiceOption` types (with `AgentVoiceOptionAge` and `AgentVoiceOptionGender`).
+- Added `AgentSettings` and `AgentUpdate` types, with enums for background noise, first message mode, interruption mode, modalities, device tool source and update outcome. Added `AgentDraftState` and `AgentUpdateDraftOutcome`.
+- Added `Language`, `SetUpMetrics`, `SetUpTests`, `Settings` and `Tools` to `AgentConfig`, including `AgentConfig_Settings_SubAgents_ModelConfigs_Item` with cascade and speech-to-speech model configs.
+- Added `IsError` to each item of `ToolInvocations` in `AppendToolInvocationsRequest`, `CallCreate` and `ChatCreate`. The element struct type changed, so code that builds these structs by type must be updated.
+- Changed the inline response types of `GetJSON200` and `JSON200` on the `GetV1Agent`, `GetV1AgentByAgentId`, `GetV1Call`, `GetV1CallByCallId`, `GetV1Chat` and `GetV1ChatById` responses, and of `PostV1AgentResponse`, `PutV1AgentByAgentIdResponse`, `PostV1CallResponse` and `PostV1ChatResponse`.
+- Added `CallCreateAgentModelsKind` and `ConversationAgentModelKind` enums with `LLM`, `SPEECH_TO_SPEECH`, `STT` and `TTS` values. `Conversation` is no longer comparable with `==`.
+
 ## v0.43.1, 2026-12-27
 
 - Added `WaitMs` to `GetV1WebVoiceSessionsBySessionIdParams`, sent as the `waitMs` query parameter (at most 10000). `GetV1WebVoiceSessionsBySessionId` and its request builder now hold the request until the agent's offer arrives, the session ends, or the time passes. Without it the call answers at once as before.

@@ -679,6 +679,207 @@ func (e AgentConfigSettingsSubAgentsModelConfigs1Type) Valid() bool {
 	}
 }
 
+// Defines values for AgentConfigSettingsTurnTakingElevenRealtimeDetector.
+const (
+	AgentConfigSettingsTurnTakingElevenRealtimeDetectorModel AgentConfigSettingsTurnTakingElevenRealtimeDetector = "model"
+	AgentConfigSettingsTurnTakingElevenRealtimeDetectorRoark AgentConfigSettingsTurnTakingElevenRealtimeDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingElevenRealtimeDetector enum.
+func (e AgentConfigSettingsTurnTakingElevenRealtimeDetector) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingElevenRealtimeDetectorModel:
+		return true
+	case AgentConfigSettingsTurnTakingElevenRealtimeDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingGeminiLiveDetector.
+const (
+	AgentConfigSettingsTurnTakingGeminiLiveDetectorModel AgentConfigSettingsTurnTakingGeminiLiveDetector = "model"
+	AgentConfigSettingsTurnTakingGeminiLiveDetectorRoark AgentConfigSettingsTurnTakingGeminiLiveDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingGeminiLiveDetector enum.
+func (e AgentConfigSettingsTurnTakingGeminiLiveDetector) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingGeminiLiveDetectorModel:
+		return true
+	case AgentConfigSettingsTurnTakingGeminiLiveDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingGrokVoiceDetector.
+const (
+	AgentConfigSettingsTurnTakingGrokVoiceDetectorModel AgentConfigSettingsTurnTakingGrokVoiceDetector = "model"
+	AgentConfigSettingsTurnTakingGrokVoiceDetectorRoark AgentConfigSettingsTurnTakingGrokVoiceDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingGrokVoiceDetector enum.
+func (e AgentConfigSettingsTurnTakingGrokVoiceDetector) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingGrokVoiceDetectorModel:
+		return true
+	case AgentConfigSettingsTurnTakingGrokVoiceDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingNovaSonicDetector.
+const (
+	AgentConfigSettingsTurnTakingNovaSonicDetectorModel AgentConfigSettingsTurnTakingNovaSonicDetector = "model"
+	AgentConfigSettingsTurnTakingNovaSonicDetectorRoark AgentConfigSettingsTurnTakingNovaSonicDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingNovaSonicDetector enum.
+func (e AgentConfigSettingsTurnTakingNovaSonicDetector) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingNovaSonicDetectorModel:
+		return true
+	case AgentConfigSettingsTurnTakingNovaSonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingOpenaiLiveDetector.
+const (
+	AgentConfigSettingsTurnTakingOpenaiLiveDetectorModel AgentConfigSettingsTurnTakingOpenaiLiveDetector = "model"
+	AgentConfigSettingsTurnTakingOpenaiLiveDetectorRoark AgentConfigSettingsTurnTakingOpenaiLiveDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingOpenaiLiveDetector enum.
+func (e AgentConfigSettingsTurnTakingOpenaiLiveDetector) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingOpenaiLiveDetectorModel:
+		return true
+	case AgentConfigSettingsTurnTakingOpenaiLiveDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness.
+const (
+	AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagernessHigh   AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness = "high"
+	AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagernessLow    AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness = "low"
+	AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagernessMedium AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness enum.
+func (e AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagernessHigh:
+		return true
+	case AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagernessLow:
+		return true
+	case AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingOpenaiRealtimeDetector.
+const (
+	AgentConfigSettingsTurnTakingOpenaiRealtimeDetectorModel AgentConfigSettingsTurnTakingOpenaiRealtimeDetector = "model"
+	AgentConfigSettingsTurnTakingOpenaiRealtimeDetectorRoark AgentConfigSettingsTurnTakingOpenaiRealtimeDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingOpenaiRealtimeDetector enum.
+func (e AgentConfigSettingsTurnTakingOpenaiRealtimeDetector) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingOpenaiRealtimeDetectorModel:
+		return true
+	case AgentConfigSettingsTurnTakingOpenaiRealtimeDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingPhonicDetector.
+const (
+	AgentConfigSettingsTurnTakingPhonicDetectorModel AgentConfigSettingsTurnTakingPhonicDetector = "model"
+	AgentConfigSettingsTurnTakingPhonicDetectorRoark AgentConfigSettingsTurnTakingPhonicDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingPhonicDetector enum.
+func (e AgentConfigSettingsTurnTakingPhonicDetector) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingPhonicDetectorModel:
+		return true
+	case AgentConfigSettingsTurnTakingPhonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingRimePrismDetector.
+const (
+	AgentConfigSettingsTurnTakingRimePrismDetectorModel AgentConfigSettingsTurnTakingRimePrismDetector = "model"
+	AgentConfigSettingsTurnTakingRimePrismDetectorRoark AgentConfigSettingsTurnTakingRimePrismDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingRimePrismDetector enum.
+func (e AgentConfigSettingsTurnTakingRimePrismDetector) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingRimePrismDetectorModel:
+		return true
+	case AgentConfigSettingsTurnTakingRimePrismDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingSmallestHydraDetector.
+const (
+	AgentConfigSettingsTurnTakingSmallestHydraDetectorModel AgentConfigSettingsTurnTakingSmallestHydraDetector = "model"
+	AgentConfigSettingsTurnTakingSmallestHydraDetectorRoark AgentConfigSettingsTurnTakingSmallestHydraDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingSmallestHydraDetector enum.
+func (e AgentConfigSettingsTurnTakingSmallestHydraDetector) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingSmallestHydraDetectorModel:
+		return true
+	case AgentConfigSettingsTurnTakingSmallestHydraDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingUltravoxDetector.
+const (
+	AgentConfigSettingsTurnTakingUltravoxDetectorModel AgentConfigSettingsTurnTakingUltravoxDetector = "model"
+	AgentConfigSettingsTurnTakingUltravoxDetectorRoark AgentConfigSettingsTurnTakingUltravoxDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingUltravoxDetector enum.
+func (e AgentConfigSettingsTurnTakingUltravoxDetector) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingUltravoxDetectorModel:
+		return true
+	case AgentConfigSettingsTurnTakingUltravoxDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentConfigSttProvider.
 const (
 	AgentConfigSttProviderAIRCAPS       AgentConfigSttProvider = "AIRCAPS"
@@ -2152,6 +2353,207 @@ func (e AgentSettingsModalities) Valid() bool {
 	}
 }
 
+// Defines values for AgentSettingsTurnTakingElevenRealtimeDetector.
+const (
+	AgentSettingsTurnTakingElevenRealtimeDetectorModel AgentSettingsTurnTakingElevenRealtimeDetector = "model"
+	AgentSettingsTurnTakingElevenRealtimeDetectorRoark AgentSettingsTurnTakingElevenRealtimeDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingElevenRealtimeDetector enum.
+func (e AgentSettingsTurnTakingElevenRealtimeDetector) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingElevenRealtimeDetectorModel:
+		return true
+	case AgentSettingsTurnTakingElevenRealtimeDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingGeminiLiveDetector.
+const (
+	AgentSettingsTurnTakingGeminiLiveDetectorModel AgentSettingsTurnTakingGeminiLiveDetector = "model"
+	AgentSettingsTurnTakingGeminiLiveDetectorRoark AgentSettingsTurnTakingGeminiLiveDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingGeminiLiveDetector enum.
+func (e AgentSettingsTurnTakingGeminiLiveDetector) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingGeminiLiveDetectorModel:
+		return true
+	case AgentSettingsTurnTakingGeminiLiveDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingGrokVoiceDetector.
+const (
+	AgentSettingsTurnTakingGrokVoiceDetectorModel AgentSettingsTurnTakingGrokVoiceDetector = "model"
+	AgentSettingsTurnTakingGrokVoiceDetectorRoark AgentSettingsTurnTakingGrokVoiceDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingGrokVoiceDetector enum.
+func (e AgentSettingsTurnTakingGrokVoiceDetector) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingGrokVoiceDetectorModel:
+		return true
+	case AgentSettingsTurnTakingGrokVoiceDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingNovaSonicDetector.
+const (
+	AgentSettingsTurnTakingNovaSonicDetectorModel AgentSettingsTurnTakingNovaSonicDetector = "model"
+	AgentSettingsTurnTakingNovaSonicDetectorRoark AgentSettingsTurnTakingNovaSonicDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingNovaSonicDetector enum.
+func (e AgentSettingsTurnTakingNovaSonicDetector) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingNovaSonicDetectorModel:
+		return true
+	case AgentSettingsTurnTakingNovaSonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingOpenaiLiveDetector.
+const (
+	AgentSettingsTurnTakingOpenaiLiveDetectorModel AgentSettingsTurnTakingOpenaiLiveDetector = "model"
+	AgentSettingsTurnTakingOpenaiLiveDetectorRoark AgentSettingsTurnTakingOpenaiLiveDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingOpenaiLiveDetector enum.
+func (e AgentSettingsTurnTakingOpenaiLiveDetector) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingOpenaiLiveDetectorModel:
+		return true
+	case AgentSettingsTurnTakingOpenaiLiveDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingOpenaiLiveSpeechEagerness.
+const (
+	AgentSettingsTurnTakingOpenaiLiveSpeechEagernessHigh   AgentSettingsTurnTakingOpenaiLiveSpeechEagerness = "high"
+	AgentSettingsTurnTakingOpenaiLiveSpeechEagernessLow    AgentSettingsTurnTakingOpenaiLiveSpeechEagerness = "low"
+	AgentSettingsTurnTakingOpenaiLiveSpeechEagernessMedium AgentSettingsTurnTakingOpenaiLiveSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingOpenaiLiveSpeechEagerness enum.
+func (e AgentSettingsTurnTakingOpenaiLiveSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingOpenaiLiveSpeechEagernessHigh:
+		return true
+	case AgentSettingsTurnTakingOpenaiLiveSpeechEagernessLow:
+		return true
+	case AgentSettingsTurnTakingOpenaiLiveSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingOpenaiRealtimeDetector.
+const (
+	AgentSettingsTurnTakingOpenaiRealtimeDetectorModel AgentSettingsTurnTakingOpenaiRealtimeDetector = "model"
+	AgentSettingsTurnTakingOpenaiRealtimeDetectorRoark AgentSettingsTurnTakingOpenaiRealtimeDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingOpenaiRealtimeDetector enum.
+func (e AgentSettingsTurnTakingOpenaiRealtimeDetector) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingOpenaiRealtimeDetectorModel:
+		return true
+	case AgentSettingsTurnTakingOpenaiRealtimeDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingPhonicDetector.
+const (
+	AgentSettingsTurnTakingPhonicDetectorModel AgentSettingsTurnTakingPhonicDetector = "model"
+	AgentSettingsTurnTakingPhonicDetectorRoark AgentSettingsTurnTakingPhonicDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingPhonicDetector enum.
+func (e AgentSettingsTurnTakingPhonicDetector) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingPhonicDetectorModel:
+		return true
+	case AgentSettingsTurnTakingPhonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingRimePrismDetector.
+const (
+	AgentSettingsTurnTakingRimePrismDetectorModel AgentSettingsTurnTakingRimePrismDetector = "model"
+	AgentSettingsTurnTakingRimePrismDetectorRoark AgentSettingsTurnTakingRimePrismDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingRimePrismDetector enum.
+func (e AgentSettingsTurnTakingRimePrismDetector) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingRimePrismDetectorModel:
+		return true
+	case AgentSettingsTurnTakingRimePrismDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingSmallestHydraDetector.
+const (
+	AgentSettingsTurnTakingSmallestHydraDetectorModel AgentSettingsTurnTakingSmallestHydraDetector = "model"
+	AgentSettingsTurnTakingSmallestHydraDetectorRoark AgentSettingsTurnTakingSmallestHydraDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingSmallestHydraDetector enum.
+func (e AgentSettingsTurnTakingSmallestHydraDetector) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingSmallestHydraDetectorModel:
+		return true
+	case AgentSettingsTurnTakingSmallestHydraDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingUltravoxDetector.
+const (
+	AgentSettingsTurnTakingUltravoxDetectorModel AgentSettingsTurnTakingUltravoxDetector = "model"
+	AgentSettingsTurnTakingUltravoxDetectorRoark AgentSettingsTurnTakingUltravoxDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingUltravoxDetector enum.
+func (e AgentSettingsTurnTakingUltravoxDetector) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingUltravoxDetectorModel:
+		return true
+	case AgentSettingsTurnTakingUltravoxDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentSpeechToSpeechConfigBackendReasoningEffort.
 const (
 	AgentSpeechToSpeechConfigBackendReasoningEffortHigh   AgentSpeechToSpeechConfigBackendReasoningEffort = "high"
@@ -2445,6 +2847,7 @@ const (
 	AgentUpdateDraftOutcomeCARRIEDFORWARD AgentUpdateDraftOutcome = "CARRIED_FORWARD"
 	AgentUpdateDraftOutcomeNEEDSREVIEW    AgentUpdateDraftOutcome = "NEEDS_REVIEW"
 	AgentUpdateDraftOutcomeSAVED          AgentUpdateDraftOutcome = "SAVED"
+	AgentUpdateDraftOutcomeUNCHANGED      AgentUpdateDraftOutcome = "UNCHANGED"
 )
 
 // Valid indicates whether the value is a known member of the AgentUpdateDraftOutcome enum.
@@ -2455,6 +2858,8 @@ func (e AgentUpdateDraftOutcome) Valid() bool {
 	case AgentUpdateDraftOutcomeNEEDSREVIEW:
 		return true
 	case AgentUpdateDraftOutcomeSAVED:
+		return true
+	case AgentUpdateDraftOutcomeUNCHANGED:
 		return true
 	default:
 		return false
@@ -2701,6 +3106,267 @@ func (e AgentVersionResponseStatus) Valid() bool {
 	case AgentVersionResponseStatusDRAFT:
 		return true
 	case AgentVersionResponseStatusPUBLISHED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingElevenRealtimeDetector.
+const (
+	AgentVersionResponseTurnTakingElevenRealtimeDetectorModel AgentVersionResponseTurnTakingElevenRealtimeDetector = "model"
+	AgentVersionResponseTurnTakingElevenRealtimeDetectorRoark AgentVersionResponseTurnTakingElevenRealtimeDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingElevenRealtimeDetector enum.
+func (e AgentVersionResponseTurnTakingElevenRealtimeDetector) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingElevenRealtimeDetectorModel:
+		return true
+	case AgentVersionResponseTurnTakingElevenRealtimeDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingGeminiLiveDetector.
+const (
+	AgentVersionResponseTurnTakingGeminiLiveDetectorModel AgentVersionResponseTurnTakingGeminiLiveDetector = "model"
+	AgentVersionResponseTurnTakingGeminiLiveDetectorRoark AgentVersionResponseTurnTakingGeminiLiveDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingGeminiLiveDetector enum.
+func (e AgentVersionResponseTurnTakingGeminiLiveDetector) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingGeminiLiveDetectorModel:
+		return true
+	case AgentVersionResponseTurnTakingGeminiLiveDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingGrokVoiceDetector.
+const (
+	AgentVersionResponseTurnTakingGrokVoiceDetectorModel AgentVersionResponseTurnTakingGrokVoiceDetector = "model"
+	AgentVersionResponseTurnTakingGrokVoiceDetectorRoark AgentVersionResponseTurnTakingGrokVoiceDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingGrokVoiceDetector enum.
+func (e AgentVersionResponseTurnTakingGrokVoiceDetector) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingGrokVoiceDetectorModel:
+		return true
+	case AgentVersionResponseTurnTakingGrokVoiceDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingNovaSonicDetector.
+const (
+	AgentVersionResponseTurnTakingNovaSonicDetectorModel AgentVersionResponseTurnTakingNovaSonicDetector = "model"
+	AgentVersionResponseTurnTakingNovaSonicDetectorRoark AgentVersionResponseTurnTakingNovaSonicDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingNovaSonicDetector enum.
+func (e AgentVersionResponseTurnTakingNovaSonicDetector) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingNovaSonicDetectorModel:
+		return true
+	case AgentVersionResponseTurnTakingNovaSonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingOpenaiLiveDetector.
+const (
+	AgentVersionResponseTurnTakingOpenaiLiveDetectorModel AgentVersionResponseTurnTakingOpenaiLiveDetector = "model"
+	AgentVersionResponseTurnTakingOpenaiLiveDetectorRoark AgentVersionResponseTurnTakingOpenaiLiveDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingOpenaiLiveDetector enum.
+func (e AgentVersionResponseTurnTakingOpenaiLiveDetector) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingOpenaiLiveDetectorModel:
+		return true
+	case AgentVersionResponseTurnTakingOpenaiLiveDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness.
+const (
+	AgentVersionResponseTurnTakingOpenaiLiveSpeechEagernessHigh   AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness = "high"
+	AgentVersionResponseTurnTakingOpenaiLiveSpeechEagernessLow    AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness = "low"
+	AgentVersionResponseTurnTakingOpenaiLiveSpeechEagernessMedium AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness enum.
+func (e AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingOpenaiLiveSpeechEagernessHigh:
+		return true
+	case AgentVersionResponseTurnTakingOpenaiLiveSpeechEagernessLow:
+		return true
+	case AgentVersionResponseTurnTakingOpenaiLiveSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingOpenaiRealtimeDetector.
+const (
+	AgentVersionResponseTurnTakingOpenaiRealtimeDetectorModel AgentVersionResponseTurnTakingOpenaiRealtimeDetector = "model"
+	AgentVersionResponseTurnTakingOpenaiRealtimeDetectorRoark AgentVersionResponseTurnTakingOpenaiRealtimeDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingOpenaiRealtimeDetector enum.
+func (e AgentVersionResponseTurnTakingOpenaiRealtimeDetector) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingOpenaiRealtimeDetectorModel:
+		return true
+	case AgentVersionResponseTurnTakingOpenaiRealtimeDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingPhonicDetector.
+const (
+	AgentVersionResponseTurnTakingPhonicDetectorModel AgentVersionResponseTurnTakingPhonicDetector = "model"
+	AgentVersionResponseTurnTakingPhonicDetectorRoark AgentVersionResponseTurnTakingPhonicDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingPhonicDetector enum.
+func (e AgentVersionResponseTurnTakingPhonicDetector) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingPhonicDetectorModel:
+		return true
+	case AgentVersionResponseTurnTakingPhonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingRimePrismDetector.
+const (
+	AgentVersionResponseTurnTakingRimePrismDetectorModel AgentVersionResponseTurnTakingRimePrismDetector = "model"
+	AgentVersionResponseTurnTakingRimePrismDetectorRoark AgentVersionResponseTurnTakingRimePrismDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingRimePrismDetector enum.
+func (e AgentVersionResponseTurnTakingRimePrismDetector) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingRimePrismDetectorModel:
+		return true
+	case AgentVersionResponseTurnTakingRimePrismDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingSmallestHydraDetector.
+const (
+	AgentVersionResponseTurnTakingSmallestHydraDetectorModel AgentVersionResponseTurnTakingSmallestHydraDetector = "model"
+	AgentVersionResponseTurnTakingSmallestHydraDetectorRoark AgentVersionResponseTurnTakingSmallestHydraDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingSmallestHydraDetector enum.
+func (e AgentVersionResponseTurnTakingSmallestHydraDetector) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingSmallestHydraDetectorModel:
+		return true
+	case AgentVersionResponseTurnTakingSmallestHydraDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingUltravoxDetector.
+const (
+	AgentVersionResponseTurnTakingUltravoxDetectorModel AgentVersionResponseTurnTakingUltravoxDetector = "model"
+	AgentVersionResponseTurnTakingUltravoxDetectorRoark AgentVersionResponseTurnTakingUltravoxDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingUltravoxDetector enum.
+func (e AgentVersionResponseTurnTakingUltravoxDetector) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingUltravoxDetectorModel:
+		return true
+	case AgentVersionResponseTurnTakingUltravoxDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingInUse.
+const (
+	AgentVersionResponseTurnTakingInUseAircaps           AgentVersionResponseTurnTakingInUse = "aircaps"
+	AgentVersionResponseTurnTakingInUseDeepgramFlux      AgentVersionResponseTurnTakingInUse = "deepgramFlux"
+	AgentVersionResponseTurnTakingInUseElevenRealtime    AgentVersionResponseTurnTakingInUse = "elevenRealtime"
+	AgentVersionResponseTurnTakingInUseGeminiLive        AgentVersionResponseTurnTakingInUse = "geminiLive"
+	AgentVersionResponseTurnTakingInUseGrokVoice         AgentVersionResponseTurnTakingInUse = "grokVoice"
+	AgentVersionResponseTurnTakingInUseNovaSonic         AgentVersionResponseTurnTakingInUse = "novaSonic"
+	AgentVersionResponseTurnTakingInUseOpenaiLive        AgentVersionResponseTurnTakingInUse = "openaiLive"
+	AgentVersionResponseTurnTakingInUseOpenaiRealtime    AgentVersionResponseTurnTakingInUse = "openaiRealtime"
+	AgentVersionResponseTurnTakingInUsePhonic            AgentVersionResponseTurnTakingInUse = "phonic"
+	AgentVersionResponseTurnTakingInUseRimePrism         AgentVersionResponseTurnTakingInUse = "rimePrism"
+	AgentVersionResponseTurnTakingInUseRoark             AgentVersionResponseTurnTakingInUse = "roark"
+	AgentVersionResponseTurnTakingInUseSmallestHydra     AgentVersionResponseTurnTakingInUse = "smallestHydra"
+	AgentVersionResponseTurnTakingInUseSmallestPulse     AgentVersionResponseTurnTakingInUse = "smallestPulse"
+	AgentVersionResponseTurnTakingInUseSoniox            AgentVersionResponseTurnTakingInUse = "soniox"
+	AgentVersionResponseTurnTakingInUseSpeechmaticsAgent AgentVersionResponseTurnTakingInUse = "speechmaticsAgent"
+	AgentVersionResponseTurnTakingInUseUltravox          AgentVersionResponseTurnTakingInUse = "ultravox"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingInUse enum.
+func (e AgentVersionResponseTurnTakingInUse) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingInUseAircaps:
+		return true
+	case AgentVersionResponseTurnTakingInUseDeepgramFlux:
+		return true
+	case AgentVersionResponseTurnTakingInUseElevenRealtime:
+		return true
+	case AgentVersionResponseTurnTakingInUseGeminiLive:
+		return true
+	case AgentVersionResponseTurnTakingInUseGrokVoice:
+		return true
+	case AgentVersionResponseTurnTakingInUseNovaSonic:
+		return true
+	case AgentVersionResponseTurnTakingInUseOpenaiLive:
+		return true
+	case AgentVersionResponseTurnTakingInUseOpenaiRealtime:
+		return true
+	case AgentVersionResponseTurnTakingInUsePhonic:
+		return true
+	case AgentVersionResponseTurnTakingInUseRimePrism:
+		return true
+	case AgentVersionResponseTurnTakingInUseRoark:
+		return true
+	case AgentVersionResponseTurnTakingInUseSmallestHydra:
+		return true
+	case AgentVersionResponseTurnTakingInUseSmallestPulse:
+		return true
+	case AgentVersionResponseTurnTakingInUseSoniox:
+		return true
+	case AgentVersionResponseTurnTakingInUseSpeechmaticsAgent:
+		return true
+	case AgentVersionResponseTurnTakingInUseUltravox:
 		return true
 	default:
 		return false
@@ -30568,6 +31234,207 @@ func (e UpdateAgentDraftInputSettingsSubAgentsModelConfigs1Type) Valid() bool {
 	}
 }
 
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetectorModel UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector = "model"
+	UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetectorRoark UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetectorModel:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetectorModel UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector = "model"
+	UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetectorRoark UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetectorModel:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetectorModel UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector = "model"
+	UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetectorRoark UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetectorModel:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetectorModel UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector = "model"
+	UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetectorRoark UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetectorModel:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetector.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetectorModel UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetector = "model"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetectorRoark UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetector enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetector) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetectorModel:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagernessHigh   UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness = "high"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagernessLow    UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness = "low"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagernessMedium UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagernessHigh:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagernessLow:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetectorModel UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector = "model"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetectorRoark UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetectorModel:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingPhonicDetector.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingPhonicDetectorModel UpdateAgentDraftInputSettingsTurnTakingPhonicDetector = "model"
+	UpdateAgentDraftInputSettingsTurnTakingPhonicDetectorRoark UpdateAgentDraftInputSettingsTurnTakingPhonicDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingPhonicDetector enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingPhonicDetector) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingPhonicDetectorModel:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingPhonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingRimePrismDetectorModel UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector = "model"
+	UpdateAgentDraftInputSettingsTurnTakingRimePrismDetectorRoark UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingRimePrismDetectorModel:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingRimePrismDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetector.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetectorModel UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetector = "model"
+	UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetectorRoark UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetector enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetector) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetectorModel:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingUltravoxDetectorModel UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector = "model"
+	UpdateAgentDraftInputSettingsTurnTakingUltravoxDetectorRoark UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingUltravoxDetectorModel:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingUltravoxDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for UpdateAgentEndpointInputOutboundDialType.
 const (
 	UpdateAgentEndpointInputOutboundDialTypeHTTPREQUEST UpdateAgentEndpointInputOutboundDialType = "HTTP_REQUEST"
@@ -33835,6 +34702,66 @@ func (e GetV1Agent200JSONResponseBodyDataTtsProvider) Valid() bool {
 	}
 }
 
+// Defines values for GetV1Agent200JSONResponseBodyDataTurnTakingInUse.
+const (
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseAircaps           GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "aircaps"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseDeepgramFlux      GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "deepgramFlux"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseElevenRealtime    GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "elevenRealtime"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseGeminiLive        GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "geminiLive"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseGrokVoice         GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "grokVoice"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseNovaSonic         GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "novaSonic"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseOpenaiLive        GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "openaiLive"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseOpenaiRealtime    GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "openaiRealtime"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUsePhonic            GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "phonic"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseRimePrism         GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "rimePrism"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseRoark             GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "roark"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseSmallestHydra     GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "smallestHydra"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseSmallestPulse     GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "smallestPulse"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseSoniox            GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "soniox"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseSpeechmaticsAgent GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "speechmaticsAgent"
+	GetV1Agent200JSONResponseBodyDataTurnTakingInUseUltravox          GetV1Agent200JSONResponseBodyDataTurnTakingInUse = "ultravox"
+)
+
+// Valid indicates whether the value is a known member of the GetV1Agent200JSONResponseBodyDataTurnTakingInUse enum.
+func (e GetV1Agent200JSONResponseBodyDataTurnTakingInUse) Valid() bool {
+	switch e {
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseAircaps:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseDeepgramFlux:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseElevenRealtime:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseGeminiLive:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseGrokVoice:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseNovaSonic:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseOpenaiLive:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseOpenaiRealtime:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUsePhonic:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseRimePrism:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseRoark:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseSmallestHydra:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseSmallestPulse:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseSoniox:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseSpeechmaticsAgent:
+		return true
+	case GetV1Agent200JSONResponseBodyDataTurnTakingInUseUltravox:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1AgentJSONBodyCapabilities.
 const (
 	PostV1AgentJSONBodyCapabilitiesACCOUNTMANAGEMENT    PostV1AgentJSONBodyCapabilities = "ACCOUNT_MANAGEMENT"
@@ -34450,6 +35377,207 @@ func (e PostV1AgentJSONBodySettingsSubAgentsModelConfigs1Type) Valid() bool {
 	}
 }
 
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetectorModel PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector = "model"
+	PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetectorRoark PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetectorModel:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetectorModel PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector = "model"
+	PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetectorRoark PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetectorModel:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetectorModel PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector = "model"
+	PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetectorRoark PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetectorModel:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetectorModel PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector = "model"
+	PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetectorRoark PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetectorModel:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetector.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetectorModel PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetector = "model"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetectorRoark PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetector enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetector) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetectorModel:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagernessHigh   PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness = "high"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagernessLow    PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness = "low"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagernessMedium PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagernessHigh:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagernessLow:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetectorModel PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector = "model"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetectorRoark PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetectorModel:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingPhonicDetector.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingPhonicDetectorModel PostV1AgentJSONBodySettingsTurnTakingPhonicDetector = "model"
+	PostV1AgentJSONBodySettingsTurnTakingPhonicDetectorRoark PostV1AgentJSONBodySettingsTurnTakingPhonicDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingPhonicDetector enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingPhonicDetector) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingPhonicDetectorModel:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingPhonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingRimePrismDetectorModel PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector = "model"
+	PostV1AgentJSONBodySettingsTurnTakingRimePrismDetectorRoark PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingRimePrismDetectorModel:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingRimePrismDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetector.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetectorModel PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetector = "model"
+	PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetectorRoark PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetector enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetector) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetectorModel:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingUltravoxDetectorModel PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector = "model"
+	PostV1AgentJSONBodySettingsTurnTakingUltravoxDetectorRoark PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingUltravoxDetectorModel:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingUltravoxDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1AgentJSONBodySttProvider.
 const (
 	PostV1AgentJSONBodySttProviderAIRCAPS       PostV1AgentJSONBodySttProvider = "AIRCAPS"
@@ -34969,6 +36097,66 @@ func (e PostV1Agent201JSONResponseBodyDataTtsProvider) Valid() bool {
 	}
 }
 
+// Defines values for PostV1Agent201JSONResponseBodyDataTurnTakingInUse.
+const (
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseAircaps           PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "aircaps"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseDeepgramFlux      PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "deepgramFlux"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseElevenRealtime    PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "elevenRealtime"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseGeminiLive        PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "geminiLive"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseGrokVoice         PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "grokVoice"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseNovaSonic         PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "novaSonic"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseOpenaiLive        PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "openaiLive"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseOpenaiRealtime    PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "openaiRealtime"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUsePhonic            PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "phonic"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseRimePrism         PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "rimePrism"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseRoark             PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "roark"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseSmallestHydra     PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "smallestHydra"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseSmallestPulse     PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "smallestPulse"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseSoniox            PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "soniox"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseSpeechmaticsAgent PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "speechmaticsAgent"
+	PostV1Agent201JSONResponseBodyDataTurnTakingInUseUltravox          PostV1Agent201JSONResponseBodyDataTurnTakingInUse = "ultravox"
+)
+
+// Valid indicates whether the value is a known member of the PostV1Agent201JSONResponseBodyDataTurnTakingInUse enum.
+func (e PostV1Agent201JSONResponseBodyDataTurnTakingInUse) Valid() bool {
+	switch e {
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseAircaps:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseDeepgramFlux:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseElevenRealtime:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseGeminiLive:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseGrokVoice:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseNovaSonic:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseOpenaiLive:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseOpenaiRealtime:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUsePhonic:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseRimePrism:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseRoark:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseSmallestHydra:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseSmallestPulse:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseSoniox:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseSpeechmaticsAgent:
+		return true
+	case PostV1Agent201JSONResponseBodyDataTurnTakingInUseUltravox:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for DeleteV1AgentByAgentId200JSONResponseBodyDataDeleted.
 const (
 	DeleteV1AgentByAgentId200JSONResponseBodyDataDeletedTrue DeleteV1AgentByAgentId200JSONResponseBodyDataDeleted = true
@@ -35380,6 +36568,66 @@ func (e GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider) Valid() bool {
 	case GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderRIME:
 		return true
 	case GetV1AgentByAgentId200JSONResponseBodyDataTtsProviderSMALLEST:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse.
+const (
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseAircaps           GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "aircaps"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseDeepgramFlux      GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "deepgramFlux"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseElevenRealtime    GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "elevenRealtime"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseGeminiLive        GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "geminiLive"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseGrokVoice         GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "grokVoice"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseNovaSonic         GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "novaSonic"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseOpenaiLive        GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "openaiLive"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseOpenaiRealtime    GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "openaiRealtime"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUsePhonic            GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "phonic"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseRimePrism         GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "rimePrism"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseRoark             GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "roark"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSmallestHydra     GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "smallestHydra"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSmallestPulse     GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "smallestPulse"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSoniox            GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "soniox"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSpeechmaticsAgent GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "speechmaticsAgent"
+	GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseUltravox          GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "ultravox"
+)
+
+// Valid indicates whether the value is a known member of the GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse enum.
+func (e GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse) Valid() bool {
+	switch e {
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseAircaps:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseDeepgramFlux:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseElevenRealtime:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseGeminiLive:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseGrokVoice:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseNovaSonic:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseOpenaiLive:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseOpenaiRealtime:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUsePhonic:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseRimePrism:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseRoark:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSmallestHydra:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSmallestPulse:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSoniox:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSpeechmaticsAgent:
+		return true
+	case GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseUltravox:
 		return true
 	default:
 		return false
@@ -36136,6 +37384,207 @@ func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1Type) Valid() b
 	}
 }
 
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector = "model"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetectorModel:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector = "model"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetectorModel:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector = "model"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetectorModel:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector = "model"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetectorModel:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetector.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetector = "model"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetector enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetector) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetectorModel:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagernessHigh   PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness = "high"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagernessLow    PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness = "low"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagernessMedium PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagernessHigh:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagernessLow:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector = "model"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetectorModel:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector = "model"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetectorModel:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector = "model"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetectorModel:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetector.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetector = "model"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetector enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetector) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetectorModel:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector = "model"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetectorModel:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PutV1AgentByAgentIdJSONBodySttProvider.
 const (
 	PutV1AgentByAgentIdJSONBodySttProviderAIRCAPS       PutV1AgentByAgentIdJSONBodySttProvider = "AIRCAPS"
@@ -36604,6 +38053,66 @@ func (e PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider) Valid() bool {
 	case PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderRIME:
 		return true
 	case PutV1AgentByAgentId200JSONResponseBodyDataTtsProviderSMALLEST:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse.
+const (
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseAircaps           PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "aircaps"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseDeepgramFlux      PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "deepgramFlux"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseElevenRealtime    PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "elevenRealtime"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseGeminiLive        PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "geminiLive"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseGrokVoice         PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "grokVoice"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseNovaSonic         PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "novaSonic"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseOpenaiLive        PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "openaiLive"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseOpenaiRealtime    PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "openaiRealtime"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUsePhonic            PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "phonic"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseRimePrism         PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "rimePrism"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseRoark             PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "roark"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSmallestHydra     PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "smallestHydra"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSmallestPulse     PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "smallestPulse"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSoniox            PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "soniox"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSpeechmaticsAgent PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "speechmaticsAgent"
+	PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseUltravox          PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse = "ultravox"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse enum.
+func (e PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseAircaps:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseDeepgramFlux:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseElevenRealtime:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseGeminiLive:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseGrokVoice:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseNovaSonic:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseOpenaiLive:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseOpenaiRealtime:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUsePhonic:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseRimePrism:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseRoark:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSmallestHydra:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSmallestPulse:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSoniox:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseSpeechmaticsAgent:
+		return true
+	case PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUseUltravox:
 		return true
 	default:
 		return false
@@ -44096,6 +45605,49 @@ type AgentConfig struct {
 			SystemPrompt *string                                             `json:"systemPrompt,omitempty"`
 			Tools        *[]string                                           `json:"tools,omitempty"`
 		} `json:"subAgents,omitempty"`
+		TurnTaking *struct {
+			Aircaps        *map[string]interface{} `json:"aircaps,omitempty"`
+			DeepgramFlux   *map[string]interface{} `json:"deepgramFlux,omitempty"`
+			ElevenRealtime *struct {
+				Detector *AgentConfigSettingsTurnTakingElevenRealtimeDetector `json:"detector,omitempty"`
+			} `json:"elevenRealtime,omitempty"`
+			GeminiLive *struct {
+				Detector *AgentConfigSettingsTurnTakingGeminiLiveDetector `json:"detector,omitempty"`
+			} `json:"geminiLive,omitempty"`
+			GrokVoice *struct {
+				Detector *AgentConfigSettingsTurnTakingGrokVoiceDetector `json:"detector,omitempty"`
+			} `json:"grokVoice,omitempty"`
+			NovaSonic *struct {
+				Detector *AgentConfigSettingsTurnTakingNovaSonicDetector `json:"detector,omitempty"`
+			} `json:"novaSonic,omitempty"`
+			OpenaiLive *struct {
+				Detector        *AgentConfigSettingsTurnTakingOpenaiLiveDetector        `json:"detector,omitempty"`
+				SpeechEagerness *AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
+			} `json:"openaiLive,omitempty"`
+			OpenaiRealtime *struct {
+				Detector *AgentConfigSettingsTurnTakingOpenaiRealtimeDetector `json:"detector,omitempty"`
+			} `json:"openaiRealtime,omitempty"`
+			Phonic *struct {
+				Detector *AgentConfigSettingsTurnTakingPhonicDetector `json:"detector,omitempty"`
+			} `json:"phonic,omitempty"`
+			RimePrism *struct {
+				Detector *AgentConfigSettingsTurnTakingRimePrismDetector `json:"detector,omitempty"`
+			} `json:"rimePrism,omitempty"`
+			Roark *struct {
+				InterruptMinSpeechSecs *float64  `json:"interruptMinSpeechSecs,omitempty"`
+				InterruptMinWords      *int      `json:"interruptMinWords,omitempty"`
+				InterruptPhrases       *[]string `json:"interruptPhrases,omitempty"`
+			} `json:"roark,omitempty"`
+			SmallestHydra *struct {
+				Detector *AgentConfigSettingsTurnTakingSmallestHydraDetector `json:"detector,omitempty"`
+			} `json:"smallestHydra,omitempty"`
+			SmallestPulse     *map[string]interface{} `json:"smallestPulse,omitempty"`
+			Soniox            *map[string]interface{} `json:"soniox,omitempty"`
+			SpeechmaticsAgent *map[string]interface{} `json:"speechmaticsAgent,omitempty"`
+			Ultravox          *struct {
+				Detector *AgentConfigSettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+			} `json:"ultravox,omitempty"`
+		} `json:"turnTaking,omitempty"`
 		VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs,omitempty"`
 		VadStartSecs      *float64 `json:"vadStartSecs,omitempty"`
 		VadStopSecs       *float64 `json:"vadStopSecs,omitempty"`
@@ -44227,6 +45779,39 @@ type AgentConfigSettingsSubAgentsModelConfigs1Type string
 type AgentConfig_Settings_SubAgents_ModelConfigs_Item struct {
 	union json.RawMessage
 }
+
+// AgentConfigSettingsTurnTakingElevenRealtimeDetector defines model for AgentConfig.Settings.TurnTaking.ElevenRealtime.Detector.
+type AgentConfigSettingsTurnTakingElevenRealtimeDetector string
+
+// AgentConfigSettingsTurnTakingGeminiLiveDetector defines model for AgentConfig.Settings.TurnTaking.GeminiLive.Detector.
+type AgentConfigSettingsTurnTakingGeminiLiveDetector string
+
+// AgentConfigSettingsTurnTakingGrokVoiceDetector defines model for AgentConfig.Settings.TurnTaking.GrokVoice.Detector.
+type AgentConfigSettingsTurnTakingGrokVoiceDetector string
+
+// AgentConfigSettingsTurnTakingNovaSonicDetector defines model for AgentConfig.Settings.TurnTaking.NovaSonic.Detector.
+type AgentConfigSettingsTurnTakingNovaSonicDetector string
+
+// AgentConfigSettingsTurnTakingOpenaiLiveDetector defines model for AgentConfig.Settings.TurnTaking.OpenaiLive.Detector.
+type AgentConfigSettingsTurnTakingOpenaiLiveDetector string
+
+// AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness defines model for AgentConfig.Settings.TurnTaking.OpenaiLive.SpeechEagerness.
+type AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness string
+
+// AgentConfigSettingsTurnTakingOpenaiRealtimeDetector defines model for AgentConfig.Settings.TurnTaking.OpenaiRealtime.Detector.
+type AgentConfigSettingsTurnTakingOpenaiRealtimeDetector string
+
+// AgentConfigSettingsTurnTakingPhonicDetector defines model for AgentConfig.Settings.TurnTaking.Phonic.Detector.
+type AgentConfigSettingsTurnTakingPhonicDetector string
+
+// AgentConfigSettingsTurnTakingRimePrismDetector defines model for AgentConfig.Settings.TurnTaking.RimePrism.Detector.
+type AgentConfigSettingsTurnTakingRimePrismDetector string
+
+// AgentConfigSettingsTurnTakingSmallestHydraDetector defines model for AgentConfig.Settings.TurnTaking.SmallestHydra.Detector.
+type AgentConfigSettingsTurnTakingSmallestHydraDetector string
+
+// AgentConfigSettingsTurnTakingUltravoxDetector defines model for AgentConfig.Settings.TurnTaking.Ultravox.Detector.
+type AgentConfigSettingsTurnTakingUltravoxDetector string
 
 // AgentConfigSttProvider defines model for AgentConfig.Stt.Provider.
 type AgentConfigSttProvider string
@@ -45686,6 +47271,51 @@ type AgentSettings struct {
 	// SubAgents The main agent (key `main`) first, then the sub-agents it can hand the call to.
 	SubAgents []AgentVersionSubAgent `json:"subAgents"`
 
+	// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". Null sets nothing.
+	TurnTaking *struct {
+		Aircaps        *map[string]interface{} `json:"aircaps,omitempty"`
+		DeepgramFlux   *map[string]interface{} `json:"deepgramFlux,omitempty"`
+		ElevenRealtime *struct {
+			Detector *AgentSettingsTurnTakingElevenRealtimeDetector `json:"detector,omitempty"`
+		} `json:"elevenRealtime,omitempty"`
+		GeminiLive *struct {
+			Detector *AgentSettingsTurnTakingGeminiLiveDetector `json:"detector,omitempty"`
+		} `json:"geminiLive,omitempty"`
+		GrokVoice *struct {
+			Detector *AgentSettingsTurnTakingGrokVoiceDetector `json:"detector,omitempty"`
+		} `json:"grokVoice,omitempty"`
+		NovaSonic *struct {
+			Detector *AgentSettingsTurnTakingNovaSonicDetector `json:"detector,omitempty"`
+		} `json:"novaSonic,omitempty"`
+		OpenaiLive *struct {
+			Detector        *AgentSettingsTurnTakingOpenaiLiveDetector        `json:"detector,omitempty"`
+			SpeechEagerness *AgentSettingsTurnTakingOpenaiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
+		} `json:"openaiLive,omitempty"`
+		OpenaiRealtime *struct {
+			Detector *AgentSettingsTurnTakingOpenaiRealtimeDetector `json:"detector,omitempty"`
+		} `json:"openaiRealtime,omitempty"`
+		Phonic *struct {
+			Detector *AgentSettingsTurnTakingPhonicDetector `json:"detector,omitempty"`
+		} `json:"phonic,omitempty"`
+		RimePrism *struct {
+			Detector *AgentSettingsTurnTakingRimePrismDetector `json:"detector,omitempty"`
+		} `json:"rimePrism,omitempty"`
+		Roark *struct {
+			InterruptMinSpeechSecs *float64  `json:"interruptMinSpeechSecs,omitempty"`
+			InterruptMinWords      *int      `json:"interruptMinWords,omitempty"`
+			InterruptPhrases       *[]string `json:"interruptPhrases,omitempty"`
+		} `json:"roark,omitempty"`
+		SmallestHydra *struct {
+			Detector *AgentSettingsTurnTakingSmallestHydraDetector `json:"detector,omitempty"`
+		} `json:"smallestHydra,omitempty"`
+		SmallestPulse     *map[string]interface{} `json:"smallestPulse,omitempty"`
+		Soniox            *map[string]interface{} `json:"soniox,omitempty"`
+		SpeechmaticsAgent *map[string]interface{} `json:"speechmaticsAgent,omitempty"`
+		Ultravox          *struct {
+			Detector *AgentSettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+		} `json:"ultravox,omitempty"`
+	} `json:"turnTaking"`
+
 	// VadMaxSilenceSecs The longest silence the agent waits through when the caller sounds unfinished, never shorter than vadStopSecs. Null uses vadStopSecs when that is set, else the default.
 	VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs"`
 
@@ -45710,6 +47340,39 @@ type AgentSettingsInterruptionMode string
 
 // AgentSettingsModalities defines model for AgentSettings.Modalities.
 type AgentSettingsModalities string
+
+// AgentSettingsTurnTakingElevenRealtimeDetector defines model for AgentSettings.TurnTaking.ElevenRealtime.Detector.
+type AgentSettingsTurnTakingElevenRealtimeDetector string
+
+// AgentSettingsTurnTakingGeminiLiveDetector defines model for AgentSettings.TurnTaking.GeminiLive.Detector.
+type AgentSettingsTurnTakingGeminiLiveDetector string
+
+// AgentSettingsTurnTakingGrokVoiceDetector defines model for AgentSettings.TurnTaking.GrokVoice.Detector.
+type AgentSettingsTurnTakingGrokVoiceDetector string
+
+// AgentSettingsTurnTakingNovaSonicDetector defines model for AgentSettings.TurnTaking.NovaSonic.Detector.
+type AgentSettingsTurnTakingNovaSonicDetector string
+
+// AgentSettingsTurnTakingOpenaiLiveDetector defines model for AgentSettings.TurnTaking.OpenaiLive.Detector.
+type AgentSettingsTurnTakingOpenaiLiveDetector string
+
+// AgentSettingsTurnTakingOpenaiLiveSpeechEagerness defines model for AgentSettings.TurnTaking.OpenaiLive.SpeechEagerness.
+type AgentSettingsTurnTakingOpenaiLiveSpeechEagerness string
+
+// AgentSettingsTurnTakingOpenaiRealtimeDetector defines model for AgentSettings.TurnTaking.OpenaiRealtime.Detector.
+type AgentSettingsTurnTakingOpenaiRealtimeDetector string
+
+// AgentSettingsTurnTakingPhonicDetector defines model for AgentSettings.TurnTaking.Phonic.Detector.
+type AgentSettingsTurnTakingPhonicDetector string
+
+// AgentSettingsTurnTakingRimePrismDetector defines model for AgentSettings.TurnTaking.RimePrism.Detector.
+type AgentSettingsTurnTakingRimePrismDetector string
+
+// AgentSettingsTurnTakingSmallestHydraDetector defines model for AgentSettings.TurnTaking.SmallestHydra.Detector.
+type AgentSettingsTurnTakingSmallestHydraDetector string
+
+// AgentSettingsTurnTakingUltravoxDetector defines model for AgentSettings.TurnTaking.Ultravox.Detector.
+type AgentSettingsTurnTakingUltravoxDetector string
 
 // AgentSpeechToSpeechConfig A model that hears the caller and speaks with its own voice. Null settings use the default.
 type AgentSpeechToSpeechConfig struct {
@@ -45756,16 +47419,18 @@ type AgentSttConfig struct {
 	Keyterms []string `json:"keyterms"`
 
 	// Model Any transcriber model id the provider accepts.
-	Model         string                       `json:"model"`
-	Provider      AgentSttConfigProvider       `json:"provider"`
-	SmartFormat   *bool                        `json:"smartFormat"`
+	Model       string                 `json:"model"`
+	Provider    AgentSttConfigProvider `json:"provider"`
+	SmartFormat *bool                  `json:"smartFormat"`
+
+	// TurnDetection Who decides when the caller has finished: `pipeline` for Roark, `provider` for a transcriber that can. Null uses the default of the model. Changing `stt` to another model puts it back to null.
 	TurnDetection *AgentSttConfigTurnDetection `json:"turnDetection"`
 }
 
 // AgentSttConfigProvider defines model for AgentSttConfig.Provider.
 type AgentSttConfigProvider string
 
-// AgentSttConfigTurnDetection defines model for AgentSttConfig.TurnDetection.
+// AgentSttConfigTurnDetection Who decides when the caller has finished: `pipeline` for Roark, `provider` for a transcriber that can. Null uses the default of the model. Changing `stt` to another model puts it back to null.
 type AgentSttConfigTurnDetection string
 
 // AgentTimeline defines model for AgentTimeline.
@@ -45860,10 +47525,13 @@ type AgentUpdate struct {
 
 	// Draft What happened to the agent's draft. Null when it has none, or it was not involved.
 	Draft *struct {
-		// Outcome SAVED: this update is on it. CARRIED_FORWARD: it now builds on the new version and keeps its own changes. NEEDS_REVIEW: it holds other values than this update for the settings in `review`, and was left as it was.
+		// Kept Only with `saveAsDraft`: the settings you sent with the value that is already live, where the draft holds another. The draft kept its own. To change it, edit the draft.
+		Kept []string `json:"kept"`
+
+		// Outcome SAVED: this update is on it. CARRIED_FORWARD: it now builds on the new version and keeps its own changes. NEEDS_REVIEW: the draft and the live version hold different changes to the settings in `review`, so it was left as it was and is behind the live version. UNCHANGED: nothing was saved on it, because it kept its own value of everything in `kept`.
 		Outcome AgentUpdateDraftOutcome `json:"outcome"`
 
-		// Review The settings where the draft kept a value of its own that differs from the one you sent.
+		// Review The settings that the draft and the live version both changed, to different values: the same list as `draft.needsReview`. It covers every version that went live since the draft was started, so when the draft was already behind it can name a setting this update did not send.
 		Review []string `json:"review"`
 	} `json:"draft"`
 
@@ -45871,7 +47539,7 @@ type AgentUpdate struct {
 	Outcome AgentUpdateOutcome `json:"outcome"`
 }
 
-// AgentUpdateDraftOutcome SAVED: this update is on it. CARRIED_FORWARD: it now builds on the new version and keeps its own changes. NEEDS_REVIEW: it holds other values than this update for the settings in `review`, and was left as it was.
+// AgentUpdateDraftOutcome SAVED: this update is on it. CARRIED_FORWARD: it now builds on the new version and keeps its own changes. NEEDS_REVIEW: the draft and the live version hold different changes to the settings in `review`, so it was left as it was and is behind the live version. UNCHANGED: nothing was saved on it, because it kept its own value of everything in `kept`.
 type AgentUpdateDraftOutcome string
 
 // AgentUpdateOutcome PUBLISHED: a new version is live. SAVED_AS_DRAFT: the settings are on the draft and nothing went live. UPDATED: only fields without versions changed, such as the name. UNCHANGED: the agent already had every value sent.
@@ -46005,6 +47673,54 @@ type AgentVersionResponse struct {
 	// Summary What changed, written on publish.
 	Summary *string `json:"summary"`
 
+	// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". Null sets nothing.
+	TurnTaking *struct {
+		Aircaps        *map[string]interface{} `json:"aircaps,omitempty"`
+		DeepgramFlux   *map[string]interface{} `json:"deepgramFlux,omitempty"`
+		ElevenRealtime *struct {
+			Detector *AgentVersionResponseTurnTakingElevenRealtimeDetector `json:"detector,omitempty"`
+		} `json:"elevenRealtime,omitempty"`
+		GeminiLive *struct {
+			Detector *AgentVersionResponseTurnTakingGeminiLiveDetector `json:"detector,omitempty"`
+		} `json:"geminiLive,omitempty"`
+		GrokVoice *struct {
+			Detector *AgentVersionResponseTurnTakingGrokVoiceDetector `json:"detector,omitempty"`
+		} `json:"grokVoice,omitempty"`
+		NovaSonic *struct {
+			Detector *AgentVersionResponseTurnTakingNovaSonicDetector `json:"detector,omitempty"`
+		} `json:"novaSonic,omitempty"`
+		OpenaiLive *struct {
+			Detector        *AgentVersionResponseTurnTakingOpenaiLiveDetector        `json:"detector,omitempty"`
+			SpeechEagerness *AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
+		} `json:"openaiLive,omitempty"`
+		OpenaiRealtime *struct {
+			Detector *AgentVersionResponseTurnTakingOpenaiRealtimeDetector `json:"detector,omitempty"`
+		} `json:"openaiRealtime,omitempty"`
+		Phonic *struct {
+			Detector *AgentVersionResponseTurnTakingPhonicDetector `json:"detector,omitempty"`
+		} `json:"phonic,omitempty"`
+		RimePrism *struct {
+			Detector *AgentVersionResponseTurnTakingRimePrismDetector `json:"detector,omitempty"`
+		} `json:"rimePrism,omitempty"`
+		Roark *struct {
+			InterruptMinSpeechSecs *float64  `json:"interruptMinSpeechSecs,omitempty"`
+			InterruptMinWords      *int      `json:"interruptMinWords,omitempty"`
+			InterruptPhrases       *[]string `json:"interruptPhrases,omitempty"`
+		} `json:"roark,omitempty"`
+		SmallestHydra *struct {
+			Detector *AgentVersionResponseTurnTakingSmallestHydraDetector `json:"detector,omitempty"`
+		} `json:"smallestHydra,omitempty"`
+		SmallestPulse     *map[string]interface{} `json:"smallestPulse,omitempty"`
+		Soniox            *map[string]interface{} `json:"soniox,omitempty"`
+		SpeechmaticsAgent *map[string]interface{} `json:"speechmaticsAgent,omitempty"`
+		Ultravox          *struct {
+			Detector *AgentVersionResponseTurnTakingUltravoxDetector `json:"detector,omitempty"`
+		} `json:"ultravox,omitempty"`
+	} `json:"turnTaking"`
+
+	// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+	TurnTakingInUse *AgentVersionResponseTurnTakingInUse `json:"turnTakingInUse"`
+
 	// UpdatedAt ISO 8601.
 	UpdatedAt string `json:"updatedAt"`
 
@@ -46044,6 +47760,42 @@ type AgentVersionResponsePublishedByType string
 
 // AgentVersionResponseStatus DRAFT while being edited, PUBLISHED once it has been live.
 type AgentVersionResponseStatus string
+
+// AgentVersionResponseTurnTakingElevenRealtimeDetector defines model for AgentVersionResponse.TurnTaking.ElevenRealtime.Detector.
+type AgentVersionResponseTurnTakingElevenRealtimeDetector string
+
+// AgentVersionResponseTurnTakingGeminiLiveDetector defines model for AgentVersionResponse.TurnTaking.GeminiLive.Detector.
+type AgentVersionResponseTurnTakingGeminiLiveDetector string
+
+// AgentVersionResponseTurnTakingGrokVoiceDetector defines model for AgentVersionResponse.TurnTaking.GrokVoice.Detector.
+type AgentVersionResponseTurnTakingGrokVoiceDetector string
+
+// AgentVersionResponseTurnTakingNovaSonicDetector defines model for AgentVersionResponse.TurnTaking.NovaSonic.Detector.
+type AgentVersionResponseTurnTakingNovaSonicDetector string
+
+// AgentVersionResponseTurnTakingOpenaiLiveDetector defines model for AgentVersionResponse.TurnTaking.OpenaiLive.Detector.
+type AgentVersionResponseTurnTakingOpenaiLiveDetector string
+
+// AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness defines model for AgentVersionResponse.TurnTaking.OpenaiLive.SpeechEagerness.
+type AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness string
+
+// AgentVersionResponseTurnTakingOpenaiRealtimeDetector defines model for AgentVersionResponse.TurnTaking.OpenaiRealtime.Detector.
+type AgentVersionResponseTurnTakingOpenaiRealtimeDetector string
+
+// AgentVersionResponseTurnTakingPhonicDetector defines model for AgentVersionResponse.TurnTaking.Phonic.Detector.
+type AgentVersionResponseTurnTakingPhonicDetector string
+
+// AgentVersionResponseTurnTakingRimePrismDetector defines model for AgentVersionResponse.TurnTaking.RimePrism.Detector.
+type AgentVersionResponseTurnTakingRimePrismDetector string
+
+// AgentVersionResponseTurnTakingSmallestHydraDetector defines model for AgentVersionResponse.TurnTaking.SmallestHydra.Detector.
+type AgentVersionResponseTurnTakingSmallestHydraDetector string
+
+// AgentVersionResponseTurnTakingUltravoxDetector defines model for AgentVersionResponse.TurnTaking.Ultravox.Detector.
+type AgentVersionResponseTurnTakingUltravoxDetector string
+
+// AgentVersionResponseTurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+type AgentVersionResponseTurnTakingInUse string
 
 // AgentVersionSubAgent A speaker in the conversation. A sub-agent without model configs runs on the main agent's.
 type AgentVersionSubAgent struct {
@@ -48896,7 +50648,10 @@ type Conversation struct {
 	Agents []struct {
 		// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 		AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-		Id             openapi_types.UUID  `json:"id"`
+
+		// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+		Deleted *bool              `json:"deleted,omitempty"`
+		Id      openapi_types.UUID `json:"id"`
 
 		// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
 		Models *[]ConversationAgentModel `json:"models,omitempty"`
@@ -49919,7 +51674,7 @@ type CreateRunPlanFromConfig struct {
 	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
 	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
-	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// attempt, except that calls invalidated because nobody spoke, or by an issue on Roark’s side, are never charged. A retry after your agent never responded waits
 	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
 	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
 	// decides a step as soon as its call ends.
@@ -50146,7 +51901,7 @@ type CreateRunPlanFromTemplate struct {
 	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
 	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
-	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// attempt, except that calls invalidated because nobody spoke, or by an issue on Roark’s side, are never charged. A retry after your agent never responded waits
 	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
 	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
 	// decides a step as soon as its call ends.
@@ -54384,7 +56139,7 @@ type InlineRunPlanConfig struct {
 	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
 	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
-	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// attempt, except that calls invalidated because nobody spoke, or by an issue on Roark’s side, are never charged. A retry after your agent never responded waits
 	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
 	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
 	// decides a step as soon as its call ends.
@@ -54603,9 +56358,12 @@ type IssueStatus string
 // IssueAgent An agent that handled calls counted against an issue
 type IssueAgent struct {
 	// CallCount How many of the issue's counted calls and chats the agent handled
-	CallCount int                `json:"callCount"`
-	Id        openapi_types.UUID `json:"id"`
-	Name      string             `json:"name"`
+	CallCount int `json:"callCount"`
+
+	// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+	Deleted *bool              `json:"deleted,omitempty"`
+	Id      openapi_types.UUID `json:"id"`
+	Name    string             `json:"name"`
 }
 
 // IssueAlertCount An alert that put calls or chats on an issue
@@ -54666,8 +56424,10 @@ type IssueCheckCount struct {
 type IssueConversation struct {
 	// Agents Agents that handled the conversation
 	Agents []struct {
-		Id   openapi_types.UUID `json:"id"`
-		Name string             `json:"name"`
+		// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+		Deleted *bool              `json:"deleted,omitempty"`
+		Id      openapi_types.UUID `json:"id"`
+		Name    string             `json:"name"`
 	} `json:"agents"`
 
 	// CallId The call, or null for a chat
@@ -61275,7 +63035,7 @@ type RunPlanResponse struct {
 	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
 	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
-	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// attempt, except that calls invalidated because nobody spoke, or by an issue on Roark’s side, are never charged. A retry after your agent never responded waits
 	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
 	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
 	// decides a step as soon as its call ends.
@@ -61784,7 +63544,7 @@ type RunSimulationFromTemplate struct {
 	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
 	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
-	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// attempt, except that calls invalidated because nobody spoke, or by an issue on Roark’s side, are never charged. A retry after your agent never responded waits
 	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
 	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
 	// decides a step as soon as its call ends.
@@ -62783,11 +64543,11 @@ type SimulationJobInvalidation struct {
 	// InvalidatedAt When the simulation was invalidated.
 	InvalidatedAt string `json:"invalidatedAt"`
 
-	// Reason Why the simulation was invalidated. `SCRIPT_DIVERGED`: a strict flow went off script at a step whose off-script policy is HANG_UP_INVALIDATE. `REQUIRED_STAGE_INCOMPLETE`: the call ended before it got through a stage its flow requires. `AGENT_NEVER_SPOKE`: your agent answered and never said a word (it hung up within seconds, or the line stayed silent until the simulated caller gave up), so there was nothing to grade. `ROARK_ISSUE`: something on Roark’s side (our simulated caller, its speech recognition or our platform) affected the call. Not counted against your agent. Not charged on current billing plans. `CALLER_NEVER_TOOK_OVER`: the flow’s opening persona never handed the phone to the persona under test, an issue on Roark’s side. Not charged on current billing plans.
+	// Reason Why the simulation was invalidated. `SCRIPT_DIVERGED`: a strict flow went off script at a step whose off-script policy is HANG_UP_INVALIDATE. `REQUIRED_STAGE_INCOMPLETE`: the call ended before it got through a stage its flow requires. `AGENT_NEVER_SPOKE`: your agent answered and never said a word (it hung up within seconds, or the line stayed silent until the simulated caller gave up), so there was nothing to grade. It also covers a simulation nobody spoke on because both sides waited for the other: `detail` then says so. `ROARK_ISSUE`: something on Roark’s side (our simulated caller, its speech recognition or our platform) affected the call. Not counted against your agent. Not charged on current billing plans. `CALLER_NEVER_TOOK_OVER`: the flow’s opening persona never handed the phone to the persona under test, an issue on Roark’s side. Not charged on current billing plans.
 	Reason SimulationJobInvalidationReason `json:"reason"`
 }
 
-// SimulationJobInvalidationReason Why the simulation was invalidated. `SCRIPT_DIVERGED`: a strict flow went off script at a step whose off-script policy is HANG_UP_INVALIDATE. `REQUIRED_STAGE_INCOMPLETE`: the call ended before it got through a stage its flow requires. `AGENT_NEVER_SPOKE`: your agent answered and never said a word (it hung up within seconds, or the line stayed silent until the simulated caller gave up), so there was nothing to grade. `ROARK_ISSUE`: something on Roark’s side (our simulated caller, its speech recognition or our platform) affected the call. Not counted against your agent. Not charged on current billing plans. `CALLER_NEVER_TOOK_OVER`: the flow’s opening persona never handed the phone to the persona under test, an issue on Roark’s side. Not charged on current billing plans.
+// SimulationJobInvalidationReason Why the simulation was invalidated. `SCRIPT_DIVERGED`: a strict flow went off script at a step whose off-script policy is HANG_UP_INVALIDATE. `REQUIRED_STAGE_INCOMPLETE`: the call ended before it got through a stage its flow requires. `AGENT_NEVER_SPOKE`: your agent answered and never said a word (it hung up within seconds, or the line stayed silent until the simulated caller gave up), so there was nothing to grade. It also covers a simulation nobody spoke on because both sides waited for the other: `detail` then says so. `ROARK_ISSUE`: something on Roark’s side (our simulated caller, its speech recognition or our platform) affected the call. Not counted against your agent. Not charged on current billing plans. `CALLER_NEVER_TOOK_OVER`: the flow’s opening persona never handed the phone to the persona under test, an issue on Roark’s side. Not charged on current billing plans.
 type SimulationJobInvalidationReason string
 
 // SimulationJobResponse Simulation job with related entities
@@ -64435,7 +66195,7 @@ type SimulationRunPlanJobAttemptSummary struct {
 	// RetryCount Simulations placed as a retry of an earlier attempt that was invalidated.
 	RetryCount int `json:"retryCount"`
 
-	// SilentAttemptCount Simulations your agent never spoke on, including the ones a retry replaced.
+	// SilentAttemptCount Simulations your agent never spoke on, including the ones a retry replaced. Leaves out the ones nobody spoke on with an agent built on Roark that waits for the caller to speak first.
 	SilentAttemptCount int `json:"silentAttemptCount"`
 
 	// StillSilentTestCaseCount Test cases whose final attempt your agent still never spoke on. This is what the `AGENT_NEVER_SPOKE` verdict failure counts.
@@ -64854,16 +66614,19 @@ type SimulationRunPlanJobVerdictFailure2 struct {
 	// AgentName The agent as the run tested it. Null when the simulations tested more than one agent.
 	AgentName *string `json:"agentName,omitempty"`
 
+	// BothWaitedCalls Of `neverSpokeCalls`, the test cases on which the simulated caller was waiting for your agent to speak first, so nobody spoke.
+	BothWaitedCalls *int `json:"bothWaitedCalls,omitempty"`
+
 	// MaxShare The largest share of simulations, 0-100, your agent may never speak on while the run can pass.
 	MaxShare float64 `json:"maxShare"`
 
-	// NeverSpokeCalls Test cases your agent never spoke on, judged on each test case’s last attempt: a silent simulation a retry later reached your agent on does not count here.
+	// NeverSpokeCalls Test cases your agent never spoke on, judged on each test case’s last attempt: a silent simulation a retry later reached your agent on does not count here. Neither does one nobody spoke on with an agent built on Roark that waits for the caller to speak first.
 	NeverSpokeCalls int `json:"neverSpokeCalls"`
 
 	// SilentAttempts Every simulation your agent never spoke on, including the ones a retry replaced. Above `neverSpokeCalls` only when the plan retries invalidated simulations (`maxInvalidatedRetries`).
 	SilentAttempts *int `json:"silentAttempts,omitempty"`
 
-	// TotalCalls Every test case of the run whose last attempt reached your agent.
+	// TotalCalls Every test case of the run whose last attempt reached your agent, except the ones it was waiting for the caller on.
 	TotalCalls int                                     `json:"totalCalls"`
 	Type       SimulationRunPlanJobVerdictFailure2Type `json:"type"`
 }
@@ -65663,7 +67426,7 @@ type StartAutoOptimizationFromTemplate struct {
 	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
 	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
-	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// attempt, except that calls invalidated because nobody spoke, or by an issue on Roark’s side, are never charged. A retry after your agent never responded waits
 	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
 	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
 	// decides a step as soon as its call ends.
@@ -66766,6 +68529,51 @@ type UpdateAgentDraftInput struct {
 				ToolDefinitionId openapi_types.UUID `json:"toolDefinitionId"`
 			} `json:"tools"`
 		} `json:"subAgents,omitempty"`
+
+		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". Replaces every entry; null clears them all.
+		TurnTaking *struct {
+			Aircaps        *map[string]interface{} `json:"aircaps,omitempty"`
+			DeepgramFlux   *map[string]interface{} `json:"deepgramFlux,omitempty"`
+			ElevenRealtime *struct {
+				Detector *UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector `json:"detector,omitempty"`
+			} `json:"elevenRealtime,omitempty"`
+			GeminiLive *struct {
+				Detector *UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector `json:"detector,omitempty"`
+			} `json:"geminiLive,omitempty"`
+			GrokVoice *struct {
+				Detector *UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector `json:"detector,omitempty"`
+			} `json:"grokVoice,omitempty"`
+			NovaSonic *struct {
+				Detector *UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector `json:"detector,omitempty"`
+			} `json:"novaSonic,omitempty"`
+			OpenaiLive *struct {
+				Detector        *UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetector        `json:"detector,omitempty"`
+				SpeechEagerness *UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
+			} `json:"openaiLive,omitempty"`
+			OpenaiRealtime *struct {
+				Detector *UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector `json:"detector,omitempty"`
+			} `json:"openaiRealtime,omitempty"`
+			Phonic *struct {
+				Detector *UpdateAgentDraftInputSettingsTurnTakingPhonicDetector `json:"detector,omitempty"`
+			} `json:"phonic,omitempty"`
+			RimePrism *struct {
+				Detector *UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector `json:"detector,omitempty"`
+			} `json:"rimePrism,omitempty"`
+			Roark *struct {
+				InterruptMinSpeechSecs *float64  `json:"interruptMinSpeechSecs,omitempty"`
+				InterruptMinWords      *int      `json:"interruptMinWords,omitempty"`
+				InterruptPhrases       *[]string `json:"interruptPhrases,omitempty"`
+			} `json:"roark,omitempty"`
+			SmallestHydra *struct {
+				Detector *UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetector `json:"detector,omitempty"`
+			} `json:"smallestHydra,omitempty"`
+			SmallestPulse     *map[string]interface{} `json:"smallestPulse,omitempty"`
+			Soniox            *map[string]interface{} `json:"soniox,omitempty"`
+			SpeechmaticsAgent *map[string]interface{} `json:"speechmaticsAgent,omitempty"`
+			Ultravox          *struct {
+				Detector *UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+			} `json:"ultravox,omitempty"`
+		} `json:"turnTaking,omitempty"`
 		VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs,omitempty"`
 		VadStartSecs      *float64 `json:"vadStartSecs,omitempty"`
 		VadStopSecs       *float64 `json:"vadStopSecs,omitempty"`
@@ -66881,6 +68689,39 @@ type UpdateAgentDraftInputSettingsSubAgentsModelConfigs1Type string
 type UpdateAgentDraftInput_Settings_SubAgents_ModelConfigs_Item struct {
 	union json.RawMessage
 }
+
+// UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.ElevenRealtime.Detector.
+type UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector string
+
+// UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.GeminiLive.Detector.
+type UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector string
+
+// UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.GrokVoice.Detector.
+type UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector string
+
+// UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.NovaSonic.Detector.
+type UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector string
+
+// UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiLive.Detector.
+type UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetector string
+
+// UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiLive.SpeechEagerness.
+type UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness string
+
+// UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiRealtime.Detector.
+type UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector string
+
+// UpdateAgentDraftInputSettingsTurnTakingPhonicDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.Phonic.Detector.
+type UpdateAgentDraftInputSettingsTurnTakingPhonicDetector string
+
+// UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.RimePrism.Detector.
+type UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector string
+
+// UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.SmallestHydra.Detector.
+type UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetector string
+
+// UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.Ultravox.Detector.
+type UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector string
 
 // UpdateAgentEndpointInput Input for updating an agent endpoint
 type UpdateAgentEndpointInput struct {
@@ -67893,7 +69734,7 @@ type UpdateRunPlanInput struct {
 	// the call ended before a stage its flow requires, or an issue on Roark’s side affected it. Failed checks are never retried.
 	//
 	// Each retry is a separate attempt, so a plan retrying N times can place up to N + 1 calls per test case. A retry is billed like any other
-	// attempt, except that calls invalidated by an issue on Roark’s side are never charged. A retry after your agent never responded waits
+	// attempt, except that calls invalidated because nobody spoke, or by an issue on Roark’s side, are never charged. A retry after your agent never responded waits
 	// `noResponseRetryBackoffSeconds`; any other retry starts straight away. Every invalidated attempt stays on the run with its own call, and the
 	// run settles once each test case has a final attempt. A flow sequence step is retried only when your agent never responded: the sequence
 	// decides a step as soon as its call ends.
@@ -68610,6 +70451,9 @@ type GetV1Agent200JSONResponseBodyDataSttProvider string
 // GetV1Agent200JSONResponseBodyDataTtsProvider defines parameters for GetV1Agent.
 type GetV1Agent200JSONResponseBodyDataTtsProvider string
 
+// GetV1Agent200JSONResponseBodyDataTurnTakingInUse defines parameters for GetV1Agent.
+type GetV1Agent200JSONResponseBodyDataTurnTakingInUse string
+
 // PostV1AgentJSONBody defines parameters for PostV1Agent.
 type PostV1AgentJSONBody struct {
 	// Capabilities What the agent handles. Simulation setup tests each one.
@@ -68712,6 +70556,51 @@ type PostV1AgentJSONBody struct {
 				ToolDefinitionId openapi_types.UUID `json:"toolDefinitionId"`
 			} `json:"tools"`
 		} `json:"subAgents,omitempty"`
+
+		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". Replaces every entry; null clears them all.
+		TurnTaking *struct {
+			Aircaps        *map[string]interface{} `json:"aircaps,omitempty"`
+			DeepgramFlux   *map[string]interface{} `json:"deepgramFlux,omitempty"`
+			ElevenRealtime *struct {
+				Detector *PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector `json:"detector,omitempty"`
+			} `json:"elevenRealtime,omitempty"`
+			GeminiLive *struct {
+				Detector *PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector `json:"detector,omitempty"`
+			} `json:"geminiLive,omitempty"`
+			GrokVoice *struct {
+				Detector *PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector `json:"detector,omitempty"`
+			} `json:"grokVoice,omitempty"`
+			NovaSonic *struct {
+				Detector *PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector `json:"detector,omitempty"`
+			} `json:"novaSonic,omitempty"`
+			OpenaiLive *struct {
+				Detector        *PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetector        `json:"detector,omitempty"`
+				SpeechEagerness *PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
+			} `json:"openaiLive,omitempty"`
+			OpenaiRealtime *struct {
+				Detector *PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector `json:"detector,omitempty"`
+			} `json:"openaiRealtime,omitempty"`
+			Phonic *struct {
+				Detector *PostV1AgentJSONBodySettingsTurnTakingPhonicDetector `json:"detector,omitempty"`
+			} `json:"phonic,omitempty"`
+			RimePrism *struct {
+				Detector *PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector `json:"detector,omitempty"`
+			} `json:"rimePrism,omitempty"`
+			Roark *struct {
+				InterruptMinSpeechSecs *float64  `json:"interruptMinSpeechSecs,omitempty"`
+				InterruptMinWords      *int      `json:"interruptMinWords,omitempty"`
+				InterruptPhrases       *[]string `json:"interruptPhrases,omitempty"`
+			} `json:"roark,omitempty"`
+			SmallestHydra *struct {
+				Detector *PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetector `json:"detector,omitempty"`
+			} `json:"smallestHydra,omitempty"`
+			SmallestPulse     *map[string]interface{} `json:"smallestPulse,omitempty"`
+			Soniox            *map[string]interface{} `json:"soniox,omitempty"`
+			SpeechmaticsAgent *map[string]interface{} `json:"speechmaticsAgent,omitempty"`
+			Ultravox          *struct {
+				Detector *PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+			} `json:"ultravox,omitempty"`
+		} `json:"turnTaking,omitempty"`
 		VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs,omitempty"`
 		VadStartSecs      *float64 `json:"vadStartSecs,omitempty"`
 		VadStopSecs       *float64 `json:"vadStopSecs,omitempty"`
@@ -68876,6 +70765,39 @@ type PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item struct {
 	union json.RawMessage
 }
 
+// PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector string
+
+// PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector string
+
+// PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector string
+
+// PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector string
+
+// PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetector defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetector string
+
+// PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness string
+
+// PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector string
+
+// PostV1AgentJSONBodySettingsTurnTakingPhonicDetector defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingPhonicDetector string
+
+// PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector string
+
+// PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetector defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetector string
+
+// PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector string
+
 // PostV1AgentJSONBodySttProvider defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySttProvider string
 
@@ -68921,6 +70843,9 @@ type PostV1Agent201JSONResponseBodyDataSttProvider string
 // PostV1Agent201JSONResponseBodyDataTtsProvider defines parameters for PostV1Agent.
 type PostV1Agent201JSONResponseBodyDataTtsProvider string
 
+// PostV1Agent201JSONResponseBodyDataTurnTakingInUse defines parameters for PostV1Agent.
+type PostV1Agent201JSONResponseBodyDataTurnTakingInUse string
+
 // GetV1AgentEndpointParams defines parameters for GetV1AgentEndpoint.
 type GetV1AgentEndpointParams struct {
 	Limit      *int                `form:"limit,omitempty" json:"limit,omitempty"`
@@ -68964,6 +70889,9 @@ type GetV1AgentByAgentId200JSONResponseBodyDataSttProvider string
 
 // GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider defines parameters for GetV1AgentByAgentId.
 type GetV1AgentByAgentId200JSONResponseBodyDataTtsProvider string
+
+// GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse defines parameters for GetV1AgentByAgentId.
+type GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse string
 
 // PutV1AgentByAgentIdJSONBody defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBody struct {
@@ -69042,7 +70970,7 @@ type PutV1AgentByAgentIdJSONBody struct {
 	// RemoveTools For an agent Roark runs only. The ids of tools to take from the main agent. One it does not have is ignored. Not together with `tools`.
 	RemoveTools *[]openapi_types.UUID `json:"removeTools,omitempty"`
 
-	// SaveAsDraft For an agent Roark runs only. Save the settings on the agent's draft instead of making them live. The name, the description and the other fields that have no versions are saved at once either way. A value the live version already has is not a change, so a draft that holds another one keeps it and `update.draft.review` names it. Off by default.
+	// SaveAsDraft For an agent Roark runs only. Save the settings on the agent's draft instead of making them live. The name, the description and the other fields that have no versions are saved at once either way. A value the live version already has is not a change, so a draft that holds another one keeps it and `update.draft.kept` names it. Off by default.
 	SaveAsDraft *bool `json:"saveAsDraft,omitempty"`
 
 	// Settings For an agent Roark runs only. Any other setting, such as sub-agents, fallback models, turn taking and limits. Each one you send is replaced and the others stay; null uses the default. `subAgents` replaces every speaker, so send all of them, `main` included. A setting with a field of its own above can be sent in either place; two different changes to it are refused.
@@ -69088,6 +71016,51 @@ type PutV1AgentByAgentIdJSONBody struct {
 				ToolDefinitionId openapi_types.UUID `json:"toolDefinitionId"`
 			} `json:"tools"`
 		} `json:"subAgents,omitempty"`
+
+		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". Replaces every entry; null clears them all.
+		TurnTaking *struct {
+			Aircaps        *map[string]interface{} `json:"aircaps,omitempty"`
+			DeepgramFlux   *map[string]interface{} `json:"deepgramFlux,omitempty"`
+			ElevenRealtime *struct {
+				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector `json:"detector,omitempty"`
+			} `json:"elevenRealtime,omitempty"`
+			GeminiLive *struct {
+				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector `json:"detector,omitempty"`
+			} `json:"geminiLive,omitempty"`
+			GrokVoice *struct {
+				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector `json:"detector,omitempty"`
+			} `json:"grokVoice,omitempty"`
+			NovaSonic *struct {
+				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector `json:"detector,omitempty"`
+			} `json:"novaSonic,omitempty"`
+			OpenaiLive *struct {
+				Detector        *PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetector        `json:"detector,omitempty"`
+				SpeechEagerness *PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
+			} `json:"openaiLive,omitempty"`
+			OpenaiRealtime *struct {
+				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector `json:"detector,omitempty"`
+			} `json:"openaiRealtime,omitempty"`
+			Phonic *struct {
+				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector `json:"detector,omitempty"`
+			} `json:"phonic,omitempty"`
+			RimePrism *struct {
+				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector `json:"detector,omitempty"`
+			} `json:"rimePrism,omitempty"`
+			Roark *struct {
+				InterruptMinSpeechSecs *float64  `json:"interruptMinSpeechSecs,omitempty"`
+				InterruptMinWords      *int      `json:"interruptMinWords,omitempty"`
+				InterruptPhrases       *[]string `json:"interruptPhrases,omitempty"`
+			} `json:"roark,omitempty"`
+			SmallestHydra *struct {
+				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetector `json:"detector,omitempty"`
+			} `json:"smallestHydra,omitempty"`
+			SmallestPulse     *map[string]interface{} `json:"smallestPulse,omitempty"`
+			Soniox            *map[string]interface{} `json:"soniox,omitempty"`
+			SpeechmaticsAgent *map[string]interface{} `json:"speechmaticsAgent,omitempty"`
+			Ultravox          *struct {
+				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+			} `json:"ultravox,omitempty"`
+		} `json:"turnTaking,omitempty"`
 		VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs,omitempty"`
 		VadStartSecs      *float64 `json:"vadStartSecs,omitempty"`
 		VadStopSecs       *float64 `json:"vadStopSecs,omitempty"`
@@ -69312,6 +71285,39 @@ type PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item struct {
 	union json.RawMessage
 }
 
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetector defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetector defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector string
+
 // PutV1AgentByAgentIdJSONBodySttProvider defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySttProvider string
 
@@ -69367,6 +71373,9 @@ type PutV1AgentByAgentId200JSONResponseBodyDataSttProvider string
 
 // PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentId200JSONResponseBodyDataTtsProvider string
+
+// PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse string
 
 // GetV1AgentByAgentIdTimelineParams defines parameters for GetV1AgentByAgentIdTimeline.
 type GetV1AgentByAgentIdTimelineParams struct {
@@ -88508,32 +90517,32 @@ type ClientInterface interface {
 	// Soft-deletes an agent by its ID. The agent is hidden from all reads and stops being attributed to new calls, but its record and history are retained. Fails with 409 if the agent is still used by saved simulation run plans; the error names each one with its id. Remove the agent from those plans or delete them first (GET /v1/simulation/plan?agentId=... lists them). Runs started without `saveAsPlan` never block deletion. Note: if the agent syncs from a provider integration, also exclude it in the integration settings (or delete the integration) so its calls stop reaching Roark.
 	//
 	// Corresponds with DELETE /v1/agent/{agentId} (the `DeleteV1AgentByAgentId` operationId).
-	DeleteV1AgentByAgentId(ctx context.Context, agentId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+	DeleteV1AgentByAgentId(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1AgentByAgentId Get an agent
 	//
 	// Returns a specific agent by its ID. For an agent Roark runs it includes the settings of the live version, by the names an update takes: read it, change what you want and send it back with `PUT /v1/agent/{agentId}`.
 	//
 	// Corresponds with GET /v1/agent/{agentId} (the `GetV1AgentByAgentId` operationId).
-	GetV1AgentByAgentId(ctx context.Context, agentId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+	GetV1AgentByAgentId(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PutV1AgentByAgentIdWithBody Update an agent
 	//
-	// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+	// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 	//
 	// Takes any type of body and a specified content type.
 	//
 	// Corresponds with PUT /v1/agent/{agentId} (the `PutV1AgentByAgentId` operationId).
-	PutV1AgentByAgentIdWithBody(ctx context.Context, agentId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+	PutV1AgentByAgentIdWithBody(ctx context.Context, agentId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PutV1AgentByAgentId Update an agent
 	//
-	// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+	// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 	//
 	// Takes a body of the `application/json` content type.
 	//
 	// Corresponds with PUT /v1/agent/{agentId} (the `PutV1AgentByAgentId` operationId).
-	PutV1AgentByAgentId(ctx context.Context, agentId string, body PutV1AgentByAgentIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+	PutV1AgentByAgentId(ctx context.Context, agentId openapi_types.UUID, body PutV1AgentByAgentIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1AgentByAgentIdAutoimproveSuite Get an agent's Autoimprove suite
 	//
@@ -89018,7 +91027,7 @@ type ClientInterface interface {
 
 	// GetV1CallByCallIdCost Get call cost
 	//
-	// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: its total is 0 and it has no lines. Requires an API key with the `billing:read` permission.
+	// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated because nobody spoke on it, or by an issue on Roark's side, is not charged: its total is 0 and it has no lines. Requires an API key with the `billing:read` permission.
 	//
 	// Corresponds with GET /v1/call/{callId}/cost (the `GetV1CallByCallIdCost` operationId).
 	GetV1CallByCallIdCost(ctx context.Context, callId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -91728,7 +93737,7 @@ type ClientInterface interface {
 
 	// GetV1SimulationPlanJobByJobIdCost Get a simulation run's cost
 	//
-	// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: it adds nothing to the totals and is not listed. Requires an API key with the `billing:read` permission.
+	// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated because nobody spoke on it, or by an issue on Roark's side, is not charged: it adds nothing to the totals and is not listed. Requires an API key with the `billing:read` permission.
 	//
 	// Corresponds with GET /v1/simulation/plan/job/{jobId}/cost (the `GetV1SimulationPlanJobByJobIdCost` operationId).
 	GetV1SimulationPlanJobByJobIdCost(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -92637,7 +94646,7 @@ func (c *Client) GetV1AgentOptions(ctx context.Context, reqEditors ...RequestEdi
 // Soft-deletes an agent by its ID. The agent is hidden from all reads and stops being attributed to new calls, but its record and history are retained. Fails with 409 if the agent is still used by saved simulation run plans; the error names each one with its id. Remove the agent from those plans or delete them first (GET /v1/simulation/plan?agentId=... lists them). Runs started without `saveAsPlan` never block deletion. Note: if the agent syncs from a provider integration, also exclude it in the integration settings (or delete the integration) so its calls stop reaching Roark.
 //
 // Corresponds with DELETE /v1/agent/{agentId} (the `DeleteV1AgentByAgentId` operationId).
-func (c *Client) DeleteV1AgentByAgentId(ctx context.Context, agentId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+func (c *Client) DeleteV1AgentByAgentId(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDeleteV1AgentByAgentIdRequest(c.Server, agentId)
 	if err != nil {
 		return nil, err
@@ -92654,7 +94663,7 @@ func (c *Client) DeleteV1AgentByAgentId(ctx context.Context, agentId string, req
 // Returns a specific agent by its ID. For an agent Roark runs it includes the settings of the live version, by the names an update takes: read it, change what you want and send it back with `PUT /v1/agent/{agentId}`.
 //
 // Corresponds with GET /v1/agent/{agentId} (the `GetV1AgentByAgentId` operationId).
-func (c *Client) GetV1AgentByAgentId(ctx context.Context, agentId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+func (c *Client) GetV1AgentByAgentId(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1AgentByAgentIdRequest(c.Server, agentId)
 	if err != nil {
 		return nil, err
@@ -92668,12 +94677,12 @@ func (c *Client) GetV1AgentByAgentId(ctx context.Context, agentId string, reqEdi
 
 // PutV1AgentByAgentIdWithBody Update an agent
 //
-// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 //
 // Takes any type of body and a specified content type.
 //
 // Corresponds with PUT /v1/agent/{agentId} (the `PutV1AgentByAgentId` operationId).
-func (c *Client) PutV1AgentByAgentIdWithBody(ctx context.Context, agentId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+func (c *Client) PutV1AgentByAgentIdWithBody(ctx context.Context, agentId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPutV1AgentByAgentIdRequestWithBody(c.Server, agentId, contentType, body)
 	if err != nil {
 		return nil, err
@@ -92687,12 +94696,12 @@ func (c *Client) PutV1AgentByAgentIdWithBody(ctx context.Context, agentId string
 
 // PutV1AgentByAgentId Update an agent
 //
-// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 //
 // Takes a body of the `application/json` content type.
 //
 // Corresponds with PUT /v1/agent/{agentId} (the `PutV1AgentByAgentId` operationId).
-func (c *Client) PutV1AgentByAgentId(ctx context.Context, agentId string, body PutV1AgentByAgentIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+func (c *Client) PutV1AgentByAgentId(ctx context.Context, agentId openapi_types.UUID, body PutV1AgentByAgentIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPutV1AgentByAgentIdRequest(c.Server, agentId, body)
 	if err != nil {
 		return nil, err
@@ -93687,7 +95696,7 @@ func (c *Client) GetV1CallByCallId(ctx context.Context, callId openapi_types.UUI
 
 // GetV1CallByCallIdCost Get call cost
 //
-// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: its total is 0 and it has no lines. Requires an API key with the `billing:read` permission.
+// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated because nobody spoke on it, or by an issue on Roark's side, is not charged: its total is 0 and it has no lines. Requires an API key with the `billing:read` permission.
 //
 // Corresponds with GET /v1/call/{callId}/cost (the `GetV1CallByCallIdCost` operationId).
 func (c *Client) GetV1CallByCallIdCost(ctx context.Context, callId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -99407,7 +101416,7 @@ func (c *Client) PostV1SimulationPlanJobByJobIdCancel(ctx context.Context, jobId
 
 // GetV1SimulationPlanJobByJobIdCost Get a simulation run's cost
 //
-// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: it adds nothing to the totals and is not listed. Requires an API key with the `billing:read` permission.
+// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated because nobody spoke on it, or by an issue on Roark's side, is not charged: it adds nothing to the totals and is not listed. Requires an API key with the `billing:read` permission.
 //
 // Corresponds with GET /v1/simulation/plan/job/{jobId}/cost (the `GetV1SimulationPlanJobByJobIdCost` operationId).
 func (c *Client) GetV1SimulationPlanJobByJobIdCost(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -101123,12 +103132,12 @@ func NewGetV1AgentOptionsRequest(server string) (*http.Request, error) {
 }
 
 // NewDeleteV1AgentByAgentIdRequest constructs an http.Request for the DeleteV1AgentByAgentId method
-func NewDeleteV1AgentByAgentIdRequest(server string, agentId string) (*http.Request, error) {
+func NewDeleteV1AgentByAgentIdRequest(server string, agentId openapi_types.UUID) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
 
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "agentId", agentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "agentId", agentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
 	if err != nil {
 		return nil, err
 	}
@@ -101157,12 +103166,12 @@ func NewDeleteV1AgentByAgentIdRequest(server string, agentId string) (*http.Requ
 }
 
 // NewGetV1AgentByAgentIdRequest constructs an http.Request for the GetV1AgentByAgentId method
-func NewGetV1AgentByAgentIdRequest(server string, agentId string) (*http.Request, error) {
+func NewGetV1AgentByAgentIdRequest(server string, agentId openapi_types.UUID) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
 
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "agentId", agentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "agentId", agentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
 	if err != nil {
 		return nil, err
 	}
@@ -101191,7 +103200,7 @@ func NewGetV1AgentByAgentIdRequest(server string, agentId string) (*http.Request
 }
 
 // NewPutV1AgentByAgentIdRequest calls the generic PutV1AgentByAgentId builder with application/json body
-func NewPutV1AgentByAgentIdRequest(server string, agentId string, body PutV1AgentByAgentIdJSONRequestBody) (*http.Request, error) {
+func NewPutV1AgentByAgentIdRequest(server string, agentId openapi_types.UUID, body PutV1AgentByAgentIdJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
 	buf, err := json.Marshal(body)
 	if err != nil {
@@ -101202,12 +103211,12 @@ func NewPutV1AgentByAgentIdRequest(server string, agentId string, body PutV1Agen
 }
 
 // NewPutV1AgentByAgentIdRequestWithBody constructs an http.Request for the PutV1AgentByAgentId method, with any body, and a specified content type
-func NewPutV1AgentByAgentIdRequestWithBody(server string, agentId string, contentType string, body io.Reader) (*http.Request, error) {
+func NewPutV1AgentByAgentIdRequestWithBody(server string, agentId openapi_types.UUID, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
 
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "agentId", agentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "agentId", agentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
 	if err != nil {
 		return nil, err
 	}
@@ -115045,7 +117054,7 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with DELETE /v1/agent/{agentId} (the `DeleteV1AgentByAgentId` operationId).
-	DeleteV1AgentByAgentIdWithResponse(ctx context.Context, agentId string, reqEditors ...RequestEditorFn) (*DeleteV1AgentByAgentIdResponse, error)
+	DeleteV1AgentByAgentIdWithResponse(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*DeleteV1AgentByAgentIdResponse, error)
 
 	// GetV1AgentByAgentIdWithResponse Get an agent
 	//
@@ -115054,25 +117063,25 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/agent/{agentId} (the `GetV1AgentByAgentId` operationId).
-	GetV1AgentByAgentIdWithResponse(ctx context.Context, agentId string, reqEditors ...RequestEditorFn) (*GetV1AgentByAgentIdResponse, error)
+	GetV1AgentByAgentIdWithResponse(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*GetV1AgentByAgentIdResponse, error)
 
 	// PutV1AgentByAgentIdWithBodyWithResponse Update an agent
 	//
-	// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+	// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with PUT /v1/agent/{agentId} (the `PutV1AgentByAgentId` operationId).
-	PutV1AgentByAgentIdWithBodyWithResponse(ctx context.Context, agentId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdResponse, error)
+	PutV1AgentByAgentIdWithBodyWithResponse(ctx context.Context, agentId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdResponse, error)
 
 	// PutV1AgentByAgentIdWithResponse Update an agent
 	//
-	// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+	// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with PUT /v1/agent/{agentId} (the `PutV1AgentByAgentId` operationId).
-	PutV1AgentByAgentIdWithResponse(ctx context.Context, agentId string, body PutV1AgentByAgentIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdResponse, error)
+	PutV1AgentByAgentIdWithResponse(ctx context.Context, agentId openapi_types.UUID, body PutV1AgentByAgentIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdResponse, error)
 
 	// GetV1AgentByAgentIdAutoimproveSuiteWithResponse Get an agent's Autoimprove suite
 	//
@@ -115601,7 +117610,7 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1CallByCallIdCostWithResponse Get call cost
 	//
-	// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: its total is 0 and it has no lines. Requires an API key with the `billing:read` permission.
+	// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated because nobody spoke on it, or by an issue on Roark's side, is not charged: its total is 0 and it has no lines. Requires an API key with the `billing:read` permission.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -118573,7 +120582,7 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1SimulationPlanJobByJobIdCostWithResponse Get a simulation run's cost
 	//
-	// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: it adds nothing to the totals and is not listed. Requires an API key with the `billing:read` permission.
+	// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated because nobody spoke on it, or by an issue on Roark's side, is not charged: it adds nothing to the totals and is not listed. Requires an API key with the `billing:read` permission.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -119343,6 +121352,9 @@ type GetV1AgentResponse struct {
 				VoiceId string `json:"voiceId"`
 			} `json:"tts,omitempty"`
 
+			// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+			TurnTakingInUse *GetV1Agent200JSONResponseBodyDataTurnTakingInUse `json:"turnTakingInUse,omitempty"`
+
 			// UpdatedAt Last update timestamp in ISO 8601 format
 			UpdatedAt string `json:"updatedAt"`
 
@@ -119483,6 +121495,9 @@ func (r GetV1AgentResponse) GetJSON200() *struct {
 			// VoiceId The provider's id for the voice
 			VoiceId string `json:"voiceId"`
 		} `json:"tts,omitempty"`
+
+		// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+		TurnTakingInUse *GetV1Agent200JSONResponseBodyDataTurnTakingInUse `json:"turnTakingInUse,omitempty"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
@@ -119685,6 +121700,9 @@ type PostV1AgentResponse struct {
 				VoiceId string `json:"voiceId"`
 			} `json:"tts,omitempty"`
 
+			// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+			TurnTakingInUse *PostV1Agent201JSONResponseBodyDataTurnTakingInUse `json:"turnTakingInUse,omitempty"`
+
 			// UpdatedAt Last update timestamp in ISO 8601 format
 			UpdatedAt string `json:"updatedAt"`
 
@@ -119837,6 +121855,9 @@ func (r PostV1AgentResponse) GetJSON201() *struct {
 			// VoiceId The provider's id for the voice
 			VoiceId string `json:"voiceId"`
 		} `json:"tts,omitempty"`
+
+		// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+		TurnTakingInUse *PostV1Agent201JSONResponseBodyDataTurnTakingInUse `json:"turnTakingInUse,omitempty"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
@@ -120897,6 +122918,8 @@ type DeleteV1AgentByAgentIdResponse struct {
 			Id openapi_types.UUID `json:"id"`
 		} `json:"data"`
 	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
@@ -120918,6 +122941,11 @@ func (r DeleteV1AgentByAgentIdResponse) GetJSON200() *struct {
 	} `json:"data"`
 } {
 	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r DeleteV1AgentByAgentIdResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
 }
 
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
@@ -121088,6 +123116,9 @@ type GetV1AgentByAgentIdResponse struct {
 				VoiceId string `json:"voiceId"`
 			} `json:"tts,omitempty"`
 
+			// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+			TurnTakingInUse *GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse `json:"turnTakingInUse,omitempty"`
+
 			// UpdatedAt Last update timestamp in ISO 8601 format
 			UpdatedAt string `json:"updatedAt"`
 
@@ -121095,6 +123126,8 @@ type GetV1AgentByAgentIdResponse struct {
 			WebsiteUrl *string `json:"websiteUrl"`
 		} `json:"data"`
 	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
 	// JSON401 the response for an HTTP 401 `application/json` response
 	JSON401 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
@@ -121219,6 +123252,9 @@ func (r GetV1AgentByAgentIdResponse) GetJSON200() *struct {
 			VoiceId string `json:"voiceId"`
 		} `json:"tts,omitempty"`
 
+		// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+		TurnTakingInUse *GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse `json:"turnTakingInUse,omitempty"`
+
 		// UpdatedAt Last update timestamp in ISO 8601 format
 		UpdatedAt string `json:"updatedAt"`
 
@@ -121227,6 +123263,11 @@ func (r GetV1AgentByAgentIdResponse) GetJSON200() *struct {
 	} `json:"data"`
 } {
 	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV1AgentByAgentIdResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
 }
 
 // GetJSON401 returns the response for an HTTP 401 `application/json` response
@@ -121392,6 +123433,9 @@ type PutV1AgentByAgentIdResponse struct {
 				VoiceId string `json:"voiceId"`
 			} `json:"tts,omitempty"`
 
+			// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+			TurnTakingInUse *PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse `json:"turnTakingInUse,omitempty"`
+
 			// Update What the update did.
 			Update AgentUpdate `json:"update"`
 
@@ -121531,6 +123575,9 @@ func (r PutV1AgentByAgentIdResponse) GetJSON200() *struct {
 			// VoiceId The provider's id for the voice
 			VoiceId string `json:"voiceId"`
 		} `json:"tts,omitempty"`
+
+		// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+		TurnTakingInUse *PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse `json:"turnTakingInUse,omitempty"`
 
 		// Update What the update did.
 		Update AgentUpdate `json:"update"`
@@ -124182,7 +126229,10 @@ type GetV1CallResponse struct {
 			Agents *[]struct {
 				// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 				AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-				Endpoint       *struct {
+
+				// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+				Deleted  *bool `json:"deleted,omitempty"`
+				Endpoint *struct {
 					Environment     string             `json:"environment"`
 					Id              openapi_types.UUID `json:"id"`
 					PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
@@ -124335,7 +126385,10 @@ func (r GetV1CallResponse) GetJSON200() *struct {
 		Agents *[]struct {
 			// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 			AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-			Endpoint       *struct {
+
+			// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+			Deleted  *bool `json:"deleted,omitempty"`
+			Endpoint *struct {
 				Environment     string             `json:"environment"`
 				Id              openapi_types.UUID `json:"id"`
 				PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
@@ -124528,7 +126581,10 @@ type PostV1CallResponse struct {
 			Agents *[]struct {
 				// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 				AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-				Endpoint       *struct {
+
+				// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+				Deleted  *bool `json:"deleted,omitempty"`
+				Endpoint *struct {
 					Environment     string             `json:"environment"`
 					Id              openapi_types.UUID `json:"id"`
 					PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
@@ -124594,7 +126650,10 @@ func (r PostV1CallResponse) GetJSON200() *struct {
 		Agents *[]struct {
 			// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 			AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-			Endpoint       *struct {
+
+			// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+			Deleted  *bool `json:"deleted,omitempty"`
+			Endpoint *struct {
 				Environment     string             `json:"environment"`
 				Id              openapi_types.UUID `json:"id"`
 				PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
@@ -124913,7 +126972,10 @@ type GetV1CallByCallIdResponse struct {
 			Agents *[]struct {
 				// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 				AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-				Endpoint       *struct {
+
+				// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+				Deleted  *bool `json:"deleted,omitempty"`
+				Endpoint *struct {
 					Environment     string             `json:"environment"`
 					Id              openapi_types.UUID `json:"id"`
 					PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
@@ -125061,7 +127123,10 @@ func (r GetV1CallByCallIdResponse) GetJSON200() *struct {
 		Agents *[]struct {
 			// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 			AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-			Endpoint       *struct {
+
+			// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+			Deleted  *bool `json:"deleted,omitempty"`
+			Endpoint *struct {
 				Environment     string             `json:"environment"`
 				Id              openapi_types.UUID `json:"id"`
 				PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
@@ -125978,7 +128043,10 @@ type GetV1ChatResponse struct {
 			Agents *[]struct {
 				// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 				AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-				Id             openapi_types.UUID  `json:"id"`
+
+				// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+				Deleted *bool              `json:"deleted,omitempty"`
+				Id      openapi_types.UUID `json:"id"`
 
 				// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
 				Models *[]ConversationAgentModel `json:"models,omitempty"`
@@ -126109,7 +128177,10 @@ func (r GetV1ChatResponse) GetJSON200() *struct {
 		Agents *[]struct {
 			// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 			AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-			Id             openapi_types.UUID  `json:"id"`
+
+			// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+			Deleted *bool              `json:"deleted,omitempty"`
+			Id      openapi_types.UUID `json:"id"`
 
 			// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
 			Models *[]ConversationAgentModel `json:"models,omitempty"`
@@ -126280,7 +128351,10 @@ type PostV1ChatResponse struct {
 			Agents *[]struct {
 				// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 				AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-				Id             openapi_types.UUID  `json:"id"`
+
+				// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+				Deleted *bool              `json:"deleted,omitempty"`
+				Id      openapi_types.UUID `json:"id"`
 
 				// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
 				Models *[]ConversationAgentModel `json:"models,omitempty"`
@@ -126410,7 +128484,10 @@ func (r PostV1ChatResponse) GetJSON200() *struct {
 		Agents *[]struct {
 			// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 			AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-			Id             openapi_types.UUID  `json:"id"`
+
+			// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+			Deleted *bool              `json:"deleted,omitempty"`
+			Id      openapi_types.UUID `json:"id"`
 
 			// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
 			Models *[]ConversationAgentModel `json:"models,omitempty"`
@@ -126591,7 +128668,10 @@ type GetV1ChatByIdResponse struct {
 			Agents *[]struct {
 				// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 				AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-				Id             openapi_types.UUID  `json:"id"`
+
+				// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+				Deleted *bool              `json:"deleted,omitempty"`
+				Id      openapi_types.UUID `json:"id"`
 
 				// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
 				Models *[]ConversationAgentModel `json:"models,omitempty"`
@@ -126719,7 +128799,10 @@ func (r GetV1ChatByIdResponse) GetJSON200() *struct {
 		Agents *[]struct {
 			// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 			AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-			Id             openapi_types.UUID  `json:"id"`
+
+			// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+			Deleted *bool              `json:"deleted,omitempty"`
+			Id      openapi_types.UUID `json:"id"`
 
 			// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
 			Models *[]ConversationAgentModel `json:"models,omitempty"`
@@ -150490,7 +152573,7 @@ func (c *ClientWithResponses) GetV1AgentOptionsWithResponse(ctx context.Context,
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with DELETE /v1/agent/{agentId} (the `DeleteV1AgentByAgentId` operationId).
-func (c *ClientWithResponses) DeleteV1AgentByAgentIdWithResponse(ctx context.Context, agentId string, reqEditors ...RequestEditorFn) (*DeleteV1AgentByAgentIdResponse, error) {
+func (c *ClientWithResponses) DeleteV1AgentByAgentIdWithResponse(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*DeleteV1AgentByAgentIdResponse, error) {
 	rsp, err := c.DeleteV1AgentByAgentId(ctx, agentId, reqEditors...)
 	if err != nil {
 		return nil, err
@@ -150505,7 +152588,7 @@ func (c *ClientWithResponses) DeleteV1AgentByAgentIdWithResponse(ctx context.Con
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/agent/{agentId} (the `GetV1AgentByAgentId` operationId).
-func (c *ClientWithResponses) GetV1AgentByAgentIdWithResponse(ctx context.Context, agentId string, reqEditors ...RequestEditorFn) (*GetV1AgentByAgentIdResponse, error) {
+func (c *ClientWithResponses) GetV1AgentByAgentIdWithResponse(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*GetV1AgentByAgentIdResponse, error) {
 	rsp, err := c.GetV1AgentByAgentId(ctx, agentId, reqEditors...)
 	if err != nil {
 		return nil, err
@@ -150515,12 +152598,12 @@ func (c *ClientWithResponses) GetV1AgentByAgentIdWithResponse(ctx context.Contex
 
 // PutV1AgentByAgentIdWithBodyWithResponse Update an agent
 //
-// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
 // Corresponds with PUT /v1/agent/{agentId} (the `PutV1AgentByAgentId` operationId).
-func (c *ClientWithResponses) PutV1AgentByAgentIdWithBodyWithResponse(ctx context.Context, agentId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdResponse, error) {
+func (c *ClientWithResponses) PutV1AgentByAgentIdWithBodyWithResponse(ctx context.Context, agentId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdResponse, error) {
 	rsp, err := c.PutV1AgentByAgentIdWithBody(ctx, agentId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
@@ -150530,12 +152613,12 @@ func (c *ClientWithResponses) PutV1AgentByAgentIdWithBodyWithResponse(ctx contex
 
 // PutV1AgentByAgentIdWithResponse Update an agent
 //
-// Changes an agent in one call. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
 // Corresponds with PUT /v1/agent/{agentId} (the `PutV1AgentByAgentId` operationId).
-func (c *ClientWithResponses) PutV1AgentByAgentIdWithResponse(ctx context.Context, agentId string, body PutV1AgentByAgentIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdResponse, error) {
+func (c *ClientWithResponses) PutV1AgentByAgentIdWithResponse(ctx context.Context, agentId openapi_types.UUID, body PutV1AgentByAgentIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdResponse, error) {
 	rsp, err := c.PutV1AgentByAgentId(ctx, agentId, body, reqEditors...)
 	if err != nil {
 		return nil, err
@@ -151370,7 +153453,7 @@ func (c *ClientWithResponses) GetV1CallByCallIdWithResponse(ctx context.Context,
 
 // GetV1CallByCallIdCostWithResponse Get call cost
 //
-// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: its total is 0 and it has no lines. Requires an API key with the `billing:read` permission.
+// The billable spend attributed to one call, split by cost type, with every cost line behind it. Simulated calls include the costs their simulation incurred before the call connected. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated because nobody spoke on it, or by an issue on Roark's side, is not charged: its total is 0 and it has no lines. Requires an API key with the `billing:read` permission.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -156148,7 +158231,7 @@ func (c *ClientWithResponses) PostV1SimulationPlanJobByJobIdCancelWithResponse(c
 
 // GetV1SimulationPlanJobByJobIdCostWithResponse Get a simulation run's cost
 //
-// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated by an issue on Roark's side is not charged: it adds nothing to the totals and is not listed. Requires an API key with the `billing:read` permission.
+// The billable spend for one simulation run (run plan job), split by cost type, with the spend of each simulated call in it. Safe to call while the run is in progress: totals reflect the costs recorded so far. Amounts are billable spend only, in exact micro-dollars (`*UsdMicros`) and dollars (`*Usd`, for display). A simulated call invalidated because nobody spoke on it, or by an issue on Roark's side, is not charged: it adds nothing to the totals and is not listed. Requires an API key with the `billing:read` permission.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -157228,6 +159311,9 @@ func ParseGetV1AgentResponse(rsp *http.Response) (*GetV1AgentResponse, error) {
 					VoiceId string `json:"voiceId"`
 				} `json:"tts,omitempty"`
 
+				// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+				TurnTakingInUse *GetV1Agent200JSONResponseBodyDataTurnTakingInUse `json:"turnTakingInUse,omitempty"`
+
 				// UpdatedAt Last update timestamp in ISO 8601 format
 				UpdatedAt string `json:"updatedAt"`
 
@@ -157423,6 +159509,9 @@ func ParsePostV1AgentResponse(rsp *http.Response) (*PostV1AgentResponse, error) 
 					// VoiceId The provider's id for the voice
 					VoiceId string `json:"voiceId"`
 				} `json:"tts,omitempty"`
+
+				// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+				TurnTakingInUse *PostV1Agent201JSONResponseBodyDataTurnTakingInUse `json:"turnTakingInUse,omitempty"`
 
 				// UpdatedAt Last update timestamp in ISO 8601 format
 				UpdatedAt string `json:"updatedAt"`
@@ -158265,6 +160354,13 @@ func ParseDeleteV1AgentByAgentIdResponse(rsp *http.Response) (*DeleteV1AgentByAg
 		}
 		response.JSON200 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
 		var dest ErrorResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -158428,6 +160524,9 @@ func ParseGetV1AgentByAgentIdResponse(rsp *http.Response) (*GetV1AgentByAgentIdR
 					VoiceId string `json:"voiceId"`
 				} `json:"tts,omitempty"`
 
+				// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+				TurnTakingInUse *GetV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse `json:"turnTakingInUse,omitempty"`
+
 				// UpdatedAt Last update timestamp in ISO 8601 format
 				UpdatedAt string `json:"updatedAt"`
 
@@ -158439,6 +160538,13 @@ func ParseGetV1AgentByAgentIdResponse(rsp *http.Response) (*GetV1AgentByAgentIdR
 			return nil, err
 		}
 		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
 		var dest ErrorResponse
@@ -158595,6 +160701,9 @@ func ParsePutV1AgentByAgentIdResponse(rsp *http.Response) (*PutV1AgentByAgentIdR
 					// VoiceId The provider's id for the voice
 					VoiceId string `json:"voiceId"`
 				} `json:"tts,omitempty"`
+
+				// TurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
+				TurnTakingInUse *PutV1AgentByAgentId200JSONResponseBodyDataTurnTakingInUse `json:"turnTakingInUse,omitempty"`
 
 				// Update What the update did.
 				Update AgentUpdate `json:"update"`
@@ -160691,7 +162800,10 @@ func ParseGetV1CallResponse(rsp *http.Response) (*GetV1CallResponse, error) {
 				Agents *[]struct {
 					// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 					AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-					Endpoint       *struct {
+
+					// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+					Deleted  *bool `json:"deleted,omitempty"`
+					Endpoint *struct {
 						Environment     string             `json:"environment"`
 						Id              openapi_types.UUID `json:"id"`
 						PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
@@ -160879,7 +162991,10 @@ func ParsePostV1CallResponse(rsp *http.Response) (*PostV1CallResponse, error) {
 				Agents *[]struct {
 					// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 					AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-					Endpoint       *struct {
+
+					// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+					Deleted  *bool `json:"deleted,omitempty"`
+					Endpoint *struct {
 						Environment     string             `json:"environment"`
 						Id              openapi_types.UUID `json:"id"`
 						PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
@@ -161149,7 +163264,10 @@ func ParseGetV1CallByCallIdResponse(rsp *http.Response) (*GetV1CallByCallIdRespo
 				Agents *[]struct {
 					// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 					AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-					Endpoint       *struct {
+
+					// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+					Deleted  *bool `json:"deleted,omitempty"`
+					Endpoint *struct {
 						Environment     string             `json:"environment"`
 						Id              openapi_types.UUID `json:"id"`
 						PhoneNumberE164 *string            `json:"phoneNumberE164,omitempty"`
@@ -161856,7 +163974,10 @@ func ParseGetV1ChatResponse(rsp *http.Response) (*GetV1ChatResponse, error) {
 				Agents *[]struct {
 					// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 					AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-					Id             openapi_types.UUID  `json:"id"`
+
+					// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+					Deleted *bool              `json:"deleted,omitempty"`
+					Id      openapi_types.UUID `json:"id"`
 
 					// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
 					Models *[]ConversationAgentModel `json:"models,omitempty"`
@@ -162020,7 +164141,10 @@ func ParsePostV1ChatResponse(rsp *http.Response) (*PostV1ChatResponse, error) {
 				Agents *[]struct {
 					// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 					AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-					Id             openapi_types.UUID  `json:"id"`
+
+					// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+					Deleted *bool              `json:"deleted,omitempty"`
+					Id      openapi_types.UUID `json:"id"`
 
 					// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
 					Models *[]ConversationAgentModel `json:"models,omitempty"`
@@ -162202,7 +164326,10 @@ func ParseGetV1ChatByIdResponse(rsp *http.Response) (*GetV1ChatByIdResponse, err
 				Agents *[]struct {
 					// AgentVersionId For an agent hosted on Roark, the version of it that handled the conversation
 					AgentVersionId *openapi_types.UUID `json:"agentVersionId,omitempty"`
-					Id             openapi_types.UUID  `json:"id"`
+
+					// Deleted Present and true when the agent has been deleted since. Its id then no longer reads at `/v1/agent/{agentId}`.
+					Deleted *bool              `json:"deleted,omitempty"`
+					Id      openapi_types.UUID `json:"id"`
 
 					// Models The models the agent ran on, in order of first use where that is known, the rest by kind: `LLM`, `STT`, `TTS`, `SPEECH_TO_SPEECH`. Empty when `modelsSource` is null.
 					Models *[]ConversationAgentModel `json:"models,omitempty"`

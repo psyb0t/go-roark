@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.45.0, 2026-12-29
+
+- Changed the agent ID path parameter from `string` to `types.UUID` in `DeleteV1AgentByAgentId`, `GetV1AgentByAgentId`, `PutV1AgentByAgentId` and `PutV1AgentByAgentIdWithBody` on `Client` and `ClientInterface`, in the matching `...WithResponse` methods on `ClientWithResponses` and `ClientWithResponsesInterface`, and in `NewDeleteV1AgentByAgentIdRequest`, `NewGetV1AgentByAgentIdRequest`, `NewPutV1AgentByAgentIdRequest` and `NewPutV1AgentByAgentIdRequestWithBody`. Callers must pass a UUID.
+- Added `TurnTaking` to `AgentSettings`, `AgentVersionResponse` and the `Settings` of `AgentConfig`, with per-provider detector enums (`model`, `roark`) and `AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness` (`low`, `medium`, `high`). Added `TurnTakingInUse` to `AgentVersionResponse` and the agent responses.
+- Changed the inline `Settings` struct of `AgentConfig`, `PostV1AgentJSONBody`, `PutV1AgentByAgentIdJSONBody`, their request body aliases and `UpdateAgentDraftInput`. Code that builds these structs by type must be updated.
+- Changed the inline `Draft` struct of `AgentUpdate`: it now has `Kept`. Added `AgentUpdateDraftOutcomeUNCHANGED`.
+- Changed the inline `Agents` item struct of `Conversation` and `IssueConversation`, which now has `Deleted`.
+- Changed the inline `JSON200`, `JSON201` and `GetJSON200`, `GetJSON201` types on the agent, call and chat response types, such as `GetV1AgentResponse`, `GetV1CallResponse`, `GetV1ChatResponse`, `PostV1AgentResponse`, `PostV1CallResponse` and `PostV1ChatResponse`.
+- Added `JSON400` and `GetJSON400` to `DeleteV1AgentByAgentIdResponse`.
+
 ## v0.44.0, 2026-12-29
 
 - Removed `PostV1AgentBuild` and `PostV1AgentBuildWithBody` on `Client`, `PostV1AgentBuildWithResponse` and `PostV1AgentBuildWithBodyWithResponse` on `ClientWithResponses`, the same methods on `ClientInterface` and `ClientWithResponsesInterface`, plus `NewPostV1AgentBuildRequest`, `NewPostV1AgentBuildRequestWithBody`, `ParsePostV1AgentBuildResponse`, `PostV1AgentBuildJSONBody` and the related `PostV1AgentBuild201...` and `PostV1AgentBuildJSONBody...` enum types. The agent build endpoint is gone.

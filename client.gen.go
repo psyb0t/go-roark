@@ -679,6 +679,27 @@ func (e AgentConfigSettingsSubAgentsModelConfigs1Type) Valid() bool {
 	}
 }
 
+// Defines values for AgentConfigSettingsTurnTakingAircapsSpeechEagerness.
+const (
+	AgentConfigSettingsTurnTakingAircapsSpeechEagernessHigh   AgentConfigSettingsTurnTakingAircapsSpeechEagerness = "high"
+	AgentConfigSettingsTurnTakingAircapsSpeechEagernessLow    AgentConfigSettingsTurnTakingAircapsSpeechEagerness = "low"
+	AgentConfigSettingsTurnTakingAircapsSpeechEagernessMedium AgentConfigSettingsTurnTakingAircapsSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingAircapsSpeechEagerness enum.
+func (e AgentConfigSettingsTurnTakingAircapsSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingAircapsSpeechEagernessHigh:
+		return true
+	case AgentConfigSettingsTurnTakingAircapsSpeechEagernessLow:
+		return true
+	case AgentConfigSettingsTurnTakingAircapsSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentConfigSettingsTurnTakingElevenRealtimeDetector.
 const (
 	AgentConfigSettingsTurnTakingElevenRealtimeDetectorModel AgentConfigSettingsTurnTakingElevenRealtimeDetector = "model"
@@ -715,6 +736,42 @@ func (e AgentConfigSettingsTurnTakingGeminiLiveDetector) Valid() bool {
 	}
 }
 
+// Defines values for AgentConfigSettingsTurnTakingGeminiLiveSpeechEagerness.
+const (
+	AgentConfigSettingsTurnTakingGeminiLiveSpeechEagernessHigh AgentConfigSettingsTurnTakingGeminiLiveSpeechEagerness = "high"
+	AgentConfigSettingsTurnTakingGeminiLiveSpeechEagernessLow  AgentConfigSettingsTurnTakingGeminiLiveSpeechEagerness = "low"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingGeminiLiveSpeechEagerness enum.
+func (e AgentConfigSettingsTurnTakingGeminiLiveSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingGeminiLiveSpeechEagernessHigh:
+		return true
+	case AgentConfigSettingsTurnTakingGeminiLiveSpeechEagernessLow:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingGeminiLiveSpeechPickup.
+const (
+	AgentConfigSettingsTurnTakingGeminiLiveSpeechPickupClear  AgentConfigSettingsTurnTakingGeminiLiveSpeechPickup = "clear"
+	AgentConfigSettingsTurnTakingGeminiLiveSpeechPickupEasily AgentConfigSettingsTurnTakingGeminiLiveSpeechPickup = "easily"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingGeminiLiveSpeechPickup enum.
+func (e AgentConfigSettingsTurnTakingGeminiLiveSpeechPickup) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingGeminiLiveSpeechPickupClear:
+		return true
+	case AgentConfigSettingsTurnTakingGeminiLiveSpeechPickupEasily:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentConfigSettingsTurnTakingGrokVoiceDetector.
 const (
 	AgentConfigSettingsTurnTakingGrokVoiceDetectorModel AgentConfigSettingsTurnTakingGrokVoiceDetector = "model"
@@ -745,6 +802,27 @@ func (e AgentConfigSettingsTurnTakingNovaSonicDetector) Valid() bool {
 	case AgentConfigSettingsTurnTakingNovaSonicDetectorModel:
 		return true
 	case AgentConfigSettingsTurnTakingNovaSonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingNovaSonicSpeechEagerness.
+const (
+	AgentConfigSettingsTurnTakingNovaSonicSpeechEagernessHigh   AgentConfigSettingsTurnTakingNovaSonicSpeechEagerness = "high"
+	AgentConfigSettingsTurnTakingNovaSonicSpeechEagernessLow    AgentConfigSettingsTurnTakingNovaSonicSpeechEagerness = "low"
+	AgentConfigSettingsTurnTakingNovaSonicSpeechEagernessMedium AgentConfigSettingsTurnTakingNovaSonicSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingNovaSonicSpeechEagerness enum.
+func (e AgentConfigSettingsTurnTakingNovaSonicSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingNovaSonicSpeechEagernessHigh:
+		return true
+	case AgentConfigSettingsTurnTakingNovaSonicSpeechEagernessLow:
+		return true
+	case AgentConfigSettingsTurnTakingNovaSonicSpeechEagernessMedium:
 		return true
 	default:
 		return false
@@ -790,18 +868,129 @@ func (e AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness) Valid() bool {
 	}
 }
 
-// Defines values for AgentConfigSettingsTurnTakingOpenaiRealtimeDetector.
+// Defines values for AgentConfigSettingsTurnTakingOpenaiRealtime0Detector.
 const (
-	AgentConfigSettingsTurnTakingOpenaiRealtimeDetectorModel AgentConfigSettingsTurnTakingOpenaiRealtimeDetector = "model"
-	AgentConfigSettingsTurnTakingOpenaiRealtimeDetectorRoark AgentConfigSettingsTurnTakingOpenaiRealtimeDetector = "roark"
+	AgentConfigSettingsTurnTakingOpenaiRealtime0DetectorModel AgentConfigSettingsTurnTakingOpenaiRealtime0Detector = "model"
+	AgentConfigSettingsTurnTakingOpenaiRealtime0DetectorRoark AgentConfigSettingsTurnTakingOpenaiRealtime0Detector = "roark"
 )
 
-// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingOpenaiRealtimeDetector enum.
-func (e AgentConfigSettingsTurnTakingOpenaiRealtimeDetector) Valid() bool {
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingOpenaiRealtime0Detector enum.
+func (e AgentConfigSettingsTurnTakingOpenaiRealtime0Detector) Valid() bool {
 	switch e {
-	case AgentConfigSettingsTurnTakingOpenaiRealtimeDetectorModel:
+	case AgentConfigSettingsTurnTakingOpenaiRealtime0DetectorModel:
 		return true
-	case AgentConfigSettingsTurnTakingOpenaiRealtimeDetectorRoark:
+	case AgentConfigSettingsTurnTakingOpenaiRealtime0DetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilter.
+const (
+	AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilterFar  AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilter = "far"
+	AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilterNear AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilter = "near"
+	AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilterNone AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilter = "none"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilter enum.
+func (e AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilter) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilterFar:
+		return true
+	case AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilterNear:
+		return true
+	case AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilterNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingOpenaiRealtime0Type.
+const (
+	AgentConfigSettingsTurnTakingOpenaiRealtime0TypePauses AgentConfigSettingsTurnTakingOpenaiRealtime0Type = "pauses"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingOpenaiRealtime0Type enum.
+func (e AgentConfigSettingsTurnTakingOpenaiRealtime0Type) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingOpenaiRealtime0TypePauses:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingOpenaiRealtime1Detector.
+const (
+	AgentConfigSettingsTurnTakingOpenaiRealtime1DetectorModel AgentConfigSettingsTurnTakingOpenaiRealtime1Detector = "model"
+	AgentConfigSettingsTurnTakingOpenaiRealtime1DetectorRoark AgentConfigSettingsTurnTakingOpenaiRealtime1Detector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingOpenaiRealtime1Detector enum.
+func (e AgentConfigSettingsTurnTakingOpenaiRealtime1Detector) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingOpenaiRealtime1DetectorModel:
+		return true
+	case AgentConfigSettingsTurnTakingOpenaiRealtime1DetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilter.
+const (
+	AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilterFar  AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilter = "far"
+	AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilterNear AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilter = "near"
+	AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilterNone AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilter = "none"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilter enum.
+func (e AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilter) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilterFar:
+		return true
+	case AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilterNear:
+		return true
+	case AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilterNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagerness.
+const (
+	AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagernessHigh   AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagerness = "high"
+	AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagernessLow    AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagerness = "low"
+	AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagernessMedium AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagerness enum.
+func (e AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagerness) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagernessHigh:
+		return true
+	case AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagernessLow:
+		return true
+	case AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingOpenaiRealtime1Type.
+const (
+	AgentConfigSettingsTurnTakingOpenaiRealtime1TypeMeaning AgentConfigSettingsTurnTakingOpenaiRealtime1Type = "meaning"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingOpenaiRealtime1Type enum.
+func (e AgentConfigSettingsTurnTakingOpenaiRealtime1Type) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingOpenaiRealtime1TypeMeaning:
 		return true
 	default:
 		return false
@@ -826,6 +1015,36 @@ func (e AgentConfigSettingsTurnTakingPhonicDetector) Valid() bool {
 	}
 }
 
+// Defines values for AgentConfigSettingsTurnTakingPhonicSpeechEagerness.
+const (
+	AgentConfigSettingsTurnTakingPhonicSpeechEagernessHigh     AgentConfigSettingsTurnTakingPhonicSpeechEagerness = "high"
+	AgentConfigSettingsTurnTakingPhonicSpeechEagernessLow      AgentConfigSettingsTurnTakingPhonicSpeechEagerness = "low"
+	AgentConfigSettingsTurnTakingPhonicSpeechEagernessLowest   AgentConfigSettingsTurnTakingPhonicSpeechEagerness = "lowest"
+	AgentConfigSettingsTurnTakingPhonicSpeechEagernessMeasured AgentConfigSettingsTurnTakingPhonicSpeechEagerness = "measured"
+	AgentConfigSettingsTurnTakingPhonicSpeechEagernessMedium   AgentConfigSettingsTurnTakingPhonicSpeechEagerness = "medium"
+	AgentConfigSettingsTurnTakingPhonicSpeechEagernessRelaxed  AgentConfigSettingsTurnTakingPhonicSpeechEagerness = "relaxed"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingPhonicSpeechEagerness enum.
+func (e AgentConfigSettingsTurnTakingPhonicSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingPhonicSpeechEagernessHigh:
+		return true
+	case AgentConfigSettingsTurnTakingPhonicSpeechEagernessLow:
+		return true
+	case AgentConfigSettingsTurnTakingPhonicSpeechEagernessLowest:
+		return true
+	case AgentConfigSettingsTurnTakingPhonicSpeechEagernessMeasured:
+		return true
+	case AgentConfigSettingsTurnTakingPhonicSpeechEagernessMedium:
+		return true
+	case AgentConfigSettingsTurnTakingPhonicSpeechEagernessRelaxed:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentConfigSettingsTurnTakingRimePrismDetector.
 const (
 	AgentConfigSettingsTurnTakingRimePrismDetectorModel AgentConfigSettingsTurnTakingRimePrismDetector = "model"
@@ -838,6 +1057,48 @@ func (e AgentConfigSettingsTurnTakingRimePrismDetector) Valid() bool {
 	case AgentConfigSettingsTurnTakingRimePrismDetectorModel:
 		return true
 	case AgentConfigSettingsTurnTakingRimePrismDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingRimePrismReplyOpener.
+const (
+	AgentConfigSettingsTurnTakingRimePrismReplyOpenerAuto AgentConfigSettingsTurnTakingRimePrismReplyOpener = "auto"
+	AgentConfigSettingsTurnTakingRimePrismReplyOpenerNone AgentConfigSettingsTurnTakingRimePrismReplyOpener = "none"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingRimePrismReplyOpener enum.
+func (e AgentConfigSettingsTurnTakingRimePrismReplyOpener) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingRimePrismReplyOpenerAuto:
+		return true
+	case AgentConfigSettingsTurnTakingRimePrismReplyOpenerNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsTurnTakingRimePrismSpeechEagerness.
+const (
+	AgentConfigSettingsTurnTakingRimePrismSpeechEagernessAuto   AgentConfigSettingsTurnTakingRimePrismSpeechEagerness = "auto"
+	AgentConfigSettingsTurnTakingRimePrismSpeechEagernessHigh   AgentConfigSettingsTurnTakingRimePrismSpeechEagerness = "high"
+	AgentConfigSettingsTurnTakingRimePrismSpeechEagernessLow    AgentConfigSettingsTurnTakingRimePrismSpeechEagerness = "low"
+	AgentConfigSettingsTurnTakingRimePrismSpeechEagernessMedium AgentConfigSettingsTurnTakingRimePrismSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingRimePrismSpeechEagerness enum.
+func (e AgentConfigSettingsTurnTakingRimePrismSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingRimePrismSpeechEagernessAuto:
+		return true
+	case AgentConfigSettingsTurnTakingRimePrismSpeechEagernessHigh:
+		return true
+	case AgentConfigSettingsTurnTakingRimePrismSpeechEagernessLow:
+		return true
+	case AgentConfigSettingsTurnTakingRimePrismSpeechEagernessMedium:
 		return true
 	default:
 		return false
@@ -862,6 +1123,30 @@ func (e AgentConfigSettingsTurnTakingSmallestHydraDetector) Valid() bool {
 	}
 }
 
+// Defines values for AgentConfigSettingsTurnTakingSonioxEndSooner.
+const (
+	AgentConfigSettingsTurnTakingSonioxEndSoonerLittle AgentConfigSettingsTurnTakingSonioxEndSooner = "little"
+	AgentConfigSettingsTurnTakingSonioxEndSoonerMore   AgentConfigSettingsTurnTakingSonioxEndSooner = "more"
+	AgentConfigSettingsTurnTakingSonioxEndSoonerMost   AgentConfigSettingsTurnTakingSonioxEndSooner = "most"
+	AgentConfigSettingsTurnTakingSonioxEndSoonerNone   AgentConfigSettingsTurnTakingSonioxEndSooner = "none"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsTurnTakingSonioxEndSooner enum.
+func (e AgentConfigSettingsTurnTakingSonioxEndSooner) Valid() bool {
+	switch e {
+	case AgentConfigSettingsTurnTakingSonioxEndSoonerLittle:
+		return true
+	case AgentConfigSettingsTurnTakingSonioxEndSoonerMore:
+		return true
+	case AgentConfigSettingsTurnTakingSonioxEndSoonerMost:
+		return true
+	case AgentConfigSettingsTurnTakingSonioxEndSoonerNone:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentConfigSettingsTurnTakingUltravoxDetector.
 const (
 	AgentConfigSettingsTurnTakingUltravoxDetectorModel AgentConfigSettingsTurnTakingUltravoxDetector = "model"
@@ -874,6 +1159,27 @@ func (e AgentConfigSettingsTurnTakingUltravoxDetector) Valid() bool {
 	case AgentConfigSettingsTurnTakingUltravoxDetectorModel:
 		return true
 	case AgentConfigSettingsTurnTakingUltravoxDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSettingsWhileToolRunsMode.
+const (
+	AgentConfigSettingsWhileToolRunsModeMODELDECIDES AgentConfigSettingsWhileToolRunsMode = "MODEL_DECIDES"
+	AgentConfigSettingsWhileToolRunsModeSAYNOTHING   AgentConfigSettingsWhileToolRunsMode = "SAY_NOTHING"
+	AgentConfigSettingsWhileToolRunsModeSPEAKTEXT    AgentConfigSettingsWhileToolRunsMode = "SPEAK_TEXT"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsWhileToolRunsMode enum.
+func (e AgentConfigSettingsWhileToolRunsMode) Valid() bool {
+	switch e {
+	case AgentConfigSettingsWhileToolRunsModeMODELDECIDES:
+		return true
+	case AgentConfigSettingsWhileToolRunsModeSAYNOTHING:
+		return true
+	case AgentConfigSettingsWhileToolRunsModeSPEAKTEXT:
 		return true
 	default:
 		return false
@@ -946,6 +1252,24 @@ func (e AgentConfigTtsProvider) Valid() bool {
 	case AgentConfigTtsProviderRIME:
 		return true
 	case AgentConfigTtsProviderSMALLEST:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentConfigSourceOrigin.
+const (
+	AgentConfigSourceOriginGIT           AgentConfigSourceOrigin = "GIT"
+	AgentConfigSourceOriginGITHUBACTIONS AgentConfigSourceOrigin = "GITHUB_ACTIONS"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSourceOrigin enum.
+func (e AgentConfigSourceOrigin) Valid() bool {
+	switch e {
+	case AgentConfigSourceOriginGIT:
+		return true
+	case AgentConfigSourceOriginGITHUBACTIONS:
 		return true
 	default:
 		return false
@@ -2064,6 +2388,7 @@ const (
 	AgentEndpointDetailResponseTypeKORE         AgentEndpointDetailResponseType = "KORE"
 	AgentEndpointDetailResponseTypeLIVEKIT      AgentEndpointDetailResponseType = "LIVEKIT"
 	AgentEndpointDetailResponseTypePHONE        AgentEndpointDetailResponseType = "PHONE"
+	AgentEndpointDetailResponseTypeROARKDEVICE  AgentEndpointDetailResponseType = "ROARK_DEVICE"
 	AgentEndpointDetailResponseTypeROARKWEBRTC  AgentEndpointDetailResponseType = "ROARK_WEBRTC"
 	AgentEndpointDetailResponseTypeSMALLWEBRTC  AgentEndpointDetailResponseType = "SMALL_WEBRTC"
 	AgentEndpointDetailResponseTypeWEBSOCKET    AgentEndpointDetailResponseType = "WEBSOCKET"
@@ -2084,6 +2409,8 @@ func (e AgentEndpointDetailResponseType) Valid() bool {
 		return true
 	case AgentEndpointDetailResponseTypePHONE:
 		return true
+	case AgentEndpointDetailResponseTypeROARKDEVICE:
+		return true
 	case AgentEndpointDetailResponseTypeROARKWEBRTC:
 		return true
 	case AgentEndpointDetailResponseTypeSMALLWEBRTC:
@@ -2103,6 +2430,7 @@ const (
 	AgentEndpointResponseTypeKORE         AgentEndpointResponseType = "KORE"
 	AgentEndpointResponseTypeLIVEKIT      AgentEndpointResponseType = "LIVEKIT"
 	AgentEndpointResponseTypePHONE        AgentEndpointResponseType = "PHONE"
+	AgentEndpointResponseTypeROARKDEVICE  AgentEndpointResponseType = "ROARK_DEVICE"
 	AgentEndpointResponseTypeROARKWEBRTC  AgentEndpointResponseType = "ROARK_WEBRTC"
 	AgentEndpointResponseTypeSMALLWEBRTC  AgentEndpointResponseType = "SMALL_WEBRTC"
 	AgentEndpointResponseTypeWEBSOCKET    AgentEndpointResponseType = "WEBSOCKET"
@@ -2122,6 +2450,8 @@ func (e AgentEndpointResponseType) Valid() bool {
 	case AgentEndpointResponseTypeLIVEKIT:
 		return true
 	case AgentEndpointResponseTypePHONE:
+		return true
+	case AgentEndpointResponseTypeROARKDEVICE:
 		return true
 	case AgentEndpointResponseTypeROARKWEBRTC:
 		return true
@@ -2353,6 +2683,27 @@ func (e AgentSettingsModalities) Valid() bool {
 	}
 }
 
+// Defines values for AgentSettingsTurnTakingAircapsSpeechEagerness.
+const (
+	AgentSettingsTurnTakingAircapsSpeechEagernessHigh   AgentSettingsTurnTakingAircapsSpeechEagerness = "high"
+	AgentSettingsTurnTakingAircapsSpeechEagernessLow    AgentSettingsTurnTakingAircapsSpeechEagerness = "low"
+	AgentSettingsTurnTakingAircapsSpeechEagernessMedium AgentSettingsTurnTakingAircapsSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingAircapsSpeechEagerness enum.
+func (e AgentSettingsTurnTakingAircapsSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingAircapsSpeechEagernessHigh:
+		return true
+	case AgentSettingsTurnTakingAircapsSpeechEagernessLow:
+		return true
+	case AgentSettingsTurnTakingAircapsSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentSettingsTurnTakingElevenRealtimeDetector.
 const (
 	AgentSettingsTurnTakingElevenRealtimeDetectorModel AgentSettingsTurnTakingElevenRealtimeDetector = "model"
@@ -2389,6 +2740,42 @@ func (e AgentSettingsTurnTakingGeminiLiveDetector) Valid() bool {
 	}
 }
 
+// Defines values for AgentSettingsTurnTakingGeminiLiveSpeechEagerness.
+const (
+	AgentSettingsTurnTakingGeminiLiveSpeechEagernessHigh AgentSettingsTurnTakingGeminiLiveSpeechEagerness = "high"
+	AgentSettingsTurnTakingGeminiLiveSpeechEagernessLow  AgentSettingsTurnTakingGeminiLiveSpeechEagerness = "low"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingGeminiLiveSpeechEagerness enum.
+func (e AgentSettingsTurnTakingGeminiLiveSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingGeminiLiveSpeechEagernessHigh:
+		return true
+	case AgentSettingsTurnTakingGeminiLiveSpeechEagernessLow:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingGeminiLiveSpeechPickup.
+const (
+	AgentSettingsTurnTakingGeminiLiveSpeechPickupClear  AgentSettingsTurnTakingGeminiLiveSpeechPickup = "clear"
+	AgentSettingsTurnTakingGeminiLiveSpeechPickupEasily AgentSettingsTurnTakingGeminiLiveSpeechPickup = "easily"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingGeminiLiveSpeechPickup enum.
+func (e AgentSettingsTurnTakingGeminiLiveSpeechPickup) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingGeminiLiveSpeechPickupClear:
+		return true
+	case AgentSettingsTurnTakingGeminiLiveSpeechPickupEasily:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentSettingsTurnTakingGrokVoiceDetector.
 const (
 	AgentSettingsTurnTakingGrokVoiceDetectorModel AgentSettingsTurnTakingGrokVoiceDetector = "model"
@@ -2419,6 +2806,27 @@ func (e AgentSettingsTurnTakingNovaSonicDetector) Valid() bool {
 	case AgentSettingsTurnTakingNovaSonicDetectorModel:
 		return true
 	case AgentSettingsTurnTakingNovaSonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingNovaSonicSpeechEagerness.
+const (
+	AgentSettingsTurnTakingNovaSonicSpeechEagernessHigh   AgentSettingsTurnTakingNovaSonicSpeechEagerness = "high"
+	AgentSettingsTurnTakingNovaSonicSpeechEagernessLow    AgentSettingsTurnTakingNovaSonicSpeechEagerness = "low"
+	AgentSettingsTurnTakingNovaSonicSpeechEagernessMedium AgentSettingsTurnTakingNovaSonicSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingNovaSonicSpeechEagerness enum.
+func (e AgentSettingsTurnTakingNovaSonicSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingNovaSonicSpeechEagernessHigh:
+		return true
+	case AgentSettingsTurnTakingNovaSonicSpeechEagernessLow:
+		return true
+	case AgentSettingsTurnTakingNovaSonicSpeechEagernessMedium:
 		return true
 	default:
 		return false
@@ -2464,18 +2872,129 @@ func (e AgentSettingsTurnTakingOpenaiLiveSpeechEagerness) Valid() bool {
 	}
 }
 
-// Defines values for AgentSettingsTurnTakingOpenaiRealtimeDetector.
+// Defines values for AgentSettingsTurnTakingOpenaiRealtime0Detector.
 const (
-	AgentSettingsTurnTakingOpenaiRealtimeDetectorModel AgentSettingsTurnTakingOpenaiRealtimeDetector = "model"
-	AgentSettingsTurnTakingOpenaiRealtimeDetectorRoark AgentSettingsTurnTakingOpenaiRealtimeDetector = "roark"
+	AgentSettingsTurnTakingOpenaiRealtime0DetectorModel AgentSettingsTurnTakingOpenaiRealtime0Detector = "model"
+	AgentSettingsTurnTakingOpenaiRealtime0DetectorRoark AgentSettingsTurnTakingOpenaiRealtime0Detector = "roark"
 )
 
-// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingOpenaiRealtimeDetector enum.
-func (e AgentSettingsTurnTakingOpenaiRealtimeDetector) Valid() bool {
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingOpenaiRealtime0Detector enum.
+func (e AgentSettingsTurnTakingOpenaiRealtime0Detector) Valid() bool {
 	switch e {
-	case AgentSettingsTurnTakingOpenaiRealtimeDetectorModel:
+	case AgentSettingsTurnTakingOpenaiRealtime0DetectorModel:
 		return true
-	case AgentSettingsTurnTakingOpenaiRealtimeDetectorRoark:
+	case AgentSettingsTurnTakingOpenaiRealtime0DetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingOpenaiRealtime0NoiseFilter.
+const (
+	AgentSettingsTurnTakingOpenaiRealtime0NoiseFilterFar  AgentSettingsTurnTakingOpenaiRealtime0NoiseFilter = "far"
+	AgentSettingsTurnTakingOpenaiRealtime0NoiseFilterNear AgentSettingsTurnTakingOpenaiRealtime0NoiseFilter = "near"
+	AgentSettingsTurnTakingOpenaiRealtime0NoiseFilterNone AgentSettingsTurnTakingOpenaiRealtime0NoiseFilter = "none"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingOpenaiRealtime0NoiseFilter enum.
+func (e AgentSettingsTurnTakingOpenaiRealtime0NoiseFilter) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingOpenaiRealtime0NoiseFilterFar:
+		return true
+	case AgentSettingsTurnTakingOpenaiRealtime0NoiseFilterNear:
+		return true
+	case AgentSettingsTurnTakingOpenaiRealtime0NoiseFilterNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingOpenaiRealtime0Type.
+const (
+	AgentSettingsTurnTakingOpenaiRealtime0TypePauses AgentSettingsTurnTakingOpenaiRealtime0Type = "pauses"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingOpenaiRealtime0Type enum.
+func (e AgentSettingsTurnTakingOpenaiRealtime0Type) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingOpenaiRealtime0TypePauses:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingOpenaiRealtime1Detector.
+const (
+	AgentSettingsTurnTakingOpenaiRealtime1DetectorModel AgentSettingsTurnTakingOpenaiRealtime1Detector = "model"
+	AgentSettingsTurnTakingOpenaiRealtime1DetectorRoark AgentSettingsTurnTakingOpenaiRealtime1Detector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingOpenaiRealtime1Detector enum.
+func (e AgentSettingsTurnTakingOpenaiRealtime1Detector) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingOpenaiRealtime1DetectorModel:
+		return true
+	case AgentSettingsTurnTakingOpenaiRealtime1DetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingOpenaiRealtime1NoiseFilter.
+const (
+	AgentSettingsTurnTakingOpenaiRealtime1NoiseFilterFar  AgentSettingsTurnTakingOpenaiRealtime1NoiseFilter = "far"
+	AgentSettingsTurnTakingOpenaiRealtime1NoiseFilterNear AgentSettingsTurnTakingOpenaiRealtime1NoiseFilter = "near"
+	AgentSettingsTurnTakingOpenaiRealtime1NoiseFilterNone AgentSettingsTurnTakingOpenaiRealtime1NoiseFilter = "none"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingOpenaiRealtime1NoiseFilter enum.
+func (e AgentSettingsTurnTakingOpenaiRealtime1NoiseFilter) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingOpenaiRealtime1NoiseFilterFar:
+		return true
+	case AgentSettingsTurnTakingOpenaiRealtime1NoiseFilterNear:
+		return true
+	case AgentSettingsTurnTakingOpenaiRealtime1NoiseFilterNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingOpenaiRealtime1SpeechEagerness.
+const (
+	AgentSettingsTurnTakingOpenaiRealtime1SpeechEagernessHigh   AgentSettingsTurnTakingOpenaiRealtime1SpeechEagerness = "high"
+	AgentSettingsTurnTakingOpenaiRealtime1SpeechEagernessLow    AgentSettingsTurnTakingOpenaiRealtime1SpeechEagerness = "low"
+	AgentSettingsTurnTakingOpenaiRealtime1SpeechEagernessMedium AgentSettingsTurnTakingOpenaiRealtime1SpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingOpenaiRealtime1SpeechEagerness enum.
+func (e AgentSettingsTurnTakingOpenaiRealtime1SpeechEagerness) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingOpenaiRealtime1SpeechEagernessHigh:
+		return true
+	case AgentSettingsTurnTakingOpenaiRealtime1SpeechEagernessLow:
+		return true
+	case AgentSettingsTurnTakingOpenaiRealtime1SpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingOpenaiRealtime1Type.
+const (
+	AgentSettingsTurnTakingOpenaiRealtime1TypeMeaning AgentSettingsTurnTakingOpenaiRealtime1Type = "meaning"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingOpenaiRealtime1Type enum.
+func (e AgentSettingsTurnTakingOpenaiRealtime1Type) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingOpenaiRealtime1TypeMeaning:
 		return true
 	default:
 		return false
@@ -2500,6 +3019,36 @@ func (e AgentSettingsTurnTakingPhonicDetector) Valid() bool {
 	}
 }
 
+// Defines values for AgentSettingsTurnTakingPhonicSpeechEagerness.
+const (
+	AgentSettingsTurnTakingPhonicSpeechEagernessHigh     AgentSettingsTurnTakingPhonicSpeechEagerness = "high"
+	AgentSettingsTurnTakingPhonicSpeechEagernessLow      AgentSettingsTurnTakingPhonicSpeechEagerness = "low"
+	AgentSettingsTurnTakingPhonicSpeechEagernessLowest   AgentSettingsTurnTakingPhonicSpeechEagerness = "lowest"
+	AgentSettingsTurnTakingPhonicSpeechEagernessMeasured AgentSettingsTurnTakingPhonicSpeechEagerness = "measured"
+	AgentSettingsTurnTakingPhonicSpeechEagernessMedium   AgentSettingsTurnTakingPhonicSpeechEagerness = "medium"
+	AgentSettingsTurnTakingPhonicSpeechEagernessRelaxed  AgentSettingsTurnTakingPhonicSpeechEagerness = "relaxed"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingPhonicSpeechEagerness enum.
+func (e AgentSettingsTurnTakingPhonicSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingPhonicSpeechEagernessHigh:
+		return true
+	case AgentSettingsTurnTakingPhonicSpeechEagernessLow:
+		return true
+	case AgentSettingsTurnTakingPhonicSpeechEagernessLowest:
+		return true
+	case AgentSettingsTurnTakingPhonicSpeechEagernessMeasured:
+		return true
+	case AgentSettingsTurnTakingPhonicSpeechEagernessMedium:
+		return true
+	case AgentSettingsTurnTakingPhonicSpeechEagernessRelaxed:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentSettingsTurnTakingRimePrismDetector.
 const (
 	AgentSettingsTurnTakingRimePrismDetectorModel AgentSettingsTurnTakingRimePrismDetector = "model"
@@ -2512,6 +3061,48 @@ func (e AgentSettingsTurnTakingRimePrismDetector) Valid() bool {
 	case AgentSettingsTurnTakingRimePrismDetectorModel:
 		return true
 	case AgentSettingsTurnTakingRimePrismDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingRimePrismReplyOpener.
+const (
+	AgentSettingsTurnTakingRimePrismReplyOpenerAuto AgentSettingsTurnTakingRimePrismReplyOpener = "auto"
+	AgentSettingsTurnTakingRimePrismReplyOpenerNone AgentSettingsTurnTakingRimePrismReplyOpener = "none"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingRimePrismReplyOpener enum.
+func (e AgentSettingsTurnTakingRimePrismReplyOpener) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingRimePrismReplyOpenerAuto:
+		return true
+	case AgentSettingsTurnTakingRimePrismReplyOpenerNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsTurnTakingRimePrismSpeechEagerness.
+const (
+	AgentSettingsTurnTakingRimePrismSpeechEagernessAuto   AgentSettingsTurnTakingRimePrismSpeechEagerness = "auto"
+	AgentSettingsTurnTakingRimePrismSpeechEagernessHigh   AgentSettingsTurnTakingRimePrismSpeechEagerness = "high"
+	AgentSettingsTurnTakingRimePrismSpeechEagernessLow    AgentSettingsTurnTakingRimePrismSpeechEagerness = "low"
+	AgentSettingsTurnTakingRimePrismSpeechEagernessMedium AgentSettingsTurnTakingRimePrismSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingRimePrismSpeechEagerness enum.
+func (e AgentSettingsTurnTakingRimePrismSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingRimePrismSpeechEagernessAuto:
+		return true
+	case AgentSettingsTurnTakingRimePrismSpeechEagernessHigh:
+		return true
+	case AgentSettingsTurnTakingRimePrismSpeechEagernessLow:
+		return true
+	case AgentSettingsTurnTakingRimePrismSpeechEagernessMedium:
 		return true
 	default:
 		return false
@@ -2536,6 +3127,30 @@ func (e AgentSettingsTurnTakingSmallestHydraDetector) Valid() bool {
 	}
 }
 
+// Defines values for AgentSettingsTurnTakingSonioxEndSooner.
+const (
+	AgentSettingsTurnTakingSonioxEndSoonerLittle AgentSettingsTurnTakingSonioxEndSooner = "little"
+	AgentSettingsTurnTakingSonioxEndSoonerMore   AgentSettingsTurnTakingSonioxEndSooner = "more"
+	AgentSettingsTurnTakingSonioxEndSoonerMost   AgentSettingsTurnTakingSonioxEndSooner = "most"
+	AgentSettingsTurnTakingSonioxEndSoonerNone   AgentSettingsTurnTakingSonioxEndSooner = "none"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsTurnTakingSonioxEndSooner enum.
+func (e AgentSettingsTurnTakingSonioxEndSooner) Valid() bool {
+	switch e {
+	case AgentSettingsTurnTakingSonioxEndSoonerLittle:
+		return true
+	case AgentSettingsTurnTakingSonioxEndSoonerMore:
+		return true
+	case AgentSettingsTurnTakingSonioxEndSoonerMost:
+		return true
+	case AgentSettingsTurnTakingSonioxEndSoonerNone:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentSettingsTurnTakingUltravoxDetector.
 const (
 	AgentSettingsTurnTakingUltravoxDetectorModel AgentSettingsTurnTakingUltravoxDetector = "model"
@@ -2548,6 +3163,27 @@ func (e AgentSettingsTurnTakingUltravoxDetector) Valid() bool {
 	case AgentSettingsTurnTakingUltravoxDetectorModel:
 		return true
 	case AgentSettingsTurnTakingUltravoxDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsWhileToolRunsMode.
+const (
+	AgentSettingsWhileToolRunsModeMODELDECIDES AgentSettingsWhileToolRunsMode = "MODEL_DECIDES"
+	AgentSettingsWhileToolRunsModeSAYNOTHING   AgentSettingsWhileToolRunsMode = "SAY_NOTHING"
+	AgentSettingsWhileToolRunsModeSPEAKTEXT    AgentSettingsWhileToolRunsMode = "SPEAK_TEXT"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsWhileToolRunsMode enum.
+func (e AgentSettingsWhileToolRunsMode) Valid() bool {
+	switch e {
+	case AgentSettingsWhileToolRunsModeMODELDECIDES:
+		return true
+	case AgentSettingsWhileToolRunsModeSAYNOTHING:
+		return true
+	case AgentSettingsWhileToolRunsModeSPEAKTEXT:
 		return true
 	default:
 		return false
@@ -3112,6 +3748,27 @@ func (e AgentVersionResponseStatus) Valid() bool {
 	}
 }
 
+// Defines values for AgentVersionResponseTurnTakingAircapsSpeechEagerness.
+const (
+	AgentVersionResponseTurnTakingAircapsSpeechEagernessHigh   AgentVersionResponseTurnTakingAircapsSpeechEagerness = "high"
+	AgentVersionResponseTurnTakingAircapsSpeechEagernessLow    AgentVersionResponseTurnTakingAircapsSpeechEagerness = "low"
+	AgentVersionResponseTurnTakingAircapsSpeechEagernessMedium AgentVersionResponseTurnTakingAircapsSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingAircapsSpeechEagerness enum.
+func (e AgentVersionResponseTurnTakingAircapsSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingAircapsSpeechEagernessHigh:
+		return true
+	case AgentVersionResponseTurnTakingAircapsSpeechEagernessLow:
+		return true
+	case AgentVersionResponseTurnTakingAircapsSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentVersionResponseTurnTakingElevenRealtimeDetector.
 const (
 	AgentVersionResponseTurnTakingElevenRealtimeDetectorModel AgentVersionResponseTurnTakingElevenRealtimeDetector = "model"
@@ -3148,6 +3805,42 @@ func (e AgentVersionResponseTurnTakingGeminiLiveDetector) Valid() bool {
 	}
 }
 
+// Defines values for AgentVersionResponseTurnTakingGeminiLiveSpeechEagerness.
+const (
+	AgentVersionResponseTurnTakingGeminiLiveSpeechEagernessHigh AgentVersionResponseTurnTakingGeminiLiveSpeechEagerness = "high"
+	AgentVersionResponseTurnTakingGeminiLiveSpeechEagernessLow  AgentVersionResponseTurnTakingGeminiLiveSpeechEagerness = "low"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingGeminiLiveSpeechEagerness enum.
+func (e AgentVersionResponseTurnTakingGeminiLiveSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingGeminiLiveSpeechEagernessHigh:
+		return true
+	case AgentVersionResponseTurnTakingGeminiLiveSpeechEagernessLow:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingGeminiLiveSpeechPickup.
+const (
+	AgentVersionResponseTurnTakingGeminiLiveSpeechPickupClear  AgentVersionResponseTurnTakingGeminiLiveSpeechPickup = "clear"
+	AgentVersionResponseTurnTakingGeminiLiveSpeechPickupEasily AgentVersionResponseTurnTakingGeminiLiveSpeechPickup = "easily"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingGeminiLiveSpeechPickup enum.
+func (e AgentVersionResponseTurnTakingGeminiLiveSpeechPickup) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingGeminiLiveSpeechPickupClear:
+		return true
+	case AgentVersionResponseTurnTakingGeminiLiveSpeechPickupEasily:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentVersionResponseTurnTakingGrokVoiceDetector.
 const (
 	AgentVersionResponseTurnTakingGrokVoiceDetectorModel AgentVersionResponseTurnTakingGrokVoiceDetector = "model"
@@ -3178,6 +3871,27 @@ func (e AgentVersionResponseTurnTakingNovaSonicDetector) Valid() bool {
 	case AgentVersionResponseTurnTakingNovaSonicDetectorModel:
 		return true
 	case AgentVersionResponseTurnTakingNovaSonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingNovaSonicSpeechEagerness.
+const (
+	AgentVersionResponseTurnTakingNovaSonicSpeechEagernessHigh   AgentVersionResponseTurnTakingNovaSonicSpeechEagerness = "high"
+	AgentVersionResponseTurnTakingNovaSonicSpeechEagernessLow    AgentVersionResponseTurnTakingNovaSonicSpeechEagerness = "low"
+	AgentVersionResponseTurnTakingNovaSonicSpeechEagernessMedium AgentVersionResponseTurnTakingNovaSonicSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingNovaSonicSpeechEagerness enum.
+func (e AgentVersionResponseTurnTakingNovaSonicSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingNovaSonicSpeechEagernessHigh:
+		return true
+	case AgentVersionResponseTurnTakingNovaSonicSpeechEagernessLow:
+		return true
+	case AgentVersionResponseTurnTakingNovaSonicSpeechEagernessMedium:
 		return true
 	default:
 		return false
@@ -3223,18 +3937,129 @@ func (e AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness) Valid() bool {
 	}
 }
 
-// Defines values for AgentVersionResponseTurnTakingOpenaiRealtimeDetector.
+// Defines values for AgentVersionResponseTurnTakingOpenaiRealtime0Detector.
 const (
-	AgentVersionResponseTurnTakingOpenaiRealtimeDetectorModel AgentVersionResponseTurnTakingOpenaiRealtimeDetector = "model"
-	AgentVersionResponseTurnTakingOpenaiRealtimeDetectorRoark AgentVersionResponseTurnTakingOpenaiRealtimeDetector = "roark"
+	AgentVersionResponseTurnTakingOpenaiRealtime0DetectorModel AgentVersionResponseTurnTakingOpenaiRealtime0Detector = "model"
+	AgentVersionResponseTurnTakingOpenaiRealtime0DetectorRoark AgentVersionResponseTurnTakingOpenaiRealtime0Detector = "roark"
 )
 
-// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingOpenaiRealtimeDetector enum.
-func (e AgentVersionResponseTurnTakingOpenaiRealtimeDetector) Valid() bool {
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingOpenaiRealtime0Detector enum.
+func (e AgentVersionResponseTurnTakingOpenaiRealtime0Detector) Valid() bool {
 	switch e {
-	case AgentVersionResponseTurnTakingOpenaiRealtimeDetectorModel:
+	case AgentVersionResponseTurnTakingOpenaiRealtime0DetectorModel:
 		return true
-	case AgentVersionResponseTurnTakingOpenaiRealtimeDetectorRoark:
+	case AgentVersionResponseTurnTakingOpenaiRealtime0DetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilter.
+const (
+	AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilterFar  AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilter = "far"
+	AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilterNear AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilter = "near"
+	AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilterNone AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilter = "none"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilter enum.
+func (e AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilter) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilterFar:
+		return true
+	case AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilterNear:
+		return true
+	case AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilterNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingOpenaiRealtime0Type.
+const (
+	AgentVersionResponseTurnTakingOpenaiRealtime0TypePauses AgentVersionResponseTurnTakingOpenaiRealtime0Type = "pauses"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingOpenaiRealtime0Type enum.
+func (e AgentVersionResponseTurnTakingOpenaiRealtime0Type) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingOpenaiRealtime0TypePauses:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingOpenaiRealtime1Detector.
+const (
+	AgentVersionResponseTurnTakingOpenaiRealtime1DetectorModel AgentVersionResponseTurnTakingOpenaiRealtime1Detector = "model"
+	AgentVersionResponseTurnTakingOpenaiRealtime1DetectorRoark AgentVersionResponseTurnTakingOpenaiRealtime1Detector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingOpenaiRealtime1Detector enum.
+func (e AgentVersionResponseTurnTakingOpenaiRealtime1Detector) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingOpenaiRealtime1DetectorModel:
+		return true
+	case AgentVersionResponseTurnTakingOpenaiRealtime1DetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilter.
+const (
+	AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilterFar  AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilter = "far"
+	AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilterNear AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilter = "near"
+	AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilterNone AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilter = "none"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilter enum.
+func (e AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilter) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilterFar:
+		return true
+	case AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilterNear:
+		return true
+	case AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilterNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagerness.
+const (
+	AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagernessHigh   AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagerness = "high"
+	AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagernessLow    AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagerness = "low"
+	AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagernessMedium AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagerness enum.
+func (e AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagerness) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagernessHigh:
+		return true
+	case AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagernessLow:
+		return true
+	case AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingOpenaiRealtime1Type.
+const (
+	AgentVersionResponseTurnTakingOpenaiRealtime1TypeMeaning AgentVersionResponseTurnTakingOpenaiRealtime1Type = "meaning"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingOpenaiRealtime1Type enum.
+func (e AgentVersionResponseTurnTakingOpenaiRealtime1Type) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingOpenaiRealtime1TypeMeaning:
 		return true
 	default:
 		return false
@@ -3259,6 +4084,36 @@ func (e AgentVersionResponseTurnTakingPhonicDetector) Valid() bool {
 	}
 }
 
+// Defines values for AgentVersionResponseTurnTakingPhonicSpeechEagerness.
+const (
+	AgentVersionResponseTurnTakingPhonicSpeechEagernessHigh     AgentVersionResponseTurnTakingPhonicSpeechEagerness = "high"
+	AgentVersionResponseTurnTakingPhonicSpeechEagernessLow      AgentVersionResponseTurnTakingPhonicSpeechEagerness = "low"
+	AgentVersionResponseTurnTakingPhonicSpeechEagernessLowest   AgentVersionResponseTurnTakingPhonicSpeechEagerness = "lowest"
+	AgentVersionResponseTurnTakingPhonicSpeechEagernessMeasured AgentVersionResponseTurnTakingPhonicSpeechEagerness = "measured"
+	AgentVersionResponseTurnTakingPhonicSpeechEagernessMedium   AgentVersionResponseTurnTakingPhonicSpeechEagerness = "medium"
+	AgentVersionResponseTurnTakingPhonicSpeechEagernessRelaxed  AgentVersionResponseTurnTakingPhonicSpeechEagerness = "relaxed"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingPhonicSpeechEagerness enum.
+func (e AgentVersionResponseTurnTakingPhonicSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingPhonicSpeechEagernessHigh:
+		return true
+	case AgentVersionResponseTurnTakingPhonicSpeechEagernessLow:
+		return true
+	case AgentVersionResponseTurnTakingPhonicSpeechEagernessLowest:
+		return true
+	case AgentVersionResponseTurnTakingPhonicSpeechEagernessMeasured:
+		return true
+	case AgentVersionResponseTurnTakingPhonicSpeechEagernessMedium:
+		return true
+	case AgentVersionResponseTurnTakingPhonicSpeechEagernessRelaxed:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentVersionResponseTurnTakingRimePrismDetector.
 const (
 	AgentVersionResponseTurnTakingRimePrismDetectorModel AgentVersionResponseTurnTakingRimePrismDetector = "model"
@@ -3277,6 +4132,48 @@ func (e AgentVersionResponseTurnTakingRimePrismDetector) Valid() bool {
 	}
 }
 
+// Defines values for AgentVersionResponseTurnTakingRimePrismReplyOpener.
+const (
+	AgentVersionResponseTurnTakingRimePrismReplyOpenerAuto AgentVersionResponseTurnTakingRimePrismReplyOpener = "auto"
+	AgentVersionResponseTurnTakingRimePrismReplyOpenerNone AgentVersionResponseTurnTakingRimePrismReplyOpener = "none"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingRimePrismReplyOpener enum.
+func (e AgentVersionResponseTurnTakingRimePrismReplyOpener) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingRimePrismReplyOpenerAuto:
+		return true
+	case AgentVersionResponseTurnTakingRimePrismReplyOpenerNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingRimePrismSpeechEagerness.
+const (
+	AgentVersionResponseTurnTakingRimePrismSpeechEagernessAuto   AgentVersionResponseTurnTakingRimePrismSpeechEagerness = "auto"
+	AgentVersionResponseTurnTakingRimePrismSpeechEagernessHigh   AgentVersionResponseTurnTakingRimePrismSpeechEagerness = "high"
+	AgentVersionResponseTurnTakingRimePrismSpeechEagernessLow    AgentVersionResponseTurnTakingRimePrismSpeechEagerness = "low"
+	AgentVersionResponseTurnTakingRimePrismSpeechEagernessMedium AgentVersionResponseTurnTakingRimePrismSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingRimePrismSpeechEagerness enum.
+func (e AgentVersionResponseTurnTakingRimePrismSpeechEagerness) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingRimePrismSpeechEagernessAuto:
+		return true
+	case AgentVersionResponseTurnTakingRimePrismSpeechEagernessHigh:
+		return true
+	case AgentVersionResponseTurnTakingRimePrismSpeechEagernessLow:
+		return true
+	case AgentVersionResponseTurnTakingRimePrismSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentVersionResponseTurnTakingSmallestHydraDetector.
 const (
 	AgentVersionResponseTurnTakingSmallestHydraDetectorModel AgentVersionResponseTurnTakingSmallestHydraDetector = "model"
@@ -3289,6 +4186,30 @@ func (e AgentVersionResponseTurnTakingSmallestHydraDetector) Valid() bool {
 	case AgentVersionResponseTurnTakingSmallestHydraDetectorModel:
 		return true
 	case AgentVersionResponseTurnTakingSmallestHydraDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseTurnTakingSonioxEndSooner.
+const (
+	AgentVersionResponseTurnTakingSonioxEndSoonerLittle AgentVersionResponseTurnTakingSonioxEndSooner = "little"
+	AgentVersionResponseTurnTakingSonioxEndSoonerMore   AgentVersionResponseTurnTakingSonioxEndSooner = "more"
+	AgentVersionResponseTurnTakingSonioxEndSoonerMost   AgentVersionResponseTurnTakingSonioxEndSooner = "most"
+	AgentVersionResponseTurnTakingSonioxEndSoonerNone   AgentVersionResponseTurnTakingSonioxEndSooner = "none"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseTurnTakingSonioxEndSooner enum.
+func (e AgentVersionResponseTurnTakingSonioxEndSooner) Valid() bool {
+	switch e {
+	case AgentVersionResponseTurnTakingSonioxEndSoonerLittle:
+		return true
+	case AgentVersionResponseTurnTakingSonioxEndSoonerMore:
+		return true
+	case AgentVersionResponseTurnTakingSonioxEndSoonerMost:
+		return true
+	case AgentVersionResponseTurnTakingSonioxEndSoonerNone:
 		return true
 	default:
 		return false
@@ -3367,6 +4288,27 @@ func (e AgentVersionResponseTurnTakingInUse) Valid() bool {
 	case AgentVersionResponseTurnTakingInUseSpeechmaticsAgent:
 		return true
 	case AgentVersionResponseTurnTakingInUseUltravox:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseWhileToolRunsMode.
+const (
+	AgentVersionResponseWhileToolRunsModeMODELDECIDES AgentVersionResponseWhileToolRunsMode = "MODEL_DECIDES"
+	AgentVersionResponseWhileToolRunsModeSAYNOTHING   AgentVersionResponseWhileToolRunsMode = "SAY_NOTHING"
+	AgentVersionResponseWhileToolRunsModeSPEAKTEXT    AgentVersionResponseWhileToolRunsMode = "SPEAK_TEXT"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseWhileToolRunsMode enum.
+func (e AgentVersionResponseWhileToolRunsMode) Valid() bool {
+	switch e {
+	case AgentVersionResponseWhileToolRunsModeMODELDECIDES:
+		return true
+	case AgentVersionResponseWhileToolRunsModeSAYNOTHING:
+		return true
+	case AgentVersionResponseWhileToolRunsModeSPEAKTEXT:
 		return true
 	default:
 		return false
@@ -5068,6 +6010,30 @@ func (e AutoOptimizationRoundStatus) Valid() bool {
 	}
 }
 
+// Defines values for AutoimproveJobConfigOutcome.
+const (
+	AutoimproveJobConfigOutcomeLIVEASTESTED    AutoimproveJobConfigOutcome = "LIVE_AS_TESTED"
+	AutoimproveJobConfigOutcomeLIVEWITHCHANGES AutoimproveJobConfigOutcome = "LIVE_WITH_CHANGES"
+	AutoimproveJobConfigOutcomeOUTOFDATE       AutoimproveJobConfigOutcome = "OUT_OF_DATE"
+	AutoimproveJobConfigOutcomeUNDONE          AutoimproveJobConfigOutcome = "UNDONE"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveJobConfigOutcome enum.
+func (e AutoimproveJobConfigOutcome) Valid() bool {
+	switch e {
+	case AutoimproveJobConfigOutcomeLIVEASTESTED:
+		return true
+	case AutoimproveJobConfigOutcomeLIVEWITHCHANGES:
+		return true
+	case AutoimproveJobConfigOutcomeOUTOFDATE:
+		return true
+	case AutoimproveJobConfigOutcomeUNDONE:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AutoimproveJobDismissReason.
 const (
 	AutoimproveJobDismissReasonFIXISWRONG      AutoimproveJobDismissReason = "FIX_IS_WRONG"
@@ -5203,6 +6169,72 @@ func (e AutoimproveJobTrigger) Valid() bool {
 	case AutoimproveJobTriggerRUNTHRESHOLDFAILED:
 		return true
 	case AutoimproveJobTriggerUSER:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoimproveJobDetailConfigChangeFilesAction.
+const (
+	AutoimproveJobDetailConfigChangeFilesActionINSERT  AutoimproveJobDetailConfigChangeFilesAction = "INSERT"
+	AutoimproveJobDetailConfigChangeFilesActionREMOVE  AutoimproveJobDetailConfigChangeFilesAction = "REMOVE"
+	AutoimproveJobDetailConfigChangeFilesActionREPLACE AutoimproveJobDetailConfigChangeFilesAction = "REPLACE"
+	AutoimproveJobDetailConfigChangeFilesActionSET     AutoimproveJobDetailConfigChangeFilesAction = "SET"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveJobDetailConfigChangeFilesAction enum.
+func (e AutoimproveJobDetailConfigChangeFilesAction) Valid() bool {
+	switch e {
+	case AutoimproveJobDetailConfigChangeFilesActionINSERT:
+		return true
+	case AutoimproveJobDetailConfigChangeFilesActionREMOVE:
+		return true
+	case AutoimproveJobDetailConfigChangeFilesActionREPLACE:
+		return true
+	case AutoimproveJobDetailConfigChangeFilesActionSET:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoimproveJobDetailConfigChangePurpose.
+const (
+	AutoimproveJobDetailConfigChangePurposeAPPLY AutoimproveJobDetailConfigChangePurpose = "APPLY"
+	AutoimproveJobDetailConfigChangePurposeUNDO  AutoimproveJobDetailConfigChangePurpose = "UNDO"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveJobDetailConfigChangePurpose enum.
+func (e AutoimproveJobDetailConfigChangePurpose) Valid() bool {
+	switch e {
+	case AutoimproveJobDetailConfigChangePurposeAPPLY:
+		return true
+	case AutoimproveJobDetailConfigChangePurposeUNDO:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AutoimproveJobDetailConfigOutcome.
+const (
+	AutoimproveJobDetailConfigOutcomeLIVEASTESTED    AutoimproveJobDetailConfigOutcome = "LIVE_AS_TESTED"
+	AutoimproveJobDetailConfigOutcomeLIVEWITHCHANGES AutoimproveJobDetailConfigOutcome = "LIVE_WITH_CHANGES"
+	AutoimproveJobDetailConfigOutcomeOUTOFDATE       AutoimproveJobDetailConfigOutcome = "OUT_OF_DATE"
+	AutoimproveJobDetailConfigOutcomeUNDONE          AutoimproveJobDetailConfigOutcome = "UNDONE"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveJobDetailConfigOutcome enum.
+func (e AutoimproveJobDetailConfigOutcome) Valid() bool {
+	switch e {
+	case AutoimproveJobDetailConfigOutcomeLIVEASTESTED:
+		return true
+	case AutoimproveJobDetailConfigOutcomeLIVEWITHCHANGES:
+		return true
+	case AutoimproveJobDetailConfigOutcomeOUTOFDATE:
+		return true
+	case AutoimproveJobDetailConfigOutcomeUNDONE:
 		return true
 	default:
 		return false
@@ -7129,6 +8161,24 @@ func (e ConfigOffScriptThen) Valid() bool {
 	case ConfigOffScriptThenHANGUPINVALIDATE:
 		return true
 	case ConfigOffScriptThenMOVEON:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ConfigSourceOrigin.
+const (
+	ConfigSourceOriginGIT           ConfigSourceOrigin = "GIT"
+	ConfigSourceOriginGITHUBACTIONS ConfigSourceOrigin = "GITHUB_ACTIONS"
+)
+
+// Valid indicates whether the value is a known member of the ConfigSourceOrigin enum.
+func (e ConfigSourceOrigin) Valid() bool {
+	switch e {
+	case ConfigSourceOriginGIT:
+		return true
+	case ConfigSourceOriginGITHUBACTIONS:
 		return true
 	default:
 		return false
@@ -31234,6 +32284,27 @@ func (e UpdateAgentDraftInputSettingsSubAgentsModelConfigs1Type) Valid() bool {
 	}
 }
 
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagerness.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagernessHigh   UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagerness = "high"
+	UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagernessLow    UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagerness = "low"
+	UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagernessMedium UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagerness enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagerness) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagernessHigh:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagernessLow:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector.
 const (
 	UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetectorModel UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector = "model"
@@ -31270,6 +32341,42 @@ func (e UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector) Valid() bool 
 	}
 }
 
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechEagerness.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechEagernessHigh UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechEagerness = "high"
+	UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechEagernessLow  UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechEagerness = "low"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechEagerness enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechEagerness) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechEagernessHigh:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechEagernessLow:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechPickup.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechPickupClear  UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechPickup = "clear"
+	UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechPickupEasily UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechPickup = "easily"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechPickup enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechPickup) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechPickupClear:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechPickupEasily:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector.
 const (
 	UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetectorModel UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector = "model"
@@ -31300,6 +32407,27 @@ func (e UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector) Valid() bool {
 	case UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetectorModel:
 		return true
 	case UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagerness.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagernessHigh   UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagerness = "high"
+	UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagernessLow    UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagerness = "low"
+	UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagernessMedium UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagerness enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagerness) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagernessHigh:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagernessLow:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagernessMedium:
 		return true
 	default:
 		return false
@@ -31345,18 +32473,129 @@ func (e UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness) Valid(
 	}
 }
 
-// Defines values for UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector.
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Detector.
 const (
-	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetectorModel UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector = "model"
-	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetectorRoark UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector = "roark"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0DetectorModel UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Detector = "model"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0DetectorRoark UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Detector = "roark"
 )
 
-// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector enum.
-func (e UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector) Valid() bool {
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Detector enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Detector) Valid() bool {
 	switch e {
-	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetectorModel:
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0DetectorModel:
 		return true
-	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetectorRoark:
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0DetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilter.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilterFar  UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilter = "far"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilterNear UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilter = "near"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilterNone UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilter = "none"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilter enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilter) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilterFar:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilterNear:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilterNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Type.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0TypePauses UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Type = "pauses"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Type enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Type) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0TypePauses:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Detector.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1DetectorModel UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Detector = "model"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1DetectorRoark UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Detector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Detector enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Detector) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1DetectorModel:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1DetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilter.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilterFar  UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilter = "far"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilterNear UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilter = "near"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilterNone UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilter = "none"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilter enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilter) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilterFar:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilterNear:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilterNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagerness.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagernessHigh   UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagerness = "high"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagernessLow    UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagerness = "low"
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagernessMedium UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagerness enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagerness) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagernessHigh:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagernessLow:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Type.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1TypeMeaning UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Type = "meaning"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Type enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Type) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1TypeMeaning:
 		return true
 	default:
 		return false
@@ -31381,6 +32620,36 @@ func (e UpdateAgentDraftInputSettingsTurnTakingPhonicDetector) Valid() bool {
 	}
 }
 
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagerness.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagernessHigh     UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagerness = "high"
+	UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagernessLow      UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagerness = "low"
+	UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagernessLowest   UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagerness = "lowest"
+	UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagernessMeasured UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagerness = "measured"
+	UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagernessMedium   UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagerness = "medium"
+	UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagernessRelaxed  UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagerness = "relaxed"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagerness enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagerness) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagernessHigh:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagernessLow:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagernessLowest:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagernessMeasured:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagernessMedium:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagernessRelaxed:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector.
 const (
 	UpdateAgentDraftInputSettingsTurnTakingRimePrismDetectorModel UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector = "model"
@@ -31393,6 +32662,48 @@ func (e UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector) Valid() bool {
 	case UpdateAgentDraftInputSettingsTurnTakingRimePrismDetectorModel:
 		return true
 	case UpdateAgentDraftInputSettingsTurnTakingRimePrismDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingRimePrismReplyOpener.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingRimePrismReplyOpenerAuto UpdateAgentDraftInputSettingsTurnTakingRimePrismReplyOpener = "auto"
+	UpdateAgentDraftInputSettingsTurnTakingRimePrismReplyOpenerNone UpdateAgentDraftInputSettingsTurnTakingRimePrismReplyOpener = "none"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingRimePrismReplyOpener enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingRimePrismReplyOpener) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingRimePrismReplyOpenerAuto:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingRimePrismReplyOpenerNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagerness.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagernessAuto   UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagerness = "auto"
+	UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagernessHigh   UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagerness = "high"
+	UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagernessLow    UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagerness = "low"
+	UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagernessMedium UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagerness enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagerness) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagernessAuto:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagernessHigh:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagernessLow:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagernessMedium:
 		return true
 	default:
 		return false
@@ -31417,6 +32728,30 @@ func (e UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetector) Valid() bo
 	}
 }
 
+// Defines values for UpdateAgentDraftInputSettingsTurnTakingSonioxEndSooner.
+const (
+	UpdateAgentDraftInputSettingsTurnTakingSonioxEndSoonerLittle UpdateAgentDraftInputSettingsTurnTakingSonioxEndSooner = "little"
+	UpdateAgentDraftInputSettingsTurnTakingSonioxEndSoonerMore   UpdateAgentDraftInputSettingsTurnTakingSonioxEndSooner = "more"
+	UpdateAgentDraftInputSettingsTurnTakingSonioxEndSoonerMost   UpdateAgentDraftInputSettingsTurnTakingSonioxEndSooner = "most"
+	UpdateAgentDraftInputSettingsTurnTakingSonioxEndSoonerNone   UpdateAgentDraftInputSettingsTurnTakingSonioxEndSooner = "none"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsTurnTakingSonioxEndSooner enum.
+func (e UpdateAgentDraftInputSettingsTurnTakingSonioxEndSooner) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsTurnTakingSonioxEndSoonerLittle:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingSonioxEndSoonerMore:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingSonioxEndSoonerMost:
+		return true
+	case UpdateAgentDraftInputSettingsTurnTakingSonioxEndSoonerNone:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector.
 const (
 	UpdateAgentDraftInputSettingsTurnTakingUltravoxDetectorModel UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector = "model"
@@ -31429,6 +32764,27 @@ func (e UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector) Valid() bool {
 	case UpdateAgentDraftInputSettingsTurnTakingUltravoxDetectorModel:
 		return true
 	case UpdateAgentDraftInputSettingsTurnTakingUltravoxDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsWhileToolRunsMode.
+const (
+	UpdateAgentDraftInputSettingsWhileToolRunsModeMODELDECIDES UpdateAgentDraftInputSettingsWhileToolRunsMode = "MODEL_DECIDES"
+	UpdateAgentDraftInputSettingsWhileToolRunsModeSAYNOTHING   UpdateAgentDraftInputSettingsWhileToolRunsMode = "SAY_NOTHING"
+	UpdateAgentDraftInputSettingsWhileToolRunsModeSPEAKTEXT    UpdateAgentDraftInputSettingsWhileToolRunsMode = "SPEAK_TEXT"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsWhileToolRunsMode enum.
+func (e UpdateAgentDraftInputSettingsWhileToolRunsMode) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsWhileToolRunsModeMODELDECIDES:
+		return true
+	case UpdateAgentDraftInputSettingsWhileToolRunsModeSAYNOTHING:
+		return true
+	case UpdateAgentDraftInputSettingsWhileToolRunsModeSPEAKTEXT:
 		return true
 	default:
 		return false
@@ -35377,6 +36733,27 @@ func (e PostV1AgentJSONBodySettingsSubAgentsModelConfigs1Type) Valid() bool {
 	}
 }
 
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagerness.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagernessHigh   PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagerness = "high"
+	PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagernessLow    PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagerness = "low"
+	PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagernessMedium PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagerness enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagerness) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagernessHigh:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagernessLow:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector.
 const (
 	PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetectorModel PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector = "model"
@@ -35413,6 +36790,42 @@ func (e PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector) Valid() bool {
 	}
 }
 
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechEagernessHigh PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness = "high"
+	PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechEagernessLow  PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness = "low"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechEagernessHigh:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechEagernessLow:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechPickup.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechPickupClear  PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechPickup = "clear"
+	PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechPickupEasily PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechPickup = "easily"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechPickup enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechPickup) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechPickupClear:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechPickupEasily:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector.
 const (
 	PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetectorModel PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector = "model"
@@ -35443,6 +36856,27 @@ func (e PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector) Valid() bool {
 	case PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetectorModel:
 		return true
 	case PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagerness.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagernessHigh   PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagerness = "high"
+	PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagernessLow    PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagerness = "low"
+	PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagernessMedium PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagerness enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagerness) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagernessHigh:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagernessLow:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagernessMedium:
 		return true
 	default:
 		return false
@@ -35488,18 +36922,129 @@ func (e PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness) Valid() 
 	}
 }
 
-// Defines values for PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector.
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Detector.
 const (
-	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetectorModel PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector = "model"
-	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetectorRoark PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector = "roark"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0DetectorModel PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Detector = "model"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0DetectorRoark PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Detector = "roark"
 )
 
-// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector enum.
-func (e PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector) Valid() bool {
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Detector enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Detector) Valid() bool {
 	switch e {
-	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetectorModel:
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0DetectorModel:
 		return true
-	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetectorRoark:
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0DetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilterFar  PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter = "far"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilterNear PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter = "near"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilterNone PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter = "none"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilterFar:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilterNear:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilterNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Type.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0TypePauses PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Type = "pauses"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Type enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Type) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0TypePauses:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Detector.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1DetectorModel PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Detector = "model"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1DetectorRoark PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Detector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Detector enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Detector) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1DetectorModel:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1DetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilterFar  PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter = "far"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilterNear PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter = "near"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilterNone PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter = "none"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilterFar:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilterNear:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilterNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagernessHigh   PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness = "high"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagernessLow    PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness = "low"
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagernessMedium PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagernessHigh:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagernessLow:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Type.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1TypeMeaning PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Type = "meaning"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Type enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Type) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1TypeMeaning:
 		return true
 	default:
 		return false
@@ -35524,6 +37069,36 @@ func (e PostV1AgentJSONBodySettingsTurnTakingPhonicDetector) Valid() bool {
 	}
 }
 
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagerness.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagernessHigh     PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagerness = "high"
+	PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagernessLow      PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagerness = "low"
+	PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagernessLowest   PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagerness = "lowest"
+	PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagernessMeasured PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagerness = "measured"
+	PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagernessMedium   PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagerness = "medium"
+	PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagernessRelaxed  PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagerness = "relaxed"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagerness enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagerness) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagernessHigh:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagernessLow:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagernessLowest:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagernessMeasured:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagernessMedium:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagernessRelaxed:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector.
 const (
 	PostV1AgentJSONBodySettingsTurnTakingRimePrismDetectorModel PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector = "model"
@@ -35536,6 +37111,48 @@ func (e PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector) Valid() bool {
 	case PostV1AgentJSONBodySettingsTurnTakingRimePrismDetectorModel:
 		return true
 	case PostV1AgentJSONBodySettingsTurnTakingRimePrismDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingRimePrismReplyOpener.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingRimePrismReplyOpenerAuto PostV1AgentJSONBodySettingsTurnTakingRimePrismReplyOpener = "auto"
+	PostV1AgentJSONBodySettingsTurnTakingRimePrismReplyOpenerNone PostV1AgentJSONBodySettingsTurnTakingRimePrismReplyOpener = "none"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingRimePrismReplyOpener enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingRimePrismReplyOpener) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingRimePrismReplyOpenerAuto:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingRimePrismReplyOpenerNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagerness.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagernessAuto   PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagerness = "auto"
+	PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagernessHigh   PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagerness = "high"
+	PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagernessLow    PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagerness = "low"
+	PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagernessMedium PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagerness enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagerness) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagernessAuto:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagernessHigh:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagernessLow:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagernessMedium:
 		return true
 	default:
 		return false
@@ -35560,6 +37177,30 @@ func (e PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetector) Valid() bool
 	}
 }
 
+// Defines values for PostV1AgentJSONBodySettingsTurnTakingSonioxEndSooner.
+const (
+	PostV1AgentJSONBodySettingsTurnTakingSonioxEndSoonerLittle PostV1AgentJSONBodySettingsTurnTakingSonioxEndSooner = "little"
+	PostV1AgentJSONBodySettingsTurnTakingSonioxEndSoonerMore   PostV1AgentJSONBodySettingsTurnTakingSonioxEndSooner = "more"
+	PostV1AgentJSONBodySettingsTurnTakingSonioxEndSoonerMost   PostV1AgentJSONBodySettingsTurnTakingSonioxEndSooner = "most"
+	PostV1AgentJSONBodySettingsTurnTakingSonioxEndSoonerNone   PostV1AgentJSONBodySettingsTurnTakingSonioxEndSooner = "none"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsTurnTakingSonioxEndSooner enum.
+func (e PostV1AgentJSONBodySettingsTurnTakingSonioxEndSooner) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsTurnTakingSonioxEndSoonerLittle:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingSonioxEndSoonerMore:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingSonioxEndSoonerMost:
+		return true
+	case PostV1AgentJSONBodySettingsTurnTakingSonioxEndSoonerNone:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector.
 const (
 	PostV1AgentJSONBodySettingsTurnTakingUltravoxDetectorModel PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector = "model"
@@ -35572,6 +37213,27 @@ func (e PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector) Valid() bool {
 	case PostV1AgentJSONBodySettingsTurnTakingUltravoxDetectorModel:
 		return true
 	case PostV1AgentJSONBodySettingsTurnTakingUltravoxDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1AgentJSONBodySettingsWhileToolRunsMode.
+const (
+	PostV1AgentJSONBodySettingsWhileToolRunsModeMODELDECIDES PostV1AgentJSONBodySettingsWhileToolRunsMode = "MODEL_DECIDES"
+	PostV1AgentJSONBodySettingsWhileToolRunsModeSAYNOTHING   PostV1AgentJSONBodySettingsWhileToolRunsMode = "SAY_NOTHING"
+	PostV1AgentJSONBodySettingsWhileToolRunsModeSPEAKTEXT    PostV1AgentJSONBodySettingsWhileToolRunsMode = "SPEAK_TEXT"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsWhileToolRunsMode enum.
+func (e PostV1AgentJSONBodySettingsWhileToolRunsMode) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsWhileToolRunsModeMODELDECIDES:
+		return true
+	case PostV1AgentJSONBodySettingsWhileToolRunsModeSAYNOTHING:
+		return true
+	case PostV1AgentJSONBodySettingsWhileToolRunsModeSPEAKTEXT:
 		return true
 	default:
 		return false
@@ -37384,6 +39046,27 @@ func (e PutV1AgentByAgentIdJSONBodySettingsSubAgentsModelConfigs1Type) Valid() b
 	}
 }
 
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagerness.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagernessHigh   PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagerness = "high"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagernessLow    PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagerness = "low"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagernessMedium PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagerness enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagerness) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagernessHigh:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagernessLow:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector.
 const (
 	PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector = "model"
@@ -37420,6 +39103,42 @@ func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector) Valid()
 	}
 }
 
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechEagernessHigh PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness = "high"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechEagernessLow  PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness = "low"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechEagernessHigh:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechEagernessLow:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechPickup.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechPickupClear  PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechPickup = "clear"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechPickupEasily PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechPickup = "easily"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechPickup enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechPickup) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechPickupClear:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechPickupEasily:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector.
 const (
 	PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector = "model"
@@ -37450,6 +39169,27 @@ func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector) Valid() 
 	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetectorModel:
 		return true
 	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagerness.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagernessHigh   PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagerness = "high"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagernessLow    PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagerness = "low"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagernessMedium PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagerness enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagerness) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagernessHigh:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagernessLow:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagernessMedium:
 		return true
 	default:
 		return false
@@ -37495,18 +39235,129 @@ func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness) 
 	}
 }
 
-// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector.
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Detector.
 const (
-	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector = "model"
-	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector = "roark"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0DetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Detector = "model"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0DetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Detector = "roark"
 )
 
-// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector enum.
-func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector) Valid() bool {
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Detector enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Detector) Valid() bool {
 	switch e {
-	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetectorModel:
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0DetectorModel:
 		return true
-	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetectorRoark:
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0DetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilterFar  PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter = "far"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilterNear PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter = "near"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilterNone PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter = "none"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilterFar:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilterNear:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilterNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Type.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0TypePauses PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Type = "pauses"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Type enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Type) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0TypePauses:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Detector.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1DetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Detector = "model"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1DetectorRoark PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Detector = "roark"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Detector enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Detector) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1DetectorModel:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1DetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilterFar  PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter = "far"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilterNear PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter = "near"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilterNone PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter = "none"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilterFar:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilterNear:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilterNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagernessHigh   PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness = "high"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagernessLow    PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness = "low"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagernessMedium PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagernessHigh:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagernessLow:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagernessMedium:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Type.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1TypeMeaning PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Type = "meaning"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Type enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Type) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1TypeMeaning:
 		return true
 	default:
 		return false
@@ -37531,6 +39382,36 @@ func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector) Valid() boo
 	}
 }
 
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagerness.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagernessHigh     PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagerness = "high"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagernessLow      PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagerness = "low"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagernessLowest   PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagerness = "lowest"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagernessMeasured PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagerness = "measured"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagernessMedium   PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagerness = "medium"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagernessRelaxed  PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagerness = "relaxed"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagerness enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagerness) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagernessHigh:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagernessLow:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagernessLowest:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagernessMeasured:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagernessMedium:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagernessRelaxed:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector.
 const (
 	PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector = "model"
@@ -37543,6 +39424,48 @@ func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector) Valid() 
 	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetectorModel:
 		return true
 	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismReplyOpener.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismReplyOpenerAuto PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismReplyOpener = "auto"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismReplyOpenerNone PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismReplyOpener = "none"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismReplyOpener enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismReplyOpener) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismReplyOpenerAuto:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismReplyOpenerNone:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagerness.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagernessAuto   PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagerness = "auto"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagernessHigh   PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagerness = "high"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagernessLow    PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagerness = "low"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagernessMedium PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagerness = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagerness enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagerness) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagernessAuto:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagernessHigh:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagernessLow:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagernessMedium:
 		return true
 	default:
 		return false
@@ -37567,6 +39490,30 @@ func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetector) Vali
 	}
 }
 
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSooner.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSoonerLittle PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSooner = "little"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSoonerMore   PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSooner = "more"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSoonerMost   PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSooner = "most"
+	PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSoonerNone   PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSooner = "none"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSooner enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSooner) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSoonerLittle:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSoonerMore:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSoonerMost:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSoonerNone:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector.
 const (
 	PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetectorModel PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector = "model"
@@ -37579,6 +39526,27 @@ func (e PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector) Valid() b
 	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetectorModel:
 		return true
 	case PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetectorRoark:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsMode.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsModeMODELDECIDES PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsMode = "MODEL_DECIDES"
+	PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsModeSAYNOTHING   PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsMode = "SAY_NOTHING"
+	PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsModeSPEAKTEXT    PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsMode = "SPEAK_TEXT"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsMode enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsMode) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsModeMODELDECIDES:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsModeSAYNOTHING:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsModeSPEAKTEXT:
 		return true
 	default:
 		return false
@@ -45606,32 +47574,53 @@ type AgentConfig struct {
 			Tools        *[]string                                           `json:"tools,omitempty"`
 		} `json:"subAgents,omitempty"`
 		TurnTaking *struct {
-			Aircaps        *map[string]interface{} `json:"aircaps,omitempty"`
-			DeepgramFlux   *map[string]interface{} `json:"deepgramFlux,omitempty"`
+			Aircaps *struct {
+				EndCertainty    *float64                                             `json:"endCertainty,omitempty"`
+				MaxSilenceSecs  *float64                                             `json:"maxSilenceSecs,omitempty"`
+				SpeechEagerness *AgentConfigSettingsTurnTakingAircapsSpeechEagerness `json:"speechEagerness,omitempty"`
+				SpeechLevel     *float64                                             `json:"speechLevel,omitempty"`
+				StopSecs        *float64                                             `json:"stopSecs,omitempty"`
+			} `json:"aircaps,omitempty"`
+			DeepgramFlux *struct {
+				EndCertainty   *float64 `json:"endCertainty,omitempty"`
+				MaxSilenceSecs *float64 `json:"maxSilenceSecs,omitempty"`
+			} `json:"deepgramFlux,omitempty"`
 			ElevenRealtime *struct {
 				Detector *AgentConfigSettingsTurnTakingElevenRealtimeDetector `json:"detector,omitempty"`
 			} `json:"elevenRealtime,omitempty"`
 			GeminiLive *struct {
-				Detector *AgentConfigSettingsTurnTakingGeminiLiveDetector `json:"detector,omitempty"`
+				Detector        *AgentConfigSettingsTurnTakingGeminiLiveDetector        `json:"detector,omitempty"`
+				PreSpeechSecs   *float64                                                `json:"preSpeechSecs,omitempty"`
+				SpeechEagerness *AgentConfigSettingsTurnTakingGeminiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
+				SpeechPickup    *AgentConfigSettingsTurnTakingGeminiLiveSpeechPickup    `json:"speechPickup,omitempty"`
+				StopSecs        *float64                                                `json:"stopSecs,omitempty"`
 			} `json:"geminiLive,omitempty"`
 			GrokVoice *struct {
 				Detector *AgentConfigSettingsTurnTakingGrokVoiceDetector `json:"detector,omitempty"`
 			} `json:"grokVoice,omitempty"`
 			NovaSonic *struct {
-				Detector *AgentConfigSettingsTurnTakingNovaSonicDetector `json:"detector,omitempty"`
+				Detector        *AgentConfigSettingsTurnTakingNovaSonicDetector        `json:"detector,omitempty"`
+				SpeechEagerness *AgentConfigSettingsTurnTakingNovaSonicSpeechEagerness `json:"speechEagerness,omitempty"`
 			} `json:"novaSonic,omitempty"`
 			OpenaiLive *struct {
 				Detector        *AgentConfigSettingsTurnTakingOpenaiLiveDetector        `json:"detector,omitempty"`
 				SpeechEagerness *AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
 			} `json:"openaiLive,omitempty"`
-			OpenaiRealtime *struct {
-				Detector *AgentConfigSettingsTurnTakingOpenaiRealtimeDetector `json:"detector,omitempty"`
-			} `json:"openaiRealtime,omitempty"`
-			Phonic *struct {
-				Detector *AgentConfigSettingsTurnTakingPhonicDetector `json:"detector,omitempty"`
+			OpenaiRealtime *AgentConfig_Settings_TurnTaking_OpenaiRealtime `json:"openaiRealtime,omitempty"`
+			Phonic         *struct {
+				Detector          *AgentConfigSettingsTurnTakingPhonicDetector        `json:"detector,omitempty"`
+				InterruptMinWords *int                                                `json:"interruptMinWords,omitempty"`
+				SpeechEagerness   *AgentConfigSettingsTurnTakingPhonicSpeechEagerness `json:"speechEagerness,omitempty"`
 			} `json:"phonic,omitempty"`
 			RimePrism *struct {
-				Detector *AgentConfigSettingsTurnTakingRimePrismDetector `json:"detector,omitempty"`
+				Detector              *AgentConfigSettingsTurnTakingRimePrismDetector        `json:"detector,omitempty"`
+				InterruptMinWords     *int                                                   `json:"interruptMinWords,omitempty"`
+				InterruptPhrases      *[]string                                              `json:"interruptPhrases,omitempty"`
+				MaxSilenceSecs        *float64                                               `json:"maxSilenceSecs,omitempty"`
+				NeverInterruptPhrases *[]string                                              `json:"neverInterruptPhrases,omitempty"`
+				ReplyOpener           *AgentConfigSettingsTurnTakingRimePrismReplyOpener     `json:"replyOpener,omitempty"`
+				SpeechEagerness       *AgentConfigSettingsTurnTakingRimePrismSpeechEagerness `json:"speechEagerness,omitempty"`
+				StopSecs              *float64                                               `json:"stopSecs,omitempty"`
 			} `json:"rimePrism,omitempty"`
 			Roark *struct {
 				InterruptMinSpeechSecs *float64  `json:"interruptMinSpeechSecs,omitempty"`
@@ -45641,16 +47630,29 @@ type AgentConfig struct {
 			SmallestHydra *struct {
 				Detector *AgentConfigSettingsTurnTakingSmallestHydraDetector `json:"detector,omitempty"`
 			} `json:"smallestHydra,omitempty"`
-			SmallestPulse     *map[string]interface{} `json:"smallestPulse,omitempty"`
-			Soniox            *map[string]interface{} `json:"soniox,omitempty"`
-			SpeechmaticsAgent *map[string]interface{} `json:"speechmaticsAgent,omitempty"`
-			Ultravox          *struct {
-				Detector *AgentConfigSettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+			SmallestPulse *map[string]interface{} `json:"smallestPulse,omitempty"`
+			Soniox        *struct {
+				EndReadiness   *float64                                      `json:"endReadiness,omitempty"`
+				EndSooner      *AgentConfigSettingsTurnTakingSonioxEndSooner `json:"endSooner,omitempty"`
+				MaxSilenceSecs *float64                                      `json:"maxSilenceSecs,omitempty"`
+			} `json:"soniox,omitempty"`
+			SpeechmaticsAgent *struct {
+				StopSecs *float64 `json:"stopSecs,omitempty"`
+			} `json:"speechmaticsAgent,omitempty"`
+			Ultravox *struct {
+				Detector               *AgentConfigSettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+				InterruptMinSpeechSecs *float64                                       `json:"interruptMinSpeechSecs,omitempty"`
+				SpeechLevel            *float64                                       `json:"speechLevel,omitempty"`
+				StartSecs              *float64                                       `json:"startSecs,omitempty"`
+				StopSecs               *float64                                       `json:"stopSecs,omitempty"`
 			} `json:"ultravox,omitempty"`
 		} `json:"turnTaking,omitempty"`
-		VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs,omitempty"`
-		VadStartSecs      *float64 `json:"vadStartSecs,omitempty"`
-		VadStopSecs       *float64 `json:"vadStopSecs,omitempty"`
+		VadMaxSilenceSecs         *float64                              `json:"vadMaxSilenceSecs,omitempty"`
+		VadStartSecs              *float64                              `json:"vadStartSecs,omitempty"`
+		VadStopSecs               *float64                              `json:"vadStopSecs,omitempty"`
+		WhileToolRunsAfterSeconds *int                                  `json:"whileToolRunsAfterSeconds,omitempty"`
+		WhileToolRunsMessage      *string                               `json:"whileToolRunsMessage,omitempty"`
+		WhileToolRunsMode         *AgentConfigSettingsWhileToolRunsMode `json:"whileToolRunsMode,omitempty"`
 	} `json:"settings,omitempty"`
 	Stt *struct {
 		Model    string                 `json:"model"`
@@ -45780,11 +47782,20 @@ type AgentConfig_Settings_SubAgents_ModelConfigs_Item struct {
 	union json.RawMessage
 }
 
+// AgentConfigSettingsTurnTakingAircapsSpeechEagerness defines model for AgentConfig.Settings.TurnTaking.Aircaps.SpeechEagerness.
+type AgentConfigSettingsTurnTakingAircapsSpeechEagerness string
+
 // AgentConfigSettingsTurnTakingElevenRealtimeDetector defines model for AgentConfig.Settings.TurnTaking.ElevenRealtime.Detector.
 type AgentConfigSettingsTurnTakingElevenRealtimeDetector string
 
 // AgentConfigSettingsTurnTakingGeminiLiveDetector defines model for AgentConfig.Settings.TurnTaking.GeminiLive.Detector.
 type AgentConfigSettingsTurnTakingGeminiLiveDetector string
+
+// AgentConfigSettingsTurnTakingGeminiLiveSpeechEagerness defines model for AgentConfig.Settings.TurnTaking.GeminiLive.SpeechEagerness.
+type AgentConfigSettingsTurnTakingGeminiLiveSpeechEagerness string
+
+// AgentConfigSettingsTurnTakingGeminiLiveSpeechPickup defines model for AgentConfig.Settings.TurnTaking.GeminiLive.SpeechPickup.
+type AgentConfigSettingsTurnTakingGeminiLiveSpeechPickup string
 
 // AgentConfigSettingsTurnTakingGrokVoiceDetector defines model for AgentConfig.Settings.TurnTaking.GrokVoice.Detector.
 type AgentConfigSettingsTurnTakingGrokVoiceDetector string
@@ -45792,32 +47803,132 @@ type AgentConfigSettingsTurnTakingGrokVoiceDetector string
 // AgentConfigSettingsTurnTakingNovaSonicDetector defines model for AgentConfig.Settings.TurnTaking.NovaSonic.Detector.
 type AgentConfigSettingsTurnTakingNovaSonicDetector string
 
+// AgentConfigSettingsTurnTakingNovaSonicSpeechEagerness defines model for AgentConfig.Settings.TurnTaking.NovaSonic.SpeechEagerness.
+type AgentConfigSettingsTurnTakingNovaSonicSpeechEagerness string
+
 // AgentConfigSettingsTurnTakingOpenaiLiveDetector defines model for AgentConfig.Settings.TurnTaking.OpenaiLive.Detector.
 type AgentConfigSettingsTurnTakingOpenaiLiveDetector string
 
 // AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness defines model for AgentConfig.Settings.TurnTaking.OpenaiLive.SpeechEagerness.
 type AgentConfigSettingsTurnTakingOpenaiLiveSpeechEagerness string
 
-// AgentConfigSettingsTurnTakingOpenaiRealtimeDetector defines model for AgentConfig.Settings.TurnTaking.OpenaiRealtime.Detector.
-type AgentConfigSettingsTurnTakingOpenaiRealtimeDetector string
+// AgentConfigSettingsTurnTakingOpenaiRealtime0 defines model for AgentConfig.Settings.TurnTaking.OpenaiRealtime.0.
+type AgentConfigSettingsTurnTakingOpenaiRealtime0 struct {
+	Detector            *AgentConfigSettingsTurnTakingOpenaiRealtime0Detector    `json:"detector,omitempty"`
+	NoiseFilter         *AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilter `json:"noiseFilter,omitempty"`
+	NoiseFilterStrength *float64                                                 `json:"noiseFilterStrength,omitempty"`
+	PreSpeechSecs       *float64                                                 `json:"preSpeechSecs,omitempty"`
+	SpeechLevel         *float64                                                 `json:"speechLevel,omitempty"`
+	StopSecs            *float64                                                 `json:"stopSecs,omitempty"`
+	Type                *AgentConfigSettingsTurnTakingOpenaiRealtime0Type        `json:"type,omitempty"`
+}
+
+// AgentConfigSettingsTurnTakingOpenaiRealtime0Detector defines model for AgentConfig.Settings.TurnTaking.OpenaiRealtime.0.Detector.
+type AgentConfigSettingsTurnTakingOpenaiRealtime0Detector string
+
+// AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilter defines model for AgentConfig.Settings.TurnTaking.OpenaiRealtime.0.NoiseFilter.
+type AgentConfigSettingsTurnTakingOpenaiRealtime0NoiseFilter string
+
+// AgentConfigSettingsTurnTakingOpenaiRealtime0Type defines model for AgentConfig.Settings.TurnTaking.OpenaiRealtime.0.Type.
+type AgentConfigSettingsTurnTakingOpenaiRealtime0Type string
+
+// AgentConfigSettingsTurnTakingOpenaiRealtime1 defines model for AgentConfig.Settings.TurnTaking.OpenaiRealtime.1.
+type AgentConfigSettingsTurnTakingOpenaiRealtime1 struct {
+	Detector            *AgentConfigSettingsTurnTakingOpenaiRealtime1Detector        `json:"detector,omitempty"`
+	NoiseFilter         *AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilter     `json:"noiseFilter,omitempty"`
+	NoiseFilterStrength *float64                                                     `json:"noiseFilterStrength,omitempty"`
+	SpeechEagerness     *AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagerness `json:"speechEagerness,omitempty"`
+	Type                AgentConfigSettingsTurnTakingOpenaiRealtime1Type             `json:"type"`
+}
+
+// AgentConfigSettingsTurnTakingOpenaiRealtime1Detector defines model for AgentConfig.Settings.TurnTaking.OpenaiRealtime.1.Detector.
+type AgentConfigSettingsTurnTakingOpenaiRealtime1Detector string
+
+// AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilter defines model for AgentConfig.Settings.TurnTaking.OpenaiRealtime.1.NoiseFilter.
+type AgentConfigSettingsTurnTakingOpenaiRealtime1NoiseFilter string
+
+// AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagerness defines model for AgentConfig.Settings.TurnTaking.OpenaiRealtime.1.SpeechEagerness.
+type AgentConfigSettingsTurnTakingOpenaiRealtime1SpeechEagerness string
+
+// AgentConfigSettingsTurnTakingOpenaiRealtime1Type defines model for AgentConfig.Settings.TurnTaking.OpenaiRealtime.1.Type.
+type AgentConfigSettingsTurnTakingOpenaiRealtime1Type string
+
+// AgentConfig_Settings_TurnTaking_OpenaiRealtime defines model for AgentConfig.Settings.TurnTaking.OpenaiRealtime.
+type AgentConfig_Settings_TurnTaking_OpenaiRealtime struct {
+	union json.RawMessage
+}
 
 // AgentConfigSettingsTurnTakingPhonicDetector defines model for AgentConfig.Settings.TurnTaking.Phonic.Detector.
 type AgentConfigSettingsTurnTakingPhonicDetector string
 
+// AgentConfigSettingsTurnTakingPhonicSpeechEagerness defines model for AgentConfig.Settings.TurnTaking.Phonic.SpeechEagerness.
+type AgentConfigSettingsTurnTakingPhonicSpeechEagerness string
+
 // AgentConfigSettingsTurnTakingRimePrismDetector defines model for AgentConfig.Settings.TurnTaking.RimePrism.Detector.
 type AgentConfigSettingsTurnTakingRimePrismDetector string
+
+// AgentConfigSettingsTurnTakingRimePrismReplyOpener defines model for AgentConfig.Settings.TurnTaking.RimePrism.ReplyOpener.
+type AgentConfigSettingsTurnTakingRimePrismReplyOpener string
+
+// AgentConfigSettingsTurnTakingRimePrismSpeechEagerness defines model for AgentConfig.Settings.TurnTaking.RimePrism.SpeechEagerness.
+type AgentConfigSettingsTurnTakingRimePrismSpeechEagerness string
 
 // AgentConfigSettingsTurnTakingSmallestHydraDetector defines model for AgentConfig.Settings.TurnTaking.SmallestHydra.Detector.
 type AgentConfigSettingsTurnTakingSmallestHydraDetector string
 
+// AgentConfigSettingsTurnTakingSonioxEndSooner defines model for AgentConfig.Settings.TurnTaking.Soniox.EndSooner.
+type AgentConfigSettingsTurnTakingSonioxEndSooner string
+
 // AgentConfigSettingsTurnTakingUltravoxDetector defines model for AgentConfig.Settings.TurnTaking.Ultravox.Detector.
 type AgentConfigSettingsTurnTakingUltravoxDetector string
+
+// AgentConfigSettingsWhileToolRunsMode defines model for AgentConfig.Settings.WhileToolRunsMode.
+type AgentConfigSettingsWhileToolRunsMode string
 
 // AgentConfigSttProvider defines model for AgentConfig.Stt.Provider.
 type AgentConfigSttProvider string
 
 // AgentConfigTtsProvider defines model for AgentConfig.Tts.Provider.
 type AgentConfigTtsProvider string
+
+// AgentConfigSource Where the config of an agent managed by config as code lives, as the CLI that applied it said. Read only: the next apply sets it.
+type AgentConfigSource struct {
+	// AppliedAt When the config of the agent was last applied, in ISO 8601 format
+	AppliedAt string  `json:"appliedAt"`
+	Branch    *string `json:"branch"`
+
+	// CommitSha The commit that was applied. Null when the files had changes that were not committed
+	CommitSha *string `json:"commitSha"`
+
+	// File The config file of the agent, from the top of the repository
+	//
+	// Example: roark/agents/lobby.yaml
+	File *string `json:"file"`
+
+	// Origin Whether the CLI read this from a GitHub Actions run or from git in the folder
+	Origin *AgentConfigSourceOrigin `json:"origin"`
+
+	// Repository The repository the config was applied from. Null when no apply named it
+	//
+	// Example: acme/voice-agents
+	Repository *string `json:"repository"`
+
+	// RepositoryHost The host of the repository. Null when no apply named it
+	//
+	// Example: github.com
+	RepositoryHost *string `json:"repositoryHost"`
+
+	// SourceAt When an apply last said where it ran, in ISO 8601 format. Earlier than `appliedAt` when the later ones did not say
+	SourceAt *string `json:"sourceAt"`
+
+	// ValueFiles The files its values are loaded from, by the field that loads each
+	//
+	// Example: {"prompt":"roark/prompts/lobby.md"}
+	ValueFiles map[string]string `json:"valueFiles"`
+}
+
+// AgentConfigSourceOrigin Whether the CLI read this from a GitHub Actions run or from git in the folder
+type AgentConfigSourceOrigin string
 
 // AgentConnectionBackfill An import of past calls from the platform.
 type AgentConnectionBackfill struct {
@@ -46965,7 +49076,7 @@ type AgentDraftState struct {
 	// BaseVersionId The published version the draft builds on.
 	BaseVersionId *openapi_types.UUID `json:"baseVersionId"`
 
-	// BehindLive Another version went live since, and the draft was not moved onto it because both changed the same settings. It cannot be published until it is brought up to date, which is done in the Roark app. Over the API, discard it with `DELETE /v1/agent/{agentId}/draft` and send the settings you want to keep again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`: the new draft starts from the live version.
+	// BehindLive Another version went live since, and the draft was not moved onto it because both changed the same settings. It cannot be published until it is brought up to date, which is done in the Roark app. Over the API, discard it with `DELETE /v1/agent/{agentId}/draft` and send the settings you want to keep again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`: the new draft starts from the live version. On an agent managed by config as code, change them in your config and apply instead.
 	BehindLive bool `json:"behindLive"`
 
 	// NeedsReview The settings that the draft and the live version both changed, to different values. The draft still holds its own. Empty unless `behindLive`.
@@ -47198,14 +49309,14 @@ type AgentPromptResponse struct {
 	// Prompt Current prompt content (the latest version).
 	Prompt string `json:"prompt"`
 
-	// Source Where this prompt came from: USER (edited in the app), API (provided via the API or on calls), CONFIG (managed by config-as-code), or a provider integration.
+	// Source Where this prompt came from: USER (edited in the app), API (provided via the API or on calls), CONFIG (managed by config as code), or a provider integration.
 	Source AgentPromptResponseSource `json:"source"`
 
 	// UpdatedAt When the current version was recorded (ISO 8601).
 	UpdatedAt string `json:"updatedAt"`
 }
 
-// AgentPromptResponseSource Where this prompt came from: USER (edited in the app), API (provided via the API or on calls), CONFIG (managed by config-as-code), or a provider integration.
+// AgentPromptResponseSource Where this prompt came from: USER (edited in the app), API (provided via the API or on calls), CONFIG (managed by config as code), or a provider integration.
 type AgentPromptResponseSource string
 
 // AgentPromptVersionResponse defines model for AgentPromptVersionResponse.
@@ -47271,34 +49382,55 @@ type AgentSettings struct {
 	// SubAgents The main agent (key `main`) first, then the sub-agents it can hand the call to.
 	SubAgents []AgentVersionSubAgent `json:"subAgents"`
 
-	// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". Null sets nothing.
+	// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Null sets nothing.
 	TurnTaking *struct {
-		Aircaps        *map[string]interface{} `json:"aircaps,omitempty"`
-		DeepgramFlux   *map[string]interface{} `json:"deepgramFlux,omitempty"`
+		Aircaps *struct {
+			EndCertainty    *float64                                       `json:"endCertainty,omitempty"`
+			MaxSilenceSecs  *float64                                       `json:"maxSilenceSecs,omitempty"`
+			SpeechEagerness *AgentSettingsTurnTakingAircapsSpeechEagerness `json:"speechEagerness,omitempty"`
+			SpeechLevel     *float64                                       `json:"speechLevel,omitempty"`
+			StopSecs        *float64                                       `json:"stopSecs,omitempty"`
+		} `json:"aircaps,omitempty"`
+		DeepgramFlux *struct {
+			EndCertainty   *float64 `json:"endCertainty,omitempty"`
+			MaxSilenceSecs *float64 `json:"maxSilenceSecs,omitempty"`
+		} `json:"deepgramFlux,omitempty"`
 		ElevenRealtime *struct {
 			Detector *AgentSettingsTurnTakingElevenRealtimeDetector `json:"detector,omitempty"`
 		} `json:"elevenRealtime,omitempty"`
 		GeminiLive *struct {
-			Detector *AgentSettingsTurnTakingGeminiLiveDetector `json:"detector,omitempty"`
+			Detector        *AgentSettingsTurnTakingGeminiLiveDetector        `json:"detector,omitempty"`
+			PreSpeechSecs   *float64                                          `json:"preSpeechSecs,omitempty"`
+			SpeechEagerness *AgentSettingsTurnTakingGeminiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
+			SpeechPickup    *AgentSettingsTurnTakingGeminiLiveSpeechPickup    `json:"speechPickup,omitempty"`
+			StopSecs        *float64                                          `json:"stopSecs,omitempty"`
 		} `json:"geminiLive,omitempty"`
 		GrokVoice *struct {
 			Detector *AgentSettingsTurnTakingGrokVoiceDetector `json:"detector,omitempty"`
 		} `json:"grokVoice,omitempty"`
 		NovaSonic *struct {
-			Detector *AgentSettingsTurnTakingNovaSonicDetector `json:"detector,omitempty"`
+			Detector        *AgentSettingsTurnTakingNovaSonicDetector        `json:"detector,omitempty"`
+			SpeechEagerness *AgentSettingsTurnTakingNovaSonicSpeechEagerness `json:"speechEagerness,omitempty"`
 		} `json:"novaSonic,omitempty"`
 		OpenaiLive *struct {
 			Detector        *AgentSettingsTurnTakingOpenaiLiveDetector        `json:"detector,omitempty"`
 			SpeechEagerness *AgentSettingsTurnTakingOpenaiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
 		} `json:"openaiLive,omitempty"`
-		OpenaiRealtime *struct {
-			Detector *AgentSettingsTurnTakingOpenaiRealtimeDetector `json:"detector,omitempty"`
-		} `json:"openaiRealtime,omitempty"`
-		Phonic *struct {
-			Detector *AgentSettingsTurnTakingPhonicDetector `json:"detector,omitempty"`
+		OpenaiRealtime *AgentSettings_TurnTaking_OpenaiRealtime `json:"openaiRealtime,omitempty"`
+		Phonic         *struct {
+			Detector          *AgentSettingsTurnTakingPhonicDetector        `json:"detector,omitempty"`
+			InterruptMinWords *int                                          `json:"interruptMinWords,omitempty"`
+			SpeechEagerness   *AgentSettingsTurnTakingPhonicSpeechEagerness `json:"speechEagerness,omitempty"`
 		} `json:"phonic,omitempty"`
 		RimePrism *struct {
-			Detector *AgentSettingsTurnTakingRimePrismDetector `json:"detector,omitempty"`
+			Detector              *AgentSettingsTurnTakingRimePrismDetector        `json:"detector,omitempty"`
+			InterruptMinWords     *int                                             `json:"interruptMinWords,omitempty"`
+			InterruptPhrases      *[]string                                        `json:"interruptPhrases,omitempty"`
+			MaxSilenceSecs        *float64                                         `json:"maxSilenceSecs,omitempty"`
+			NeverInterruptPhrases *[]string                                        `json:"neverInterruptPhrases,omitempty"`
+			ReplyOpener           *AgentSettingsTurnTakingRimePrismReplyOpener     `json:"replyOpener,omitempty"`
+			SpeechEagerness       *AgentSettingsTurnTakingRimePrismSpeechEagerness `json:"speechEagerness,omitempty"`
+			StopSecs              *float64                                         `json:"stopSecs,omitempty"`
 		} `json:"rimePrism,omitempty"`
 		Roark *struct {
 			InterruptMinSpeechSecs *float64  `json:"interruptMinSpeechSecs,omitempty"`
@@ -47308,11 +49440,21 @@ type AgentSettings struct {
 		SmallestHydra *struct {
 			Detector *AgentSettingsTurnTakingSmallestHydraDetector `json:"detector,omitempty"`
 		} `json:"smallestHydra,omitempty"`
-		SmallestPulse     *map[string]interface{} `json:"smallestPulse,omitempty"`
-		Soniox            *map[string]interface{} `json:"soniox,omitempty"`
-		SpeechmaticsAgent *map[string]interface{} `json:"speechmaticsAgent,omitempty"`
-		Ultravox          *struct {
-			Detector *AgentSettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+		SmallestPulse *map[string]interface{} `json:"smallestPulse,omitempty"`
+		Soniox        *struct {
+			EndReadiness   *float64                                `json:"endReadiness,omitempty"`
+			EndSooner      *AgentSettingsTurnTakingSonioxEndSooner `json:"endSooner,omitempty"`
+			MaxSilenceSecs *float64                                `json:"maxSilenceSecs,omitempty"`
+		} `json:"soniox,omitempty"`
+		SpeechmaticsAgent *struct {
+			StopSecs *float64 `json:"stopSecs,omitempty"`
+		} `json:"speechmaticsAgent,omitempty"`
+		Ultravox *struct {
+			Detector               *AgentSettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+			InterruptMinSpeechSecs *float64                                 `json:"interruptMinSpeechSecs,omitempty"`
+			SpeechLevel            *float64                                 `json:"speechLevel,omitempty"`
+			StartSecs              *float64                                 `json:"startSecs,omitempty"`
+			StopSecs               *float64                                 `json:"stopSecs,omitempty"`
 		} `json:"ultravox,omitempty"`
 	} `json:"turnTaking"`
 
@@ -47324,6 +49466,15 @@ type AgentSettings struct {
 
 	// VadStopSecs Seconds of silence before the agent checks whether the caller has finished. Null uses the default.
 	VadStopSecs *float64 `json:"vadStopSecs"`
+
+	// WhileToolRunsAfterSeconds How many seconds a tool runs before whileToolRunsMessage is said, 1 to 30.
+	WhileToolRunsAfterSeconds *int `json:"whileToolRunsAfterSeconds"`
+
+	// WhileToolRunsMessage The line the agent says with whileToolRunsMode SPEAK_TEXT. A tool with a line of its own says that instead.
+	WhileToolRunsMessage *string `json:"whileToolRunsMessage"`
+
+	// WhileToolRunsMode What the agent says on a call while a tool runs. `MODEL_DECIDES`: whatever its model says by itself. `SAY_NOTHING`: the model is kept quiet; some models can still say a few words of their own. `SPEAK_TEXT`: `whileToolRunsMessage` once a tool has run for `whileToolRunsAfterSeconds`, both then required. A choice the model of the agent does not have is refused. Null: the same as `MODEL_DECIDES`.
+	WhileToolRunsMode *AgentSettingsWhileToolRunsMode `json:"whileToolRunsMode"`
 }
 
 // AgentSettingsBackgroundNoise A background preset.
@@ -47341,11 +49492,20 @@ type AgentSettingsInterruptionMode string
 // AgentSettingsModalities defines model for AgentSettings.Modalities.
 type AgentSettingsModalities string
 
+// AgentSettingsTurnTakingAircapsSpeechEagerness defines model for AgentSettings.TurnTaking.Aircaps.SpeechEagerness.
+type AgentSettingsTurnTakingAircapsSpeechEagerness string
+
 // AgentSettingsTurnTakingElevenRealtimeDetector defines model for AgentSettings.TurnTaking.ElevenRealtime.Detector.
 type AgentSettingsTurnTakingElevenRealtimeDetector string
 
 // AgentSettingsTurnTakingGeminiLiveDetector defines model for AgentSettings.TurnTaking.GeminiLive.Detector.
 type AgentSettingsTurnTakingGeminiLiveDetector string
+
+// AgentSettingsTurnTakingGeminiLiveSpeechEagerness defines model for AgentSettings.TurnTaking.GeminiLive.SpeechEagerness.
+type AgentSettingsTurnTakingGeminiLiveSpeechEagerness string
+
+// AgentSettingsTurnTakingGeminiLiveSpeechPickup defines model for AgentSettings.TurnTaking.GeminiLive.SpeechPickup.
+type AgentSettingsTurnTakingGeminiLiveSpeechPickup string
 
 // AgentSettingsTurnTakingGrokVoiceDetector defines model for AgentSettings.TurnTaking.GrokVoice.Detector.
 type AgentSettingsTurnTakingGrokVoiceDetector string
@@ -47353,26 +49513,87 @@ type AgentSettingsTurnTakingGrokVoiceDetector string
 // AgentSettingsTurnTakingNovaSonicDetector defines model for AgentSettings.TurnTaking.NovaSonic.Detector.
 type AgentSettingsTurnTakingNovaSonicDetector string
 
+// AgentSettingsTurnTakingNovaSonicSpeechEagerness defines model for AgentSettings.TurnTaking.NovaSonic.SpeechEagerness.
+type AgentSettingsTurnTakingNovaSonicSpeechEagerness string
+
 // AgentSettingsTurnTakingOpenaiLiveDetector defines model for AgentSettings.TurnTaking.OpenaiLive.Detector.
 type AgentSettingsTurnTakingOpenaiLiveDetector string
 
 // AgentSettingsTurnTakingOpenaiLiveSpeechEagerness defines model for AgentSettings.TurnTaking.OpenaiLive.SpeechEagerness.
 type AgentSettingsTurnTakingOpenaiLiveSpeechEagerness string
 
-// AgentSettingsTurnTakingOpenaiRealtimeDetector defines model for AgentSettings.TurnTaking.OpenaiRealtime.Detector.
-type AgentSettingsTurnTakingOpenaiRealtimeDetector string
+// AgentSettingsTurnTakingOpenaiRealtime0 defines model for AgentSettings.TurnTaking.OpenaiRealtime.0.
+type AgentSettingsTurnTakingOpenaiRealtime0 struct {
+	Detector            *AgentSettingsTurnTakingOpenaiRealtime0Detector    `json:"detector,omitempty"`
+	NoiseFilter         *AgentSettingsTurnTakingOpenaiRealtime0NoiseFilter `json:"noiseFilter,omitempty"`
+	NoiseFilterStrength *float64                                           `json:"noiseFilterStrength,omitempty"`
+	PreSpeechSecs       *float64                                           `json:"preSpeechSecs,omitempty"`
+	SpeechLevel         *float64                                           `json:"speechLevel,omitempty"`
+	StopSecs            *float64                                           `json:"stopSecs,omitempty"`
+	Type                *AgentSettingsTurnTakingOpenaiRealtime0Type        `json:"type,omitempty"`
+}
+
+// AgentSettingsTurnTakingOpenaiRealtime0Detector defines model for AgentSettings.TurnTaking.OpenaiRealtime.0.Detector.
+type AgentSettingsTurnTakingOpenaiRealtime0Detector string
+
+// AgentSettingsTurnTakingOpenaiRealtime0NoiseFilter defines model for AgentSettings.TurnTaking.OpenaiRealtime.0.NoiseFilter.
+type AgentSettingsTurnTakingOpenaiRealtime0NoiseFilter string
+
+// AgentSettingsTurnTakingOpenaiRealtime0Type defines model for AgentSettings.TurnTaking.OpenaiRealtime.0.Type.
+type AgentSettingsTurnTakingOpenaiRealtime0Type string
+
+// AgentSettingsTurnTakingOpenaiRealtime1 defines model for AgentSettings.TurnTaking.OpenaiRealtime.1.
+type AgentSettingsTurnTakingOpenaiRealtime1 struct {
+	Detector            *AgentSettingsTurnTakingOpenaiRealtime1Detector        `json:"detector,omitempty"`
+	NoiseFilter         *AgentSettingsTurnTakingOpenaiRealtime1NoiseFilter     `json:"noiseFilter,omitempty"`
+	NoiseFilterStrength *float64                                               `json:"noiseFilterStrength,omitempty"`
+	SpeechEagerness     *AgentSettingsTurnTakingOpenaiRealtime1SpeechEagerness `json:"speechEagerness,omitempty"`
+	Type                AgentSettingsTurnTakingOpenaiRealtime1Type             `json:"type"`
+}
+
+// AgentSettingsTurnTakingOpenaiRealtime1Detector defines model for AgentSettings.TurnTaking.OpenaiRealtime.1.Detector.
+type AgentSettingsTurnTakingOpenaiRealtime1Detector string
+
+// AgentSettingsTurnTakingOpenaiRealtime1NoiseFilter defines model for AgentSettings.TurnTaking.OpenaiRealtime.1.NoiseFilter.
+type AgentSettingsTurnTakingOpenaiRealtime1NoiseFilter string
+
+// AgentSettingsTurnTakingOpenaiRealtime1SpeechEagerness defines model for AgentSettings.TurnTaking.OpenaiRealtime.1.SpeechEagerness.
+type AgentSettingsTurnTakingOpenaiRealtime1SpeechEagerness string
+
+// AgentSettingsTurnTakingOpenaiRealtime1Type defines model for AgentSettings.TurnTaking.OpenaiRealtime.1.Type.
+type AgentSettingsTurnTakingOpenaiRealtime1Type string
+
+// AgentSettings_TurnTaking_OpenaiRealtime defines model for AgentSettings.TurnTaking.OpenaiRealtime.
+type AgentSettings_TurnTaking_OpenaiRealtime struct {
+	union json.RawMessage
+}
 
 // AgentSettingsTurnTakingPhonicDetector defines model for AgentSettings.TurnTaking.Phonic.Detector.
 type AgentSettingsTurnTakingPhonicDetector string
 
+// AgentSettingsTurnTakingPhonicSpeechEagerness defines model for AgentSettings.TurnTaking.Phonic.SpeechEagerness.
+type AgentSettingsTurnTakingPhonicSpeechEagerness string
+
 // AgentSettingsTurnTakingRimePrismDetector defines model for AgentSettings.TurnTaking.RimePrism.Detector.
 type AgentSettingsTurnTakingRimePrismDetector string
+
+// AgentSettingsTurnTakingRimePrismReplyOpener defines model for AgentSettings.TurnTaking.RimePrism.ReplyOpener.
+type AgentSettingsTurnTakingRimePrismReplyOpener string
+
+// AgentSettingsTurnTakingRimePrismSpeechEagerness defines model for AgentSettings.TurnTaking.RimePrism.SpeechEagerness.
+type AgentSettingsTurnTakingRimePrismSpeechEagerness string
 
 // AgentSettingsTurnTakingSmallestHydraDetector defines model for AgentSettings.TurnTaking.SmallestHydra.Detector.
 type AgentSettingsTurnTakingSmallestHydraDetector string
 
+// AgentSettingsTurnTakingSonioxEndSooner defines model for AgentSettings.TurnTaking.Soniox.EndSooner.
+type AgentSettingsTurnTakingSonioxEndSooner string
+
 // AgentSettingsTurnTakingUltravoxDetector defines model for AgentSettings.TurnTaking.Ultravox.Detector.
 type AgentSettingsTurnTakingUltravoxDetector string
+
+// AgentSettingsWhileToolRunsMode What the agent says on a call while a tool runs. `MODEL_DECIDES`: whatever its model says by itself. `SAY_NOTHING`: the model is kept quiet; some models can still say a few words of their own. `SPEAK_TEXT`: `whileToolRunsMessage` once a tool has run for `whileToolRunsAfterSeconds`, both then required. A choice the model of the agent does not have is refused. Null: the same as `MODEL_DECIDES`.
+type AgentSettingsWhileToolRunsMode string
 
 // AgentSpeechToSpeechConfig A model that hears the caller and speaks with its own voice. Null settings use the default.
 type AgentSpeechToSpeechConfig struct {
@@ -47673,34 +49894,55 @@ type AgentVersionResponse struct {
 	// Summary What changed, written on publish.
 	Summary *string `json:"summary"`
 
-	// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". Null sets nothing.
+	// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Null sets nothing.
 	TurnTaking *struct {
-		Aircaps        *map[string]interface{} `json:"aircaps,omitempty"`
-		DeepgramFlux   *map[string]interface{} `json:"deepgramFlux,omitempty"`
+		Aircaps *struct {
+			EndCertainty    *float64                                              `json:"endCertainty,omitempty"`
+			MaxSilenceSecs  *float64                                              `json:"maxSilenceSecs,omitempty"`
+			SpeechEagerness *AgentVersionResponseTurnTakingAircapsSpeechEagerness `json:"speechEagerness,omitempty"`
+			SpeechLevel     *float64                                              `json:"speechLevel,omitempty"`
+			StopSecs        *float64                                              `json:"stopSecs,omitempty"`
+		} `json:"aircaps,omitempty"`
+		DeepgramFlux *struct {
+			EndCertainty   *float64 `json:"endCertainty,omitempty"`
+			MaxSilenceSecs *float64 `json:"maxSilenceSecs,omitempty"`
+		} `json:"deepgramFlux,omitempty"`
 		ElevenRealtime *struct {
 			Detector *AgentVersionResponseTurnTakingElevenRealtimeDetector `json:"detector,omitempty"`
 		} `json:"elevenRealtime,omitempty"`
 		GeminiLive *struct {
-			Detector *AgentVersionResponseTurnTakingGeminiLiveDetector `json:"detector,omitempty"`
+			Detector        *AgentVersionResponseTurnTakingGeminiLiveDetector        `json:"detector,omitempty"`
+			PreSpeechSecs   *float64                                                 `json:"preSpeechSecs,omitempty"`
+			SpeechEagerness *AgentVersionResponseTurnTakingGeminiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
+			SpeechPickup    *AgentVersionResponseTurnTakingGeminiLiveSpeechPickup    `json:"speechPickup,omitempty"`
+			StopSecs        *float64                                                 `json:"stopSecs,omitempty"`
 		} `json:"geminiLive,omitempty"`
 		GrokVoice *struct {
 			Detector *AgentVersionResponseTurnTakingGrokVoiceDetector `json:"detector,omitempty"`
 		} `json:"grokVoice,omitempty"`
 		NovaSonic *struct {
-			Detector *AgentVersionResponseTurnTakingNovaSonicDetector `json:"detector,omitempty"`
+			Detector        *AgentVersionResponseTurnTakingNovaSonicDetector        `json:"detector,omitempty"`
+			SpeechEagerness *AgentVersionResponseTurnTakingNovaSonicSpeechEagerness `json:"speechEagerness,omitempty"`
 		} `json:"novaSonic,omitempty"`
 		OpenaiLive *struct {
 			Detector        *AgentVersionResponseTurnTakingOpenaiLiveDetector        `json:"detector,omitempty"`
 			SpeechEagerness *AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
 		} `json:"openaiLive,omitempty"`
-		OpenaiRealtime *struct {
-			Detector *AgentVersionResponseTurnTakingOpenaiRealtimeDetector `json:"detector,omitempty"`
-		} `json:"openaiRealtime,omitempty"`
-		Phonic *struct {
-			Detector *AgentVersionResponseTurnTakingPhonicDetector `json:"detector,omitempty"`
+		OpenaiRealtime *AgentVersionResponse_TurnTaking_OpenaiRealtime `json:"openaiRealtime,omitempty"`
+		Phonic         *struct {
+			Detector          *AgentVersionResponseTurnTakingPhonicDetector        `json:"detector,omitempty"`
+			InterruptMinWords *int                                                 `json:"interruptMinWords,omitempty"`
+			SpeechEagerness   *AgentVersionResponseTurnTakingPhonicSpeechEagerness `json:"speechEagerness,omitempty"`
 		} `json:"phonic,omitempty"`
 		RimePrism *struct {
-			Detector *AgentVersionResponseTurnTakingRimePrismDetector `json:"detector,omitempty"`
+			Detector              *AgentVersionResponseTurnTakingRimePrismDetector        `json:"detector,omitempty"`
+			InterruptMinWords     *int                                                    `json:"interruptMinWords,omitempty"`
+			InterruptPhrases      *[]string                                               `json:"interruptPhrases,omitempty"`
+			MaxSilenceSecs        *float64                                                `json:"maxSilenceSecs,omitempty"`
+			NeverInterruptPhrases *[]string                                               `json:"neverInterruptPhrases,omitempty"`
+			ReplyOpener           *AgentVersionResponseTurnTakingRimePrismReplyOpener     `json:"replyOpener,omitempty"`
+			SpeechEagerness       *AgentVersionResponseTurnTakingRimePrismSpeechEagerness `json:"speechEagerness,omitempty"`
+			StopSecs              *float64                                                `json:"stopSecs,omitempty"`
 		} `json:"rimePrism,omitempty"`
 		Roark *struct {
 			InterruptMinSpeechSecs *float64  `json:"interruptMinSpeechSecs,omitempty"`
@@ -47710,11 +49952,21 @@ type AgentVersionResponse struct {
 		SmallestHydra *struct {
 			Detector *AgentVersionResponseTurnTakingSmallestHydraDetector `json:"detector,omitempty"`
 		} `json:"smallestHydra,omitempty"`
-		SmallestPulse     *map[string]interface{} `json:"smallestPulse,omitempty"`
-		Soniox            *map[string]interface{} `json:"soniox,omitempty"`
-		SpeechmaticsAgent *map[string]interface{} `json:"speechmaticsAgent,omitempty"`
-		Ultravox          *struct {
-			Detector *AgentVersionResponseTurnTakingUltravoxDetector `json:"detector,omitempty"`
+		SmallestPulse *map[string]interface{} `json:"smallestPulse,omitempty"`
+		Soniox        *struct {
+			EndReadiness   *float64                                       `json:"endReadiness,omitempty"`
+			EndSooner      *AgentVersionResponseTurnTakingSonioxEndSooner `json:"endSooner,omitempty"`
+			MaxSilenceSecs *float64                                       `json:"maxSilenceSecs,omitempty"`
+		} `json:"soniox,omitempty"`
+		SpeechmaticsAgent *struct {
+			StopSecs *float64 `json:"stopSecs,omitempty"`
+		} `json:"speechmaticsAgent,omitempty"`
+		Ultravox *struct {
+			Detector               *AgentVersionResponseTurnTakingUltravoxDetector `json:"detector,omitempty"`
+			InterruptMinSpeechSecs *float64                                        `json:"interruptMinSpeechSecs,omitempty"`
+			SpeechLevel            *float64                                        `json:"speechLevel,omitempty"`
+			StartSecs              *float64                                        `json:"startSecs,omitempty"`
+			StopSecs               *float64                                        `json:"stopSecs,omitempty"`
 		} `json:"ultravox,omitempty"`
 	} `json:"turnTaking"`
 
@@ -47735,6 +49987,15 @@ type AgentVersionResponse struct {
 
 	// VersionNumber v1, v2, ... assigned on publish; null on a draft.
 	VersionNumber *int `json:"versionNumber"`
+
+	// WhileToolRunsAfterSeconds How many seconds a tool runs before whileToolRunsMessage is said, 1 to 30.
+	WhileToolRunsAfterSeconds *int `json:"whileToolRunsAfterSeconds"`
+
+	// WhileToolRunsMessage The line the agent says with whileToolRunsMode SPEAK_TEXT. A tool with a line of its own says that instead.
+	WhileToolRunsMessage *string `json:"whileToolRunsMessage"`
+
+	// WhileToolRunsMode What the agent says on a call while a tool runs. `MODEL_DECIDES`: whatever its model says by itself. `SAY_NOTHING`: the model is kept quiet; some models can still say a few words of their own. `SPEAK_TEXT`: `whileToolRunsMessage` once a tool has run for `whileToolRunsAfterSeconds`, both then required. A choice the model of the agent does not have is refused. Null: the same as `MODEL_DECIDES`.
+	WhileToolRunsMode *AgentVersionResponseWhileToolRunsMode `json:"whileToolRunsMode"`
 }
 
 // AgentVersionResponseBackgroundNoise A background preset.
@@ -47761,11 +50022,20 @@ type AgentVersionResponsePublishedByType string
 // AgentVersionResponseStatus DRAFT while being edited, PUBLISHED once it has been live.
 type AgentVersionResponseStatus string
 
+// AgentVersionResponseTurnTakingAircapsSpeechEagerness defines model for AgentVersionResponse.TurnTaking.Aircaps.SpeechEagerness.
+type AgentVersionResponseTurnTakingAircapsSpeechEagerness string
+
 // AgentVersionResponseTurnTakingElevenRealtimeDetector defines model for AgentVersionResponse.TurnTaking.ElevenRealtime.Detector.
 type AgentVersionResponseTurnTakingElevenRealtimeDetector string
 
 // AgentVersionResponseTurnTakingGeminiLiveDetector defines model for AgentVersionResponse.TurnTaking.GeminiLive.Detector.
 type AgentVersionResponseTurnTakingGeminiLiveDetector string
+
+// AgentVersionResponseTurnTakingGeminiLiveSpeechEagerness defines model for AgentVersionResponse.TurnTaking.GeminiLive.SpeechEagerness.
+type AgentVersionResponseTurnTakingGeminiLiveSpeechEagerness string
+
+// AgentVersionResponseTurnTakingGeminiLiveSpeechPickup defines model for AgentVersionResponse.TurnTaking.GeminiLive.SpeechPickup.
+type AgentVersionResponseTurnTakingGeminiLiveSpeechPickup string
 
 // AgentVersionResponseTurnTakingGrokVoiceDetector defines model for AgentVersionResponse.TurnTaking.GrokVoice.Detector.
 type AgentVersionResponseTurnTakingGrokVoiceDetector string
@@ -47773,29 +50043,90 @@ type AgentVersionResponseTurnTakingGrokVoiceDetector string
 // AgentVersionResponseTurnTakingNovaSonicDetector defines model for AgentVersionResponse.TurnTaking.NovaSonic.Detector.
 type AgentVersionResponseTurnTakingNovaSonicDetector string
 
+// AgentVersionResponseTurnTakingNovaSonicSpeechEagerness defines model for AgentVersionResponse.TurnTaking.NovaSonic.SpeechEagerness.
+type AgentVersionResponseTurnTakingNovaSonicSpeechEagerness string
+
 // AgentVersionResponseTurnTakingOpenaiLiveDetector defines model for AgentVersionResponse.TurnTaking.OpenaiLive.Detector.
 type AgentVersionResponseTurnTakingOpenaiLiveDetector string
 
 // AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness defines model for AgentVersionResponse.TurnTaking.OpenaiLive.SpeechEagerness.
 type AgentVersionResponseTurnTakingOpenaiLiveSpeechEagerness string
 
-// AgentVersionResponseTurnTakingOpenaiRealtimeDetector defines model for AgentVersionResponse.TurnTaking.OpenaiRealtime.Detector.
-type AgentVersionResponseTurnTakingOpenaiRealtimeDetector string
+// AgentVersionResponseTurnTakingOpenaiRealtime0 defines model for AgentVersionResponse.TurnTaking.OpenaiRealtime.0.
+type AgentVersionResponseTurnTakingOpenaiRealtime0 struct {
+	Detector            *AgentVersionResponseTurnTakingOpenaiRealtime0Detector    `json:"detector,omitempty"`
+	NoiseFilter         *AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilter `json:"noiseFilter,omitempty"`
+	NoiseFilterStrength *float64                                                  `json:"noiseFilterStrength,omitempty"`
+	PreSpeechSecs       *float64                                                  `json:"preSpeechSecs,omitempty"`
+	SpeechLevel         *float64                                                  `json:"speechLevel,omitempty"`
+	StopSecs            *float64                                                  `json:"stopSecs,omitempty"`
+	Type                *AgentVersionResponseTurnTakingOpenaiRealtime0Type        `json:"type,omitempty"`
+}
+
+// AgentVersionResponseTurnTakingOpenaiRealtime0Detector defines model for AgentVersionResponse.TurnTaking.OpenaiRealtime.0.Detector.
+type AgentVersionResponseTurnTakingOpenaiRealtime0Detector string
+
+// AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilter defines model for AgentVersionResponse.TurnTaking.OpenaiRealtime.0.NoiseFilter.
+type AgentVersionResponseTurnTakingOpenaiRealtime0NoiseFilter string
+
+// AgentVersionResponseTurnTakingOpenaiRealtime0Type defines model for AgentVersionResponse.TurnTaking.OpenaiRealtime.0.Type.
+type AgentVersionResponseTurnTakingOpenaiRealtime0Type string
+
+// AgentVersionResponseTurnTakingOpenaiRealtime1 defines model for AgentVersionResponse.TurnTaking.OpenaiRealtime.1.
+type AgentVersionResponseTurnTakingOpenaiRealtime1 struct {
+	Detector            *AgentVersionResponseTurnTakingOpenaiRealtime1Detector        `json:"detector,omitempty"`
+	NoiseFilter         *AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilter     `json:"noiseFilter,omitempty"`
+	NoiseFilterStrength *float64                                                      `json:"noiseFilterStrength,omitempty"`
+	SpeechEagerness     *AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagerness `json:"speechEagerness,omitempty"`
+	Type                AgentVersionResponseTurnTakingOpenaiRealtime1Type             `json:"type"`
+}
+
+// AgentVersionResponseTurnTakingOpenaiRealtime1Detector defines model for AgentVersionResponse.TurnTaking.OpenaiRealtime.1.Detector.
+type AgentVersionResponseTurnTakingOpenaiRealtime1Detector string
+
+// AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilter defines model for AgentVersionResponse.TurnTaking.OpenaiRealtime.1.NoiseFilter.
+type AgentVersionResponseTurnTakingOpenaiRealtime1NoiseFilter string
+
+// AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagerness defines model for AgentVersionResponse.TurnTaking.OpenaiRealtime.1.SpeechEagerness.
+type AgentVersionResponseTurnTakingOpenaiRealtime1SpeechEagerness string
+
+// AgentVersionResponseTurnTakingOpenaiRealtime1Type defines model for AgentVersionResponse.TurnTaking.OpenaiRealtime.1.Type.
+type AgentVersionResponseTurnTakingOpenaiRealtime1Type string
+
+// AgentVersionResponse_TurnTaking_OpenaiRealtime defines model for AgentVersionResponse.TurnTaking.OpenaiRealtime.
+type AgentVersionResponse_TurnTaking_OpenaiRealtime struct {
+	union json.RawMessage
+}
 
 // AgentVersionResponseTurnTakingPhonicDetector defines model for AgentVersionResponse.TurnTaking.Phonic.Detector.
 type AgentVersionResponseTurnTakingPhonicDetector string
 
+// AgentVersionResponseTurnTakingPhonicSpeechEagerness defines model for AgentVersionResponse.TurnTaking.Phonic.SpeechEagerness.
+type AgentVersionResponseTurnTakingPhonicSpeechEagerness string
+
 // AgentVersionResponseTurnTakingRimePrismDetector defines model for AgentVersionResponse.TurnTaking.RimePrism.Detector.
 type AgentVersionResponseTurnTakingRimePrismDetector string
 
+// AgentVersionResponseTurnTakingRimePrismReplyOpener defines model for AgentVersionResponse.TurnTaking.RimePrism.ReplyOpener.
+type AgentVersionResponseTurnTakingRimePrismReplyOpener string
+
+// AgentVersionResponseTurnTakingRimePrismSpeechEagerness defines model for AgentVersionResponse.TurnTaking.RimePrism.SpeechEagerness.
+type AgentVersionResponseTurnTakingRimePrismSpeechEagerness string
+
 // AgentVersionResponseTurnTakingSmallestHydraDetector defines model for AgentVersionResponse.TurnTaking.SmallestHydra.Detector.
 type AgentVersionResponseTurnTakingSmallestHydraDetector string
+
+// AgentVersionResponseTurnTakingSonioxEndSooner defines model for AgentVersionResponse.TurnTaking.Soniox.EndSooner.
+type AgentVersionResponseTurnTakingSonioxEndSooner string
 
 // AgentVersionResponseTurnTakingUltravoxDetector defines model for AgentVersionResponse.TurnTaking.Ultravox.Detector.
 type AgentVersionResponseTurnTakingUltravoxDetector string
 
 // AgentVersionResponseTurnTakingInUse Who decides when the caller has finished: `roark`, by the vad settings and its entry of `turnTaking`, else the model the agent runs on, by its entry of `turnTaking`. Read-only. Null while the agent has no model or takes only chats.
 type AgentVersionResponseTurnTakingInUse string
+
+// AgentVersionResponseWhileToolRunsMode What the agent says on a call while a tool runs. `MODEL_DECIDES`: whatever its model says by itself. `SAY_NOTHING`: the model is kept quiet; some models can still say a few words of their own. `SPEAK_TEXT`: `whileToolRunsMessage` once a tool has run for `whileToolRunsAfterSeconds`, both then required. A choice the model of the agent does not have is refused. Null: the same as `MODEL_DECIDES`.
+type AgentVersionResponseWhileToolRunsMode string
 
 // AgentVersionSubAgent A speaker in the conversation. A sub-agent without model configs runs on the main agent's.
 type AgentVersionSubAgent struct {
@@ -48662,6 +50993,12 @@ type AutoimproveJob struct {
 	// ConcludedAt When the job reached a terminal status (ISO 8601).
 	ConcludedAt *string `json:"concludedAt"`
 
+	// ConfigOutcome For an agent managed by config as code: what an apply of the config did with the job. LIVE_AS_TESTED: the config has the job's changes as they were tested. LIVE_WITH_CHANGES: it has all of them, with other edits in the same settings. UNDONE: the changes were live and a later apply took them out. OUT_OF_DATE: the job waited, and an apply changed the same settings to something else, so it ended. Null when no apply decided it.
+	ConfigOutcome *AutoimproveJobConfigOutcome `json:"configOutcome"`
+
+	// ConfigVersionId The version of the agent made by the apply that `configOutcome` is about. Null with it.
+	ConfigVersionId *openapi_types.UUID `json:"configVersionId"`
+
 	// CreatedAt When the job was created (ISO 8601).
 	CreatedAt             string              `json:"createdAt"`
 	CurrentValue          *float64            `json:"currentValue"`
@@ -48753,6 +51090,9 @@ type AutoimproveJob struct {
 	WorkingMemory       *string             `json:"workingMemory"`
 }
 
+// AutoimproveJobConfigOutcome For an agent managed by config as code: what an apply of the config did with the job. LIVE_AS_TESTED: the config has the job's changes as they were tested. LIVE_WITH_CHANGES: it has all of them, with other edits in the same settings. UNDONE: the changes were live and a later apply took them out. OUT_OF_DATE: the job waited, and an apply changed the same settings to something else, so it ended. Null when no apply decided it.
+type AutoimproveJobConfigOutcome string
+
 // AutoimproveJobDismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER. Null unless it was dismissed with a reason.
 type AutoimproveJobDismissReason string
 
@@ -48775,6 +51115,36 @@ type AutoimproveJobDetail struct {
 
 	// ConcludedAt When the job reached a terminal status (ISO 8601).
 	ConcludedAt *string `json:"concludedAt"`
+
+	// ConfigChange For an agent managed by config as code: what to change in its config. While the job is in AWAITING_PROMOTE, the change that makes it live; once it is live through the config, the change that undoes it. Worked out from the agent's live settings on each read. Null for any other job, and when it cannot be worked out.
+	ConfigChange *struct {
+		CommitSha *string `json:"commitSha"`
+		Files     []struct {
+			Action      AutoimproveJobDetailConfigChangeFilesAction `json:"action"`
+			AfterLine   *string                                     `json:"afterLine"`
+			File        *string                                     `json:"file"`
+			Hint        *string                                     `json:"hint"`
+			Instruction string                                      `json:"instruction"`
+			Lines       string                                      `json:"lines"`
+			PromptText  *string                                     `json:"promptText"`
+			Settings    []string                                    `json:"settings"`
+			TakeOut     []string                                    `json:"takeOut"`
+		} `json:"files"`
+		LeftOut []struct {
+			Reason   string   `json:"reason"`
+			Settings []string `json:"settings"`
+		} `json:"leftOut"`
+		Note    *string                                 `json:"note"`
+		Purpose AutoimproveJobDetailConfigChangePurpose `json:"purpose"`
+		Text    string                                  `json:"text"`
+		Title   string                                  `json:"title"`
+	} `json:"configChange"`
+
+	// ConfigOutcome For an agent managed by config as code: what an apply of the config did with the job. LIVE_AS_TESTED: the config has the job's changes as they were tested. LIVE_WITH_CHANGES: it has all of them, with other edits in the same settings. UNDONE: the changes were live and a later apply took them out. OUT_OF_DATE: the job waited, and an apply changed the same settings to something else, so it ended. Null when no apply decided it.
+	ConfigOutcome *AutoimproveJobDetailConfigOutcome `json:"configOutcome"`
+
+	// ConfigVersionId The version of the agent made by the apply that `configOutcome` is about. Null with it.
+	ConfigVersionId *openapi_types.UUID `json:"configVersionId"`
 
 	// CreatedAt When the job was created (ISO 8601).
 	CreatedAt             string              `json:"createdAt"`
@@ -48869,6 +51239,15 @@ type AutoimproveJobDetail struct {
 	ValidationRunPlanId *openapi_types.UUID `json:"validationRunPlanId"`
 	WorkingMemory       *string             `json:"workingMemory"`
 }
+
+// AutoimproveJobDetailConfigChangeFilesAction defines model for AutoimproveJobDetail.ConfigChange.Files.Action.
+type AutoimproveJobDetailConfigChangeFilesAction string
+
+// AutoimproveJobDetailConfigChangePurpose defines model for AutoimproveJobDetail.ConfigChange.Purpose.
+type AutoimproveJobDetailConfigChangePurpose string
+
+// AutoimproveJobDetailConfigOutcome For an agent managed by config as code: what an apply of the config did with the job. LIVE_AS_TESTED: the config has the job's changes as they were tested. LIVE_WITH_CHANGES: it has all of them, with other edits in the same settings. UNDONE: the changes were live and a later apply took them out. OUT_OF_DATE: the job waited, and an apply changed the same settings to something else, so it ended. Null when no apply decided it.
+type AutoimproveJobDetailConfigOutcome string
 
 // AutoimproveJobDetailDismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER. Null unless it was dismissed with a reason.
 type AutoimproveJobDetailDismissReason string
@@ -50544,6 +52923,7 @@ type ConfigBundle struct {
 	Prune       *bool                         `json:"prune,omitempty"`
 	Resources   []ConfigBundle_Resources_Item `json:"resources"`
 	SaveAsDraft *bool                         `json:"saveAsDraft,omitempty"`
+	Source      *ConfigSource                 `json:"source,omitempty"`
 }
 
 // ConfigBundleResources0 defines model for ConfigBundle.Resources.0.
@@ -50641,6 +53021,47 @@ type ConfigOffScriptReaction string
 
 // ConfigOffScriptThen defines model for ConfigOffScript.Then.
 type ConfigOffScriptThen string
+
+// ConfigSource defines model for ConfigSource.
+type ConfigSource struct {
+	Agents    *[]ConfigSourceAgent `json:"agents,omitempty"`
+	Branch    *string              `json:"branch,omitempty"`
+	CommitSha *string              `json:"commitSha,omitempty"`
+
+	// Origin Whether the client read this from a GitHub Actions run or from git in the folder
+	Origin *ConfigSourceOrigin `json:"origin,omitempty"`
+
+	// Repository The repository on its host, without an address or a sign-in
+	//
+	// Example: acme/voice-agents
+	Repository *string `json:"repository,omitempty"`
+
+	// RepositoryHost Example: github.com
+	RepositoryHost *string `json:"repositoryHost,omitempty"`
+}
+
+// ConfigSourceOrigin Whether the client read this from a GitHub Actions run or from git in the folder
+type ConfigSourceOrigin string
+
+// ConfigSourceAgent defines model for ConfigSourceAgent.
+type ConfigSourceAgent struct {
+	// File The config file of the agent, from the top of the repository
+	//
+	// Example: roark/agents/lobby.yaml
+	File *string `json:"file,omitempty"`
+
+	// Name The name the config gives the agent
+	Name string `json:"name"`
+
+	// Project The project the agent is listed under, in a bundle sent with an organization key
+	Project *string `json:"project,omitempty"`
+
+	// ValueFiles The files its values were loaded from with `file://`. `at` is where the value is, such as `prompt` or `settings.subAgents.0.systemPrompt`
+	ValueFiles *[]struct {
+		At   string `json:"at"`
+		File string `json:"file"`
+	} `json:"valueFiles,omitempty"`
+}
 
 // Conversation defines model for Conversation.
 type Conversation struct {
@@ -56449,7 +58870,7 @@ type IssueConversation struct {
 			// Basis CONTRADICTS_GIVEN: the agent said the opposite of its prompt. CONTRADICTS_CONVERSATION: it said the opposite of what the call showed (a tool result or the caller). NOT_GIVEN: nothing it was given states it. Your knowledge base documents are not given to the agent: when one says otherwise, the basis is NOT_GIVEN and the other fields name that document.
 			Basis IssueConversationCauseFactBasis `json:"basis"`
 
-			// TruthQuote The words it contradicts, as they are in that source. Null for NOT_GIVEN unless a knowledge base document says otherwise.
+			// TruthQuote The words it contradicts, as they are in that source. Null for NOT_GIVEN unless a knowledge base document says otherwise, and for AGENT_PROMPT without agent:read.
 			TruthQuote *string `json:"truthQuote"`
 
 			// TruthRef Which one: a knowledge base document's ID, a tool's name, or a caller turn as "turn N". Null for the agent's prompt, and for NOT_GIVEN unless a knowledge base document says otherwise.
@@ -68530,34 +70951,55 @@ type UpdateAgentDraftInput struct {
 			} `json:"tools"`
 		} `json:"subAgents,omitempty"`
 
-		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". Replaces every entry; null clears them all.
+		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Replaces every entry; null clears them all.
 		TurnTaking *struct {
-			Aircaps        *map[string]interface{} `json:"aircaps,omitempty"`
-			DeepgramFlux   *map[string]interface{} `json:"deepgramFlux,omitempty"`
+			Aircaps *struct {
+				EndCertainty    *float64                                                       `json:"endCertainty,omitempty"`
+				MaxSilenceSecs  *float64                                                       `json:"maxSilenceSecs,omitempty"`
+				SpeechEagerness *UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagerness `json:"speechEagerness,omitempty"`
+				SpeechLevel     *float64                                                       `json:"speechLevel,omitempty"`
+				StopSecs        *float64                                                       `json:"stopSecs,omitempty"`
+			} `json:"aircaps,omitempty"`
+			DeepgramFlux *struct {
+				EndCertainty   *float64 `json:"endCertainty,omitempty"`
+				MaxSilenceSecs *float64 `json:"maxSilenceSecs,omitempty"`
+			} `json:"deepgramFlux,omitempty"`
 			ElevenRealtime *struct {
 				Detector *UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector `json:"detector,omitempty"`
 			} `json:"elevenRealtime,omitempty"`
 			GeminiLive *struct {
-				Detector *UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector `json:"detector,omitempty"`
+				Detector        *UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector        `json:"detector,omitempty"`
+				PreSpeechSecs   *float64                                                          `json:"preSpeechSecs,omitempty"`
+				SpeechEagerness *UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
+				SpeechPickup    *UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechPickup    `json:"speechPickup,omitempty"`
+				StopSecs        *float64                                                          `json:"stopSecs,omitempty"`
 			} `json:"geminiLive,omitempty"`
 			GrokVoice *struct {
 				Detector *UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector `json:"detector,omitempty"`
 			} `json:"grokVoice,omitempty"`
 			NovaSonic *struct {
-				Detector *UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector `json:"detector,omitempty"`
+				Detector        *UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector        `json:"detector,omitempty"`
+				SpeechEagerness *UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagerness `json:"speechEagerness,omitempty"`
 			} `json:"novaSonic,omitempty"`
 			OpenaiLive *struct {
 				Detector        *UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetector        `json:"detector,omitempty"`
 				SpeechEagerness *UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
 			} `json:"openaiLive,omitempty"`
-			OpenaiRealtime *struct {
-				Detector *UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector `json:"detector,omitempty"`
-			} `json:"openaiRealtime,omitempty"`
-			Phonic *struct {
-				Detector *UpdateAgentDraftInputSettingsTurnTakingPhonicDetector `json:"detector,omitempty"`
+			OpenaiRealtime *UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime `json:"openaiRealtime,omitempty"`
+			Phonic         *struct {
+				Detector          *UpdateAgentDraftInputSettingsTurnTakingPhonicDetector        `json:"detector,omitempty"`
+				InterruptMinWords *int                                                          `json:"interruptMinWords,omitempty"`
+				SpeechEagerness   *UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagerness `json:"speechEagerness,omitempty"`
 			} `json:"phonic,omitempty"`
 			RimePrism *struct {
-				Detector *UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector `json:"detector,omitempty"`
+				Detector              *UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector        `json:"detector,omitempty"`
+				InterruptMinWords     *int                                                             `json:"interruptMinWords,omitempty"`
+				InterruptPhrases      *[]string                                                        `json:"interruptPhrases,omitempty"`
+				MaxSilenceSecs        *float64                                                         `json:"maxSilenceSecs,omitempty"`
+				NeverInterruptPhrases *[]string                                                        `json:"neverInterruptPhrases,omitempty"`
+				ReplyOpener           *UpdateAgentDraftInputSettingsTurnTakingRimePrismReplyOpener     `json:"replyOpener,omitempty"`
+				SpeechEagerness       *UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagerness `json:"speechEagerness,omitempty"`
+				StopSecs              *float64                                                         `json:"stopSecs,omitempty"`
 			} `json:"rimePrism,omitempty"`
 			Roark *struct {
 				InterruptMinSpeechSecs *float64  `json:"interruptMinSpeechSecs,omitempty"`
@@ -68567,16 +71009,29 @@ type UpdateAgentDraftInput struct {
 			SmallestHydra *struct {
 				Detector *UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetector `json:"detector,omitempty"`
 			} `json:"smallestHydra,omitempty"`
-			SmallestPulse     *map[string]interface{} `json:"smallestPulse,omitempty"`
-			Soniox            *map[string]interface{} `json:"soniox,omitempty"`
-			SpeechmaticsAgent *map[string]interface{} `json:"speechmaticsAgent,omitempty"`
-			Ultravox          *struct {
-				Detector *UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+			SmallestPulse *map[string]interface{} `json:"smallestPulse,omitempty"`
+			Soniox        *struct {
+				EndReadiness   *float64                                                `json:"endReadiness,omitempty"`
+				EndSooner      *UpdateAgentDraftInputSettingsTurnTakingSonioxEndSooner `json:"endSooner,omitempty"`
+				MaxSilenceSecs *float64                                                `json:"maxSilenceSecs,omitempty"`
+			} `json:"soniox,omitempty"`
+			SpeechmaticsAgent *struct {
+				StopSecs *float64 `json:"stopSecs,omitempty"`
+			} `json:"speechmaticsAgent,omitempty"`
+			Ultravox *struct {
+				Detector               *UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+				InterruptMinSpeechSecs *float64                                                 `json:"interruptMinSpeechSecs,omitempty"`
+				SpeechLevel            *float64                                                 `json:"speechLevel,omitempty"`
+				StartSecs              *float64                                                 `json:"startSecs,omitempty"`
+				StopSecs               *float64                                                 `json:"stopSecs,omitempty"`
 			} `json:"ultravox,omitempty"`
 		} `json:"turnTaking,omitempty"`
-		VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs,omitempty"`
-		VadStartSecs      *float64 `json:"vadStartSecs,omitempty"`
-		VadStopSecs       *float64 `json:"vadStopSecs,omitempty"`
+		VadMaxSilenceSecs         *float64                                        `json:"vadMaxSilenceSecs,omitempty"`
+		VadStartSecs              *float64                                        `json:"vadStartSecs,omitempty"`
+		VadStopSecs               *float64                                        `json:"vadStopSecs,omitempty"`
+		WhileToolRunsAfterSeconds *int                                            `json:"whileToolRunsAfterSeconds,omitempty"`
+		WhileToolRunsMessage      *string                                         `json:"whileToolRunsMessage,omitempty"`
+		WhileToolRunsMode         *UpdateAgentDraftInputSettingsWhileToolRunsMode `json:"whileToolRunsMode,omitempty"`
 	} `json:"settings"`
 }
 
@@ -68690,11 +71145,20 @@ type UpdateAgentDraftInput_Settings_SubAgents_ModelConfigs_Item struct {
 	union json.RawMessage
 }
 
+// UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagerness defines model for UpdateAgentDraftInput.Settings.TurnTaking.Aircaps.SpeechEagerness.
+type UpdateAgentDraftInputSettingsTurnTakingAircapsSpeechEagerness string
+
 // UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.ElevenRealtime.Detector.
 type UpdateAgentDraftInputSettingsTurnTakingElevenRealtimeDetector string
 
 // UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.GeminiLive.Detector.
 type UpdateAgentDraftInputSettingsTurnTakingGeminiLiveDetector string
+
+// UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechEagerness defines model for UpdateAgentDraftInput.Settings.TurnTaking.GeminiLive.SpeechEagerness.
+type UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechEagerness string
+
+// UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechPickup defines model for UpdateAgentDraftInput.Settings.TurnTaking.GeminiLive.SpeechPickup.
+type UpdateAgentDraftInputSettingsTurnTakingGeminiLiveSpeechPickup string
 
 // UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.GrokVoice.Detector.
 type UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector string
@@ -68702,26 +71166,87 @@ type UpdateAgentDraftInputSettingsTurnTakingGrokVoiceDetector string
 // UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.NovaSonic.Detector.
 type UpdateAgentDraftInputSettingsTurnTakingNovaSonicDetector string
 
+// UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagerness defines model for UpdateAgentDraftInput.Settings.TurnTaking.NovaSonic.SpeechEagerness.
+type UpdateAgentDraftInputSettingsTurnTakingNovaSonicSpeechEagerness string
+
 // UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiLive.Detector.
 type UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveDetector string
 
 // UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiLive.SpeechEagerness.
 type UpdateAgentDraftInputSettingsTurnTakingOpenaiLiveSpeechEagerness string
 
-// UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiRealtime.Detector.
-type UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtimeDetector string
+// UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0 defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiRealtime.0.
+type UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0 struct {
+	Detector            *UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Detector    `json:"detector,omitempty"`
+	NoiseFilter         *UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilter `json:"noiseFilter,omitempty"`
+	NoiseFilterStrength *float64                                                           `json:"noiseFilterStrength,omitempty"`
+	PreSpeechSecs       *float64                                                           `json:"preSpeechSecs,omitempty"`
+	SpeechLevel         *float64                                                           `json:"speechLevel,omitempty"`
+	StopSecs            *float64                                                           `json:"stopSecs,omitempty"`
+	Type                *UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Type        `json:"type,omitempty"`
+}
+
+// UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Detector defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiRealtime.0.Detector.
+type UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Detector string
+
+// UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilter defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiRealtime.0.NoiseFilter.
+type UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0NoiseFilter string
+
+// UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Type defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiRealtime.0.Type.
+type UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0Type string
+
+// UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1 defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiRealtime.1.
+type UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1 struct {
+	Detector            *UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Detector        `json:"detector,omitempty"`
+	NoiseFilter         *UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilter     `json:"noiseFilter,omitempty"`
+	NoiseFilterStrength *float64                                                               `json:"noiseFilterStrength,omitempty"`
+	SpeechEagerness     *UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagerness `json:"speechEagerness,omitempty"`
+	Type                UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Type             `json:"type"`
+}
+
+// UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Detector defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiRealtime.1.Detector.
+type UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Detector string
+
+// UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilter defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiRealtime.1.NoiseFilter.
+type UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1NoiseFilter string
+
+// UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagerness defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiRealtime.1.SpeechEagerness.
+type UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1SpeechEagerness string
+
+// UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Type defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiRealtime.1.Type.
+type UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1Type string
+
+// UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime defines model for UpdateAgentDraftInput.Settings.TurnTaking.OpenaiRealtime.
+type UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime struct {
+	union json.RawMessage
+}
 
 // UpdateAgentDraftInputSettingsTurnTakingPhonicDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.Phonic.Detector.
 type UpdateAgentDraftInputSettingsTurnTakingPhonicDetector string
 
+// UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagerness defines model for UpdateAgentDraftInput.Settings.TurnTaking.Phonic.SpeechEagerness.
+type UpdateAgentDraftInputSettingsTurnTakingPhonicSpeechEagerness string
+
 // UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.RimePrism.Detector.
 type UpdateAgentDraftInputSettingsTurnTakingRimePrismDetector string
+
+// UpdateAgentDraftInputSettingsTurnTakingRimePrismReplyOpener defines model for UpdateAgentDraftInput.Settings.TurnTaking.RimePrism.ReplyOpener.
+type UpdateAgentDraftInputSettingsTurnTakingRimePrismReplyOpener string
+
+// UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagerness defines model for UpdateAgentDraftInput.Settings.TurnTaking.RimePrism.SpeechEagerness.
+type UpdateAgentDraftInputSettingsTurnTakingRimePrismSpeechEagerness string
 
 // UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.SmallestHydra.Detector.
 type UpdateAgentDraftInputSettingsTurnTakingSmallestHydraDetector string
 
+// UpdateAgentDraftInputSettingsTurnTakingSonioxEndSooner defines model for UpdateAgentDraftInput.Settings.TurnTaking.Soniox.EndSooner.
+type UpdateAgentDraftInputSettingsTurnTakingSonioxEndSooner string
+
 // UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector defines model for UpdateAgentDraftInput.Settings.TurnTaking.Ultravox.Detector.
 type UpdateAgentDraftInputSettingsTurnTakingUltravoxDetector string
+
+// UpdateAgentDraftInputSettingsWhileToolRunsMode defines model for UpdateAgentDraftInput.Settings.WhileToolRunsMode.
+type UpdateAgentDraftInputSettingsWhileToolRunsMode string
 
 // UpdateAgentEndpointInput Input for updating an agent endpoint
 type UpdateAgentEndpointInput struct {
@@ -70557,34 +73082,55 @@ type PostV1AgentJSONBody struct {
 			} `json:"tools"`
 		} `json:"subAgents,omitempty"`
 
-		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". Replaces every entry; null clears them all.
+		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Replaces every entry; null clears them all.
 		TurnTaking *struct {
-			Aircaps        *map[string]interface{} `json:"aircaps,omitempty"`
-			DeepgramFlux   *map[string]interface{} `json:"deepgramFlux,omitempty"`
+			Aircaps *struct {
+				EndCertainty    *float64                                                     `json:"endCertainty,omitempty"`
+				MaxSilenceSecs  *float64                                                     `json:"maxSilenceSecs,omitempty"`
+				SpeechEagerness *PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagerness `json:"speechEagerness,omitempty"`
+				SpeechLevel     *float64                                                     `json:"speechLevel,omitempty"`
+				StopSecs        *float64                                                     `json:"stopSecs,omitempty"`
+			} `json:"aircaps,omitempty"`
+			DeepgramFlux *struct {
+				EndCertainty   *float64 `json:"endCertainty,omitempty"`
+				MaxSilenceSecs *float64 `json:"maxSilenceSecs,omitempty"`
+			} `json:"deepgramFlux,omitempty"`
 			ElevenRealtime *struct {
 				Detector *PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector `json:"detector,omitempty"`
 			} `json:"elevenRealtime,omitempty"`
 			GeminiLive *struct {
-				Detector *PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector `json:"detector,omitempty"`
+				Detector        *PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector        `json:"detector,omitempty"`
+				PreSpeechSecs   *float64                                                        `json:"preSpeechSecs,omitempty"`
+				SpeechEagerness *PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
+				SpeechPickup    *PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechPickup    `json:"speechPickup,omitempty"`
+				StopSecs        *float64                                                        `json:"stopSecs,omitempty"`
 			} `json:"geminiLive,omitempty"`
 			GrokVoice *struct {
 				Detector *PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector `json:"detector,omitempty"`
 			} `json:"grokVoice,omitempty"`
 			NovaSonic *struct {
-				Detector *PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector `json:"detector,omitempty"`
+				Detector        *PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector        `json:"detector,omitempty"`
+				SpeechEagerness *PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagerness `json:"speechEagerness,omitempty"`
 			} `json:"novaSonic,omitempty"`
 			OpenaiLive *struct {
 				Detector        *PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetector        `json:"detector,omitempty"`
 				SpeechEagerness *PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
 			} `json:"openaiLive,omitempty"`
-			OpenaiRealtime *struct {
-				Detector *PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector `json:"detector,omitempty"`
-			} `json:"openaiRealtime,omitempty"`
-			Phonic *struct {
-				Detector *PostV1AgentJSONBodySettingsTurnTakingPhonicDetector `json:"detector,omitempty"`
+			OpenaiRealtime *PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime `json:"openaiRealtime,omitempty"`
+			Phonic         *struct {
+				Detector          *PostV1AgentJSONBodySettingsTurnTakingPhonicDetector        `json:"detector,omitempty"`
+				InterruptMinWords *int                                                        `json:"interruptMinWords,omitempty"`
+				SpeechEagerness   *PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagerness `json:"speechEagerness,omitempty"`
 			} `json:"phonic,omitempty"`
 			RimePrism *struct {
-				Detector *PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector `json:"detector,omitempty"`
+				Detector              *PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector        `json:"detector,omitempty"`
+				InterruptMinWords     *int                                                           `json:"interruptMinWords,omitempty"`
+				InterruptPhrases      *[]string                                                      `json:"interruptPhrases,omitempty"`
+				MaxSilenceSecs        *float64                                                       `json:"maxSilenceSecs,omitempty"`
+				NeverInterruptPhrases *[]string                                                      `json:"neverInterruptPhrases,omitempty"`
+				ReplyOpener           *PostV1AgentJSONBodySettingsTurnTakingRimePrismReplyOpener     `json:"replyOpener,omitempty"`
+				SpeechEagerness       *PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagerness `json:"speechEagerness,omitempty"`
+				StopSecs              *float64                                                       `json:"stopSecs,omitempty"`
 			} `json:"rimePrism,omitempty"`
 			Roark *struct {
 				InterruptMinSpeechSecs *float64  `json:"interruptMinSpeechSecs,omitempty"`
@@ -70594,16 +73140,29 @@ type PostV1AgentJSONBody struct {
 			SmallestHydra *struct {
 				Detector *PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetector `json:"detector,omitempty"`
 			} `json:"smallestHydra,omitempty"`
-			SmallestPulse     *map[string]interface{} `json:"smallestPulse,omitempty"`
-			Soniox            *map[string]interface{} `json:"soniox,omitempty"`
-			SpeechmaticsAgent *map[string]interface{} `json:"speechmaticsAgent,omitempty"`
-			Ultravox          *struct {
-				Detector *PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+			SmallestPulse *map[string]interface{} `json:"smallestPulse,omitempty"`
+			Soniox        *struct {
+				EndReadiness   *float64                                              `json:"endReadiness,omitempty"`
+				EndSooner      *PostV1AgentJSONBodySettingsTurnTakingSonioxEndSooner `json:"endSooner,omitempty"`
+				MaxSilenceSecs *float64                                              `json:"maxSilenceSecs,omitempty"`
+			} `json:"soniox,omitempty"`
+			SpeechmaticsAgent *struct {
+				StopSecs *float64 `json:"stopSecs,omitempty"`
+			} `json:"speechmaticsAgent,omitempty"`
+			Ultravox *struct {
+				Detector               *PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+				InterruptMinSpeechSecs *float64                                               `json:"interruptMinSpeechSecs,omitempty"`
+				SpeechLevel            *float64                                               `json:"speechLevel,omitempty"`
+				StartSecs              *float64                                               `json:"startSecs,omitempty"`
+				StopSecs               *float64                                               `json:"stopSecs,omitempty"`
 			} `json:"ultravox,omitempty"`
 		} `json:"turnTaking,omitempty"`
-		VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs,omitempty"`
-		VadStartSecs      *float64 `json:"vadStartSecs,omitempty"`
-		VadStopSecs       *float64 `json:"vadStopSecs,omitempty"`
+		VadMaxSilenceSecs         *float64                                      `json:"vadMaxSilenceSecs,omitempty"`
+		VadStartSecs              *float64                                      `json:"vadStartSecs,omitempty"`
+		VadStopSecs               *float64                                      `json:"vadStopSecs,omitempty"`
+		WhileToolRunsAfterSeconds *int                                          `json:"whileToolRunsAfterSeconds,omitempty"`
+		WhileToolRunsMessage      *string                                       `json:"whileToolRunsMessage,omitempty"`
+		WhileToolRunsMode         *PostV1AgentJSONBodySettingsWhileToolRunsMode `json:"whileToolRunsMode,omitempty"`
 	} `json:"settings,omitempty"`
 
 	// Stt With `provider: roark` only. The transcriber the agent hears with. The one recommended for the agent's industry when omitted. `GET /v1/agent/options` lists them.
@@ -70765,11 +73324,20 @@ type PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item struct {
 	union json.RawMessage
 }
 
+// PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagerness defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingAircapsSpeechEagerness string
+
 // PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySettingsTurnTakingElevenRealtimeDetector string
 
 // PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySettingsTurnTakingGeminiLiveDetector string
+
+// PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness string
+
+// PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechPickup defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingGeminiLiveSpeechPickup string
 
 // PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector string
@@ -70777,26 +73345,87 @@ type PostV1AgentJSONBodySettingsTurnTakingGrokVoiceDetector string
 // PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySettingsTurnTakingNovaSonicDetector string
 
+// PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagerness defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingNovaSonicSpeechEagerness string
+
 // PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetector defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveDetector string
 
 // PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness string
 
-// PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector defines parameters for PostV1Agent.
-type PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtimeDetector string
+// PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0 defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0 struct {
+	Detector            *PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Detector    `json:"detector,omitempty"`
+	NoiseFilter         *PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter `json:"noiseFilter,omitempty"`
+	NoiseFilterStrength *float64                                                         `json:"noiseFilterStrength,omitempty"`
+	PreSpeechSecs       *float64                                                         `json:"preSpeechSecs,omitempty"`
+	SpeechLevel         *float64                                                         `json:"speechLevel,omitempty"`
+	StopSecs            *float64                                                         `json:"stopSecs,omitempty"`
+	Type                *PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Type        `json:"type,omitempty"`
+}
+
+// PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Detector defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Detector string
+
+// PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter string
+
+// PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Type defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0Type string
+
+// PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1 defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1 struct {
+	Detector            *PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Detector        `json:"detector,omitempty"`
+	NoiseFilter         *PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter     `json:"noiseFilter,omitempty"`
+	NoiseFilterStrength *float64                                                             `json:"noiseFilterStrength,omitempty"`
+	SpeechEagerness     *PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness `json:"speechEagerness,omitempty"`
+	Type                PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Type             `json:"type"`
+}
+
+// PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Detector defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Detector string
+
+// PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter string
+
+// PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness string
+
+// PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Type defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1Type string
+
+// PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime defines parameters for PostV1Agent.
+type PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime struct {
+	union json.RawMessage
+}
 
 // PostV1AgentJSONBodySettingsTurnTakingPhonicDetector defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySettingsTurnTakingPhonicDetector string
 
+// PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagerness defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingPhonicSpeechEagerness string
+
 // PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySettingsTurnTakingRimePrismDetector string
+
+// PostV1AgentJSONBodySettingsTurnTakingRimePrismReplyOpener defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingRimePrismReplyOpener string
+
+// PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagerness defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingRimePrismSpeechEagerness string
 
 // PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetector defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySettingsTurnTakingSmallestHydraDetector string
 
+// PostV1AgentJSONBodySettingsTurnTakingSonioxEndSooner defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsTurnTakingSonioxEndSooner string
+
 // PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySettingsTurnTakingUltravoxDetector string
+
+// PostV1AgentJSONBodySettingsWhileToolRunsMode defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsWhileToolRunsMode string
 
 // PostV1AgentJSONBodySttProvider defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySttProvider string
@@ -70903,16 +73532,16 @@ type PutV1AgentByAgentIdJSONBody struct {
 
 	// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself. A field left out stays as it is.
 	Autoimprove *struct {
-		// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Null goes back to the project's default. FIX_AND_GO_LIVE is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
+		// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Null goes back to the project's default. FIX_AND_GO_LIVE is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
 		Autopilot *PutV1AgentByAgentIdJSONBodyAutoimproveAutopilot `json:"autopilot,omitempty"`
 
 		// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null goes back to testing first. Any choice is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
 		AutopilotGoLive *PutV1AgentByAgentIdJSONBodyAutoimproveAutopilotGoLive `json:"autopilotGoLive,omitempty"`
 
-		// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null goes back to waiting for someone to apply it. Any choice is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
+		// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null goes back to waiting for someone to apply it. Any choice is refused with 400 `autopilot_not_offered` on an agent whose fixes always wait for someone to apply them.
 		GoLive *PutV1AgentByAgentIdJSONBodyAutoimproveGoLive `json:"goLive,omitempty"`
 
-		// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Replaces the agent's list: send every part you keep, and [] to let Roarky change everything.
+		// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Replaces the agent's list: send every part you keep, and [] to let Roarky change everything.
 		Locked *[]PutV1AgentByAgentIdJSONBodyAutoimproveLocked `json:"locked,omitempty"`
 	} `json:"autoimprove,omitempty"`
 
@@ -71017,34 +73646,55 @@ type PutV1AgentByAgentIdJSONBody struct {
 			} `json:"tools"`
 		} `json:"subAgents,omitempty"`
 
-		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". Replaces every entry; null clears them all.
+		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Replaces every entry; null clears them all.
 		TurnTaking *struct {
-			Aircaps        *map[string]interface{} `json:"aircaps,omitempty"`
-			DeepgramFlux   *map[string]interface{} `json:"deepgramFlux,omitempty"`
+			Aircaps *struct {
+				EndCertainty    *float64                                                             `json:"endCertainty,omitempty"`
+				MaxSilenceSecs  *float64                                                             `json:"maxSilenceSecs,omitempty"`
+				SpeechEagerness *PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagerness `json:"speechEagerness,omitempty"`
+				SpeechLevel     *float64                                                             `json:"speechLevel,omitempty"`
+				StopSecs        *float64                                                             `json:"stopSecs,omitempty"`
+			} `json:"aircaps,omitempty"`
+			DeepgramFlux *struct {
+				EndCertainty   *float64 `json:"endCertainty,omitempty"`
+				MaxSilenceSecs *float64 `json:"maxSilenceSecs,omitempty"`
+			} `json:"deepgramFlux,omitempty"`
 			ElevenRealtime *struct {
 				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector `json:"detector,omitempty"`
 			} `json:"elevenRealtime,omitempty"`
 			GeminiLive *struct {
-				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector `json:"detector,omitempty"`
+				Detector        *PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector        `json:"detector,omitempty"`
+				PreSpeechSecs   *float64                                                                `json:"preSpeechSecs,omitempty"`
+				SpeechEagerness *PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
+				SpeechPickup    *PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechPickup    `json:"speechPickup,omitempty"`
+				StopSecs        *float64                                                                `json:"stopSecs,omitempty"`
 			} `json:"geminiLive,omitempty"`
 			GrokVoice *struct {
 				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector `json:"detector,omitempty"`
 			} `json:"grokVoice,omitempty"`
 			NovaSonic *struct {
-				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector `json:"detector,omitempty"`
+				Detector        *PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector        `json:"detector,omitempty"`
+				SpeechEagerness *PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagerness `json:"speechEagerness,omitempty"`
 			} `json:"novaSonic,omitempty"`
 			OpenaiLive *struct {
 				Detector        *PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetector        `json:"detector,omitempty"`
 				SpeechEagerness *PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness `json:"speechEagerness,omitempty"`
 			} `json:"openaiLive,omitempty"`
-			OpenaiRealtime *struct {
-				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector `json:"detector,omitempty"`
-			} `json:"openaiRealtime,omitempty"`
-			Phonic *struct {
-				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector `json:"detector,omitempty"`
+			OpenaiRealtime *PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime `json:"openaiRealtime,omitempty"`
+			Phonic         *struct {
+				Detector          *PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector        `json:"detector,omitempty"`
+				InterruptMinWords *int                                                                `json:"interruptMinWords,omitempty"`
+				SpeechEagerness   *PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagerness `json:"speechEagerness,omitempty"`
 			} `json:"phonic,omitempty"`
 			RimePrism *struct {
-				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector `json:"detector,omitempty"`
+				Detector              *PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector        `json:"detector,omitempty"`
+				InterruptMinWords     *int                                                                   `json:"interruptMinWords,omitempty"`
+				InterruptPhrases      *[]string                                                              `json:"interruptPhrases,omitempty"`
+				MaxSilenceSecs        *float64                                                               `json:"maxSilenceSecs,omitempty"`
+				NeverInterruptPhrases *[]string                                                              `json:"neverInterruptPhrases,omitempty"`
+				ReplyOpener           *PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismReplyOpener     `json:"replyOpener,omitempty"`
+				SpeechEagerness       *PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagerness `json:"speechEagerness,omitempty"`
+				StopSecs              *float64                                                               `json:"stopSecs,omitempty"`
 			} `json:"rimePrism,omitempty"`
 			Roark *struct {
 				InterruptMinSpeechSecs *float64  `json:"interruptMinSpeechSecs,omitempty"`
@@ -71054,16 +73704,29 @@ type PutV1AgentByAgentIdJSONBody struct {
 			SmallestHydra *struct {
 				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetector `json:"detector,omitempty"`
 			} `json:"smallestHydra,omitempty"`
-			SmallestPulse     *map[string]interface{} `json:"smallestPulse,omitempty"`
-			Soniox            *map[string]interface{} `json:"soniox,omitempty"`
-			SpeechmaticsAgent *map[string]interface{} `json:"speechmaticsAgent,omitempty"`
-			Ultravox          *struct {
-				Detector *PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+			SmallestPulse *map[string]interface{} `json:"smallestPulse,omitempty"`
+			Soniox        *struct {
+				EndReadiness   *float64                                                      `json:"endReadiness,omitempty"`
+				EndSooner      *PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSooner `json:"endSooner,omitempty"`
+				MaxSilenceSecs *float64                                                      `json:"maxSilenceSecs,omitempty"`
+			} `json:"soniox,omitempty"`
+			SpeechmaticsAgent *struct {
+				StopSecs *float64 `json:"stopSecs,omitempty"`
+			} `json:"speechmaticsAgent,omitempty"`
+			Ultravox *struct {
+				Detector               *PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector `json:"detector,omitempty"`
+				InterruptMinSpeechSecs *float64                                                       `json:"interruptMinSpeechSecs,omitempty"`
+				SpeechLevel            *float64                                                       `json:"speechLevel,omitempty"`
+				StartSecs              *float64                                                       `json:"startSecs,omitempty"`
+				StopSecs               *float64                                                       `json:"stopSecs,omitempty"`
 			} `json:"ultravox,omitempty"`
 		} `json:"turnTaking,omitempty"`
-		VadMaxSilenceSecs *float64 `json:"vadMaxSilenceSecs,omitempty"`
-		VadStartSecs      *float64 `json:"vadStartSecs,omitempty"`
-		VadStopSecs       *float64 `json:"vadStopSecs,omitempty"`
+		VadMaxSilenceSecs         *float64                                              `json:"vadMaxSilenceSecs,omitempty"`
+		VadStartSecs              *float64                                              `json:"vadStartSecs,omitempty"`
+		VadStopSecs               *float64                                              `json:"vadStopSecs,omitempty"`
+		WhileToolRunsAfterSeconds *int                                                  `json:"whileToolRunsAfterSeconds,omitempty"`
+		WhileToolRunsMessage      *string                                               `json:"whileToolRunsMessage,omitempty"`
+		WhileToolRunsMode         *PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsMode `json:"whileToolRunsMode,omitempty"`
 	} `json:"settings,omitempty"`
 
 	// Stt For an agent Roark runs only. The transcriber the main agent hears with. On the same provider its tuning stays. Null is taken only where it is what you read.
@@ -71285,11 +73948,20 @@ type PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item struct {
 	union json.RawMessage
 }
 
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagerness defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingAircapsSpeechEagerness string
+
 // PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySettingsTurnTakingElevenRealtimeDetector string
 
 // PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveDetector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechEagerness string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechPickup defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingGeminiLiveSpeechPickup string
 
 // PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector string
@@ -71297,26 +73969,87 @@ type PutV1AgentByAgentIdJSONBodySettingsTurnTakingGrokVoiceDetector string
 // PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicDetector string
 
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagerness defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingNovaSonicSpeechEagerness string
+
 // PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetector defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveDetector string
 
 // PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiLiveSpeechEagerness string
 
-// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector defines parameters for PutV1AgentByAgentId.
-type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtimeDetector string
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0 struct {
+	Detector            *PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Detector    `json:"detector,omitempty"`
+	NoiseFilter         *PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter `json:"noiseFilter,omitempty"`
+	NoiseFilterStrength *float64                                                                 `json:"noiseFilterStrength,omitempty"`
+	PreSpeechSecs       *float64                                                                 `json:"preSpeechSecs,omitempty"`
+	SpeechLevel         *float64                                                                 `json:"speechLevel,omitempty"`
+	StopSecs            *float64                                                                 `json:"stopSecs,omitempty"`
+	Type                *PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Type        `json:"type,omitempty"`
+}
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Detector defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Detector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0NoiseFilter string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Type defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0Type string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1 defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1 struct {
+	Detector            *PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Detector        `json:"detector,omitempty"`
+	NoiseFilter         *PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter     `json:"noiseFilter,omitempty"`
+	NoiseFilterStrength *float64                                                                     `json:"noiseFilterStrength,omitempty"`
+	SpeechEagerness     *PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness `json:"speechEagerness,omitempty"`
+	Type                PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Type             `json:"type"`
+}
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Detector defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Detector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1NoiseFilter string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1SpeechEagerness string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Type defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1Type string
+
+// PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime struct {
+	union json.RawMessage
+}
 
 // PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicDetector string
 
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagerness defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingPhonicSpeechEagerness string
+
 // PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismDetector string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismReplyOpener defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismReplyOpener string
+
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagerness defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingRimePrismSpeechEagerness string
 
 // PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetector defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySettingsTurnTakingSmallestHydraDetector string
 
+// PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSooner defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsTurnTakingSonioxEndSooner string
+
 // PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySettingsTurnTakingUltravoxDetector string
+
+// PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsMode defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsWhileToolRunsMode string
 
 // PutV1AgentByAgentIdJSONBodySttProvider defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySttProvider string
@@ -74271,6 +77004,68 @@ func (t *AgentConfig_Settings_SubAgents_ModelConfigs_Item) UnmarshalJSON(b []byt
 	return err
 }
 
+// AsAgentConfigSettingsTurnTakingOpenaiRealtime0 returns the union data inside the AgentConfig_Settings_TurnTaking_OpenaiRealtime as a AgentConfigSettingsTurnTakingOpenaiRealtime0
+func (t AgentConfig_Settings_TurnTaking_OpenaiRealtime) AsAgentConfigSettingsTurnTakingOpenaiRealtime0() (AgentConfigSettingsTurnTakingOpenaiRealtime0, error) {
+	var body AgentConfigSettingsTurnTakingOpenaiRealtime0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentConfigSettingsTurnTakingOpenaiRealtime0 overwrites any union data inside the AgentConfig_Settings_TurnTaking_OpenaiRealtime as the provided AgentConfigSettingsTurnTakingOpenaiRealtime0
+func (t *AgentConfig_Settings_TurnTaking_OpenaiRealtime) FromAgentConfigSettingsTurnTakingOpenaiRealtime0(v AgentConfigSettingsTurnTakingOpenaiRealtime0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentConfigSettingsTurnTakingOpenaiRealtime0 performs a merge with any union data inside the AgentConfig_Settings_TurnTaking_OpenaiRealtime, using the provided AgentConfigSettingsTurnTakingOpenaiRealtime0
+func (t *AgentConfig_Settings_TurnTaking_OpenaiRealtime) MergeAgentConfigSettingsTurnTakingOpenaiRealtime0(v AgentConfigSettingsTurnTakingOpenaiRealtime0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAgentConfigSettingsTurnTakingOpenaiRealtime1 returns the union data inside the AgentConfig_Settings_TurnTaking_OpenaiRealtime as a AgentConfigSettingsTurnTakingOpenaiRealtime1
+func (t AgentConfig_Settings_TurnTaking_OpenaiRealtime) AsAgentConfigSettingsTurnTakingOpenaiRealtime1() (AgentConfigSettingsTurnTakingOpenaiRealtime1, error) {
+	var body AgentConfigSettingsTurnTakingOpenaiRealtime1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentConfigSettingsTurnTakingOpenaiRealtime1 overwrites any union data inside the AgentConfig_Settings_TurnTaking_OpenaiRealtime as the provided AgentConfigSettingsTurnTakingOpenaiRealtime1
+func (t *AgentConfig_Settings_TurnTaking_OpenaiRealtime) FromAgentConfigSettingsTurnTakingOpenaiRealtime1(v AgentConfigSettingsTurnTakingOpenaiRealtime1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentConfigSettingsTurnTakingOpenaiRealtime1 performs a merge with any union data inside the AgentConfig_Settings_TurnTaking_OpenaiRealtime, using the provided AgentConfigSettingsTurnTakingOpenaiRealtime1
+func (t *AgentConfig_Settings_TurnTaking_OpenaiRealtime) MergeAgentConfigSettingsTurnTakingOpenaiRealtime1(v AgentConfigSettingsTurnTakingOpenaiRealtime1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t AgentConfig_Settings_TurnTaking_OpenaiRealtime) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *AgentConfig_Settings_TurnTaking_OpenaiRealtime) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsAgentConnectionCreateRetell returns the union data inside the AgentConnectionCreateBody as a AgentConnectionCreateRetell
 func (t AgentConnectionCreateBody) AsAgentConnectionCreateRetell() (AgentConnectionCreateRetell, error) {
 	var body AgentConnectionCreateRetell
@@ -75319,6 +78114,130 @@ func (t AgentModelConfig) MarshalJSON() ([]byte, error) {
 }
 
 func (t *AgentModelConfig) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsAgentSettingsTurnTakingOpenaiRealtime0 returns the union data inside the AgentSettings_TurnTaking_OpenaiRealtime as a AgentSettingsTurnTakingOpenaiRealtime0
+func (t AgentSettings_TurnTaking_OpenaiRealtime) AsAgentSettingsTurnTakingOpenaiRealtime0() (AgentSettingsTurnTakingOpenaiRealtime0, error) {
+	var body AgentSettingsTurnTakingOpenaiRealtime0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentSettingsTurnTakingOpenaiRealtime0 overwrites any union data inside the AgentSettings_TurnTaking_OpenaiRealtime as the provided AgentSettingsTurnTakingOpenaiRealtime0
+func (t *AgentSettings_TurnTaking_OpenaiRealtime) FromAgentSettingsTurnTakingOpenaiRealtime0(v AgentSettingsTurnTakingOpenaiRealtime0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentSettingsTurnTakingOpenaiRealtime0 performs a merge with any union data inside the AgentSettings_TurnTaking_OpenaiRealtime, using the provided AgentSettingsTurnTakingOpenaiRealtime0
+func (t *AgentSettings_TurnTaking_OpenaiRealtime) MergeAgentSettingsTurnTakingOpenaiRealtime0(v AgentSettingsTurnTakingOpenaiRealtime0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAgentSettingsTurnTakingOpenaiRealtime1 returns the union data inside the AgentSettings_TurnTaking_OpenaiRealtime as a AgentSettingsTurnTakingOpenaiRealtime1
+func (t AgentSettings_TurnTaking_OpenaiRealtime) AsAgentSettingsTurnTakingOpenaiRealtime1() (AgentSettingsTurnTakingOpenaiRealtime1, error) {
+	var body AgentSettingsTurnTakingOpenaiRealtime1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentSettingsTurnTakingOpenaiRealtime1 overwrites any union data inside the AgentSettings_TurnTaking_OpenaiRealtime as the provided AgentSettingsTurnTakingOpenaiRealtime1
+func (t *AgentSettings_TurnTaking_OpenaiRealtime) FromAgentSettingsTurnTakingOpenaiRealtime1(v AgentSettingsTurnTakingOpenaiRealtime1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentSettingsTurnTakingOpenaiRealtime1 performs a merge with any union data inside the AgentSettings_TurnTaking_OpenaiRealtime, using the provided AgentSettingsTurnTakingOpenaiRealtime1
+func (t *AgentSettings_TurnTaking_OpenaiRealtime) MergeAgentSettingsTurnTakingOpenaiRealtime1(v AgentSettingsTurnTakingOpenaiRealtime1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t AgentSettings_TurnTaking_OpenaiRealtime) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *AgentSettings_TurnTaking_OpenaiRealtime) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsAgentVersionResponseTurnTakingOpenaiRealtime0 returns the union data inside the AgentVersionResponse_TurnTaking_OpenaiRealtime as a AgentVersionResponseTurnTakingOpenaiRealtime0
+func (t AgentVersionResponse_TurnTaking_OpenaiRealtime) AsAgentVersionResponseTurnTakingOpenaiRealtime0() (AgentVersionResponseTurnTakingOpenaiRealtime0, error) {
+	var body AgentVersionResponseTurnTakingOpenaiRealtime0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentVersionResponseTurnTakingOpenaiRealtime0 overwrites any union data inside the AgentVersionResponse_TurnTaking_OpenaiRealtime as the provided AgentVersionResponseTurnTakingOpenaiRealtime0
+func (t *AgentVersionResponse_TurnTaking_OpenaiRealtime) FromAgentVersionResponseTurnTakingOpenaiRealtime0(v AgentVersionResponseTurnTakingOpenaiRealtime0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentVersionResponseTurnTakingOpenaiRealtime0 performs a merge with any union data inside the AgentVersionResponse_TurnTaking_OpenaiRealtime, using the provided AgentVersionResponseTurnTakingOpenaiRealtime0
+func (t *AgentVersionResponse_TurnTaking_OpenaiRealtime) MergeAgentVersionResponseTurnTakingOpenaiRealtime0(v AgentVersionResponseTurnTakingOpenaiRealtime0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAgentVersionResponseTurnTakingOpenaiRealtime1 returns the union data inside the AgentVersionResponse_TurnTaking_OpenaiRealtime as a AgentVersionResponseTurnTakingOpenaiRealtime1
+func (t AgentVersionResponse_TurnTaking_OpenaiRealtime) AsAgentVersionResponseTurnTakingOpenaiRealtime1() (AgentVersionResponseTurnTakingOpenaiRealtime1, error) {
+	var body AgentVersionResponseTurnTakingOpenaiRealtime1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAgentVersionResponseTurnTakingOpenaiRealtime1 overwrites any union data inside the AgentVersionResponse_TurnTaking_OpenaiRealtime as the provided AgentVersionResponseTurnTakingOpenaiRealtime1
+func (t *AgentVersionResponse_TurnTaking_OpenaiRealtime) FromAgentVersionResponseTurnTakingOpenaiRealtime1(v AgentVersionResponseTurnTakingOpenaiRealtime1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAgentVersionResponseTurnTakingOpenaiRealtime1 performs a merge with any union data inside the AgentVersionResponse_TurnTaking_OpenaiRealtime, using the provided AgentVersionResponseTurnTakingOpenaiRealtime1
+func (t *AgentVersionResponse_TurnTaking_OpenaiRealtime) MergeAgentVersionResponseTurnTakingOpenaiRealtime1(v AgentVersionResponseTurnTakingOpenaiRealtime1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t AgentVersionResponse_TurnTaking_OpenaiRealtime) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *AgentVersionResponse_TurnTaking_OpenaiRealtime) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -86384,6 +89303,68 @@ func (t *UpdateAgentDraftInput_Settings_SubAgents_ModelConfigs_Item) UnmarshalJS
 	return err
 }
 
+// AsUpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0 returns the union data inside the UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime as a UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0
+func (t UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime) AsUpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0() (UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0, error) {
+	var body UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0 overwrites any union data inside the UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime as the provided UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0
+func (t *UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime) FromUpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0(v UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0 performs a merge with any union data inside the UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime, using the provided UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0
+func (t *UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime) MergeUpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0(v UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1 returns the union data inside the UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime as a UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1
+func (t UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime) AsUpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1() (UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1, error) {
+	var body UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1 overwrites any union data inside the UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime as the provided UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1
+func (t *UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime) FromUpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1(v UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1 performs a merge with any union data inside the UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime, using the provided UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1
+func (t *UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime) MergeUpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1(v UpdateAgentDraftInputSettingsTurnTakingOpenaiRealtime1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *UpdateAgentDraftInput_Settings_TurnTaking_OpenaiRealtime) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsUpdateCallPropertiesRequestProperties0 returns the union data inside the UpdateCallPropertiesRequest_Properties_AdditionalProperties as a UpdateCallPropertiesRequestProperties0
 func (t UpdateCallPropertiesRequest_Properties_AdditionalProperties) AsUpdateCallPropertiesRequestProperties0() (UpdateCallPropertiesRequestProperties0, error) {
 	var body UpdateCallPropertiesRequestProperties0
@@ -87783,6 +90764,68 @@ func (t *PostV1AgentJSONBody_Settings_SubAgents_ModelConfigs_Item) UnmarshalJSON
 	return err
 }
 
+// AsPostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0 returns the union data inside the PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime as a PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0
+func (t PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime) AsPostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0() (PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0, error) {
+	var body PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0 overwrites any union data inside the PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime as the provided PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0
+func (t *PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime) FromPostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0(v PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0 performs a merge with any union data inside the PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime, using the provided PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0
+func (t *PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime) MergePostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0(v PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1 returns the union data inside the PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime as a PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1
+func (t PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime) AsPostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1() (PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1, error) {
+	var body PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1 overwrites any union data inside the PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime as the provided PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1
+func (t *PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime) FromPostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1(v PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1 performs a merge with any union data inside the PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime, using the provided PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1
+func (t *PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime) MergePostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1(v PostV1AgentJSONBodySettingsTurnTakingOpenaiRealtime1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1AgentJSONBody_Settings_TurnTaking_OpenaiRealtime) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsPutV1AgentByAgentIdJSONBodyAddKnowledgeBases0 returns the union data inside the PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item as a PutV1AgentByAgentIdJSONBodyAddKnowledgeBases0
 func (t PutV1AgentByAgentIdJSONBody_AddKnowledgeBases_Item) AsPutV1AgentByAgentIdJSONBodyAddKnowledgeBases0() (PutV1AgentByAgentIdJSONBodyAddKnowledgeBases0, error) {
 	var body PutV1AgentByAgentIdJSONBodyAddKnowledgeBases0
@@ -88151,6 +91194,68 @@ func (t PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item) Marsha
 }
 
 func (t *PutV1AgentByAgentIdJSONBody_Settings_SubAgents_ModelConfigs_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0 returns the union data inside the PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime as a PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0
+func (t PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime) AsPutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0() (PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0, error) {
+	var body PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime as the provided PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0
+func (t *PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime) FromPutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0(v PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime, using the provided PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0
+func (t *PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime) MergePutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0(v PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1 returns the union data inside the PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime as a PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1
+func (t PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime) AsPutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1() (PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1, error) {
+	var body PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1 overwrites any union data inside the PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime as the provided PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1
+func (t *PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime) FromPutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1(v PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1 performs a merge with any union data inside the PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime, using the provided PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1
+func (t *PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime) MergePutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1(v PutV1AgentByAgentIdJSONBodySettingsTurnTakingOpenaiRealtime1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PutV1AgentByAgentIdJSONBody_Settings_TurnTaking_OpenaiRealtime) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -90392,7 +93497,7 @@ type ClientInterface interface {
 
 	// PutV1AgentConfigByKeyWithBody Write a config revision
 	//
-	// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten.
+	// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten. The document of an agent managed by config as code is refused with 409 (`agent_config_managed`): change the agent in your config and apply.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -90401,7 +93506,7 @@ type ClientInterface interface {
 
 	// PutV1AgentConfigByKey Write a config revision
 	//
-	// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten.
+	// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten. The document of an agent managed by config as code is refused with 409 (`agent_config_managed`): change the agent in your config and apply.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -90410,7 +93515,7 @@ type ClientInterface interface {
 
 	// PostV1AgentConfigByKeyPromote Promote staging to production
 	//
-	// Point the production channel at the staging revision. Real traffic reads it from the next session onward; roll back by writing the prior revision id to production (the chain preserves every state).
+	// Point the production channel at the staging revision. Real traffic reads it from the next session onward; roll back by writing the prior revision id to production (the chain preserves every state). The document of an agent managed by config as code is refused with 409 (`agent_config_managed`).
 	//
 	// Corresponds with POST /v1/agent-config/{key}/promote (the `PostV1AgentConfigByKeyPromote` operationId).
 	PostV1AgentConfigByKeyPromote(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -90457,7 +93562,7 @@ type ClientInterface interface {
 
 	// PostV1AgentEndpointWithBody Create an agent endpoint
 	//
-	// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
+	// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed by config as code: change its phone numbers in config.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -90466,7 +93571,7 @@ type ClientInterface interface {
 
 	// PostV1AgentEndpoint Create an agent endpoint
 	//
-	// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
+	// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed by config as code: change its phone numbers in config.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -90475,7 +93580,7 @@ type ClientInterface interface {
 
 	// DeleteV1AgentEndpointByEndpointId Delete an agent endpoint
 	//
-	// Soft-deletes an agent endpoint by its ID. Past conversations keep it, and new ones are no longer matched to it. Fails with 409 while saved simulation run plans use the endpoint; the error names them. Remove the endpoint from those plans first. Fails with 403 when the agent is managed in config as code.
+	// Soft-deletes an agent endpoint by its ID. Past conversations keep it, and new ones are no longer matched to it. Fails with 409 while saved simulation run plans use the endpoint; the error names them. Remove the endpoint from those plans first. Fails with 403 when the agent is managed by config as code.
 	//
 	// Corresponds with DELETE /v1/agent/endpoint/{endpointId} (the `DeleteV1AgentEndpointByEndpointId` operationId).
 	DeleteV1AgentEndpointByEndpointId(ctx context.Context, endpointId string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -90489,7 +93594,7 @@ type ClientInterface interface {
 
 	// PutV1AgentEndpointByEndpointIdWithBody Update an agent endpoint
 	//
-	// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
+	// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed by config as code (any change) or the endpoint is synced from a provider integration (a new number).
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -90498,7 +93603,7 @@ type ClientInterface interface {
 
 	// PutV1AgentEndpointByEndpointId Update an agent endpoint
 	//
-	// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
+	// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed by config as code (any change) or the endpoint is synced from a provider integration (a new number).
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -90528,7 +93633,7 @@ type ClientInterface interface {
 
 	// PutV1AgentByAgentIdWithBody Update an agent
 	//
-	// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+	// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -90537,7 +93642,7 @@ type ClientInterface interface {
 
 	// PutV1AgentByAgentId Update an agent
 	//
-	// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+	// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -90583,7 +93688,7 @@ type ClientInterface interface {
 
 	// DeleteV1AgentByAgentIdDraft Discard the draft
 	//
-	// Throws the open draft away and returns it. The live version is unchanged.
+	// Throws the open draft away and returns it. The live version is unchanged. Works on an agent managed by config as code too.
 	//
 	// Corresponds with DELETE /v1/agent/{agentId}/draft (the `DeleteV1AgentByAgentIdDraft` operationId).
 	DeleteV1AgentByAgentIdDraft(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -90597,7 +93702,7 @@ type ClientInterface interface {
 
 	// PostV1AgentByAgentIdDraftWithBody Start a draft
 	//
-	// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open.
+	// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -90606,7 +93711,7 @@ type ClientInterface interface {
 
 	// PostV1AgentByAgentIdDraft Start a draft
 	//
-	// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open.
+	// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -90615,7 +93720,7 @@ type ClientInterface interface {
 
 	// PutV1AgentByAgentIdDraftWithBody Edit the draft
 	//
-	// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit.
+	// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -90624,7 +93729,7 @@ type ClientInterface interface {
 
 	// PutV1AgentByAgentIdDraft Edit the draft
 	//
-	// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit.
+	// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -90633,7 +93738,7 @@ type ClientInterface interface {
 
 	// PostV1AgentByAgentIdDraftPublishWithBody Publish the draft
 	//
-	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
+	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run. On an agent managed by config as code, only a draft that a config apply saved and nobody edited since can be published. Any other is refused with 409 (`agent_config_managed`). When that draft needs review, bring it up to date in the Roark app or change the config and apply.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -90642,7 +93747,7 @@ type ClientInterface interface {
 
 	// PostV1AgentByAgentIdDraftPublish Publish the draft
 	//
-	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
+	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run. On an agent managed by config as code, only a draft that a config apply saved and nobody edited since can be published. Any other is refused with 409 (`agent_config_managed`). When that draft needs review, bring it up to date in the Roark app or change the config and apply.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -90658,7 +93763,7 @@ type ClientInterface interface {
 
 	// PutV1AgentByAgentIdPromptsWithBody Set an agent's prompt
 	//
-	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
+	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config as code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -90667,7 +93772,7 @@ type ClientInterface interface {
 
 	// PutV1AgentByAgentIdPrompts Set an agent's prompt
 	//
-	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
+	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config as code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -90704,7 +93809,7 @@ type ClientInterface interface {
 
 	// PostV1AgentByAgentIdVersionsByVersionIdRollbackWithBody Roll an agent back to a version
 	//
-	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -90713,7 +93818,7 @@ type ClientInterface interface {
 
 	// PostV1AgentByAgentIdVersionsByVersionIdRollback Roll an agent back to a version
 	//
-	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -90819,7 +93924,7 @@ type ClientInterface interface {
 
 	// GetV1AutoimproveJobByJobId Get an Autoimprove job
 	//
-	// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded.
+	// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded. For an agent managed by config as code it also has the lines to put in the config, in `configChange`: Roark marks the job live when an apply of the config has them.
 	//
 	// Corresponds with GET /v1/autoimprove/job/{jobId} (the `GetV1AutoimproveJobByJobId` operationId).
 	GetV1AutoimproveJobByJobId(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -90897,6 +94002,8 @@ type ClientInterface interface {
 	//
 	// For any other agent, a snapshot of the production configuration is taken immediately before the write, so the promote is fully rollbackable. After the promote the staging shadow and its phone number are cleaned up.
 	//
+	// A job on an agent managed by config as code is not promoted here: it returns a conflict with the code `agent_config_managed`. For an agent hosted on Roark, put the lines of `configChange` of the job in your config and apply, and Roark marks the job live. For any other agent, make the changes where the agent is built, then dismiss the job.
+	//
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/promote (the `PostV1AutoimproveJobByJobIdPromote` operationId).
 	PostV1AutoimproveJobByJobIdPromote(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -90905,6 +94012,8 @@ type ClientInterface interface {
 	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 	//
 	// Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
+	//
+	// A job that went live through an apply of a config as code (`configOutcome` is LIVE_AS_TESTED or LIVE_WITH_CHANGES) is not rolled back here: it returns a conflict with the code `agent_config_managed`. Take its change out of the config and apply again, and Roark marks the job rolled back. `configChange` of the job has the lines to take out.
 	//
 	// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 	//
@@ -90918,6 +94027,8 @@ type ClientInterface interface {
 	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 	//
 	// Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
+	//
+	// A job that went live through an apply of a config as code (`configOutcome` is LIVE_AS_TESTED or LIVE_WITH_CHANGES) is not rolled back here: it returns a conflict with the code `agent_config_managed`. Take its change out of the config and apply again, and Roark marks the job rolled back. `configChange` of the job has the lines to take out.
 	//
 	// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 	//
@@ -94381,7 +97492,7 @@ func (c *Client) GetV1AgentConfigByKey(ctx context.Context, key string, reqEdito
 
 // PutV1AgentConfigByKeyWithBody Write a config revision
 //
-// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten.
+// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten. The document of an agent managed by config as code is refused with 409 (`agent_config_managed`): change the agent in your config and apply.
 //
 // Takes any type of body and a specified content type.
 //
@@ -94400,7 +97511,7 @@ func (c *Client) PutV1AgentConfigByKeyWithBody(ctx context.Context, key string, 
 
 // PutV1AgentConfigByKey Write a config revision
 //
-// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten.
+// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten. The document of an agent managed by config as code is refused with 409 (`agent_config_managed`): change the agent in your config and apply.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -94419,7 +97530,7 @@ func (c *Client) PutV1AgentConfigByKey(ctx context.Context, key string, body Put
 
 // PostV1AgentConfigByKeyPromote Promote staging to production
 //
-// Point the production channel at the staging revision. Real traffic reads it from the next session onward; roll back by writing the prior revision id to production (the chain preserves every state).
+// Point the production channel at the staging revision. Real traffic reads it from the next session onward; roll back by writing the prior revision id to production (the chain preserves every state). The document of an agent managed by config as code is refused with 409 (`agent_config_managed`).
 //
 // Corresponds with POST /v1/agent-config/{key}/promote (the `PostV1AgentConfigByKeyPromote` operationId).
 func (c *Client) PostV1AgentConfigByKeyPromote(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -94516,7 +97627,7 @@ func (c *Client) GetV1AgentEndpoint(ctx context.Context, params *GetV1AgentEndpo
 
 // PostV1AgentEndpointWithBody Create an agent endpoint
 //
-// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
+// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed by config as code: change its phone numbers in config.
 //
 // Takes any type of body and a specified content type.
 //
@@ -94535,7 +97646,7 @@ func (c *Client) PostV1AgentEndpointWithBody(ctx context.Context, contentType st
 
 // PostV1AgentEndpoint Create an agent endpoint
 //
-// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
+// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed by config as code: change its phone numbers in config.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -94554,7 +97665,7 @@ func (c *Client) PostV1AgentEndpoint(ctx context.Context, body PostV1AgentEndpoi
 
 // DeleteV1AgentEndpointByEndpointId Delete an agent endpoint
 //
-// Soft-deletes an agent endpoint by its ID. Past conversations keep it, and new ones are no longer matched to it. Fails with 409 while saved simulation run plans use the endpoint; the error names them. Remove the endpoint from those plans first. Fails with 403 when the agent is managed in config as code.
+// Soft-deletes an agent endpoint by its ID. Past conversations keep it, and new ones are no longer matched to it. Fails with 409 while saved simulation run plans use the endpoint; the error names them. Remove the endpoint from those plans first. Fails with 403 when the agent is managed by config as code.
 //
 // Corresponds with DELETE /v1/agent/endpoint/{endpointId} (the `DeleteV1AgentEndpointByEndpointId` operationId).
 func (c *Client) DeleteV1AgentEndpointByEndpointId(ctx context.Context, endpointId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -94588,7 +97699,7 @@ func (c *Client) GetV1AgentEndpointByEndpointId(ctx context.Context, endpointId 
 
 // PutV1AgentEndpointByEndpointIdWithBody Update an agent endpoint
 //
-// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
+// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed by config as code (any change) or the endpoint is synced from a provider integration (a new number).
 //
 // Takes any type of body and a specified content type.
 //
@@ -94607,7 +97718,7 @@ func (c *Client) PutV1AgentEndpointByEndpointIdWithBody(ctx context.Context, end
 
 // PutV1AgentEndpointByEndpointId Update an agent endpoint
 //
-// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
+// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed by config as code (any change) or the endpoint is synced from a provider integration (a new number).
 //
 // Takes a body of the `application/json` content type.
 //
@@ -94677,7 +97788,7 @@ func (c *Client) GetV1AgentByAgentId(ctx context.Context, agentId openapi_types.
 
 // PutV1AgentByAgentIdWithBody Update an agent
 //
-// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes any type of body and a specified content type.
 //
@@ -94696,7 +97807,7 @@ func (c *Client) PutV1AgentByAgentIdWithBody(ctx context.Context, agentId openap
 
 // PutV1AgentByAgentId Update an agent
 //
-// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -94782,7 +97893,7 @@ func (c *Client) PostV1AgentByAgentIdConversations(ctx context.Context, agentId 
 
 // DeleteV1AgentByAgentIdDraft Discard the draft
 //
-// Throws the open draft away and returns it. The live version is unchanged.
+// Throws the open draft away and returns it. The live version is unchanged. Works on an agent managed by config as code too.
 //
 // Corresponds with DELETE /v1/agent/{agentId}/draft (the `DeleteV1AgentByAgentIdDraft` operationId).
 func (c *Client) DeleteV1AgentByAgentIdDraft(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -94816,7 +97927,7 @@ func (c *Client) GetV1AgentByAgentIdDraft(ctx context.Context, agentId openapi_t
 
 // PostV1AgentByAgentIdDraftWithBody Start a draft
 //
-// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open.
+// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes any type of body and a specified content type.
 //
@@ -94835,7 +97946,7 @@ func (c *Client) PostV1AgentByAgentIdDraftWithBody(ctx context.Context, agentId 
 
 // PostV1AgentByAgentIdDraft Start a draft
 //
-// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open.
+// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -94854,7 +97965,7 @@ func (c *Client) PostV1AgentByAgentIdDraft(ctx context.Context, agentId openapi_
 
 // PutV1AgentByAgentIdDraftWithBody Edit the draft
 //
-// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit.
+// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes any type of body and a specified content type.
 //
@@ -94873,7 +97984,7 @@ func (c *Client) PutV1AgentByAgentIdDraftWithBody(ctx context.Context, agentId o
 
 // PutV1AgentByAgentIdDraft Edit the draft
 //
-// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit.
+// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -94892,7 +98003,7 @@ func (c *Client) PutV1AgentByAgentIdDraft(ctx context.Context, agentId openapi_t
 
 // PostV1AgentByAgentIdDraftPublishWithBody Publish the draft
 //
-// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
+// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run. On an agent managed by config as code, only a draft that a config apply saved and nobody edited since can be published. Any other is refused with 409 (`agent_config_managed`). When that draft needs review, bring it up to date in the Roark app or change the config and apply.
 //
 // Takes any type of body and a specified content type.
 //
@@ -94911,7 +98022,7 @@ func (c *Client) PostV1AgentByAgentIdDraftPublishWithBody(ctx context.Context, a
 
 // PostV1AgentByAgentIdDraftPublish Publish the draft
 //
-// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
+// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run. On an agent managed by config as code, only a draft that a config apply saved and nobody edited since can be published. Any other is refused with 409 (`agent_config_managed`). When that draft needs review, bring it up to date in the Roark app or change the config and apply.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -94947,7 +98058,7 @@ func (c *Client) GetV1AgentByAgentIdPrompts(ctx context.Context, agentId openapi
 
 // PutV1AgentByAgentIdPromptsWithBody Set an agent's prompt
 //
-// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
+// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config as code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes any type of body and a specified content type.
 //
@@ -94966,7 +98077,7 @@ func (c *Client) PutV1AgentByAgentIdPromptsWithBody(ctx context.Context, agentId
 
 // PutV1AgentByAgentIdPrompts Set an agent's prompt
 //
-// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
+// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config as code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -95053,7 +98164,7 @@ func (c *Client) GetV1AgentByAgentIdVersionsByVersionId(ctx context.Context, age
 
 // PostV1AgentByAgentIdVersionsByVersionIdRollbackWithBody Roll an agent back to a version
 //
-// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes any type of body and a specified content type.
 //
@@ -95072,7 +98183,7 @@ func (c *Client) PostV1AgentByAgentIdVersionsByVersionIdRollbackWithBody(ctx con
 
 // PostV1AgentByAgentIdVersionsByVersionIdRollback Roll an agent back to a version
 //
-// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -95248,7 +98359,7 @@ func (c *Client) PostV1AutoimproveJob(ctx context.Context, body PostV1Autoimprov
 
 // GetV1AutoimproveJobByJobId Get an Autoimprove job
 //
-// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded.
+// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded. For an agent managed by config as code it also has the lines to put in the config, in `configChange`: Roark marks the job live when an apply of the config has them.
 //
 // Corresponds with GET /v1/autoimprove/job/{jobId} (the `GetV1AutoimproveJobByJobId` operationId).
 func (c *Client) GetV1AutoimproveJobByJobId(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -95406,6 +98517,8 @@ func (c *Client) PostV1AutoimproveJobByJobIdGuidance(ctx context.Context, jobId 
 //
 // For any other agent, a snapshot of the production configuration is taken immediately before the write, so the promote is fully rollbackable. After the promote the staging shadow and its phone number are cleaned up.
 //
+// A job on an agent managed by config as code is not promoted here: it returns a conflict with the code `agent_config_managed`. For an agent hosted on Roark, put the lines of `configChange` of the job in your config and apply, and Roark marks the job live. For any other agent, make the changes where the agent is built, then dismiss the job.
+//
 // Corresponds with POST /v1/autoimprove/job/{jobId}/promote (the `PostV1AutoimproveJobByJobIdPromote` operationId).
 func (c *Client) PostV1AutoimproveJobByJobIdPromote(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPostV1AutoimproveJobByJobIdPromoteRequest(c.Server, jobId)
@@ -95424,6 +98537,8 @@ func (c *Client) PostV1AutoimproveJobByJobIdPromote(ctx context.Context, jobId o
 // Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 //
 // Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
+//
+// A job that went live through an apply of a config as code (`configOutcome` is LIVE_AS_TESTED or LIVE_WITH_CHANGES) is not rolled back here: it returns a conflict with the code `agent_config_managed`. Take its change out of the config and apply again, and Roark marks the job rolled back. `configChange` of the job has the lines to take out.
 //
 // The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 //
@@ -95447,6 +98562,8 @@ func (c *Client) PostV1AutoimproveJobByJobIdRollbackWithBody(ctx context.Context
 // Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 //
 // Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
+//
+// A job that went live through an apply of a config as code (`configOutcome` is LIVE_AS_TESTED or LIVE_WITH_CHANGES) is not rolled back here: it returns a conflict with the code `agent_config_managed`. Take its change out of the config and apply again, and Roark marks the job rolled back. `configChange` of the job has the lines to take out.
 //
 // The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 //
@@ -116915,7 +120032,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentConfigByKeyWithBodyWithResponse Write a config revision
 	//
-	// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten.
+	// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten. The document of an agent managed by config as code is refused with 409 (`agent_config_managed`): change the agent in your config and apply.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -116924,7 +120041,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentConfigByKeyWithResponse Write a config revision
 	//
-	// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten.
+	// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten. The document of an agent managed by config as code is refused with 409 (`agent_config_managed`): change the agent in your config and apply.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -116933,7 +120050,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentConfigByKeyPromoteWithResponse Promote staging to production
 	//
-	// Point the production channel at the staging revision. Real traffic reads it from the next session onward; roll back by writing the prior revision id to production (the chain preserves every state).
+	// Point the production channel at the staging revision. Real traffic reads it from the next session onward; roll back by writing the prior revision id to production (the chain preserves every state). The document of an agent managed by config as code is refused with 409 (`agent_config_managed`).
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -116986,7 +120103,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentEndpointWithBodyWithResponse Create an agent endpoint
 	//
-	// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
+	// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed by config as code: change its phone numbers in config.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -116995,7 +120112,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentEndpointWithResponse Create an agent endpoint
 	//
-	// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
+	// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed by config as code: change its phone numbers in config.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117004,7 +120121,7 @@ type ClientWithResponsesInterface interface {
 
 	// DeleteV1AgentEndpointByEndpointIdWithResponse Delete an agent endpoint
 	//
-	// Soft-deletes an agent endpoint by its ID. Past conversations keep it, and new ones are no longer matched to it. Fails with 409 while saved simulation run plans use the endpoint; the error names them. Remove the endpoint from those plans first. Fails with 403 when the agent is managed in config as code.
+	// Soft-deletes an agent endpoint by its ID. Past conversations keep it, and new ones are no longer matched to it. Fails with 409 while saved simulation run plans use the endpoint; the error names them. Remove the endpoint from those plans first. Fails with 403 when the agent is managed by config as code.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -117022,7 +120139,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentEndpointByEndpointIdWithBodyWithResponse Update an agent endpoint
 	//
-	// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
+	// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed by config as code (any change) or the endpoint is synced from a provider integration (a new number).
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117031,7 +120148,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentEndpointByEndpointIdWithResponse Update an agent endpoint
 	//
-	// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
+	// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed by config as code (any change) or the endpoint is synced from a provider integration (a new number).
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117067,7 +120184,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentByAgentIdWithBodyWithResponse Update an agent
 	//
-	// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+	// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117076,7 +120193,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentByAgentIdWithResponse Update an agent
 	//
-	// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+	// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117124,7 +120241,7 @@ type ClientWithResponsesInterface interface {
 
 	// DeleteV1AgentByAgentIdDraftWithResponse Discard the draft
 	//
-	// Throws the open draft away and returns it. The live version is unchanged.
+	// Throws the open draft away and returns it. The live version is unchanged. Works on an agent managed by config as code too.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -117142,7 +120259,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentByAgentIdDraftWithBodyWithResponse Start a draft
 	//
-	// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open.
+	// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117151,7 +120268,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentByAgentIdDraftWithResponse Start a draft
 	//
-	// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open.
+	// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117160,7 +120277,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentByAgentIdDraftWithBodyWithResponse Edit the draft
 	//
-	// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit.
+	// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117169,7 +120286,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentByAgentIdDraftWithResponse Edit the draft
 	//
-	// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit.
+	// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117178,7 +120295,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentByAgentIdDraftPublishWithBodyWithResponse Publish the draft
 	//
-	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
+	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run. On an agent managed by config as code, only a draft that a config apply saved and nobody edited since can be published. Any other is refused with 409 (`agent_config_managed`). When that draft needs review, bring it up to date in the Roark app or change the config and apply.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117187,7 +120304,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentByAgentIdDraftPublishWithResponse Publish the draft
 	//
-	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
+	// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run. On an agent managed by config as code, only a draft that a config apply saved and nobody edited since can be published. Any other is refused with 409 (`agent_config_managed`). When that draft needs review, bring it up to date in the Roark app or change the config and apply.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117205,7 +120322,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentByAgentIdPromptsWithBodyWithResponse Set an agent's prompt
 	//
-	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
+	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config as code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117214,7 +120331,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1AgentByAgentIdPromptsWithResponse Set an agent's prompt
 	//
-	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
+	// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config as code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117259,7 +120376,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentByAgentIdVersionsByVersionIdRollbackWithBodyWithResponse Roll an agent back to a version
 	//
-	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117268,7 +120385,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1AgentByAgentIdVersionsByVersionIdRollbackWithResponse Roll an agent back to a version
 	//
-	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+	// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -117378,7 +120495,7 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1AutoimproveJobByJobIdWithResponse Get an Autoimprove job
 	//
-	// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded.
+	// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded. For an agent managed by config as code it also has the lines to put in the config, in `configChange`: Roark marks the job live when an apply of the config has them.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -117460,6 +120577,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// For any other agent, a snapshot of the production configuration is taken immediately before the write, so the promote is fully rollbackable. After the promote the staging shadow and its phone number are cleaned up.
 	//
+	// A job on an agent managed by config as code is not promoted here: it returns a conflict with the code `agent_config_managed`. For an agent hosted on Roark, put the lines of `configChange` of the job in your config and apply, and Roark marks the job live. For any other agent, make the changes where the agent is built, then dismiss the job.
+	//
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/promote (the `PostV1AutoimproveJobByJobIdPromote` operationId).
@@ -117470,6 +120589,8 @@ type ClientWithResponsesInterface interface {
 	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 	//
 	// Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
+	//
+	// A job that went live through an apply of a config as code (`configOutcome` is LIVE_AS_TESTED or LIVE_WITH_CHANGES) is not rolled back here: it returns a conflict with the code `agent_config_managed`. Take its change out of the config and apply again, and Roark marks the job rolled back. `configChange` of the job has the lines to take out.
 	//
 	// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 	//
@@ -117483,6 +120604,8 @@ type ClientWithResponsesInterface interface {
 	// Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 	//
 	// Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
+	//
+	// A job that went live through an apply of a config as code (`configOutcome` is LIVE_AS_TESTED or LIVE_WITH_CHANGES) is not rolled back here: it returns a conflict with the code `agent_config_managed`. Take its change out of the config and apply again, and Roark marks the job rolled back. `configChange` of the job has the lines to take out.
 	//
 	// The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 	//
@@ -121241,21 +124364,24 @@ type GetV1AgentResponse struct {
 		Data []struct {
 			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
-				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 				Autopilot GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
 				// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
 				AutopilotGoLive *GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
 
-				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 				GoLive *GetV1Agent200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
-				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 				Locked []GetV1Agent200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 			} `json:"autoimprove"`
 
 			// Capabilities What the agent handles. Null until it has been said.
 			Capabilities *[]GetV1Agent200JSONResponseBodyDataCapabilities `json:"capabilities"`
+
+			// ConfigSource The repository and the files the agent was applied from. Only on one agent, not in lists. Null for an agent that is not managed by config as code.
+			ConfigSource *AgentConfigSource `json:"configSource,omitempty"`
 
 			// CreatedAt Creation timestamp in ISO 8601 format
 			CreatedAt string `json:"createdAt"`
@@ -121385,21 +124511,24 @@ func (r GetV1AgentResponse) GetJSON200() *struct {
 	Data []struct {
 		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
-			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 			Autopilot GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
 			// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
 			AutopilotGoLive *GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
 
-			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 			GoLive *GetV1Agent200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
-			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 			Locked []GetV1Agent200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 		} `json:"autoimprove"`
 
 		// Capabilities What the agent handles. Null until it has been said.
 		Capabilities *[]GetV1Agent200JSONResponseBodyDataCapabilities `json:"capabilities"`
+
+		// ConfigSource The repository and the files the agent was applied from. Only on one agent, not in lists. Null for an agent that is not managed by config as code.
+		ConfigSource *AgentConfigSource `json:"configSource,omitempty"`
 
 		// CreatedAt Creation timestamp in ISO 8601 format
 		CreatedAt string `json:"createdAt"`
@@ -121571,21 +124700,24 @@ type PostV1AgentResponse struct {
 		Data struct {
 			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
-				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 				Autopilot PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
 				// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
 				AutopilotGoLive *PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
 
-				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 				GoLive *PostV1Agent201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
-				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 				Locked []PostV1Agent201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 			} `json:"autoimprove"`
 
 			// Capabilities What the agent handles. Null until it has been said.
 			Capabilities *[]PostV1Agent201JSONResponseBodyDataCapabilities `json:"capabilities"`
+
+			// ConfigSource The repository and the files the agent was applied from. Only on one agent, not in lists. Null for an agent that is not managed by config as code.
+			ConfigSource *AgentConfigSource `json:"configSource,omitempty"`
 
 			// CreatedAt Creation timestamp in ISO 8601 format
 			CreatedAt string `json:"createdAt"`
@@ -121727,21 +124859,24 @@ func (r PostV1AgentResponse) GetJSON201() *struct {
 	Data struct {
 		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
-			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 			Autopilot PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
 			// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
 			AutopilotGoLive *PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
 
-			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 			GoLive *PostV1Agent201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
-			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 			Locked []PostV1Agent201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 		} `json:"autoimprove"`
 
 		// Capabilities What the agent handles. Null until it has been said.
 		Capabilities *[]PostV1Agent201JSONResponseBodyDataCapabilities `json:"capabilities"`
+
+		// ConfigSource The repository and the files the agent was applied from. Only on one agent, not in lists. Null for an agent that is not managed by config as code.
+		ConfigSource *AgentConfigSource `json:"configSource,omitempty"`
 
 		// CreatedAt Creation timestamp in ISO 8601 format
 		CreatedAt string `json:"createdAt"`
@@ -122099,6 +125234,8 @@ type PutV1AgentConfigByKeyResponse struct {
 	JSON403 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
 	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -122131,6 +125268,11 @@ func (r PutV1AgentConfigByKeyResponse) GetJSON403() *ErrorResponse {
 // GetJSON404 returns the response for an HTTP 404 `application/json` response
 func (r PutV1AgentConfigByKeyResponse) GetJSON404() *ErrorResponse {
 	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PutV1AgentConfigByKeyResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -123005,21 +126147,24 @@ type GetV1AgentByAgentIdResponse struct {
 		Data struct {
 			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
-				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 				Autopilot GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
 				// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
 				AutopilotGoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
 
-				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 				GoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
-				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 				Locked []GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 			} `json:"autoimprove"`
 
 			// Capabilities What the agent handles. Null until it has been said.
 			Capabilities *[]GetV1AgentByAgentId200JSONResponseBodyDataCapabilities `json:"capabilities"`
+
+			// ConfigSource The repository and the files the agent was applied from. Only on one agent, not in lists. Null for an agent that is not managed by config as code.
+			ConfigSource *AgentConfigSource `json:"configSource,omitempty"`
 
 			// CreatedAt Creation timestamp in ISO 8601 format
 			CreatedAt string `json:"createdAt"`
@@ -123141,21 +126286,24 @@ func (r GetV1AgentByAgentIdResponse) GetJSON200() *struct {
 	Data struct {
 		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
-			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 			Autopilot GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
 			// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
 			AutopilotGoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
 
-			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 			GoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
-			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 			Locked []GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 		} `json:"autoimprove"`
 
 		// Capabilities What the agent handles. Null until it has been said.
 		Capabilities *[]GetV1AgentByAgentId200JSONResponseBodyDataCapabilities `json:"capabilities"`
+
+		// ConfigSource The repository and the files the agent was applied from. Only on one agent, not in lists. Null for an agent that is not managed by config as code.
+		ConfigSource *AgentConfigSource `json:"configSource,omitempty"`
 
 		// CreatedAt Creation timestamp in ISO 8601 format
 		CreatedAt string `json:"createdAt"`
@@ -123322,21 +126470,24 @@ type PutV1AgentByAgentIdResponse struct {
 		Data struct {
 			// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 			Autoimprove struct {
-				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+				// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 				Autopilot PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
 				// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
 				AutopilotGoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
 
-				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+				// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 				GoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
-				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+				// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 				Locked []PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 			} `json:"autoimprove"`
 
 			// Capabilities What the agent handles. Null until it has been said.
 			Capabilities *[]PutV1AgentByAgentId200JSONResponseBodyDataCapabilities `json:"capabilities"`
+
+			// ConfigSource The repository and the files the agent was applied from. Only on one agent, not in lists. Null for an agent that is not managed by config as code.
+			ConfigSource *AgentConfigSource `json:"configSource,omitempty"`
 
 			// CreatedAt Creation timestamp in ISO 8601 format
 			CreatedAt string `json:"createdAt"`
@@ -123465,21 +126616,24 @@ func (r PutV1AgentByAgentIdResponse) GetJSON200() *struct {
 	Data struct {
 		// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 		Autoimprove struct {
-			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+			// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 			Autopilot PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
 			// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
 			AutopilotGoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
 
-			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+			// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 			GoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
-			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+			// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 			Locked []PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 		} `json:"autoimprove"`
 
 		// Capabilities What the agent handles. Null until it has been said.
 		Capabilities *[]PutV1AgentByAgentId200JSONResponseBodyDataCapabilities `json:"capabilities"`
+
+		// ConfigSource The repository and the files the agent was applied from. Only on one agent, not in lists. Null for an agent that is not managed by config as code.
+		ConfigSource *AgentConfigSource `json:"configSource,omitempty"`
 
 		// CreatedAt Creation timestamp in ISO 8601 format
 		CreatedAt string `json:"createdAt"`
@@ -124324,6 +127478,8 @@ type PutV1AgentByAgentIdPromptsResponse struct {
 	JSON401 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
 	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *ErrorResponse
 }
@@ -124348,6 +127504,11 @@ func (r PutV1AgentByAgentIdPromptsResponse) GetJSON401() *ErrorResponse {
 // GetJSON404 returns the response for an HTTP 404 `application/json` response
 func (r PutV1AgentByAgentIdPromptsResponse) GetJSON404() *ErrorResponse {
 	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PutV1AgentByAgentIdPromptsResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON500 returns the response for an HTTP 500 `application/json` response
@@ -152350,7 +155511,7 @@ func (c *ClientWithResponses) GetV1AgentConfigByKeyWithResponse(ctx context.Cont
 
 // PutV1AgentConfigByKeyWithBodyWithResponse Write a config revision
 //
-// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten.
+// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten. The document of an agent managed by config as code is refused with 409 (`agent_config_managed`): change the agent in your config and apply.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152365,7 +155526,7 @@ func (c *ClientWithResponses) PutV1AgentConfigByKeyWithBodyWithResponse(ctx cont
 
 // PutV1AgentConfigByKeyWithResponse Write a config revision
 //
-// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten.
+// Write a new revision onto a channel. Writing production creates the key when it does not exist; writing staging stages a candidate that only Roark-recognized simulation sessions will read. Every write is a new revision; nothing is overwritten. The document of an agent managed by config as code is refused with 409 (`agent_config_managed`): change the agent in your config and apply.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152380,7 +155541,7 @@ func (c *ClientWithResponses) PutV1AgentConfigByKeyWithResponse(ctx context.Cont
 
 // PostV1AgentConfigByKeyPromoteWithResponse Promote staging to production
 //
-// Point the production channel at the staging revision. Real traffic reads it from the next session onward; roll back by writing the prior revision id to production (the chain preserves every state).
+// Point the production channel at the staging revision. Real traffic reads it from the next session onward; roll back by writing the prior revision id to production (the chain preserves every state). The document of an agent managed by config as code is refused with 409 (`agent_config_managed`).
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -152463,7 +155624,7 @@ func (c *ClientWithResponses) GetV1AgentEndpointWithResponse(ctx context.Context
 
 // PostV1AgentEndpointWithBodyWithResponse Create an agent endpoint
 //
-// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
+// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed by config as code: change its phone numbers in config.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152478,7 +155639,7 @@ func (c *ClientWithResponses) PostV1AgentEndpointWithBodyWithResponse(ctx contex
 
 // PostV1AgentEndpointWithResponse Create an agent endpoint
 //
-// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed in config as code: change its phone numbers in config.
+// Creates a new agent endpoint for the authenticated project. Fails with 403 when the agent is managed by config as code: change its phone numbers in config.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152493,7 +155654,7 @@ func (c *ClientWithResponses) PostV1AgentEndpointWithResponse(ctx context.Contex
 
 // DeleteV1AgentEndpointByEndpointIdWithResponse Delete an agent endpoint
 //
-// Soft-deletes an agent endpoint by its ID. Past conversations keep it, and new ones are no longer matched to it. Fails with 409 while saved simulation run plans use the endpoint; the error names them. Remove the endpoint from those plans first. Fails with 403 when the agent is managed in config as code.
+// Soft-deletes an agent endpoint by its ID. Past conversations keep it, and new ones are no longer matched to it. Fails with 409 while saved simulation run plans use the endpoint; the error names them. Remove the endpoint from those plans first. Fails with 403 when the agent is managed by config as code.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -152523,7 +155684,7 @@ func (c *ClientWithResponses) GetV1AgentEndpointByEndpointIdWithResponse(ctx con
 
 // PutV1AgentEndpointByEndpointIdWithBodyWithResponse Update an agent endpoint
 //
-// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
+// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed by config as code (any change) or the endpoint is synced from a provider integration (a new number).
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152538,7 +155699,7 @@ func (c *ClientWithResponses) PutV1AgentEndpointByEndpointIdWithBodyWithResponse
 
 // PutV1AgentEndpointByEndpointIdWithResponse Update an agent endpoint
 //
-// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed in config as code (any change) or the endpoint is synced from a provider integration (a new number).
+// Updates an agent endpoint by its ID: its phone number, environment and outbound dial settings. Changing the phone number replaces the endpoint, so the response carries a new id: use that id from then on. Saved simulation run plans move to the new endpoint, and past conversations stay on the old one. Fails with 400 when the agent already has that number for the same direction, and with 403 when the agent is managed by config as code (any change) or the endpoint is synced from a provider integration (a new number).
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152598,7 +155759,7 @@ func (c *ClientWithResponses) GetV1AgentByAgentIdWithResponse(ctx context.Contex
 
 // PutV1AgentByAgentIdWithBodyWithResponse Update an agent
 //
-// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152613,7 +155774,7 @@ func (c *ClientWithResponses) PutV1AgentByAgentIdWithBodyWithResponse(ctx contex
 
 // PutV1AgentByAgentIdWithResponse Update an agent
 //
-// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent.
+// Changes an agent in one call: its prompt, greeting, voice, model, transcriber, language, turn taking, tools or knowledge base. Fields left out keep their values, `autoimprove` included, and a value the agent already has changes nothing, so a repeated request is safe. For an agent Roark runs, a change to its prompt, models, tools or other settings goes live as a new version within seconds, and conversations in progress finish on the version they started on. Send `saveAsDraft: true` to save it on the agent's draft instead. An open draft moves onto the new version with its own changes; when both changed the same setting, the draft is kept as it was and `update.draft` names what to review, which includes settings an earlier version changed. A person can bring that draft up to date in the Roark app; over the API, discard it and send its settings again with `saveAsDraft: true`. All of the request is saved or none of it. A field this update does not know is refused with 400. `PUT` changes only what is sent. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152685,7 +155846,7 @@ func (c *ClientWithResponses) PostV1AgentByAgentIdConversationsWithResponse(ctx 
 
 // DeleteV1AgentByAgentIdDraftWithResponse Discard the draft
 //
-// Throws the open draft away and returns it. The live version is unchanged.
+// Throws the open draft away and returns it. The live version is unchanged. Works on an agent managed by config as code too.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -152715,7 +155876,7 @@ func (c *ClientWithResponses) GetV1AgentByAgentIdDraftWithResponse(ctx context.C
 
 // PostV1AgentByAgentIdDraftWithBodyWithResponse Start a draft
 //
-// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open.
+// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152730,7 +155891,7 @@ func (c *ClientWithResponses) PostV1AgentByAgentIdDraftWithBodyWithResponse(ctx 
 
 // PostV1AgentByAgentIdDraftWithResponse Start a draft
 //
-// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open.
+// Opens the agent's one shared draft, a copy of the live version or of an older published version. Fails with 409 when a draft is already open. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152745,7 +155906,7 @@ func (c *ClientWithResponses) PostV1AgentByAgentIdDraftWithResponse(ctx context.
 
 // PutV1AgentByAgentIdDraftWithBodyWithResponse Edit the draft
 //
-// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit.
+// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152760,7 +155921,7 @@ func (c *ClientWithResponses) PutV1AgentByAgentIdDraftWithBodyWithResponse(ctx c
 
 // PutV1AgentByAgentIdDraftWithResponse Edit the draft
 //
-// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit.
+// Changes settings on the draft. Omitted settings stay as they are. Pass the revision you read as expectedRevision to fail with 409 if anyone edited the draft since, instead of applying on top of their edit. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152775,7 +155936,7 @@ func (c *ClientWithResponses) PutV1AgentByAgentIdDraftWithResponse(ctx context.C
 
 // PostV1AgentByAgentIdDraftPublishWithBodyWithResponse Publish the draft
 //
-// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
+// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run. On an agent managed by config as code, only a draft that a config apply saved and nobody edited since can be published. Any other is refused with 409 (`agent_config_managed`). When that draft needs review, bring it up to date in the Roark app or change the config and apply.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152790,7 +155951,7 @@ func (c *ClientWithResponses) PostV1AgentByAgentIdDraftPublishWithBodyWithRespon
 
 // PostV1AgentByAgentIdDraftPublishWithResponse Publish the draft
 //
-// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run.
+// Makes the draft the live version, numbered v1, v2, ... Fails with 409 if the draft was edited after expectedRevision, if another version went live and both changed the same setting (`agent_draft_base_changed`: over the API, discard the draft and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`), or if it changes nothing; with 400 and the issues if the version cannot run. On an agent managed by config as code, only a draft that a config apply saved and nobody edited since can be published. Any other is refused with 409 (`agent_config_managed`). When that draft needs review, bring it up to date in the Roark app or change the config and apply.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152820,7 +155981,7 @@ func (c *ClientWithResponses) GetV1AgentByAgentIdPromptsWithResponse(ctx context
 
 // PutV1AgentByAgentIdPromptsWithBodyWithResponse Set an agent's prompt
 //
-// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
+// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config as code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152835,7 +155996,7 @@ func (c *ClientWithResponses) PutV1AgentByAgentIdPromptsWithBodyWithResponse(ctx
 
 // PutV1AgentByAgentIdPromptsWithResponse Set an agent's prompt
 //
-// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config-as-code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`.
+// Sets the agent's API-managed prompt. This is its own version history (`source: API_MANAGED`), separate from prompts observed on calls, edited in the app, or managed by config as code. Setting the same content twice is a no-op (no new version). No metric reads this prompt: it is stored and versioned for your reference. An agent Roark runs is refused with 400: change its prompt with `PUT /v1/agent/{agentId}`. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152910,7 +156071,7 @@ func (c *ClientWithResponses) GetV1AgentByAgentIdVersionsByVersionIdWithResponse
 
 // PostV1AgentByAgentIdVersionsByVersionIdRollbackWithBodyWithResponse Roll an agent back to a version
 //
-// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -152925,7 +156086,7 @@ func (c *ClientWithResponses) PostV1AgentByAgentIdVersionsByVersionIdRollbackWit
 
 // PostV1AgentByAgentIdVersionsByVersionIdRollbackWithResponse Roll an agent back to a version
 //
-// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it.
+// Publishes a new version, numbered after the latest, with this version's settings and makes it live. History stays append-only. An open draft moves onto the new version with its own changes. When both changed the same setting it is kept as it was and cannot be published (409 `agent_draft_base_changed`) until it is brought up to date in the Roark app. Over the API, discard it and send its settings again with `PUT /v1/agent/{agentId}` and `saveAsDraft: true`. Pass `expectedLiveVersionId` to be refused (409 `agent_live_version_changed`) if another version went live since you read it. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -153077,7 +156238,7 @@ func (c *ClientWithResponses) PostV1AutoimproveJobWithResponse(ctx context.Conte
 
 // GetV1AutoimproveJobByJobIdWithResponse Get an Autoimprove job
 //
-// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded.
+// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded. For an agent managed by config as code it also has the lines to put in the config, in `configChange`: Roark marks the job live when an apply of the config has them.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -153207,6 +156368,8 @@ func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdGuidanceWithResponse(ct
 //
 // For any other agent, a snapshot of the production configuration is taken immediately before the write, so the promote is fully rollbackable. After the promote the staging shadow and its phone number are cleaned up.
 //
+// A job on an agent managed by config as code is not promoted here: it returns a conflict with the code `agent_config_managed`. For an agent hosted on Roark, put the lines of `configChange` of the job in your config and apply, and Roark marks the job live. For any other agent, make the changes where the agent is built, then dismiss the job.
+//
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with POST /v1/autoimprove/job/{jobId}/promote (the `PostV1AutoimproveJobByJobIdPromote` operationId).
@@ -153223,6 +156386,8 @@ func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdPromoteWithResponse(ctx
 // Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 //
 // Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
+//
+// A job that went live through an apply of a config as code (`configOutcome` is LIVE_AS_TESTED or LIVE_WITH_CHANGES) is not rolled back here: it returns a conflict with the code `agent_config_managed`. Take its change out of the config and apply again, and Roark marks the job rolled back. `configChange` of the job has the lines to take out.
 //
 // The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 //
@@ -153242,6 +156407,8 @@ func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdRollbackWithBodyWithRes
 // Undo a promoted job on an agent hosted on Roark: the version that was live before the job goes live again, published as a new version.
 //
 // Only the latest change can be undone this way. Once a version with other changes is live, roll back to the version you want through the agent version endpoints instead.
+//
+// A job that went live through an apply of a config as code (`configOutcome` is LIVE_AS_TESTED or LIVE_WITH_CHANGES) is not rolled back here: it returns a conflict with the code `agent_config_managed`. Take its change out of the config and apply again, and Roark marks the job rolled back. `configChange` of the job has the lines to take out.
 //
 // The body is optional. Send `reopenIssue: true` to reopen the issue the job resolved at the same time (issueReopenedAt says when it did). Roark does not start another job for that issue by itself, so it waits for you. Without it, the issue stays resolved.
 //
@@ -159200,21 +162367,24 @@ func ParseGetV1AgentResponse(rsp *http.Response) (*GetV1AgentResponse, error) {
 			Data []struct {
 				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
-					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 					Autopilot GetV1Agent200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
 					// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
 					AutopilotGoLive *GetV1Agent200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
 
-					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 					GoLive *GetV1Agent200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
-					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 					Locked []GetV1Agent200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 				} `json:"autoimprove"`
 
 				// Capabilities What the agent handles. Null until it has been said.
 				Capabilities *[]GetV1Agent200JSONResponseBodyDataCapabilities `json:"capabilities"`
+
+				// ConfigSource The repository and the files the agent was applied from. Only on one agent, not in lists. Null for an agent that is not managed by config as code.
+				ConfigSource *AgentConfigSource `json:"configSource,omitempty"`
 
 				// CreatedAt Creation timestamp in ISO 8601 format
 				CreatedAt string `json:"createdAt"`
@@ -159381,21 +162551,24 @@ func ParsePostV1AgentResponse(rsp *http.Response) (*PostV1AgentResponse, error) 
 			Data struct {
 				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
-					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 					Autopilot PostV1Agent201JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
 					// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
 					AutopilotGoLive *PostV1Agent201JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
 
-					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 					GoLive *PostV1Agent201JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
-					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 					Locked []PostV1Agent201JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 				} `json:"autoimprove"`
 
 				// Capabilities What the agent handles. Null until it has been said.
 				Capabilities *[]PostV1Agent201JSONResponseBodyDataCapabilities `json:"capabilities"`
+
+				// ConfigSource The repository and the files the agent was applied from. Only on one agent, not in lists. Null for an agent that is not managed by config as code.
+				ConfigSource *AgentConfigSource `json:"configSource,omitempty"`
 
 				// CreatedAt Creation timestamp in ISO 8601 format
 				CreatedAt string `json:"createdAt"`
@@ -159742,6 +162915,13 @@ func ParsePutV1AgentConfigByKeyResponse(rsp *http.Response) (*PutV1AgentConfigBy
 			return nil, err
 		}
 		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
@@ -160413,21 +163593,24 @@ func ParseGetV1AgentByAgentIdResponse(rsp *http.Response) (*GetV1AgentByAgentIdR
 			Data struct {
 				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
-					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 					Autopilot GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
 					// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
 					AutopilotGoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
 
-					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 					GoLive *GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
-					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 					Locked []GetV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 				} `json:"autoimprove"`
 
 				// Capabilities What the agent handles. Null until it has been said.
 				Capabilities *[]GetV1AgentByAgentId200JSONResponseBodyDataCapabilities `json:"capabilities"`
+
+				// ConfigSource The repository and the files the agent was applied from. Only on one agent, not in lists. Null for an agent that is not managed by config as code.
+				ConfigSource *AgentConfigSource `json:"configSource,omitempty"`
 
 				// CreatedAt Creation timestamp in ISO 8601 format
 				CreatedAt string `json:"createdAt"`
@@ -160591,21 +163774,24 @@ func ParsePutV1AgentByAgentIdResponse(rsp *http.Response) (*PutV1AgentByAgentIdR
 			Data struct {
 				// Autoimprove What Roarky may change on the agent, and how far it takes a fix by itself.
 				Autoimprove struct {
-					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed in config, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
+					// Autopilot What Roarky does by itself when it finds a serious issue with the agent. FIX_AND_GO_LIVE: Roarky starts fixes on serious issues by itself and puts a small prompt change live, tested first unless autopilotGoLive says otherwise; PREPARE: Roarky starts, writes and tests fixes by itself, and each waits for someone to apply it; OFF: no fix starts by itself, and starting one yourself still works. Only small prompt changes to an agent built on Roark, and not managed by config as code, ever go live by themselves. Read: what applies to the agent, its own setting or else its project's default.
 					Autopilot PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilot `json:"autopilot"`
 
 					// AutopilotGoLive How a fix that Roarky starts by itself on the agent goes live, while autopilot is FIX_AND_GO_LIVE. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes; any other fix is tested and waits for someone to apply it. With any other autopilot the choice is kept and changes nothing. `goLive` is the same choice for the fixes a person starts. Null while nobody has chosen: the fix is tested first, as with TEST_THEN_DEPLOY.
 					AutopilotGoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveAutopilotGoLive `json:"autopilotGoLive"`
 
-					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed in config; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
+					// GoLive How a fix that a person starts on the agent goes live. TEST_THEN_DEPLOY: the fix is tested, and goes live by itself when it passes; DEPLOY_THEN_TEST: the fix goes live as soon as it is written and is tested on the live agent, and Roarky rolls it back if the test fails; DEPLOY_SKIP_TESTS: the fix goes live as soon as it is written, with no test of its own and no test conversations used. It covers small prompt changes to an agent built on Roark and not managed by config as code; any other fix waits for someone to apply it. A fix started with an API key always waits. Null while nobody has chosen: the fix waits for someone to apply it.
 					GoLive *PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveGoLive `json:"goLive"`
 
-					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
+					// Locked The parts of the agent that only you change. Roarky leaves them alone when it improves the agent by itself, and still changes them when a person asks it to. Every other part Roarky may change. PROMPT: the instructions the agent and its sub-agents follow; CALL_SETTINGS: how a conversation starts and ends: the first message, end phrases and timeouts, and what the agent says while a tool runs; TRANSCRIBER: the transcriber that hears the caller, with its key terms; LLM_MODEL: the language model, with its temperature and token limit; VOICE: the voice the agent speaks in, with its speed and stability; LANGUAGE: the language the agent listens and speaks in; TURN_TAKING: when the agent replies and whether callers can interrupt; SUB_AGENTS: the sub-agents the agent hands a conversation to, and when; TOOLS: the tools the agent can use during a conversation; OTHER: any other setting of an agent Roark connects to. Read: the agent's own setting, else the project's default. Empty when Roarky may change everything, the default.
 					Locked []PutV1AgentByAgentId200JSONResponseBodyDataAutoimproveLocked `json:"locked"`
 				} `json:"autoimprove"`
 
 				// Capabilities What the agent handles. Null until it has been said.
 				Capabilities *[]PutV1AgentByAgentId200JSONResponseBodyDataCapabilities `json:"capabilities"`
+
+				// ConfigSource The repository and the files the agent was applied from. Only on one agent, not in lists. Null for an agent that is not managed by config as code.
+				ConfigSource *AgentConfigSource `json:"configSource,omitempty"`
 
 				// CreatedAt Creation timestamp in ISO 8601 format
 				CreatedAt string `json:"createdAt"`
@@ -161331,6 +164517,13 @@ func ParsePutV1AgentByAgentIdPromptsResponse(rsp *http.Response) (*PutV1AgentByA
 			return nil, err
 		}
 		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
 		var dest ErrorResponse

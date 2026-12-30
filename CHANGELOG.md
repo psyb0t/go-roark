@@ -2,6 +2,18 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.46.0, 2026-12-30
+
+- Changed `OpenaiRealtime` turn taking from one detector shape to a union. The `AgentSettingsTurnTakingOpenaiRealtimeDetector` types are removed, and `AgentSettingsTurnTakingOpenaiRealtime0` (type `pauses`) and `AgentSettingsTurnTakingOpenaiRealtime1` (type `meaning`, with `SpeechEagerness`) replace them. The same change applies to `AgentConfig`, `AgentVersionResponse`, `PostV1AgentJSONBody`, `PutV1AgentByAgentIdJSONBody` and `UpdateAgentDraftInput`. Callers must update.
+- Added `SpeechEagerness` enums for the `Aircaps`, `GeminiLive`, `NovaSonic`, `Phonic` and `RimePrism` turn taking settings, `GeminiLive` speech pickup, `RimePrism` reply opener and `Soniox` end sooner values.
+- Added `WhileToolRunsMode` (`MODEL_DECIDES`, `SAY_NOTHING`, `SPEAK_TEXT`), `WhileToolRunsMessage` and `WhileToolRunsAfterSeconds` to `AgentSettings`, `AgentVersionResponse` and the agent request bodies.
+- Changed the inline `Settings` of `AgentConfig`, `PostV1AgentJSONBody`, `PutV1AgentByAgentIdJSONBody`, their request body aliases and `UpdateAgentDraftInput`, and the inline `TurnTaking` of `AgentSettings` and `AgentVersionResponse`. Code that builds these structs by type must be updated.
+- Changed the inline `JSON200`, `JSON201` and `GetJSON200`, `GetJSON201` types of `GetV1AgentResponse`, `GetV1AgentByAgentIdResponse`, `PostV1AgentResponse` and `PutV1AgentByAgentIdResponse`.
+- Added `AgentConfigSource`, `ConfigSource` and `ConfigBundle.Source`, with origin values `GIT` and `GITHUB_ACTIONS`.
+- Added `ConfigOutcome` and `ConfigVersionId` to `AutoimproveJob`, and `ConfigChange`, `ConfigOutcome` and `ConfigVersionId` to `AutoimproveJobDetail`.
+- Added the `ROARK_DEVICE` endpoint type to `AgentEndpointResponse` and `AgentEndpointDetailResponse`.
+- Added `JSON409` and `GetJSON409` to `PutV1AgentByAgentIdPromptsResponse` and `PutV1AgentConfigByKeyResponse`.
+
 ## v0.45.0, 2026-12-29
 
 - Changed the agent ID path parameter from `string` to `types.UUID` in `DeleteV1AgentByAgentId`, `GetV1AgentByAgentId`, `PutV1AgentByAgentId` and `PutV1AgentByAgentIdWithBody` on `Client` and `ClientInterface`, in the matching `...WithResponse` methods on `ClientWithResponses` and `ClientWithResponsesInterface`, and in `NewDeleteV1AgentByAgentIdRequest`, `NewGetV1AgentByAgentIdRequest`, `NewPutV1AgentByAgentIdRequest` and `NewPutV1AgentByAgentIdRequestWithBody`. Callers must pass a UUID.

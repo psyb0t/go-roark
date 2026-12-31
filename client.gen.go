@@ -358,6 +358,27 @@ func (e AgentConfigSettingsDeviceToolSource) Valid() bool {
 	}
 }
 
+// Defines values for AgentConfigSettingsEndCallGoodbyeMode.
+const (
+	AgentConfigSettingsEndCallGoodbyeModeMODELDECIDES AgentConfigSettingsEndCallGoodbyeMode = "MODEL_DECIDES"
+	AgentConfigSettingsEndCallGoodbyeModeSAYNOTHING   AgentConfigSettingsEndCallGoodbyeMode = "SAY_NOTHING"
+	AgentConfigSettingsEndCallGoodbyeModeSPEAKTEXT    AgentConfigSettingsEndCallGoodbyeMode = "SPEAK_TEXT"
+)
+
+// Valid indicates whether the value is a known member of the AgentConfigSettingsEndCallGoodbyeMode enum.
+func (e AgentConfigSettingsEndCallGoodbyeMode) Valid() bool {
+	switch e {
+	case AgentConfigSettingsEndCallGoodbyeModeMODELDECIDES:
+		return true
+	case AgentConfigSettingsEndCallGoodbyeModeSAYNOTHING:
+		return true
+	case AgentConfigSettingsEndCallGoodbyeModeSPEAKTEXT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentConfigSettingsFirstMessageMode.
 const (
 	AgentConfigSettingsFirstMessageModePLAYAUDIO     AgentConfigSettingsFirstMessageMode = "PLAY_AUDIO"
@@ -2326,6 +2347,21 @@ func (e AgentDeviceConversationCreatedStatus) Valid() bool {
 	}
 }
 
+// Defines values for AgentDeviceListToolParametersType.
+const (
+	AgentDeviceListToolParametersTypeObject AgentDeviceListToolParametersType = "object"
+)
+
+// Valid indicates whether the value is a known member of the AgentDeviceListToolParametersType enum.
+func (e AgentDeviceListToolParametersType) Valid() bool {
+	switch e {
+	case AgentDeviceListToolParametersTypeObject:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AgentDeviceSessionToolParametersType.
 const (
 	AgentDeviceSessionToolParametersTypeObject AgentDeviceSessionToolParametersType = "object"
@@ -2335,6 +2371,21 @@ const (
 func (e AgentDeviceSessionToolParametersType) Valid() bool {
 	switch e {
 	case AgentDeviceSessionToolParametersTypeObject:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentDeviceToolConfigParametersType.
+const (
+	AgentDeviceToolConfigParametersTypeObject AgentDeviceToolConfigParametersType = "object"
+)
+
+// Valid indicates whether the value is a known member of the AgentDeviceToolConfigParametersType enum.
+func (e AgentDeviceToolConfigParametersType) Valid() bool {
+	switch e {
+	case AgentDeviceToolConfigParametersTypeObject:
 		return true
 	default:
 		return false
@@ -2620,6 +2671,27 @@ func (e AgentSettingsDeviceToolSource) Valid() bool {
 	case AgentSettingsDeviceToolSourceAGENT:
 		return true
 	case AgentSettingsDeviceToolSourceDEVICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentSettingsEndCallGoodbyeMode.
+const (
+	AgentSettingsEndCallGoodbyeModeMODELDECIDES AgentSettingsEndCallGoodbyeMode = "MODEL_DECIDES"
+	AgentSettingsEndCallGoodbyeModeSAYNOTHING   AgentSettingsEndCallGoodbyeMode = "SAY_NOTHING"
+	AgentSettingsEndCallGoodbyeModeSPEAKTEXT    AgentSettingsEndCallGoodbyeMode = "SPEAK_TEXT"
+)
+
+// Valid indicates whether the value is a known member of the AgentSettingsEndCallGoodbyeMode enum.
+func (e AgentSettingsEndCallGoodbyeMode) Valid() bool {
+	switch e {
+	case AgentSettingsEndCallGoodbyeModeMODELDECIDES:
+		return true
+	case AgentSettingsEndCallGoodbyeModeSAYNOTHING:
+		return true
+	case AgentSettingsEndCallGoodbyeModeSPEAKTEXT:
 		return true
 	default:
 		return false
@@ -3634,6 +3706,27 @@ func (e AgentVersionResponseDeviceToolSource) Valid() bool {
 	case AgentVersionResponseDeviceToolSourceAGENT:
 		return true
 	case AgentVersionResponseDeviceToolSourceDEVICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AgentVersionResponseEndCallGoodbyeMode.
+const (
+	AgentVersionResponseEndCallGoodbyeModeMODELDECIDES AgentVersionResponseEndCallGoodbyeMode = "MODEL_DECIDES"
+	AgentVersionResponseEndCallGoodbyeModeSAYNOTHING   AgentVersionResponseEndCallGoodbyeMode = "SAY_NOTHING"
+	AgentVersionResponseEndCallGoodbyeModeSPEAKTEXT    AgentVersionResponseEndCallGoodbyeMode = "SPEAK_TEXT"
+)
+
+// Valid indicates whether the value is a known member of the AgentVersionResponseEndCallGoodbyeMode enum.
+func (e AgentVersionResponseEndCallGoodbyeMode) Valid() bool {
+	switch e {
+	case AgentVersionResponseEndCallGoodbyeModeMODELDECIDES:
+		return true
+	case AgentVersionResponseEndCallGoodbyeModeSAYNOTHING:
+		return true
+	case AgentVersionResponseEndCallGoodbyeModeSPEAKTEXT:
 		return true
 	default:
 		return false
@@ -6036,10 +6129,11 @@ func (e AutoimproveJobConfigOutcome) Valid() bool {
 
 // Defines values for AutoimproveJobDismissReason.
 const (
-	AutoimproveJobDismissReasonFIXISWRONG      AutoimproveJobDismissReason = "FIX_IS_WRONG"
-	AutoimproveJobDismissReasonNOTAREALPROBLEM AutoimproveJobDismissReason = "NOT_A_REAL_PROBLEM"
-	AutoimproveJobDismissReasonOTHER           AutoimproveJobDismissReason = "OTHER"
-	AutoimproveJobDismissReasonWANTEDBEHAVIOUR AutoimproveJobDismissReason = "WANTED_BEHAVIOUR"
+	AutoimproveJobDismissReasonFIXISWRONG        AutoimproveJobDismissReason = "FIX_IS_WRONG"
+	AutoimproveJobDismissReasonNOTAREALPROBLEM   AutoimproveJobDismissReason = "NOT_A_REAL_PROBLEM"
+	AutoimproveJobDismissReasonOTHER             AutoimproveJobDismissReason = "OTHER"
+	AutoimproveJobDismissReasonPULLREQUESTCLOSED AutoimproveJobDismissReason = "PULL_REQUEST_CLOSED"
+	AutoimproveJobDismissReasonWANTEDBEHAVIOUR   AutoimproveJobDismissReason = "WANTED_BEHAVIOUR"
 )
 
 // Valid indicates whether the value is a known member of the AutoimproveJobDismissReason enum.
@@ -6050,6 +6144,8 @@ func (e AutoimproveJobDismissReason) Valid() bool {
 	case AutoimproveJobDismissReasonNOTAREALPROBLEM:
 		return true
 	case AutoimproveJobDismissReasonOTHER:
+		return true
+	case AutoimproveJobDismissReasonPULLREQUESTCLOSED:
 		return true
 	case AutoimproveJobDismissReasonWANTEDBEHAVIOUR:
 		return true
@@ -6243,10 +6339,11 @@ func (e AutoimproveJobDetailConfigOutcome) Valid() bool {
 
 // Defines values for AutoimproveJobDetailDismissReason.
 const (
-	AutoimproveJobDetailDismissReasonFIXISWRONG      AutoimproveJobDetailDismissReason = "FIX_IS_WRONG"
-	AutoimproveJobDetailDismissReasonNOTAREALPROBLEM AutoimproveJobDetailDismissReason = "NOT_A_REAL_PROBLEM"
-	AutoimproveJobDetailDismissReasonOTHER           AutoimproveJobDetailDismissReason = "OTHER"
-	AutoimproveJobDetailDismissReasonWANTEDBEHAVIOUR AutoimproveJobDetailDismissReason = "WANTED_BEHAVIOUR"
+	AutoimproveJobDetailDismissReasonFIXISWRONG        AutoimproveJobDetailDismissReason = "FIX_IS_WRONG"
+	AutoimproveJobDetailDismissReasonNOTAREALPROBLEM   AutoimproveJobDetailDismissReason = "NOT_A_REAL_PROBLEM"
+	AutoimproveJobDetailDismissReasonOTHER             AutoimproveJobDetailDismissReason = "OTHER"
+	AutoimproveJobDetailDismissReasonPULLREQUESTCLOSED AutoimproveJobDetailDismissReason = "PULL_REQUEST_CLOSED"
+	AutoimproveJobDetailDismissReasonWANTEDBEHAVIOUR   AutoimproveJobDetailDismissReason = "WANTED_BEHAVIOUR"
 )
 
 // Valid indicates whether the value is a known member of the AutoimproveJobDetailDismissReason enum.
@@ -6257,6 +6354,8 @@ func (e AutoimproveJobDetailDismissReason) Valid() bool {
 	case AutoimproveJobDetailDismissReasonNOTAREALPROBLEM:
 		return true
 	case AutoimproveJobDetailDismissReasonOTHER:
+		return true
+	case AutoimproveJobDetailDismissReasonPULLREQUESTCLOSED:
 		return true
 	case AutoimproveJobDetailDismissReasonWANTEDBEHAVIOUR:
 		return true
@@ -6406,6 +6505,42 @@ func (e AutoimproveJobEffectState) Valid() bool {
 	}
 }
 
+// Defines values for AutoimproveJobPullRequestStatus.
+const (
+	AutoimproveJobPullRequestStatusCLOSED    AutoimproveJobPullRequestStatus = "CLOSED"
+	AutoimproveJobPullRequestStatusLOST      AutoimproveJobPullRequestStatus = "LOST"
+	AutoimproveJobPullRequestStatusMERGED    AutoimproveJobPullRequestStatus = "MERGED"
+	AutoimproveJobPullRequestStatusOPEN      AutoimproveJobPullRequestStatus = "OPEN"
+	AutoimproveJobPullRequestStatusQUEUED    AutoimproveJobPullRequestStatus = "QUEUED"
+	AutoimproveJobPullRequestStatusREFUSED   AutoimproveJobPullRequestStatus = "REFUSED"
+	AutoimproveJobPullRequestStatusWAITING   AutoimproveJobPullRequestStatus = "WAITING"
+	AutoimproveJobPullRequestStatusWITHDRAWN AutoimproveJobPullRequestStatus = "WITHDRAWN"
+)
+
+// Valid indicates whether the value is a known member of the AutoimproveJobPullRequestStatus enum.
+func (e AutoimproveJobPullRequestStatus) Valid() bool {
+	switch e {
+	case AutoimproveJobPullRequestStatusCLOSED:
+		return true
+	case AutoimproveJobPullRequestStatusLOST:
+		return true
+	case AutoimproveJobPullRequestStatusMERGED:
+		return true
+	case AutoimproveJobPullRequestStatusOPEN:
+		return true
+	case AutoimproveJobPullRequestStatusQUEUED:
+		return true
+	case AutoimproveJobPullRequestStatusREFUSED:
+		return true
+	case AutoimproveJobPullRequestStatusWAITING:
+		return true
+	case AutoimproveJobPullRequestStatusWITHDRAWN:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AutoimproveLogEntryKind.
 const (
 	AutoimproveLogEntryKindCHANGE     AutoimproveLogEntryKind = "CHANGE"
@@ -6453,13 +6588,16 @@ func (e AutoimproveLogEntryKind) Valid() bool {
 
 // Defines values for AutoimproveLogEntryQuestionKind.
 const (
-	AutoimproveLogEntryQuestionKindFACT AutoimproveLogEntryQuestionKind = "FACT"
+	AutoimproveLogEntryQuestionKindFACT         AutoimproveLogEntryQuestionKind = "FACT"
+	AutoimproveLogEntryQuestionKindTOOLTESTMODE AutoimproveLogEntryQuestionKind = "TOOL_TEST_MODE"
 )
 
 // Valid indicates whether the value is a known member of the AutoimproveLogEntryQuestionKind enum.
 func (e AutoimproveLogEntryQuestionKind) Valid() bool {
 	switch e {
 	case AutoimproveLogEntryQuestionKindFACT:
+		return true
+	case AutoimproveLogEntryQuestionKindTOOLTESTMODE:
 		return true
 	default:
 		return false
@@ -13693,6 +13831,30 @@ func (e FlowHappyPathInputHoldMode) Valid() bool {
 	}
 }
 
+// Defines values for FlowMockAnswerConfigOutcome.
+const (
+	FlowMockAnswerConfigOutcomeANSWERS      FlowMockAnswerConfigOutcome = "ANSWERS"
+	FlowMockAnswerConfigOutcomeFAILS        FlowMockAnswerConfigOutcome = "FAILS"
+	FlowMockAnswerConfigOutcomeNOANSWER     FlowMockAnswerConfigOutcome = "NO_ANSWER"
+	FlowMockAnswerConfigOutcomeNOTCONNECTED FlowMockAnswerConfigOutcome = "NOT_CONNECTED"
+)
+
+// Valid indicates whether the value is a known member of the FlowMockAnswerConfigOutcome enum.
+func (e FlowMockAnswerConfigOutcome) Valid() bool {
+	switch e {
+	case FlowMockAnswerConfigOutcomeANSWERS:
+		return true
+	case FlowMockAnswerConfigOutcomeFAILS:
+		return true
+	case FlowMockAnswerConfigOutcomeNOANSWER:
+		return true
+	case FlowMockAnswerConfigOutcomeNOTCONNECTED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for FlowStep0OffScriptPolicyReaction.
 const (
 	FlowStep0OffScriptPolicyReactionREPEAT     FlowStep0OffScriptPolicyReaction = "REPEAT"
@@ -20698,6 +20860,30 @@ func (e MetricPolicyResponseType) Valid() bool {
 	}
 }
 
+// Defines values for MockAnswerConfigOutcome.
+const (
+	MockAnswerConfigOutcomeANSWERS      MockAnswerConfigOutcome = "ANSWERS"
+	MockAnswerConfigOutcomeFAILS        MockAnswerConfigOutcome = "FAILS"
+	MockAnswerConfigOutcomeNOANSWER     MockAnswerConfigOutcome = "NO_ANSWER"
+	MockAnswerConfigOutcomeNOTCONNECTED MockAnswerConfigOutcome = "NOT_CONNECTED"
+)
+
+// Valid indicates whether the value is a known member of the MockAnswerConfigOutcome enum.
+func (e MockAnswerConfigOutcome) Valid() bool {
+	switch e {
+	case MockAnswerConfigOutcomeANSWERS:
+		return true
+	case MockAnswerConfigOutcomeFAILS:
+		return true
+	case MockAnswerConfigOutcomeNOANSWER:
+		return true
+	case MockAnswerConfigOutcomeNOTCONNECTED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ModelMigrationEvidence.
 const (
 	ModelMigrationEvidenceRECORDEDREQUESTSANDSIMULATION ModelMigrationEvidence = "RECORDED_REQUESTS_AND_SIMULATION"
@@ -26041,6 +26227,24 @@ func (e RunPlanMetricRefConversationSource) Valid() bool {
 	}
 }
 
+// Defines values for RunPlanMetricRefRunsOnFlows.
+const (
+	RunPlanMetricRefRunsOnFlowsCUSTOM RunPlanMetricRefRunsOnFlows = "CUSTOM"
+	RunPlanMetricRefRunsOnFlowsSYSTEM RunPlanMetricRefRunsOnFlows = "SYSTEM"
+)
+
+// Valid indicates whether the value is a known member of the RunPlanMetricRefRunsOnFlows enum.
+func (e RunPlanMetricRefRunsOnFlows) Valid() bool {
+	switch e {
+	case RunPlanMetricRefRunsOnFlowsCUSTOM:
+		return true
+	case RunPlanMetricRefRunsOnFlowsSYSTEM:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for RunPlanResponseComparisonProperty.
 const (
 	RunPlanResponseComparisonPropertyACCENT                RunPlanResponseComparisonProperty = "ACCENT"
@@ -26149,6 +26353,24 @@ func (e RunPlanResponseMetricsConversationSource) Valid() bool {
 	case RunPlanResponseMetricsConversationSourceLIVE:
 		return true
 	case RunPlanResponseMetricsConversationSourceSIMULATED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for RunPlanResponseMetricsRunsOnFlows.
+const (
+	RunPlanResponseMetricsRunsOnFlowsCUSTOM RunPlanResponseMetricsRunsOnFlows = "CUSTOM"
+	RunPlanResponseMetricsRunsOnFlowsSYSTEM RunPlanResponseMetricsRunsOnFlows = "SYSTEM"
+)
+
+// Valid indicates whether the value is a known member of the RunPlanResponseMetricsRunsOnFlows enum.
+func (e RunPlanResponseMetricsRunsOnFlows) Valid() bool {
+	switch e {
+	case RunPlanResponseMetricsRunsOnFlowsCUSTOM:
+		return true
+	case RunPlanResponseMetricsRunsOnFlowsSYSTEM:
 		return true
 	default:
 		return false
@@ -30700,6 +30922,30 @@ func (e SimulationTemplateSweepProperty) Valid() bool {
 	}
 }
 
+// Defines values for SimulationToolFixtureOutcome.
+const (
+	SimulationToolFixtureOutcomeANSWERS      SimulationToolFixtureOutcome = "ANSWERS"
+	SimulationToolFixtureOutcomeFAILS        SimulationToolFixtureOutcome = "FAILS"
+	SimulationToolFixtureOutcomeNOANSWER     SimulationToolFixtureOutcome = "NO_ANSWER"
+	SimulationToolFixtureOutcomeNOTCONNECTED SimulationToolFixtureOutcome = "NOT_CONNECTED"
+)
+
+// Valid indicates whether the value is a known member of the SimulationToolFixtureOutcome enum.
+func (e SimulationToolFixtureOutcome) Valid() bool {
+	switch e {
+	case SimulationToolFixtureOutcomeANSWERS:
+		return true
+	case SimulationToolFixtureOutcomeFAILS:
+		return true
+	case SimulationToolFixtureOutcomeNOANSWER:
+		return true
+	case SimulationToolFixtureOutcomeNOTCONNECTED:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for SimulationToolMockRecordSource.
 const (
 	SimulationToolMockRecordSourceFIXTURE        SimulationToolMockRecordSource = "FIXTURE"
@@ -31291,6 +31537,24 @@ func (e ToolBodyCalendarOperation) Valid() bool {
 	}
 }
 
+// Defines values for ToolBodyInTests.
+const (
+	ToolBodyInTestsMOCK ToolBodyInTests = "MOCK"
+	ToolBodyInTestsREAL ToolBodyInTests = "REAL"
+)
+
+// Valid indicates whether the value is a known member of the ToolBodyInTests enum.
+func (e ToolBodyInTests) Valid() bool {
+	switch e {
+	case ToolBodyInTestsMOCK:
+		return true
+	case ToolBodyInTestsREAL:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ToolBodyInputsType.
 const (
 	ToolBodyInputsTypeBoolean ToolBodyInputsType = "boolean"
@@ -31363,6 +31627,24 @@ func (e ToolCalendarOperation) Valid() bool {
 	case ToolCalendarOperationLOOKUPBOOKING:
 		return true
 	case ToolCalendarOperationRESCHEDULE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolConfigInTests.
+const (
+	ToolConfigInTestsMOCK ToolConfigInTests = "MOCK"
+	ToolConfigInTestsREAL ToolConfigInTests = "REAL"
+)
+
+// Valid indicates whether the value is a known member of the ToolConfigInTests enum.
+func (e ToolConfigInTests) Valid() bool {
+	switch e {
+	case ToolConfigInTestsMOCK:
+		return true
+	case ToolConfigInTestsREAL:
 		return true
 	default:
 		return false
@@ -31636,6 +31918,24 @@ func (e ToolRequestMethod) Valid() bool {
 	case ToolRequestMethodPOST:
 		return true
 	case ToolRequestMethodPUT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ToolResponseInTests.
+const (
+	ToolResponseInTestsMOCK ToolResponseInTests = "MOCK"
+	ToolResponseInTestsREAL ToolResponseInTests = "REAL"
+)
+
+// Valid indicates whether the value is a known member of the ToolResponseInTests enum.
+func (e ToolResponseInTests) Valid() bool {
+	switch e {
+	case ToolResponseInTestsMOCK:
+		return true
+	case ToolResponseInTestsREAL:
 		return true
 	default:
 		return false
@@ -31927,6 +32227,27 @@ func (e UpdateAgentDraftInputSettingsDeviceToolSource) Valid() bool {
 	case UpdateAgentDraftInputSettingsDeviceToolSourceAGENT:
 		return true
 	case UpdateAgentDraftInputSettingsDeviceToolSourceDEVICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UpdateAgentDraftInputSettingsEndCallGoodbyeMode.
+const (
+	UpdateAgentDraftInputSettingsEndCallGoodbyeModeMODELDECIDES UpdateAgentDraftInputSettingsEndCallGoodbyeMode = "MODEL_DECIDES"
+	UpdateAgentDraftInputSettingsEndCallGoodbyeModeSAYNOTHING   UpdateAgentDraftInputSettingsEndCallGoodbyeMode = "SAY_NOTHING"
+	UpdateAgentDraftInputSettingsEndCallGoodbyeModeSPEAKTEXT    UpdateAgentDraftInputSettingsEndCallGoodbyeMode = "SPEAK_TEXT"
+)
+
+// Valid indicates whether the value is a known member of the UpdateAgentDraftInputSettingsEndCallGoodbyeMode enum.
+func (e UpdateAgentDraftInputSettingsEndCallGoodbyeMode) Valid() bool {
+	switch e {
+	case UpdateAgentDraftInputSettingsEndCallGoodbyeModeMODELDECIDES:
+		return true
+	case UpdateAgentDraftInputSettingsEndCallGoodbyeModeSAYNOTHING:
+		return true
+	case UpdateAgentDraftInputSettingsEndCallGoodbyeModeSPEAKTEXT:
 		return true
 	default:
 		return false
@@ -36382,6 +36703,27 @@ func (e PostV1AgentJSONBodySettingsDeviceToolSource) Valid() bool {
 	}
 }
 
+// Defines values for PostV1AgentJSONBodySettingsEndCallGoodbyeMode.
+const (
+	PostV1AgentJSONBodySettingsEndCallGoodbyeModeMODELDECIDES PostV1AgentJSONBodySettingsEndCallGoodbyeMode = "MODEL_DECIDES"
+	PostV1AgentJSONBodySettingsEndCallGoodbyeModeSAYNOTHING   PostV1AgentJSONBodySettingsEndCallGoodbyeMode = "SAY_NOTHING"
+	PostV1AgentJSONBodySettingsEndCallGoodbyeModeSPEAKTEXT    PostV1AgentJSONBodySettingsEndCallGoodbyeMode = "SPEAK_TEXT"
+)
+
+// Valid indicates whether the value is a known member of the PostV1AgentJSONBodySettingsEndCallGoodbyeMode enum.
+func (e PostV1AgentJSONBodySettingsEndCallGoodbyeMode) Valid() bool {
+	switch e {
+	case PostV1AgentJSONBodySettingsEndCallGoodbyeModeMODELDECIDES:
+		return true
+	case PostV1AgentJSONBodySettingsEndCallGoodbyeModeSAYNOTHING:
+		return true
+	case PostV1AgentJSONBodySettingsEndCallGoodbyeModeSPEAKTEXT:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1AgentJSONBodySettingsFirstMessageMode.
 const (
 	PostV1AgentJSONBodySettingsFirstMessageModePLAYAUDIO     PostV1AgentJSONBodySettingsFirstMessageMode = "PLAY_AUDIO"
@@ -38689,6 +39031,27 @@ func (e PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource) Valid() bool {
 	case PutV1AgentByAgentIdJSONBodySettingsDeviceToolSourceAGENT:
 		return true
 	case PutV1AgentByAgentIdJSONBodySettingsDeviceToolSourceDEVICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeMode.
+const (
+	PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeModeMODELDECIDES PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeMode = "MODEL_DECIDES"
+	PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeModeSAYNOTHING   PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeMode = "SAY_NOTHING"
+	PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeModeSPEAKTEXT    PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeMode = "SPEAK_TEXT"
+)
+
+// Valid indicates whether the value is a known member of the PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeMode enum.
+func (e PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeMode) Valid() bool {
+	switch e {
+	case PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeModeMODELDECIDES:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeModeSAYNOTHING:
+		return true
+	case PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeModeSPEAKTEXT:
 		return true
 	default:
 		return false
@@ -47510,9 +47873,10 @@ type AgentConfig struct {
 		Autopilot *AgentConfigAutoimproveAutopilot `json:"autopilot,omitempty"`
 		Locked    *[]AgentConfigAutoimproveLocked  `json:"locked,omitempty"`
 	} `json:"autoimprove,omitempty"`
-	CustomId    *string `json:"customId,omitempty"`
-	Description *string `json:"description,omitempty"`
-	DisplayName *string `json:"displayName,omitempty"`
+	CustomId    *string                 `json:"customId,omitempty"`
+	Description *string                 `json:"description,omitempty"`
+	DeviceTools *AgentDeviceToolsConfig `json:"deviceTools,omitempty"`
+	DisplayName *string                 `json:"displayName,omitempty"`
 	Endpoints   *[]struct {
 		Direction                         *AgentConfigEndpointsDirection        `json:"direction,omitempty"`
 		Environment                       *string                               `json:"environment,omitempty"`
@@ -47537,27 +47901,28 @@ type AgentConfig struct {
 	SetUpMetrics *bool                    `json:"setUpMetrics,omitempty"`
 	SetUpTests   *bool                    `json:"setUpTests,omitempty"`
 	Settings     *struct {
-		BackgroundNoise              *AgentConfigSettingsBackgroundNoise  `json:"backgroundNoise,omitempty"`
-		BackgroundNoiseUrl           *string                              `json:"backgroundNoiseUrl,omitempty"`
-		BackgroundNoiseVolume        *float64                             `json:"backgroundNoiseVolume,omitempty"`
-		CallMaxDurationSeconds       *int                                 `json:"callMaxDurationSeconds,omitempty"`
-		CallSilenceTimeoutSeconds    *int                                 `json:"callSilenceTimeoutSeconds,omitempty"`
-		ChatInactivityTimeoutSeconds *int                                 `json:"chatInactivityTimeoutSeconds,omitempty"`
-		ChatMaxDurationSeconds       *int                                 `json:"chatMaxDurationSeconds,omitempty"`
-		DeviceToolSource             *AgentConfigSettingsDeviceToolSource `json:"deviceToolSource,omitempty"`
-		EndCallGoodbyeMessage        *string                              `json:"endCallGoodbyeMessage,omitempty"`
-		EndDetectionPhrases          *[]string                            `json:"endDetectionPhrases,omitempty"`
-		EndDetectionReasons          *[]string                            `json:"endDetectionReasons,omitempty"`
-		FirstMessage                 *string                              `json:"firstMessage,omitempty"`
-		FirstMessageAudioUrl         *string                              `json:"firstMessageAudioUrl,omitempty"`
-		FirstMessageMode             *AgentConfigSettingsFirstMessageMode `json:"firstMessageMode,omitempty"`
-		IdleMaxCount                 *int                                 `json:"idleMaxCount,omitempty"`
-		IdleMessages                 *[]string                            `json:"idleMessages,omitempty"`
-		IdleTimeoutSeconds           *int                                 `json:"idleTimeoutSeconds,omitempty"`
-		InterruptionMode             *AgentConfigSettingsInterruptionMode `json:"interruptionMode,omitempty"`
-		KnowledgeBases               *[]string                            `json:"knowledgeBases,omitempty"`
-		Language                     *string                              `json:"language,omitempty"`
-		Modalities                   *[]AgentConfigSettingsModalities     `json:"modalities,omitempty"`
+		BackgroundNoise              *AgentConfigSettingsBackgroundNoise    `json:"backgroundNoise,omitempty"`
+		BackgroundNoiseUrl           *string                                `json:"backgroundNoiseUrl,omitempty"`
+		BackgroundNoiseVolume        *float64                               `json:"backgroundNoiseVolume,omitempty"`
+		CallMaxDurationSeconds       *int                                   `json:"callMaxDurationSeconds,omitempty"`
+		CallSilenceTimeoutSeconds    *int                                   `json:"callSilenceTimeoutSeconds,omitempty"`
+		ChatInactivityTimeoutSeconds *int                                   `json:"chatInactivityTimeoutSeconds,omitempty"`
+		ChatMaxDurationSeconds       *int                                   `json:"chatMaxDurationSeconds,omitempty"`
+		DeviceToolSource             *AgentConfigSettingsDeviceToolSource   `json:"deviceToolSource,omitempty"`
+		EndCallGoodbyeMessage        *string                                `json:"endCallGoodbyeMessage,omitempty"`
+		EndCallGoodbyeMode           *AgentConfigSettingsEndCallGoodbyeMode `json:"endCallGoodbyeMode,omitempty"`
+		EndDetectionPhrases          *[]string                              `json:"endDetectionPhrases,omitempty"`
+		EndDetectionReasons          *[]string                              `json:"endDetectionReasons,omitempty"`
+		FirstMessage                 *string                                `json:"firstMessage,omitempty"`
+		FirstMessageAudioUrl         *string                                `json:"firstMessageAudioUrl,omitempty"`
+		FirstMessageMode             *AgentConfigSettingsFirstMessageMode   `json:"firstMessageMode,omitempty"`
+		IdleMaxCount                 *int                                   `json:"idleMaxCount,omitempty"`
+		IdleMessages                 *[]string                              `json:"idleMessages,omitempty"`
+		IdleTimeoutSeconds           *int                                   `json:"idleTimeoutSeconds,omitempty"`
+		InterruptionMode             *AgentConfigSettingsInterruptionMode   `json:"interruptionMode,omitempty"`
+		KnowledgeBases               *[]string                              `json:"knowledgeBases,omitempty"`
+		Language                     *string                                `json:"language,omitempty"`
+		Modalities                   *[]AgentConfigSettingsModalities       `json:"modalities,omitempty"`
 		SubAgents                    *[]struct {
 			Handoffs *[]struct {
 				Description string                                       `json:"description"`
@@ -47699,6 +48064,9 @@ type AgentConfigSettingsBackgroundNoise string
 
 // AgentConfigSettingsDeviceToolSource defines model for AgentConfig.Settings.DeviceToolSource.
 type AgentConfigSettingsDeviceToolSource string
+
+// AgentConfigSettingsEndCallGoodbyeMode defines model for AgentConfig.Settings.EndCallGoodbyeMode.
+type AgentConfigSettingsEndCallGoodbyeMode string
 
 // AgentConfigSettingsFirstMessageMode defines model for AgentConfig.Settings.FirstMessageMode.
 type AgentConfigSettingsFirstMessageMode string
@@ -47908,6 +48276,9 @@ type AgentConfigSource struct {
 	// Origin Whether the CLI read this from a GitHub Actions run or from git in the folder
 	Origin *AgentConfigSourceOrigin `json:"origin"`
 
+	// PullRequests Whether Roark opens a GitHub pull request with each new fix of the agent: ON, or what stands in the way (NOT_OPEN, NO_SOURCE, NO_BRANCH, NOT_GITHUB, CONFIG_FORMAT_NOT_SUPPORTED, NOT_CONNECTED, NO_ACCESS, SUSPENDED, ARCHIVED, PUBLIC_REPOSITORY). NOT_OPEN: pull requests are not switched on for the organization. NO_SOURCE and NO_BRANCH: no apply said where it ran. PUBLIC_REPOSITORY: public, and not allowed for this repository. May get new values. Null when the organization cannot connect GitHub.
+	PullRequests *string `json:"pullRequests"`
+
 	// Repository The repository the config was applied from. Null when no apply named it
 	//
 	// Example: acme/voice-agents
@@ -47917,6 +48288,11 @@ type AgentConfigSource struct {
 	//
 	// Example: github.com
 	RepositoryHost *string `json:"repositoryHost"`
+
+	// Root The folder the paths in the config are read from, from the top of the repository: the config folder, or for a TypeScript config the folder the apply ran in. Empty when it is the top itself, and null when no apply named it
+	//
+	// Example: roark
+	Root *string `json:"root"`
 
 	// SourceAt When an apply last said where it ran, in ISO 8601 format. Earlier than `appliedAt` when the later ones did not say
 	SourceAt *string `json:"sourceAt"`
@@ -49051,6 +49427,26 @@ type AgentDeviceJoin struct {
 	ClientTokenExpiresAt string `json:"clientTokenExpiresAt"`
 }
 
+// AgentDeviceListTool A tool the device brings, as the device sends it when a call starts. `parameters` is a JSON Schema object (`type: object`). `timeoutMs` defaults to 10000 and `changesData` to false.
+//
+// Example: {"changesData":true,"description":"Turn a lamp in the room on or off.","name":"set_lamp","parameters":{"properties":{"lamp":{"type":"string"},"on":{"type":"boolean"}},"required":["lamp","on"],"type":"object"},"timeoutMs":10000}
+type AgentDeviceListTool struct {
+	ChangesData bool   `json:"changesData"`
+	Description string `json:"description"`
+	Name        string `json:"name"`
+	Parameters  *struct {
+		Defs        *map[string]map[string]interface{} `json:"$defs,omitempty"`
+		Definitions *map[string]map[string]interface{} `json:"definitions,omitempty"`
+		Properties  *map[string]map[string]interface{} `json:"properties,omitempty"`
+		Required    *[]string                          `json:"required,omitempty"`
+		Type        AgentDeviceListToolParametersType  `json:"type"`
+	} `json:"parameters,omitempty"`
+	TimeoutMs int `json:"timeoutMs"`
+}
+
+// AgentDeviceListToolParametersType defines model for AgentDeviceListTool.Parameters.Type.
+type AgentDeviceListToolParametersType string
+
 // AgentDeviceSessionTool A function the agent may call, which the device runs. The agent sends the call over the data channel and waits for the answer.
 //
 // Example: {"changesData":true,"description":"Turn a light on or off, or set how bright it is.","name":"set_light","parameters":{"properties":{"brightness":{"maximum":100,"minimum":0,"type":"integer"},"entityId":{"description":"The light, such as light.kitchen.","type":"string"},"on":{"type":"boolean"}},"required":["entityId","on"],"type":"object"},"timeoutMs":10000}
@@ -49070,6 +49466,70 @@ type AgentDeviceSessionTool struct {
 
 // AgentDeviceSessionToolParametersType defines model for AgentDeviceSessionTool.Parameters.Type.
 type AgentDeviceSessionToolParametersType string
+
+// AgentDeviceToolConfig One tool the device brings, as the device sends it, and with `answers` what it answers in tests. No test reaches a real device. Left out, `answers` stay as they are.
+type AgentDeviceToolConfig struct {
+	Answers     *[]MockAnswerConfig `json:"answers,omitempty"`
+	ChangesData *bool               `json:"changesData,omitempty"`
+	Description string              `json:"description"`
+	Name        string              `json:"name"`
+	Parameters  *struct {
+		Defs        *map[string]map[string]interface{}  `json:"$defs,omitempty"`
+		Definitions *map[string]map[string]interface{}  `json:"definitions,omitempty"`
+		Properties  *map[string]map[string]interface{}  `json:"properties,omitempty"`
+		Required    *[]string                           `json:"required,omitempty"`
+		Type        AgentDeviceToolConfigParametersType `json:"type"`
+	} `json:"parameters,omitempty"`
+	TimeoutMs *int `json:"timeoutMs,omitempty"`
+}
+
+// AgentDeviceToolConfigParametersType defines model for AgentDeviceToolConfig.Parameters.Type.
+type AgentDeviceToolConfigParametersType string
+
+// AgentDeviceToolList defines model for AgentDeviceToolList.
+type AgentDeviceToolList struct {
+	AgentId openapi_types.UUID `json:"agentId"`
+
+	// Name Null when not set.
+	//
+	// Example: Room 12
+	Name *string `json:"name"`
+
+	// Place What a device would tell the agent about where it is. Null when not set.
+	//
+	// Example: Hotel room 12. Lamps: desk (off), bed (on). Blinds: closed.
+	Place *string `json:"place"`
+
+	// Timezone Null when not set.
+	//
+	// Example: Europe/Malta
+	Timezone *string               `json:"timezone"`
+	Tools    []AgentDeviceListTool `json:"tools"`
+
+	// UpdatedAt When it was last changed (ISO 8601).
+	UpdatedAt time.Time `json:"updatedAt"`
+}
+
+// AgentDeviceToolsConfig What the device the agent runs on brings to a call: its tools, and what it says about where it is. Tests use it when the agent's `deviceToolSource` is `DEVICE`, and always mock its tools.
+type AgentDeviceToolsConfig struct {
+	// Name A name for the device, shown where a test used it.
+	//
+	// Example: Room 12
+	Name *string `json:"name,omitempty"`
+
+	// Place What a device would tell the agent about where it is, at most 8192 bytes.
+	//
+	// Example: Hotel room 12. Lamps: desk (off), bed (on). Blinds: closed.
+	Place *string `json:"place,omitempty"`
+
+	// Timezone The IANA timezone of the place. The agent is told the current time there when a test starts.
+	//
+	// Example: Europe/Malta
+	Timezone *string `json:"timezone,omitempty"`
+
+	// Tools The tools of the device, at most 64, and 64 KB as JSON without their answers.
+	Tools []AgentDeviceToolConfig `json:"tools"`
+}
 
 // AgentDraftState Where the agent's unpublished draft stands.
 type AgentDraftState struct {
@@ -49347,8 +49807,13 @@ type AgentSettings struct {
 	ChatMaxDurationSeconds       *int     `json:"chatMaxDurationSeconds"`
 
 	// DeviceToolSource Where a device conversation's device tools come from. `AGENT` (or null): the agent's own. `DEVICE`: the device sends its own as `tools` when it starts or connects the conversation, and they are used in place of the agent's.
-	DeviceToolSource      *AgentSettingsDeviceToolSource `json:"deviceToolSource"`
-	EndCallGoodbyeMessage *string                        `json:"endCallGoodbyeMessage"`
+	DeviceToolSource *AgentSettingsDeviceToolSource `json:"deviceToolSource"`
+
+	// EndCallGoodbyeMessage The goodbye the agent says with endCallGoodbyeMode SPEAK_TEXT, and, with no mode set, when it ends the call. In a chat it is the last message, unless endCallGoodbyeMode is MODEL_DECIDES or SAY_NOTHING.
+	EndCallGoodbyeMessage *string `json:"endCallGoodbyeMessage"`
+
+	// EndCallGoodbyeMode What the agent says as a call ends, both when it ends the call and when nobody speaks, the same on phone, web and device calls. `MODEL_DECIDES`: a goodbye in its own words. `SPEAK_TEXT`: `endCallGoodbyeMessage`, then required. `SAY_NOTHING`: no goodbye; when the agent ends the call itself, some models can still say a few words first. Null: `endCallGoodbyeMessage` is said only when the agent ends the call, and every other goodbye is in its own words.
+	EndCallGoodbyeMode *AgentSettingsEndCallGoodbyeMode `json:"endCallGoodbyeMode"`
 
 	// EndDetectionPhrases Phrases that end the call when the caller says them, matched anywhere in what they say.
 	EndDetectionPhrases []string `json:"endDetectionPhrases"`
@@ -49382,7 +49847,7 @@ type AgentSettings struct {
 	// SubAgents The main agent (key `main`) first, then the sub-agents it can hand the call to.
 	SubAgents []AgentVersionSubAgent `json:"subAgents"`
 
-	// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Null sets nothing.
+	// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". Left out, it is "pauses". Settings of another way than the one chosen are refused, so take them out when changing it. `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. Only accepted when `openaiRealtime.type` is "pauses" or left out. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. Only accepted when `openaiRealtime.type` is "pauses" or left out. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Only accepted when `openaiRealtime.type` is "pauses" or left out. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. Only accepted when `openaiRealtime.type` is "meaning". How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Null sets nothing.
 	TurnTaking *struct {
 		Aircaps *struct {
 			EndCertainty    *float64                                       `json:"endCertainty,omitempty"`
@@ -49482,6 +49947,9 @@ type AgentSettingsBackgroundNoise string
 
 // AgentSettingsDeviceToolSource Where a device conversation's device tools come from. `AGENT` (or null): the agent's own. `DEVICE`: the device sends its own as `tools` when it starts or connects the conversation, and they are used in place of the agent's.
 type AgentSettingsDeviceToolSource string
+
+// AgentSettingsEndCallGoodbyeMode What the agent says as a call ends, both when it ends the call and when nobody speaks, the same on phone, web and device calls. `MODEL_DECIDES`: a goodbye in its own words. `SPEAK_TEXT`: `endCallGoodbyeMessage`, then required. `SAY_NOTHING`: no goodbye; when the agent ends the call itself, some models can still say a few words first. Null: `endCallGoodbyeMessage` is said only when the agent ends the call, and every other goodbye is in its own words.
+type AgentSettingsEndCallGoodbyeMode string
 
 // AgentSettingsFirstMessageMode defines model for AgentSettings.FirstMessageMode.
 type AgentSettingsFirstMessageMode string
@@ -49841,8 +50309,13 @@ type AgentVersionResponse struct {
 	CreatedByType AgentVersionResponseCreatedByType `json:"createdByType"`
 
 	// DeviceToolSource Where a device conversation's device tools come from. `AGENT` (or null): the agent's own. `DEVICE`: the device sends its own as `tools` when it starts or connects the conversation, and they are used in place of the agent's.
-	DeviceToolSource      *AgentVersionResponseDeviceToolSource `json:"deviceToolSource"`
-	EndCallGoodbyeMessage *string                               `json:"endCallGoodbyeMessage"`
+	DeviceToolSource *AgentVersionResponseDeviceToolSource `json:"deviceToolSource"`
+
+	// EndCallGoodbyeMessage The goodbye the agent says with endCallGoodbyeMode SPEAK_TEXT, and, with no mode set, when it ends the call. In a chat it is the last message, unless endCallGoodbyeMode is MODEL_DECIDES or SAY_NOTHING.
+	EndCallGoodbyeMessage *string `json:"endCallGoodbyeMessage"`
+
+	// EndCallGoodbyeMode What the agent says as a call ends, both when it ends the call and when nobody speaks, the same on phone, web and device calls. `MODEL_DECIDES`: a goodbye in its own words. `SPEAK_TEXT`: `endCallGoodbyeMessage`, then required. `SAY_NOTHING`: no goodbye; when the agent ends the call itself, some models can still say a few words first. Null: `endCallGoodbyeMessage` is said only when the agent ends the call, and every other goodbye is in its own words.
+	EndCallGoodbyeMode *AgentVersionResponseEndCallGoodbyeMode `json:"endCallGoodbyeMode"`
 
 	// EndDetectionPhrases Phrases that end the call when the caller says them, matched anywhere in what they say.
 	EndDetectionPhrases []string `json:"endDetectionPhrases"`
@@ -49894,7 +50367,7 @@ type AgentVersionResponse struct {
 	// Summary What changed, written on publish.
 	Summary *string `json:"summary"`
 
-	// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Null sets nothing.
+	// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". Left out, it is "pauses". Settings of another way than the one chosen are refused, so take them out when changing it. `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. Only accepted when `openaiRealtime.type` is "pauses" or left out. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. Only accepted when `openaiRealtime.type` is "pauses" or left out. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Only accepted when `openaiRealtime.type` is "pauses" or left out. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. Only accepted when `openaiRealtime.type` is "meaning". How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Null sets nothing.
 	TurnTaking *struct {
 		Aircaps *struct {
 			EndCertainty    *float64                                              `json:"endCertainty,omitempty"`
@@ -50006,6 +50479,9 @@ type AgentVersionResponseCreatedByType string
 
 // AgentVersionResponseDeviceToolSource Where a device conversation's device tools come from. `AGENT` (or null): the agent's own. `DEVICE`: the device sends its own as `tools` when it starts or connects the conversation, and they are used in place of the agent's.
 type AgentVersionResponseDeviceToolSource string
+
+// AgentVersionResponseEndCallGoodbyeMode What the agent says as a call ends, both when it ends the call and when nobody speaks, the same on phone, web and device calls. `MODEL_DECIDES`: a goodbye in its own words. `SPEAK_TEXT`: `endCallGoodbyeMessage`, then required. `SAY_NOTHING`: no goodbye; when the agent ends the call itself, some models can still say a few words first. Null: `endCallGoodbyeMessage` is said only when the agent ends the call, and every other goodbye is in its own words.
+type AgentVersionResponseEndCallGoodbyeMode string
 
 // AgentVersionResponseFirstMessageMode defines model for AgentVersionResponse.FirstMessageMode.
 type AgentVersionResponseFirstMessageMode string
@@ -50875,7 +51351,7 @@ type AutoOptimization struct {
 	// ConcludedAt When it ended, ISO 8601.
 	ConcludedAt *string `json:"concludedAt"`
 
-	// CountedTowardCapUsdMicros What is held against the cap so far, in millionths of a dollar: each round is counted at its price when it starts, so this runs ahead of `spentUsdMicros`. Null when the key does not have the `billing:read` permission.
+	// CountedTowardCapUsdMicros What is held against the cap so far, in millionths of a dollar: each round is counted at its price when it starts, and at what it was charged once that is more, so this usually runs ahead of `spentUsdMicros`. Null when the key does not have the `billing:read` permission.
 	CountedTowardCapUsdMicros *int `json:"countedTowardCapUsdMicros"`
 
 	// CreatedAt ISO 8601.
@@ -50901,10 +51377,10 @@ type AutoOptimization struct {
 	// SimulationRunPlanId The plan it was started on. Its rounds run on a copy, so this plan is left as it is.
 	SimulationRunPlanId *openapi_types.UUID `json:"simulationRunPlanId"`
 
-	// SpendCapUsdMicros The most it may spend, in millionths of a dollar.
+	// SpendCapUsdMicros The limit on what it spends, in millionths of a dollar. It starts no round expected to pass it, but a round of calls longer than expected can end past it.
 	SpendCapUsdMicros int `json:"spendCapUsdMicros"`
 
-	// SpentUsdMicros What it has been charged so far, in millionths of a dollar. Null when it cannot be read, or when the key does not have the `billing:read` permission.
+	// SpentUsdMicros What it has been charged so far, in millionths of a dollar, with the build rate of calls an agent built on Roark answered. Null when it cannot be read, or when the key does not have the `billing:read` permission.
 	SpentUsdMicros *int `json:"spentUsdMicros"`
 
 	// Status RUNNING, or NEEDS_INPUT while it waits on a question (it takes the default after 5 minutes). It ends COMPLETED, CANCELLED or FAILED.
@@ -50953,7 +51429,7 @@ type AutoOptimizationRound struct {
 	// ConversationCount How many conversations it placed.
 	ConversationCount *int `json:"conversationCount"`
 
-	// EstimatedCostUsdMicros What its conversations were priced at when it started, in millionths of a dollar. Null when the key does not have the `billing:read` permission.
+	// EstimatedCostUsdMicros What its conversations were priced at when it started, raised to what they were charged once that is more, in millionths of a dollar. Null when the key does not have the `billing:read` permission.
 	EstimatedCostUsdMicros *int               `json:"estimatedCostUsdMicros"`
 	Id                     openapi_types.UUID `json:"id"`
 
@@ -50969,7 +51445,7 @@ type AutoOptimizationRound struct {
 	// SimulationRunPlanJobIds Its runs, oldest first. Read each with GET /v1/simulation/plan/job/{jobId} and its results with GET /v1/simulation/plan/job/{jobId}/results.
 	SimulationRunPlanJobIds []openapi_types.UUID `json:"simulationRunPlanJobIds"`
 
-	// SpentUsdMicros What it has been charged so far, in millionths of a dollar. Null when it cannot be read, or when the key does not have the `billing:read` permission.
+	// SpentUsdMicros What it has been charged so far, in millionths of a dollar, with the build rate of calls an agent built on Roark answered. Null when it cannot be read, or when the key does not have the `billing:read` permission.
 	SpentUsdMicros *int `json:"spentUsdMicros"`
 
 	// Status STOPPED: the auto-optimization was cancelled while this round ran.
@@ -51007,7 +51483,7 @@ type AutoimproveJob struct {
 	// DismissNote What the person who dismissed the job wrote about why. Null when they wrote nothing.
 	DismissNote *string `json:"dismissNote"`
 
-	// DismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER. Null unless it was dismissed with a reason.
+	// DismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this), OTHER, or PULL_REQUEST_CLOSED (its pull request on GitHub was closed without merging). Null unless it was dismissed with a reason.
 	DismissReason *AutoimproveJobDismissReason `json:"dismissReason"`
 
 	// DismissedAt When a person dismissed the job (ISO 8601). Null unless it was.
@@ -51093,7 +51569,7 @@ type AutoimproveJob struct {
 // AutoimproveJobConfigOutcome For an agent managed by config as code: what an apply of the config did with the job. LIVE_AS_TESTED: the config has the job's changes as they were tested. LIVE_WITH_CHANGES: it has all of them, with other edits in the same settings. UNDONE: the changes were live and a later apply took them out. OUT_OF_DATE: the job waited, and an apply changed the same settings to something else, so it ended. Null when no apply decided it.
 type AutoimproveJobConfigOutcome string
 
-// AutoimproveJobDismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER. Null unless it was dismissed with a reason.
+// AutoimproveJobDismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this), OTHER, or PULL_REQUEST_CLOSED (its pull request on GitHub was closed without merging). Null unless it was dismissed with a reason.
 type AutoimproveJobDismissReason string
 
 // AutoimproveJobSavedTestsResult How the agent's Autoimprove suite did on the job's changes before it was offered: PASSED, REGRESSED (a suite check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS (the agent has no suite yet), BUDGET_USED (the suite's share of the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
@@ -51154,7 +51630,7 @@ type AutoimproveJobDetail struct {
 	// DismissNote What the person who dismissed the job wrote about why. Null when they wrote nothing.
 	DismissNote *string `json:"dismissNote"`
 
-	// DismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER. Null unless it was dismissed with a reason.
+	// DismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this), OTHER, or PULL_REQUEST_CLOSED (its pull request on GitHub was closed without merging). Null unless it was dismissed with a reason.
 	DismissReason *AutoimproveJobDetailDismissReason `json:"dismissReason"`
 
 	// DismissedAt When a person dismissed the job (ISO 8601). Null unless it was.
@@ -51194,6 +51670,9 @@ type AutoimproveJobDetail struct {
 
 	// PromotedVersionId For an agent hosted on Roark: the version that promoting the job published. Null until then.
 	PromotedVersionId *openapi_types.UUID `json:"promotedVersionId"`
+
+	// PullRequest The GitHub pull request that makes the fix live, for an agent managed by config as code whose repository is connected. Null when there is none.
+	PullRequest *AutoimproveJobPullRequest `json:"pullRequest"`
 
 	// RolledBackAt When the promoted changes were rolled back (ISO 8601). Null otherwise.
 	RolledBackAt *string `json:"rolledBackAt"`
@@ -51249,7 +51728,7 @@ type AutoimproveJobDetailConfigChangePurpose string
 // AutoimproveJobDetailConfigOutcome For an agent managed by config as code: what an apply of the config did with the job. LIVE_AS_TESTED: the config has the job's changes as they were tested. LIVE_WITH_CHANGES: it has all of them, with other edits in the same settings. UNDONE: the changes were live and a later apply took them out. OUT_OF_DATE: the job waited, and an apply changed the same settings to something else, so it ended. Null when no apply decided it.
 type AutoimproveJobDetailConfigOutcome string
 
-// AutoimproveJobDetailDismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this) or OTHER. Null unless it was dismissed with a reason.
+// AutoimproveJobDetailDismissReason Why the job was dismissed: NOT_A_REAL_PROBLEM, FIX_IS_WRONG, WANTED_BEHAVIOUR (the agent should keep doing this), OTHER, or PULL_REQUEST_CLOSED (its pull request on GitHub was closed without merging). Null unless it was dismissed with a reason.
 type AutoimproveJobDetailDismissReason string
 
 // AutoimproveJobDetailSavedTestsResult How the agent's Autoimprove suite did on the job's changes before it was offered: PASSED, REGRESSED (a suite check that passes on the live agent failed on the changes, so the job was not offered), NO_SAVED_TESTS (the agent has no suite yet), BUDGET_USED (the suite's share of the month's automatic-fix budget could not pay for the run) or NO_VERDICT (the run graded nothing). Null until a job reaches that step.
@@ -51297,7 +51776,56 @@ type AutoimproveJobEffect struct {
 // AutoimproveJobEffectState The issue is resolved when the fix goes live (FIX_APPLIED). WATCHING: still checking live calls and chats. HELD: the issue stopped where at least 5 repeats were expected, or fell by 90 percent, after at least 24 hours live; the fix is confirmed on the issue (FIX_HELD). HELD_FEW_CALLS: too few conversations to tell after 30 days, but nothing repeated and the saved test passes; the fix is confirmed on the issue (FIX_HELD). CAME_BACK: the issue repeated or reopened within 30 days; the issue was reopened as a regression. When the fix is rolled back, or a version without it goes live, the watch stops where it was and the issue the fix resolved stays resolved, unless the rollback asked to reopen it; a resolved issue reopens as a regression if the problem comes back.
 type AutoimproveJobEffectState string
 
-// AutoimproveLogEntry One entry in the job's worklog: what Roark did or observed at that step. VALIDATION entries carry the batch's trial count and pass-rate movement; QUESTION entries carry the quick-reply options Roark is waiting on, and questionKind FACT when Roark asks for a fact about the business that no source states (answer it in your own words: the answer goes into the agent's prompt through the job's next change); CHANGE entries carry the facts they wrote.
+// AutoimproveJobPullRequest defines model for AutoimproveJobPullRequest.
+type AutoimproveJobPullRequest struct {
+	// BaseBranch Example: main
+	BaseBranch *string `json:"baseBranch"`
+
+	// CanTryAgain Whether asking for it again makes sense: there is none now, and what stood in the way can have passed. When false, asking is refused.
+	CanTryAgain bool `json:"canTryAgain"`
+
+	// ClosedAt In ISO 8601 format.
+	ClosedAt *string `json:"closedAt"`
+
+	// HeadBranch Example: roark/fix-lobby-helper-7c1e9a02
+	HeadBranch *string `json:"headBranch"`
+
+	// MergedAt In ISO 8601 format.
+	MergedAt *string `json:"mergedAt"`
+
+	// Number Example: 212
+	Number *int `json:"number"`
+
+	// OpenedAt In ISO 8601 format.
+	OpenedAt *string `json:"openedAt"`
+
+	// Reason A code for why there is no pull request, or why Roark closed it. `configSource.pullRequests` of the agent uses the same codes. May get new values: for one you do not know, go by `reasonText`. Null while there is nothing to say.
+	//
+	// Example: NO_ACCESS
+	Reason *string `json:"reason"`
+
+	// ReasonDetail The file, the branch or the limit the reason is about. Null when it is about none.
+	ReasonDetail *string `json:"reasonDetail"`
+
+	// ReasonText The reason in words, to stand after "No pull request for this fix: ". Null without a reason.
+	//
+	// Example: Roark has no access to harbourview/voice-agents. An admin of that repository adds it to Roark on GitHub and then connects GitHub in Roark's settings.
+	ReasonText *string `json:"reasonText"`
+
+	// Repository Example: harbourview/voice-agents
+	Repository *string `json:"repository"`
+
+	// Status QUEUED: Roark is about to open it, or tries again by itself. WAITING: something has to change first, see `reasonText`. REFUSED: there is none, see `reasonText`. OPEN and MERGED: as on GitHub. A merged one takes effect with the next apply of the config. With the reason `MERGED_NOT_LIVE`, an apply came after it and left the fix out. CLOSED: closed on GitHub without merging, and not by Roark. When a person closed it the fix is rejected. WITHDRAWN: Roark closed it. LOST: Roark lost access to the repository, so it may still be open on GitHub.
+	Status AutoimproveJobPullRequestStatus `json:"status"`
+
+	// Url Example: https://github.com/harbourview/voice-agents/pull/212
+	Url *string `json:"url"`
+}
+
+// AutoimproveJobPullRequestStatus QUEUED: Roark is about to open it, or tries again by itself. WAITING: something has to change first, see `reasonText`. REFUSED: there is none, see `reasonText`. OPEN and MERGED: as on GitHub. A merged one takes effect with the next apply of the config. With the reason `MERGED_NOT_LIVE`, an apply came after it and left the fix out. CLOSED: closed on GitHub without merging, and not by Roark. When a person closed it the fix is rejected. WITHDRAWN: Roark closed it. LOST: Roark lost access to the repository, so it may still be open on GitHub.
+type AutoimproveJobPullRequestStatus string
+
+// AutoimproveLogEntry One entry in the job's worklog: what Roark did or observed at that step. VALIDATION entries carry the batch's trial count and pass-rate movement; QUESTION entries carry the quick-reply options Roark is waiting on, and questionKind FACT when Roark asks for a fact about the business that no source states (answer it in your own words: the answer goes into the agent's prompt through the job's next change) or TOOL_TEST_MODE when it asks whether tests mock tools that change data or really call them (the answer is saved as the `inTests` of those tools); CHANGE entries carry the facts they wrote.
 type AutoimproveLogEntry struct {
 	ConfigPushId *openapi_types.UUID `json:"configPushId"`
 
@@ -53038,6 +53566,11 @@ type ConfigSource struct {
 
 	// RepositoryHost Example: github.com
 	RepositoryHost *string `json:"repositoryHost,omitempty"`
+
+	// Root The folder the paths in the config are read from, from the top of the repository: the config folder, or for a TypeScript config the folder the apply ran in. Empty when it is the top itself
+	//
+	// Example: roark
+	Root *string `json:"root,omitempty"`
 }
 
 // ConfigSourceOrigin Whether the client read this from a GitHub Actions run or from git in the folder
@@ -56526,6 +57059,33 @@ type FlowHappyPathInput struct {
 // Example: CUSTOM
 type FlowHappyPathInputHoldMode string
 
+// FlowMockAnswerConfig One mock answer of a tool in one flow or edge case, naming its `toolName`. `argumentMatch` lists the arguments it is for, by name, and without it the answer is for every call. `outcome` is what the tool does: `ANSWERS` (the default) gives `response`, `FAILS` says that it failed, with `message`, `NO_ANSWER` says nothing until its time is up, and `NOT_CONNECTED` cannot be reached. `responses` are given one after the other, then `response`. `response` and `responses` go only with `ANSWERS`, and `message` only with `FAILS`.
+type FlowMockAnswerConfig struct {
+	ArgumentMatch *map[string]*FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties `json:"argumentMatch,omitempty"`
+	Message       *string                                                              `json:"message,omitempty"`
+	Outcome       *FlowMockAnswerConfigOutcome                                         `json:"outcome,omitempty"`
+	Response      interface{}                                                          `json:"response,omitempty"`
+	Responses     *[]interface{}                                                       `json:"responses,omitempty"`
+	ToolName      string                                                               `json:"toolName"`
+}
+
+// FlowMockAnswerConfigArgumentMatch0 defines model for FlowMockAnswerConfig.ArgumentMatch.0.
+type FlowMockAnswerConfigArgumentMatch0 = string
+
+// FlowMockAnswerConfigArgumentMatch1 defines model for FlowMockAnswerConfig.ArgumentMatch.1.
+type FlowMockAnswerConfigArgumentMatch1 = float64
+
+// FlowMockAnswerConfigArgumentMatch2 defines model for FlowMockAnswerConfig.ArgumentMatch.2.
+type FlowMockAnswerConfigArgumentMatch2 = bool
+
+// FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties defines model for FlowMockAnswerConfig.argumentMatch.AdditionalProperties.
+type FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// FlowMockAnswerConfigOutcome defines model for FlowMockAnswerConfig.Outcome.
+type FlowMockAnswerConfigOutcome string
+
 // FlowStep One step in a scripted flow's conversation.
 //
 // `nodeId` is the identity contract: include it to update the existing step, omit it to create a new one.
@@ -57974,7 +58534,7 @@ type ImprovCustomerFlow struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
-		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
@@ -58028,6 +58588,7 @@ type ImprovFlowConfig struct {
 		HoldMaxSeconds          *int                               `json:"holdMaxSeconds,omitempty"`
 		HoldMode                *ImprovFlowConfigEdgeCasesHoldMode `json:"holdMode,omitempty"`
 		IncludeFlowExpectations *bool                              `json:"includeFlowExpectations,omitempty"`
+		MockAnswers             *[]FlowMockAnswerConfig            `json:"mockAnswers,omitempty"`
 		Name                    string                             `json:"name"`
 		OpeningLine             *string                            `json:"openingLine,omitempty"`
 		Persona                 *string                            `json:"persona,omitempty"`
@@ -58047,10 +58608,11 @@ type ImprovFlowConfig struct {
 		Prompt           *string                            `json:"prompt,omitempty"`
 		Title            *string                            `json:"title,omitempty"`
 	} `json:"happyPath"`
-	Kind  ImprovFlowConfigKind `json:"kind"`
-	Name  string               `json:"name"`
-	Title *string              `json:"title,omitempty"`
-	Type  ImprovFlowConfigType `json:"type"`
+	Kind        ImprovFlowConfigKind    `json:"kind"`
+	MockAnswers *[]FlowMockAnswerConfig `json:"mockAnswers,omitempty"`
+	Name        string                  `json:"name"`
+	Title       *string                 `json:"title,omitempty"`
+	Type        ImprovFlowConfigType    `json:"type"`
 }
 
 // ImprovFlowConfigEdgeCasesHoldMode defines model for ImprovFlowConfig.EdgeCases.HoldMode.
@@ -58870,7 +59432,7 @@ type IssueConversation struct {
 			// Basis CONTRADICTS_GIVEN: the agent said the opposite of its prompt. CONTRADICTS_CONVERSATION: it said the opposite of what the call showed (a tool result or the caller). NOT_GIVEN: nothing it was given states it. Your knowledge base documents are not given to the agent: when one says otherwise, the basis is NOT_GIVEN and the other fields name that document.
 			Basis IssueConversationCauseFactBasis `json:"basis"`
 
-			// TruthQuote The words it contradicts, as they are in that source. Null for NOT_GIVEN unless a knowledge base document says otherwise, and for AGENT_PROMPT without agent:read.
+			// TruthQuote The words it contradicts, as they are in that source. Null for NOT_GIVEN unless a knowledge base document says otherwise, for AGENT_PROMPT without agent:read, and for KNOWLEDGE_BASE without knowledge-base:read.
 			TruthQuote *string `json:"truthQuote"`
 
 			// TruthRef Which one: a knowledge base document's ID, a tool's name, or a caller turn as "turn N". Null for the agent's prompt, and for NOT_GIVEN unless a knowledge base document says otherwise.
@@ -61912,6 +62474,32 @@ type MetricVariantResponse struct {
 	// VersionId The variant's current version: an immutable snapshot of its configuration. Editing the variant advances this. Null only for a variant left without one, which cannot be scored until it is configured.
 	VersionId *openapi_types.UUID `json:"versionId"`
 }
+
+// MockAnswerConfig One mock answer of a tool. `argumentMatch` lists the arguments it is for, by name, and without it the answer is for every call. `outcome` is what the tool does: `ANSWERS` (the default) gives `response`, `FAILS` says that it failed, with `message`, `NO_ANSWER` says nothing until its time is up, and `NOT_CONNECTED` cannot be reached. `responses` are given one after the other, then `response`. `response` and `responses` go only with `ANSWERS`, and `message` only with `FAILS`.
+type MockAnswerConfig struct {
+	ArgumentMatch *map[string]*MockAnswerConfig_ArgumentMatch_AdditionalProperties `json:"argumentMatch,omitempty"`
+	Message       *string                                                          `json:"message,omitempty"`
+	Outcome       *MockAnswerConfigOutcome                                         `json:"outcome,omitempty"`
+	Response      interface{}                                                      `json:"response,omitempty"`
+	Responses     *[]interface{}                                                   `json:"responses,omitempty"`
+}
+
+// MockAnswerConfigArgumentMatch0 defines model for MockAnswerConfig.ArgumentMatch.0.
+type MockAnswerConfigArgumentMatch0 = string
+
+// MockAnswerConfigArgumentMatch1 defines model for MockAnswerConfig.ArgumentMatch.1.
+type MockAnswerConfigArgumentMatch1 = float64
+
+// MockAnswerConfigArgumentMatch2 defines model for MockAnswerConfig.ArgumentMatch.2.
+type MockAnswerConfigArgumentMatch2 = bool
+
+// MockAnswerConfig_ArgumentMatch_AdditionalProperties defines model for MockAnswerConfig.argumentMatch.AdditionalProperties.
+type MockAnswerConfig_ArgumentMatch_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// MockAnswerConfigOutcome defines model for MockAnswerConfig.Outcome.
+type MockAnswerConfigOutcome string
 
 // ModelMigration A check of whether an agent can move to other models
 type ModelMigration struct {
@@ -65353,6 +65941,14 @@ type RunPlanMetricRef struct {
 	// Example: 80
 	MinPassRate *float64 `json:"minPassRate,omitempty"`
 
+	// RunsOnFlows Which conversations this metric runs on: `CUSTOM` for those of your own flows, `SYSTEM` for those of Roark's
+	// flows, such as the attack tests. You are charged for a metric only on the conversations it runs on.
+	//
+	// `null` runs it on every conversation. When you leave it out, a metric already on the plan keeps what it has, a
+	// new check runs where its metric does, and any other new metric runs on every conversation. A metric that a check
+	// reads runs wherever the check does.
+	RunsOnFlows *RunPlanMetricRefRunsOnFlows `json:"runsOnFlows,omitempty"`
+
 	// Settings Optional. The metric's setting on this plan. Today only pronunciation metrics take one, and they need it: `pronunciation` names the list to score against. Null means none, so a plan read back from GET can be sent straight to PUT.
 	Settings *RunPlanMetricSettings `json:"settings,omitempty"`
 
@@ -65368,6 +65964,14 @@ type RunPlanMetricRef struct {
 // recording (audio quality, provider latency) rather than the simulated leg. `null` means the
 // same as omitting it, so a plan read back from GET can be sent straight to PUT.
 type RunPlanMetricRefConversationSource string
+
+// RunPlanMetricRefRunsOnFlows Which conversations this metric runs on: `CUSTOM` for those of your own flows, `SYSTEM` for those of Roark's
+// flows, such as the attack tests. You are charged for a metric only on the conversations it runs on.
+//
+// `null` runs it on every conversation. When you leave it out, a metric already on the plan keeps what it has, a
+// new check runs where its metric does, and any other new metric runs on every conversation. A metric that a check
+// reads runs wherever the check does.
+type RunPlanMetricRefRunsOnFlows string
 
 // RunPlanMetricSettings Per-metric settings on a plan. A field the metric does not take is rejected with a 400.
 type RunPlanMetricSettings struct {
@@ -65478,6 +66082,9 @@ type RunPlanResponse struct {
 		// MinPassRate THE BAR. The share of the run's simulations (0-100) that must pass this check. `null` means the 80% default.
 		MinPassRate *float64 `json:"minPassRate"`
 
+		// RunsOnFlows Which conversations this metric runs on: `CUSTOM` for those of your own flows, `SYSTEM` for those of Roark's flows, such as the attack tests. `null` means every conversation.
+		RunsOnFlows *RunPlanResponseMetricsRunsOnFlows `json:"runsOnFlows"`
+
 		// Settings The metric's setting on this plan, such as a pronunciation metric's list. Null when it has none.
 		Settings *RunPlanMetricSettings `json:"settings"`
 	} `json:"metrics"`
@@ -65547,6 +66154,9 @@ type RunPlanResponseExecutionMode string
 
 // RunPlanResponseMetricsConversationSource Which side of an enriched run this metric is scored on. `null` means the default, SIMULATED.
 type RunPlanResponseMetricsConversationSource string
+
+// RunPlanResponseMetricsRunsOnFlows Which conversations this metric runs on: `CUSTOM` for those of your own flows, `SYSTEM` for those of Roark's flows, such as the attack tests. `null` means every conversation.
+type RunPlanResponseMetricsRunsOnFlows string
 
 // RunSimulationFromConfig Describe a simulation and run it, optionally keeping the configuration as a reusable plan.
 //
@@ -66270,7 +66880,7 @@ type ScriptedCustomerFlow struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
-		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
@@ -66340,6 +66950,7 @@ type ScriptedFlowConfig struct {
 	Folder        *string                          `json:"folder,omitempty"`
 	Graph         []ConfigFlowStep                 `json:"graph"`
 	Kind          ScriptedFlowConfigKind           `json:"kind"`
+	MockAnswers   *[]FlowMockAnswerConfig          `json:"mockAnswers,omitempty"`
 	Name          string                           `json:"name"`
 	OffScript     *ConfigOffScript                 `json:"offScript,omitempty"`
 	Persona       *string                          `json:"persona,omitempty"`
@@ -66554,6 +67165,27 @@ type ScriptedFlowVariantPersonaOverrideUnderstoodLanguages string
 
 // ScriptedFlowVariantType defines model for ScriptedFlowVariant.Type.
 type ScriptedFlowVariantType string
+
+// SetAgentDeviceToolListInput defines model for SetAgentDeviceToolListInput.
+type SetAgentDeviceToolListInput struct {
+	// Name A name for the device, shown where a test used it.
+	//
+	// Example: Room 12
+	Name *string `json:"name,omitempty"`
+
+	// Place What a device would tell the agent about where it is, such as the rooms and what is in them, at most 8192 bytes.
+	//
+	// Example: Hotel room 12. Lamps: desk (off), bed (on). Blinds: closed.
+	Place *string `json:"place,omitempty"`
+
+	// Timezone The IANA timezone of the place. The agent is told the current time there when a test starts.
+	//
+	// Example: Europe/Malta
+	Timezone *string `json:"timezone,omitempty"`
+
+	// Tools The tools the device brings, at most 64, and 64 KB as JSON. A name may not be a built-in tool's, be used twice, or start with `handoff_to_`.
+	Tools []AgentDeviceListTool `json:"tools"`
+}
 
 // SetAgentPromptInput defines model for SetAgentPromptInput.
 type SetAgentPromptInput struct {
@@ -66908,7 +67540,10 @@ type SimulationJobEnrichmentOutcome string
 // SimulationJobFailedWebhook defines model for SimulationJobFailedWebhook.
 type SimulationJobFailedWebhook struct {
 	Data struct {
-		// Reason Human-readable reason for the failure
+		// FailureMessage Why it failed, in a sentence, when there is one: the test was refused before it started, or your endpoint refused to set up the call. Null for every other failure.
+		FailureMessage *string `json:"failureMessage"`
+
+		// Reason Code of what went wrong, such as `CUSTOMER_AGENT_BUSY` or `TOOLS_NOT_MOCKABLE`
 		Reason *string `json:"reason,omitempty"`
 
 		// SimulationJobId The simulation job this event is about
@@ -66973,7 +67608,7 @@ type SimulationJobInvalidationReason string
 
 // SimulationJobResponse Simulation job with related entities
 //
-// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureMessage":null,"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 type SimulationJobResponse struct {
 	// AgentEndpoint Agent endpoint used in a simulation
 	AgentEndpoint AgentEndpointResponse `json:"agentEndpoint"`
@@ -66996,7 +67631,10 @@ type SimulationJobResponse struct {
 	// Enrichment What happened to this run's live-conversation enrichment, and what scoring fell back to when none arrived.
 	Enrichment SimulationJobEnrichment `json:"enrichment"`
 
-	// FailureOwner Who a FAILED or TIMED_OUT job failed because of. Null when the job did not fail. `AGENT`: your agent under test did not answer, was busy, declined, hung up or went silent, or your endpoint that sets up the call (the outbound dial request, or the one that creates a LiveKit room) refused. This is a real result. `ROARK`: the simulation itself failed on the Roark platform (pipeline, capacity or analysis). It says nothing about your agent, and the run report leaves these jobs out of every count.
+	// FailureMessage Why a FAILED job failed, in a sentence, when there is one: what to change when the test was refused before it started because a tool cannot be mocked, or what your endpoint answered when it refused to set up the call. Null for every other failure and for a job that did not fail.
+	FailureMessage *string `json:"failureMessage"`
+
+	// FailureOwner Who a FAILED or TIMED_OUT job failed because of. Null when the job did not fail, and on a FAILED job when the test was refused before it started: a tool of your agent is set to be mocked in tests and cannot be. `AGENT`: your agent under test did not answer, was busy, declined, hung up or went silent, or your endpoint that sets up the call (the outbound dial request, or the one that creates a LiveKit room) refused. This is a real result. `ROARK`: the simulation itself failed on the Roark platform (pipeline, capacity or analysis). It says nothing about your agent, and the run report leaves these jobs out of every count.
 	FailureOwner *SimulationJobResponseFailureOwner `json:"failureOwner"`
 
 	// FlowSequence Where this job sits in a flow sequence. Null for a job outside one.
@@ -67128,7 +67766,7 @@ type SimulationJobResponse struct {
 	Status string `json:"status"`
 }
 
-// SimulationJobResponseFailureOwner Who a FAILED or TIMED_OUT job failed because of. Null when the job did not fail. `AGENT`: your agent under test did not answer, was busy, declined, hung up or went silent, or your endpoint that sets up the call (the outbound dial request, or the one that creates a LiveKit room) refused. This is a real result. `ROARK`: the simulation itself failed on the Roark platform (pipeline, capacity or analysis). It says nothing about your agent, and the run report leaves these jobs out of every count.
+// SimulationJobResponseFailureOwner Who a FAILED or TIMED_OUT job failed because of. Null when the job did not fail, and on a FAILED job when the test was refused before it started: a tool of your agent is set to be mocked in tests and cannot be. `AGENT`: your agent under test did not answer, was busy, declined, hung up or went silent, or your endpoint that sets up the call (the outbound dial request, or the one that creates a LiveKit room) refused. This is a real result. `ROARK`: the simulation itself failed on the Roark platform (pipeline, capacity or analysis). It says nothing about your agent, and the run report leaves these jobs out of every count.
 type SimulationJobResponseFailureOwner string
 
 // SimulationJobResponsePersonaAccent Accent of the persona, defined using ISO 3166-1 alpha-2 country codes with optional variants
@@ -67501,14 +68139,17 @@ type SimulationResourceGeneration struct {
 	CompletedAt  *string                                    `json:"completedAt"`
 	CreatedAt    string                                     `json:"createdAt"`
 
-	// DraftRunPlanId The quick test: a smaller run plan built from the agent’s own material before Roark calls the agent. You can start it while the generation is still running. Null when the generation does not call the agent.
+	// DraftRunPlanId The quick test: a smaller run plan for a first run. It calls the happy path of up to 6 of the full suite’s flows, plus one call of each attack type. When the generation calls the agent, this plan is ready before the first call, so you can start it while the generation is still running. Otherwise it is made together with the full suite. Null until then, when no run plan could be made, and once the plan was deleted.
 	DraftRunPlanId *openapi_types.UUID `json:"draftRunPlanId"`
 	ErrorMessage   *string             `json:"errorMessage"`
 	Explore        struct {
 		// CanCallAgent Whether Roark can place calls to the agent to explore it: it has a phone endpoint Roark can dial. False until the generation has read the agent.
-		CanCallAgent           bool `json:"canCallAgent"`
-		ConversationsUsed      int  `json:"conversationsUsed"`
-		Enabled                bool `json:"enabled"`
+		CanCallAgent      bool `json:"canCallAgent"`
+		ConversationsUsed int  `json:"conversationsUsed"`
+		Enabled           bool `json:"enabled"`
+
+		// IsAgentBuiltOnRoark Whether an agent built on Roark answers those calls, so each is charged the build rate for its minutes too. False until the generation has read the agent.
+		IsAgentBuiltOnRoark    bool `json:"isAgentBuiltOnRoark"`
 		MaxConversationMinutes int  `json:"maxConversationMinutes"`
 		MaxConversations       int  `json:"maxConversations"`
 	} `json:"explore"`
@@ -67783,7 +68424,7 @@ type SimulationRunCallResult struct {
 	RetryOfSimulationJobId *openapi_types.UUID `json:"retryOfSimulationJobId"`
 	SimulationJobId        openapi_types.UUID  `json:"simulationJobId"`
 
-	// Status QUEUED, CONNECTING, IN_CALL and PROCESSING while the simulation runs. Once settled: COMPLETED, TIMED_OUT (ran to the maximum duration, still graded), ERROR (failed on the agent’s side), NOT_RUN (failed on Roark’s side before producing a result), CANCELLED, or INVALIDATED (ran, but was invalidated, so its result does not count).
+	// Status QUEUED, CONNECTING, IN_CALL and PROCESSING while the simulation runs. Once settled: COMPLETED, TIMED_OUT (ran to the maximum duration, still graded), ERROR (failed on the agent’s side), NOT_RUN (failed on Roark’s side, or was refused, before producing a result), CANCELLED, or INVALIDATED (ran, but was invalidated, so its result does not count).
 	Status SimulationRunCallResultStatus `json:"status"`
 
 	// Values Call-level values of the run’s other metrics. Empty without the `metric:read` permission. Per-turn values are on GET /v1/call/{callId}/metrics.
@@ -67797,7 +68438,7 @@ type SimulationRunCallResult struct {
 	} `json:"values"`
 }
 
-// SimulationRunCallResultStatus QUEUED, CONNECTING, IN_CALL and PROCESSING while the simulation runs. Once settled: COMPLETED, TIMED_OUT (ran to the maximum duration, still graded), ERROR (failed on the agent’s side), NOT_RUN (failed on Roark’s side before producing a result), CANCELLED, or INVALIDATED (ran, but was invalidated, so its result does not count).
+// SimulationRunCallResultStatus QUEUED, CONNECTING, IN_CALL and PROCESSING while the simulation runs. Once settled: COMPLETED, TIMED_OUT (ran to the maximum duration, still graded), ERROR (failed on the agent’s side), NOT_RUN (failed on Roark’s side, or was refused, before producing a result), CANCELLED, or INVALIDATED (ran, but was invalidated, so its result does not count).
 type SimulationRunCallResultStatus string
 
 // SimulationRunCallResultValuesOutputType defines model for SimulationRunCallResult.Values.OutputType.
@@ -69538,6 +70179,9 @@ type SimulationToolArgumentMatch_AdditionalProperties struct {
 
 // SimulationToolFixture A deterministic tool response for Roark test calls: where the scenario-aware model makes mocked tools plausible, a fixture makes one exact, so a simulation can force the branch under test. Never applies to real callers.
 type SimulationToolFixture struct {
+	// AgentId The agent whose device brings the tool. Null when it is not for one agent. A fixture with no variant, flow or agent is the tool's own, and answers in every test.
+	AgentId *openapi_types.UUID `json:"agentId"`
+
 	// ArgumentMatch Argument values a tool call must carry, by argument name (a dotted path such as `address.postcode` reaches into nested objects). Values compare as text, ignoring case and spacing, so `4417` matches `"4417"`. Extra arguments never matter. Empty matches any call. At most 20 arguments and 1 KB as JSON.
 	//
 	// Example: {"card_last4":"4417"}
@@ -69546,13 +70190,22 @@ type SimulationToolFixture struct {
 	// CreatedAt ISO 8601.
 	CreatedAt string `json:"createdAt"`
 
-	// CustomerFlowVariantId The flow variant this fixture is pinned to. Null = project-wide.
+	// CustomerFlowId The flow this fixture is for, in every variant of it. Null when it is not for one flow.
+	CustomerFlowId *openapi_types.UUID `json:"customerFlowId"`
+
+	// CustomerFlowVariantId The flow variant this fixture is pinned to. Null when it is not for one variant.
 	CustomerFlowVariantId *openapi_types.UUID `json:"customerFlowVariantId"`
 
 	// Description Why this fixture exists.
 	Description *string            `json:"description"`
 	Enabled     bool               `json:"enabled"`
 	Id          openapi_types.UUID `json:"id"`
+
+	// Message Why the tool failed, as the agent is told. Only with the outcome FAILS.
+	Message *string `json:"message"`
+
+	// Outcome What the tool does with a call: `ANSWERS` gives the response, `FAILS` says that it failed, with `message`, `NO_ANSWER` says nothing until its time is up, and `NOT_CONNECTED` cannot be reached.
+	Outcome SimulationToolFixtureOutcome `json:"outcome"`
 
 	// Response The exact JSON the tool returns during Roark test calls: on every call, or after `responses` is used up.
 	Response interface{} `json:"response,omitempty"`
@@ -69566,6 +70219,9 @@ type SimulationToolFixture struct {
 	// UpdatedAt ISO 8601.
 	UpdatedAt string `json:"updatedAt"`
 }
+
+// SimulationToolFixtureOutcome What the tool does with a call: `ANSWERS` gives the response, `FAILS` says that it failed, with `message`, `NO_ANSWER` says nothing until its time is up, and `NOT_CONNECTED` cannot be reached.
+type SimulationToolFixtureOutcome string
 
 // SimulationToolMockRecord One guarded tool invocation during a test call: what the agent tried to call, and what it got.
 type SimulationToolMockRecord struct {
@@ -69654,7 +70310,7 @@ type StartAutoOptimizationFromConfig struct {
 	// either way, but it is hidden: it carries this run and nothing else.
 	SaveAsPlan *bool `json:"saveAsPlan,omitempty"`
 
-	// SpendCapUsdMicros The most it may spend on its conversations and its own analysis, in millionths of a dollar: a whole number from 10,000 (one cent) to 2,000,000,000 (2,000 dollars). It starts no round that would take it past the cap, and is refused at the start when one round of the simulation already costs more.
+	// SpendCapUsdMicros The limit on what it spends on its conversations and its own analysis, in millionths of a dollar: a whole number from 10,000 (one cent) to 2,000,000,000 (2,000 dollars). It starts no round whose expected cost would take it past the cap, and is refused at the start when one round of the simulation is already expected to cost more. A round that has started is not cut short: a call is expected to last 2.5 minutes and is charged for as long as it lasts, up to the plan's `maxSimulationDurationSeconds`, so a round of long calls can end past the cap. The next round is then expected to cost as much per conversation as that one did.
 	//
 	// Example: 50000000
 	SpendCapUsdMicros int `json:"spendCapUsdMicros"`
@@ -69682,7 +70338,7 @@ type StartAutoOptimizationFromConfigKey struct {
 	// Example: simulationPlan/nightly-screener-suite
 	PlanConfigKey string `json:"planConfigKey"`
 
-	// SpendCapUsdMicros The most it may spend on its conversations and its own analysis, in millionths of a dollar: a whole number from 10,000 (one cent) to 2,000,000,000 (2,000 dollars). It starts no round that would take it past the cap, and is refused at the start when one round of the simulation already costs more.
+	// SpendCapUsdMicros The limit on what it spends on its conversations and its own analysis, in millionths of a dollar: a whole number from 10,000 (one cent) to 2,000,000,000 (2,000 dollars). It starts no round whose expected cost would take it past the cap, and is refused at the start when one round of the simulation is already expected to cost more. A round that has started is not cut short: a call is expected to last 2.5 minutes and is charged for as long as it lasts, up to the plan's `maxSimulationDurationSeconds`, so a round of long calls can end past the cap. The next round is then expected to cost as much per conversation as that one did.
 	//
 	// Example: 50000000
 	SpendCapUsdMicros int `json:"spendCapUsdMicros"`
@@ -69708,7 +70364,7 @@ type StartAutoOptimizationFromPlanId struct {
 	// PlanId The run plan to run, saved or hidden. Rename or unhide it with `PUT /v1/simulation/plan/{planId}`.
 	PlanId openapi_types.UUID `json:"planId"`
 
-	// SpendCapUsdMicros The most it may spend on its conversations and its own analysis, in millionths of a dollar: a whole number from 10,000 (one cent) to 2,000,000,000 (2,000 dollars). It starts no round that would take it past the cap, and is refused at the start when one round of the simulation already costs more.
+	// SpendCapUsdMicros The limit on what it spends on its conversations and its own analysis, in millionths of a dollar: a whole number from 10,000 (one cent) to 2,000,000,000 (2,000 dollars). It starts no round whose expected cost would take it past the cap, and is refused at the start when one round of the simulation is already expected to cost more. A round that has started is not cut short: a call is expected to last 2.5 minutes and is charged for as long as it lasts, up to the plan's `maxSimulationDurationSeconds`, so a round of long calls can end past the cap. The next round is then expected to cost as much per conversation as that one did.
 	//
 	// Example: 50000000
 	SpendCapUsdMicros int `json:"spendCapUsdMicros"`
@@ -69909,7 +70565,7 @@ type StartAutoOptimizationFromTemplate struct {
 	// Example: 30
 	SilenceTimeoutSeconds *int `json:"silenceTimeoutSeconds,omitempty"`
 
-	// SpendCapUsdMicros The most it may spend on its conversations and its own analysis, in millionths of a dollar: a whole number from 10,000 (one cent) to 2,000,000,000 (2,000 dollars). It starts no round that would take it past the cap, and is refused at the start when one round of the simulation already costs more.
+	// SpendCapUsdMicros The limit on what it spends on its conversations and its own analysis, in millionths of a dollar: a whole number from 10,000 (one cent) to 2,000,000,000 (2,000 dollars). It starts no round whose expected cost would take it past the cap, and is refused at the start when one round of the simulation is already expected to cost more. A round that has started is not cut short: a call is expected to last 2.5 minutes and is charged for as long as it lasts, up to the plan's `maxSimulationDurationSeconds`, so a round of long calls can end past the cap. The next round is then expected to cost as much per conversation as that one did.
 	//
 	// Example: 50000000
 	SpendCapUsdMicros int `json:"spendCapUsdMicros"`
@@ -70258,7 +70914,10 @@ type ToolBody struct {
 	// Device Makes this a device tool: the device the conversation is on runs it, with the inputs the agent fills in. It takes no runtime, no calendar, no MCP server and no transfer. Only a conversation started with channel device can use it. On update, omitting it makes the tool an ordinary one.
 	Device         *ToolDeviceBody `json:"device,omitempty"`
 	ExpectedResult *string         `json:"expectedResult,omitempty"`
-	Inputs         *[]struct {
+
+	// InTests What the tool does in tests: `REAL` really calls it, `MOCK` never does, and `null` takes the choice back. Only for a tool with `runtime` or `mcp`: a choice is refused with 400 on any other. Leave it out on an update to keep what is chosen. Leave it out on a new tool and it starts as `MOCK` when a real call could change data (`runtime.changesData`, or an `mcp` tool whose server does not say that it only reads), and with no choice otherwise, which really calls it. Send `null` to start one with no choice.
+	InTests *ToolBodyInTests `json:"inTests,omitempty"`
+	Inputs  *[]struct {
 		Description *string `json:"description,omitempty"`
 
 		// Name Example: date
@@ -70315,6 +70974,9 @@ type ToolBody struct {
 // ToolBodyCalendarOperation defines model for ToolBody.Calendar.Operation.
 type ToolBodyCalendarOperation string
 
+// ToolBodyInTests What the tool does in tests: `REAL` really calls it, `MOCK` never does, and `null` takes the choice back. Only for a tool with `runtime` or `mcp`: a choice is refused with 400 on any other. Leave it out on an update to keep what is chosen. Leave it out on a new tool and it starts as `MOCK` when a real call could change data (`runtime.changesData`, or an `mcp` tool whose server does not say that it only reads), and with no choice otherwise, which really calls it. Send `null` to start one with no choice.
+type ToolBodyInTests string
+
 // ToolBodyInputsType defines model for ToolBody.Inputs.Type.
 type ToolBodyInputsType string
 
@@ -70368,22 +71030,29 @@ type ToolCalendarAppointmentType struct {
 
 // ToolConfig defines model for ToolConfig.
 type ToolConfig struct {
-	Agent              *string        `json:"agent,omitempty"`
-	ChangesData        *bool          `json:"changesData,omitempty"`
-	Description        *string        `json:"description,omitempty"`
-	ExpectedResult     *string        `json:"expectedResult,omitempty"`
-	Handler            *ToolHandler   `json:"handler,omitempty"`
-	InvocationCriteria *string        `json:"invocationCriteria,omitempty"`
-	Kind               ToolConfigKind `json:"kind"`
+	Agent          *string      `json:"agent,omitempty"`
+	ChangesData    *bool        `json:"changesData,omitempty"`
+	Description    *string      `json:"description,omitempty"`
+	ExpectedResult *string      `json:"expectedResult,omitempty"`
+	Handler        *ToolHandler `json:"handler,omitempty"`
+
+	// InTests What the tool does in tests: `REAL` really calls it, `MOCK` never does and gives its mock answers, or "Done." without one that fits. `null` takes the choice back. A new tool that changes data starts as `MOCK` when this is left out.
+	InTests            *ToolConfigInTests `json:"inTests,omitempty"`
+	InvocationCriteria *string            `json:"invocationCriteria,omitempty"`
+	Kind               ToolConfigKind     `json:"kind"`
 	Messages           *struct {
 		Before  *string `json:"before,omitempty"`
 		Failure *string `json:"failure,omitempty"`
 		Slow    *string `json:"slow,omitempty"`
 	} `json:"messages,omitempty"`
+	MockAnswers    *[]MockAnswerConfig              `json:"mockAnswers,omitempty"`
 	Name           string                           `json:"name"`
 	Parameters     *map[string]ToolConfigParameters `json:"parameters,omitempty"`
 	ResponseFields *[]string                        `json:"responseFields,omitempty"`
 }
+
+// ToolConfigInTests What the tool does in tests: `REAL` really calls it, `MOCK` never does and gives its mock answers, or "Done." without one that fits. `null` takes the choice back. A new tool that changes data starts as `MOCK` when this is left out.
+type ToolConfigInTests string
 
 // ToolConfigKind defines model for ToolConfig.Kind.
 type ToolConfigKind string
@@ -70626,7 +71295,10 @@ type ToolResponse struct {
 	// ExpectedResult How it should handle the result, for grading
 	ExpectedResult *string            `json:"expectedResult"`
 	Id             openapi_types.UUID `json:"id"`
-	Inputs         []ToolInput        `json:"inputs"`
+
+	// InTests What a tool with a `runtime` or `mcp` does in tests of an agent hosted on Roark: `REAL` really calls it, `MOCK` never does and gives its mock answers (the tool fixtures), or "Done." without one that fits. Null when nobody chose: it is then really called. A new tool that changes data starts as `MOCK`. A flow with its own answers for the tool always mocks it. Always null for any other tool: a device tool is always mocked, and calendar and transfer tools are acted out.
+	InTests *ToolResponseInTests `json:"inTests"`
+	Inputs  []ToolInput          `json:"inputs"`
 
 	// InvocationCriteria When the agent should call it, for grading
 	InvocationCriteria *string `json:"invocationCriteria"`
@@ -70653,6 +71325,9 @@ type ToolResponse struct {
 	// Version The latest version; null before any is declared
 	Version *int `json:"version"`
 }
+
+// ToolResponseInTests What a tool with a `runtime` or `mcp` does in tests of an agent hosted on Roark: `REAL` really calls it, `MOCK` never does and gives its mock answers (the tool fixtures), or "Done." without one that fits. Null when nobody chose: it is then really called. A new tool that changes data starts as `MOCK`. A flow with its own answers for the tool always mocks it. Always null for any other tool: a device tool is always mocked, and calendar and transfer tools are acted out.
+type ToolResponseInTests string
 
 // ToolResponseSource SYSTEM for a built-in tool. Calls record them, but an agent hosted on Roark is never given one as a tool: it presses keys where its prompt has a `#{press_keys:...}` action, ends the call by its end detection reasons, and hands off through its handoffs.
 type ToolResponseSource string
@@ -70909,24 +71584,25 @@ type UpdateAgentDraftInput struct {
 
 	// Settings The settings to change. Omitted settings stay as they are; null clears one to the runtime default. subAgents replaces every speaker, model configs included, and must include `main`; in a model config, omitted fields use the runtime default. A speaker's actions go in its `systemPrompt` as tokens: `#{press_keys:1w2#}` presses keys on the keypad (`w` waits), `#{caller_keys:1}` is the caller pressing keys, `#{end_call}` ends the call, `#{tool:<toolDefinitionId>}` calls a bound tool, and `@{agent:<key>}` hands off. A speaker's `tools` are custom, calendar and MCP tools only: binding the built-in dtmf, end_call or handoff tool stops the draft from publishing.
 	Settings struct {
-		BackgroundNoise              *UpdateAgentDraftInputSettingsBackgroundNoise  `json:"backgroundNoise,omitempty"`
-		BackgroundNoiseUrl           *string                                        `json:"backgroundNoiseUrl,omitempty"`
-		BackgroundNoiseVolume        *float64                                       `json:"backgroundNoiseVolume,omitempty"`
-		CallMaxDurationSeconds       *int                                           `json:"callMaxDurationSeconds,omitempty"`
-		CallSilenceTimeoutSeconds    *int                                           `json:"callSilenceTimeoutSeconds,omitempty"`
-		ChatInactivityTimeoutSeconds *int                                           `json:"chatInactivityTimeoutSeconds,omitempty"`
-		ChatMaxDurationSeconds       *int                                           `json:"chatMaxDurationSeconds,omitempty"`
-		DeviceToolSource             *UpdateAgentDraftInputSettingsDeviceToolSource `json:"deviceToolSource,omitempty"`
-		EndCallGoodbyeMessage        *string                                        `json:"endCallGoodbyeMessage,omitempty"`
-		EndDetectionPhrases          *[]string                                      `json:"endDetectionPhrases,omitempty"`
-		EndDetectionReasons          *[]string                                      `json:"endDetectionReasons,omitempty"`
-		FirstMessage                 *string                                        `json:"firstMessage,omitempty"`
-		FirstMessageAudioUrl         *string                                        `json:"firstMessageAudioUrl,omitempty"`
-		FirstMessageMode             *UpdateAgentDraftInputSettingsFirstMessageMode `json:"firstMessageMode,omitempty"`
-		IdleMaxCount                 *int                                           `json:"idleMaxCount,omitempty"`
-		IdleMessages                 *[]string                                      `json:"idleMessages,omitempty"`
-		IdleTimeoutSeconds           *int                                           `json:"idleTimeoutSeconds,omitempty"`
-		InterruptionMode             *UpdateAgentDraftInputSettingsInterruptionMode `json:"interruptionMode,omitempty"`
+		BackgroundNoise              *UpdateAgentDraftInputSettingsBackgroundNoise    `json:"backgroundNoise,omitempty"`
+		BackgroundNoiseUrl           *string                                          `json:"backgroundNoiseUrl,omitempty"`
+		BackgroundNoiseVolume        *float64                                         `json:"backgroundNoiseVolume,omitempty"`
+		CallMaxDurationSeconds       *int                                             `json:"callMaxDurationSeconds,omitempty"`
+		CallSilenceTimeoutSeconds    *int                                             `json:"callSilenceTimeoutSeconds,omitempty"`
+		ChatInactivityTimeoutSeconds *int                                             `json:"chatInactivityTimeoutSeconds,omitempty"`
+		ChatMaxDurationSeconds       *int                                             `json:"chatMaxDurationSeconds,omitempty"`
+		DeviceToolSource             *UpdateAgentDraftInputSettingsDeviceToolSource   `json:"deviceToolSource,omitempty"`
+		EndCallGoodbyeMessage        *string                                          `json:"endCallGoodbyeMessage,omitempty"`
+		EndCallGoodbyeMode           *UpdateAgentDraftInputSettingsEndCallGoodbyeMode `json:"endCallGoodbyeMode,omitempty"`
+		EndDetectionPhrases          *[]string                                        `json:"endDetectionPhrases,omitempty"`
+		EndDetectionReasons          *[]string                                        `json:"endDetectionReasons,omitempty"`
+		FirstMessage                 *string                                          `json:"firstMessage,omitempty"`
+		FirstMessageAudioUrl         *string                                          `json:"firstMessageAudioUrl,omitempty"`
+		FirstMessageMode             *UpdateAgentDraftInputSettingsFirstMessageMode   `json:"firstMessageMode,omitempty"`
+		IdleMaxCount                 *int                                             `json:"idleMaxCount,omitempty"`
+		IdleMessages                 *[]string                                        `json:"idleMessages,omitempty"`
+		IdleTimeoutSeconds           *int                                             `json:"idleTimeoutSeconds,omitempty"`
+		InterruptionMode             *UpdateAgentDraftInputSettingsInterruptionMode   `json:"interruptionMode,omitempty"`
 
 		// KnowledgeBases Replaces every knowledge base, at most 20.
 		KnowledgeBases *[]AgentKnowledgeBaseInput                 `json:"knowledgeBases,omitempty"`
@@ -70951,7 +71627,7 @@ type UpdateAgentDraftInput struct {
 			} `json:"tools"`
 		} `json:"subAgents,omitempty"`
 
-		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Replaces every entry; null clears them all.
+		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". Left out, it is "pauses". Settings of another way than the one chosen are refused, so take them out when changing it. `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. Only accepted when `openaiRealtime.type` is "pauses" or left out. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. Only accepted when `openaiRealtime.type` is "pauses" or left out. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Only accepted when `openaiRealtime.type` is "pauses" or left out. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. Only accepted when `openaiRealtime.type` is "meaning". How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Replaces every entry; null clears them all.
 		TurnTaking *struct {
 			Aircaps *struct {
 				EndCertainty    *float64                                                       `json:"endCertainty,omitempty"`
@@ -71040,6 +71716,9 @@ type UpdateAgentDraftInputSettingsBackgroundNoise string
 
 // UpdateAgentDraftInputSettingsDeviceToolSource defines model for UpdateAgentDraftInput.Settings.DeviceToolSource.
 type UpdateAgentDraftInputSettingsDeviceToolSource string
+
+// UpdateAgentDraftInputSettingsEndCallGoodbyeMode defines model for UpdateAgentDraftInput.Settings.EndCallGoodbyeMode.
+type UpdateAgentDraftInputSettingsEndCallGoodbyeMode string
 
 // UpdateAgentDraftInputSettingsFirstMessageMode defines model for UpdateAgentDraftInput.Settings.FirstMessageMode.
 type UpdateAgentDraftInputSettingsFirstMessageMode string
@@ -72350,9 +73029,15 @@ type UpdateSimulationGroupInput struct {
 
 // UpdateSimulationToolFixtureRequest defines model for UpdateSimulationToolFixtureRequest.
 type UpdateSimulationToolFixtureRequest struct {
-	Description *string     `json:"description,omitempty"`
-	Enabled     *bool       `json:"enabled,omitempty"`
-	Response    interface{} `json:"response,omitempty"`
+	Description *string `json:"description,omitempty"`
+	Enabled     *bool   `json:"enabled,omitempty"`
+
+	// Message Why the tool failed, as the agent is told. Only with the outcome FAILS.
+	Message *string `json:"message,omitempty"`
+
+	// Outcome What the tool does with a call: `ANSWERS` gives the response, `FAILS` says that it failed, with `message`, `NO_ANSWER` says nothing until its time is up, and `NOT_CONNECTED` cannot be reached.
+	Outcome  *SimulationToolFixtureOutcome `json:"outcome,omitempty"`
+	Response interface{}                   `json:"response,omitempty"`
 
 	// Responses Answers in order; null removes them so `response` answers every call.
 	Responses *[]interface{} `json:"responses,omitempty"`
@@ -72368,12 +73053,18 @@ type UpdateVoiceComplianceRequest struct {
 
 // UpsertSimulationToolFixtureRequest defines model for UpsertSimulationToolFixtureRequest.
 type UpsertSimulationToolFixtureRequest struct {
+	// AgentId Answer for a tool the device of this agent brings (see `/v1/agent/{agentId}/device-tool-list`). `toolName` is the name the device sends.
+	AgentId *openapi_types.UUID `json:"agentId,omitempty"`
+
 	// ArgumentMatch Argument values a tool call must carry, by argument name (a dotted path such as `address.postcode` reaches into nested objects). Values compare as text, ignoring case and spacing, so `4417` matches `"4417"`. Extra arguments never matter. Empty matches any call. At most 20 arguments and 1 KB as JSON.
 	//
 	// Example: {"card_last4":"4417"}
 	ArgumentMatch *SimulationToolArgumentMatch `json:"argumentMatch,omitempty"`
 
-	// CustomerFlowVariantId Pin the fixture to one flow variant (scenario). Omit for a project-wide fixture. A variant-pinned fixture beats the project-wide one.
+	// CustomerFlowId Answer in every variant of one flow. An agent hosted on Roark never really calls a tool the flow has an answer for, whatever the tool does in other tests.
+	CustomerFlowId *openapi_types.UUID `json:"customerFlowId,omitempty"`
+
+	// CustomerFlowVariantId Pin the fixture to one flow variant (scenario). Set at most one of `customerFlowVariantId`, `customerFlowId` and `agentId`; with none of them it answers in every test. The narrower one is tried first: variant, flow, agent, then the tool itself.
 	CustomerFlowVariantId *openapi_types.UUID `json:"customerFlowVariantId,omitempty"`
 
 	// Description Why this fixture exists.
@@ -72384,7 +73075,15 @@ type UpsertSimulationToolFixtureRequest struct {
 	// Enabled Defaults to true.
 	Enabled *bool `json:"enabled,omitempty"`
 
-	// Response The exact JSON to return: on every call, or after `responses` is used up. Defaults to the last of `responses`. One of the two is required.
+	// Message Why the tool failed, as the agent is told. Only with the outcome FAILS.
+	//
+	// Example: The calendar is down for maintenance.
+	Message *string `json:"message,omitempty"`
+
+	// Outcome What the tool does with a call: `ANSWERS` gives the response, `FAILS` says that it failed, with `message`, `NO_ANSWER` says nothing until its time is up, and `NOT_CONNECTED` cannot be reached.
+	Outcome *SimulationToolFixtureOutcome `json:"outcome,omitempty"`
+
+	// Response The exact JSON to return: on every call, or after `responses` is used up. Defaults to the last of `responses`. One of the two is required, unless `outcome` is something other than ANSWERS: then neither is allowed.
 	//
 	// Example: {"slots":[]}
 	Response interface{} `json:"response,omitempty"`
@@ -72581,7 +73280,7 @@ type VoicemailCustomerFlow struct {
 		// Name Name of the agent
 		Name string `json:"name"`
 
-		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// UpdatedAt Last update timestamp in ISO 8601 format
@@ -73035,29 +73734,30 @@ type PostV1AgentJSONBody struct {
 	// SetUpMetrics With `provider: roark` only. Turn on Roark's starter metrics for the agent's live calls. Off by default, and billed for each call they run on. It creates a metric policy you can change or delete, for this agent, or for every agent when this is the project's first. A project gets one: when it already had it, nothing is added. It needs the 'metric:create' permission and is refused with 403 without it.
 	SetUpMetrics *bool `json:"setUpMetrics,omitempty"`
 
-	// SetUpTests Set up the agent's tests once it is created. Off by default. With `provider: roark` the tests run by voice, so an agent that takes only chats is refused with 400. Roark reads the agent's prompt, description and website and writes flows, checks and a run plan, usually within a few minutes. It places no calls to the agent, so nothing is billed per minute. To have Roark call the agent to explore it afterwards, request a resource generation (POST /v1/simulation/generations/resources) with explore enabled. It needs the 'simulation:create' and 'metric:create' permissions. For a key without them, a connected agent is created without its tests and `provider: roark` is refused with 403.
+	// SetUpTests Set up the agent's tests once it is created. Off by default. With `provider: roark` the tests run by voice, so an agent that takes only chats is refused with 400. Roark reads the agent's prompt, description and website and writes flows, checks and a run plan, usually within a few minutes. It places no calls to the agent, so no call minutes are charged. Writing the tests uses a small amount of credit. To have Roark call the agent to explore it afterwards, request a resource generation (POST /v1/simulation/generations/resources) with explore enabled. It needs the 'simulation:create' and 'metric:create' permissions. For a key without them, a connected agent is created without its tests and `provider: roark` is refused with 403.
 	SetUpTests *bool `json:"setUpTests,omitempty"`
 
 	// Settings With `provider: roark` only. Every other setting of the agent's first version, such as sub-agents, handoffs, fallback models, turn taking and limits. A setting sent both here and in its own field above is refused. When `subAgents` is sent it must include `main`, and whatever `main` leaves empty comes from the fields above.
 	Settings *struct {
-		BackgroundNoise              *PostV1AgentJSONBodySettingsBackgroundNoise  `json:"backgroundNoise,omitempty"`
-		BackgroundNoiseUrl           *string                                      `json:"backgroundNoiseUrl,omitempty"`
-		BackgroundNoiseVolume        *float64                                     `json:"backgroundNoiseVolume,omitempty"`
-		CallMaxDurationSeconds       *int                                         `json:"callMaxDurationSeconds,omitempty"`
-		CallSilenceTimeoutSeconds    *int                                         `json:"callSilenceTimeoutSeconds,omitempty"`
-		ChatInactivityTimeoutSeconds *int                                         `json:"chatInactivityTimeoutSeconds,omitempty"`
-		ChatMaxDurationSeconds       *int                                         `json:"chatMaxDurationSeconds,omitempty"`
-		DeviceToolSource             *PostV1AgentJSONBodySettingsDeviceToolSource `json:"deviceToolSource,omitempty"`
-		EndCallGoodbyeMessage        *string                                      `json:"endCallGoodbyeMessage,omitempty"`
-		EndDetectionPhrases          *[]string                                    `json:"endDetectionPhrases,omitempty"`
-		EndDetectionReasons          *[]string                                    `json:"endDetectionReasons,omitempty"`
-		FirstMessage                 *string                                      `json:"firstMessage,omitempty"`
-		FirstMessageAudioUrl         *string                                      `json:"firstMessageAudioUrl,omitempty"`
-		FirstMessageMode             *PostV1AgentJSONBodySettingsFirstMessageMode `json:"firstMessageMode,omitempty"`
-		IdleMaxCount                 *int                                         `json:"idleMaxCount,omitempty"`
-		IdleMessages                 *[]string                                    `json:"idleMessages,omitempty"`
-		IdleTimeoutSeconds           *int                                         `json:"idleTimeoutSeconds,omitempty"`
-		InterruptionMode             *PostV1AgentJSONBodySettingsInterruptionMode `json:"interruptionMode,omitempty"`
+		BackgroundNoise              *PostV1AgentJSONBodySettingsBackgroundNoise    `json:"backgroundNoise,omitempty"`
+		BackgroundNoiseUrl           *string                                        `json:"backgroundNoiseUrl,omitempty"`
+		BackgroundNoiseVolume        *float64                                       `json:"backgroundNoiseVolume,omitempty"`
+		CallMaxDurationSeconds       *int                                           `json:"callMaxDurationSeconds,omitempty"`
+		CallSilenceTimeoutSeconds    *int                                           `json:"callSilenceTimeoutSeconds,omitempty"`
+		ChatInactivityTimeoutSeconds *int                                           `json:"chatInactivityTimeoutSeconds,omitempty"`
+		ChatMaxDurationSeconds       *int                                           `json:"chatMaxDurationSeconds,omitempty"`
+		DeviceToolSource             *PostV1AgentJSONBodySettingsDeviceToolSource   `json:"deviceToolSource,omitempty"`
+		EndCallGoodbyeMessage        *string                                        `json:"endCallGoodbyeMessage,omitempty"`
+		EndCallGoodbyeMode           *PostV1AgentJSONBodySettingsEndCallGoodbyeMode `json:"endCallGoodbyeMode,omitempty"`
+		EndDetectionPhrases          *[]string                                      `json:"endDetectionPhrases,omitempty"`
+		EndDetectionReasons          *[]string                                      `json:"endDetectionReasons,omitempty"`
+		FirstMessage                 *string                                        `json:"firstMessage,omitempty"`
+		FirstMessageAudioUrl         *string                                        `json:"firstMessageAudioUrl,omitempty"`
+		FirstMessageMode             *PostV1AgentJSONBodySettingsFirstMessageMode   `json:"firstMessageMode,omitempty"`
+		IdleMaxCount                 *int                                           `json:"idleMaxCount,omitempty"`
+		IdleMessages                 *[]string                                      `json:"idleMessages,omitempty"`
+		IdleTimeoutSeconds           *int                                           `json:"idleTimeoutSeconds,omitempty"`
+		InterruptionMode             *PostV1AgentJSONBodySettingsInterruptionMode   `json:"interruptionMode,omitempty"`
 
 		// KnowledgeBases Replaces every knowledge base, at most 20.
 		KnowledgeBases *[]AgentKnowledgeBaseInput               `json:"knowledgeBases,omitempty"`
@@ -73082,7 +73782,7 @@ type PostV1AgentJSONBody struct {
 			} `json:"tools"`
 		} `json:"subAgents,omitempty"`
 
-		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Replaces every entry; null clears them all.
+		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". Left out, it is "pauses". Settings of another way than the one chosen are refused, so take them out when changing it. `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. Only accepted when `openaiRealtime.type` is "pauses" or left out. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. Only accepted when `openaiRealtime.type` is "pauses" or left out. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Only accepted when `openaiRealtime.type` is "pauses" or left out. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. Only accepted when `openaiRealtime.type` is "meaning". How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Replaces every entry; null clears them all.
 		TurnTaking *struct {
 			Aircaps *struct {
 				EndCertainty    *float64                                                     `json:"endCertainty,omitempty"`
@@ -73219,6 +73919,9 @@ type PostV1AgentJSONBodySettingsBackgroundNoise string
 
 // PostV1AgentJSONBodySettingsDeviceToolSource defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySettingsDeviceToolSource string
+
+// PostV1AgentJSONBodySettingsEndCallGoodbyeMode defines parameters for PostV1Agent.
+type PostV1AgentJSONBodySettingsEndCallGoodbyeMode string
 
 // PostV1AgentJSONBodySettingsFirstMessageMode defines parameters for PostV1Agent.
 type PostV1AgentJSONBodySettingsFirstMessageMode string
@@ -73604,24 +74307,25 @@ type PutV1AgentByAgentIdJSONBody struct {
 
 	// Settings For an agent Roark runs only. Any other setting, such as sub-agents, fallback models, turn taking and limits. Each one you send is replaced and the others stay; null uses the default. `subAgents` replaces every speaker, so send all of them, `main` included. A setting with a field of its own above can be sent in either place; two different changes to it are refused.
 	Settings *struct {
-		BackgroundNoise              *PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise  `json:"backgroundNoise,omitempty"`
-		BackgroundNoiseUrl           *string                                              `json:"backgroundNoiseUrl,omitempty"`
-		BackgroundNoiseVolume        *float64                                             `json:"backgroundNoiseVolume,omitempty"`
-		CallMaxDurationSeconds       *int                                                 `json:"callMaxDurationSeconds,omitempty"`
-		CallSilenceTimeoutSeconds    *int                                                 `json:"callSilenceTimeoutSeconds,omitempty"`
-		ChatInactivityTimeoutSeconds *int                                                 `json:"chatInactivityTimeoutSeconds,omitempty"`
-		ChatMaxDurationSeconds       *int                                                 `json:"chatMaxDurationSeconds,omitempty"`
-		DeviceToolSource             *PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource `json:"deviceToolSource,omitempty"`
-		EndCallGoodbyeMessage        *string                                              `json:"endCallGoodbyeMessage,omitempty"`
-		EndDetectionPhrases          *[]string                                            `json:"endDetectionPhrases,omitempty"`
-		EndDetectionReasons          *[]string                                            `json:"endDetectionReasons,omitempty"`
-		FirstMessage                 *string                                              `json:"firstMessage,omitempty"`
-		FirstMessageAudioUrl         *string                                              `json:"firstMessageAudioUrl,omitempty"`
-		FirstMessageMode             *PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode `json:"firstMessageMode,omitempty"`
-		IdleMaxCount                 *int                                                 `json:"idleMaxCount,omitempty"`
-		IdleMessages                 *[]string                                            `json:"idleMessages,omitempty"`
-		IdleTimeoutSeconds           *int                                                 `json:"idleTimeoutSeconds,omitempty"`
-		InterruptionMode             *PutV1AgentByAgentIdJSONBodySettingsInterruptionMode `json:"interruptionMode,omitempty"`
+		BackgroundNoise              *PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise    `json:"backgroundNoise,omitempty"`
+		BackgroundNoiseUrl           *string                                                `json:"backgroundNoiseUrl,omitempty"`
+		BackgroundNoiseVolume        *float64                                               `json:"backgroundNoiseVolume,omitempty"`
+		CallMaxDurationSeconds       *int                                                   `json:"callMaxDurationSeconds,omitempty"`
+		CallSilenceTimeoutSeconds    *int                                                   `json:"callSilenceTimeoutSeconds,omitempty"`
+		ChatInactivityTimeoutSeconds *int                                                   `json:"chatInactivityTimeoutSeconds,omitempty"`
+		ChatMaxDurationSeconds       *int                                                   `json:"chatMaxDurationSeconds,omitempty"`
+		DeviceToolSource             *PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource   `json:"deviceToolSource,omitempty"`
+		EndCallGoodbyeMessage        *string                                                `json:"endCallGoodbyeMessage,omitempty"`
+		EndCallGoodbyeMode           *PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeMode `json:"endCallGoodbyeMode,omitempty"`
+		EndDetectionPhrases          *[]string                                              `json:"endDetectionPhrases,omitempty"`
+		EndDetectionReasons          *[]string                                              `json:"endDetectionReasons,omitempty"`
+		FirstMessage                 *string                                                `json:"firstMessage,omitempty"`
+		FirstMessageAudioUrl         *string                                                `json:"firstMessageAudioUrl,omitempty"`
+		FirstMessageMode             *PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode   `json:"firstMessageMode,omitempty"`
+		IdleMaxCount                 *int                                                   `json:"idleMaxCount,omitempty"`
+		IdleMessages                 *[]string                                              `json:"idleMessages,omitempty"`
+		IdleTimeoutSeconds           *int                                                   `json:"idleTimeoutSeconds,omitempty"`
+		InterruptionMode             *PutV1AgentByAgentIdJSONBodySettingsInterruptionMode   `json:"interruptionMode,omitempty"`
 
 		// KnowledgeBases Replaces every knowledge base, at most 20.
 		KnowledgeBases *[]AgentKnowledgeBaseInput                       `json:"knowledgeBases,omitempty"`
@@ -73646,7 +74350,7 @@ type PutV1AgentByAgentIdJSONBody struct {
 			} `json:"tools"`
 		} `json:"subAgents,omitempty"`
 
-		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Replaces every entry; null clears them all.
+		// TurnTaking Settings of whoever decides when the caller has finished, one entry per detector. The entry of the one in use applies; the others are kept and used when the agent switches to them. A setting left out is not sent, and the model's own default applies. `roark.interruptMinSpeechSecs`: Roark's detector: Speech needed to interrupt. How long the caller must talk over the agent. 0.2 to 3 seconds. Left out, it is 0.2, or off when "Words needed to interrupt" is set. `roark.interruptMinWords`: Roark's detector: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1, or off when "Speech needed to interrupt" is set. `roark.interruptPhrases`: Roark's detector: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `openaiLive.speechEagerness`: GPT Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.type`: GPT Realtime: How it decides. `pauses` is "By pauses", `meaning` is "By meaning". Left out, it is "pauses". Settings of another way than the one chosen are refused, so take them out when changing it. `openaiRealtime.stopSecs`: GPT Realtime: Pause before replying. Only accepted when `openaiRealtime.type` is "pauses" or left out. The quiet that must pass before the agent may reply. 0.2 to 2 seconds. Left out, it is 0.5. `openaiRealtime.speechLevel`: GPT Realtime: Sound level that counts as speech. Only accepted when `openaiRealtime.type` is "pauses" or left out. From 0 to 1. Raise it where there is background noise. 0 to 1. Left out, it is 0.5. `openaiRealtime.preSpeechSecs`: GPT Realtime: Sound kept before speech starts. Only accepted when `openaiRealtime.type` is "pauses" or left out. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is 0.3. `openaiRealtime.speechEagerness`: GPT Realtime: Response timing. Only accepted when `openaiRealtime.type` is "meaning". How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `openaiRealtime.noiseFilter`: GPT Realtime: Noise filter. Cleans the caller's audio before the model hears it. "none" is Off: The model hears the caller as they are. "near" is Close microphone: For a headset, or a phone held to the ear. "far" is Far microphone: For a laptop, a speakerphone or a meeting room. Left out, it is "none". `openaiRealtime.noiseFilterStrength`: GPT Realtime: Noise filter strength. From 0 to 1. Higher takes out more noise. It does nothing while the filter is off. 0 to 1. Left out, it is 1. `geminiLive.speechEagerness`: Gemini Live: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "high". `geminiLive.stopSecs`: Gemini Live: Pause before replying. The quiet that must pass before the agent may reply. 0.1 to 3 seconds. Left out, it is 0.8. `geminiLive.speechPickup`: Gemini Live: Picking up speech. What counts as the caller starting to speak. "easily" is Easily: Hears quiet speech, and more background sound. "clear" is Clear speech only: Ignores more background sound, and may miss quiet speech. Left out, it is "easily". `geminiLive.preSpeechSecs`: Gemini Live: Sound kept before speech starts. Keeps the caller's first syllable from being clipped. 0 to 1 second. Left out, it is the model's own default. `novaSonic.speechEagerness`: Nova Sonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is the model's own default. `ultravox.stopSecs`: Ultravox: Pause before replying. The quiet that must pass before the agent may reply. 0.096 to 3.2 seconds. Left out, it is 0.384. `ultravox.startSecs`: Ultravox: Speech to start a turn. How long someone talks before it counts, so a cough or a noise does not. 0 to 0.96 seconds. Left out, it is 0. `ultravox.interruptMinSpeechSecs`: Ultravox: Speech needed to interrupt. How long the caller must talk over the agent. 0 to 1.92 seconds. Left out, it is 0.09. `ultravox.speechLevel`: Ultravox: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.1 to 1. Left out, it is 0.2. `rimePrism.speechEagerness`: Rime Prism: Response timing. How soon the agent starts to reply when the caller pauses. "auto" is Auto: Balanced, and waits longer with a caller who keeps going after a pause. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "auto". `rimePrism.stopSecs`: Rime Prism: Pause before replying. The quiet that must pass before the agent may reply. 0 to 5 seconds. Left out, it is the model's own default. `rimePrism.maxSilenceSecs`: Rime Prism: Longest pause. How long the agent waits when the caller sounds unfinished. 1 to 10 seconds. Left out, it is 5. `rimePrism.interruptMinWords`: Rime Prism: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `rimePrism.interruptPhrases`: Rime Prism: Words that always interrupt. One of these stops the agent, however short. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.neverInterruptPhrases`: Rime Prism: Words that never interrupt. The agent talks through these. Up to 100 phrases of 40 characters each. Left out, there are none. `rimePrism.replyOpener`: Rime Prism: After an interruption. How the reply opens once the caller has stopped the agent. "none" is Straight away: Goes straight to the reply. "auto" is A short word: Opens with a word such as "Okay" or "Hmm". Left out, it is "none". `phonic.speechEagerness`: Phonic: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "relaxed" is Relaxed: Waits a little longer than Balanced. "measured" is Measured: Waits longer than Relaxed, and less than Patient. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. "lowest" is Very patient: Waits the longest. Left out, it is "medium". `phonic.interruptMinWords`: Phonic: Words needed to interrupt. How many words the caller must say over the agent. 1 to 10 words. Left out, it is 1. `deepgramFlux.endCertainty`: Flux: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.5 to 0.95. Left out, it is 0.7. `deepgramFlux.maxSilenceSecs`: Flux: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 10 seconds. Left out, it is 5. `speechmaticsAgent.stopSecs`: Linden 1: Pause before replying. The quiet that must pass before the agent may reply. 0.2 to 3 seconds. Left out, it is 0.2. `soniox.endReadiness`: Soniox v6: Readiness to end a turn. Above 0 replies sooner. Below 0 waits longer for callers who pause. -1 to 1. Left out, it is 0. `soniox.maxSilenceSecs`: Soniox v6: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 3 seconds. Left out, it is 2. `soniox.endSooner`: Soniox v6: End the turn sooner. Saves time on the last words, so more of them may be misheard. It works against a readiness below 0. "none" is No: Takes the usual time over the last words. "little" is A little: Replies a little sooner. A few more words may be misheard. "more" is More: Replies sooner. More words may be misheard. "most" is Most: Replies as soon as it can. The most words may be misheard. Left out, it is "none". `aircaps.speechEagerness`: AirCaps Live-1: Response timing. How soon the agent starts to reply when the caller pauses. "high" is Quick: Replies sooner during a pause. Suits short answers, such as yes or no. "medium" is Balanced: Replies when the caller sounds done. "low" is Patient: Gives callers more time to finish, such as an order number read in groups. Left out, it is "medium". `aircaps.endCertainty`: AirCaps Live-1: Certainty before replying. How sure the model must be that the caller has finished. Higher waits longer. 0.2 to 0.9. Left out, it is the model's own default. `aircaps.stopSecs`: AirCaps Live-1: Pause before replying. The quiet that must pass before the agent may reply. 0 to 1 second. Left out, it is the model's own default. `aircaps.maxSilenceSecs`: AirCaps Live-1: Longest pause. How long the agent waits when the caller sounds unfinished. 0.5 to 5 seconds. Left out, it is 2.56. `aircaps.speechLevel`: AirCaps Live-1: Sound level that counts as speech. From 0 to 1. Raise it where there is background noise. 0.3 to 0.9. Left out, it is the model's own default. Replaces every entry; null clears them all.
 		TurnTaking *struct {
 			Aircaps *struct {
 				EndCertainty    *float64                                                             `json:"endCertainty,omitempty"`
@@ -73843,6 +74547,9 @@ type PutV1AgentByAgentIdJSONBodySettingsBackgroundNoise string
 
 // PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySettingsDeviceToolSource string
+
+// PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeMode defines parameters for PutV1AgentByAgentId.
+type PutV1AgentByAgentIdJSONBodySettingsEndCallGoodbyeMode string
 
 // PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode defines parameters for PutV1AgentByAgentId.
 type PutV1AgentByAgentIdJSONBodySettingsFirstMessageMode string
@@ -76597,6 +77304,9 @@ type PutV1AgentByAgentIdJSONRequestBody PutV1AgentByAgentIdJSONBody
 
 // PostV1AgentByAgentIdConversationsJSONRequestBody defines body for PostV1AgentByAgentIdConversations for application/json ContentType.
 type PostV1AgentByAgentIdConversationsJSONRequestBody = CreateAgentConversationInput
+
+// PutV1AgentByAgentIdDeviceToolListJSONRequestBody defines body for PutV1AgentByAgentIdDeviceToolList for application/json ContentType.
+type PutV1AgentByAgentIdDeviceToolListJSONRequestBody = SetAgentDeviceToolListInput
 
 // PostV1AgentByAgentIdDraftJSONRequestBody defines body for PostV1AgentByAgentIdDraft for application/json ContentType.
 type PostV1AgentByAgentIdDraftJSONRequestBody = CreateAgentDraftInput
@@ -84297,6 +85007,94 @@ func (t *FlowHappyPath) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsFlowMockAnswerConfigArgumentMatch0 returns the union data inside the FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties as a FlowMockAnswerConfigArgumentMatch0
+func (t FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties) AsFlowMockAnswerConfigArgumentMatch0() (FlowMockAnswerConfigArgumentMatch0, error) {
+	var body FlowMockAnswerConfigArgumentMatch0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromFlowMockAnswerConfigArgumentMatch0 overwrites any union data inside the FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties as the provided FlowMockAnswerConfigArgumentMatch0
+func (t *FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties) FromFlowMockAnswerConfigArgumentMatch0(v FlowMockAnswerConfigArgumentMatch0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeFlowMockAnswerConfigArgumentMatch0 performs a merge with any union data inside the FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties, using the provided FlowMockAnswerConfigArgumentMatch0
+func (t *FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties) MergeFlowMockAnswerConfigArgumentMatch0(v FlowMockAnswerConfigArgumentMatch0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsFlowMockAnswerConfigArgumentMatch1 returns the union data inside the FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties as a FlowMockAnswerConfigArgumentMatch1
+func (t FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties) AsFlowMockAnswerConfigArgumentMatch1() (FlowMockAnswerConfigArgumentMatch1, error) {
+	var body FlowMockAnswerConfigArgumentMatch1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromFlowMockAnswerConfigArgumentMatch1 overwrites any union data inside the FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties as the provided FlowMockAnswerConfigArgumentMatch1
+func (t *FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties) FromFlowMockAnswerConfigArgumentMatch1(v FlowMockAnswerConfigArgumentMatch1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeFlowMockAnswerConfigArgumentMatch1 performs a merge with any union data inside the FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties, using the provided FlowMockAnswerConfigArgumentMatch1
+func (t *FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties) MergeFlowMockAnswerConfigArgumentMatch1(v FlowMockAnswerConfigArgumentMatch1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsFlowMockAnswerConfigArgumentMatch2 returns the union data inside the FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties as a FlowMockAnswerConfigArgumentMatch2
+func (t FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties) AsFlowMockAnswerConfigArgumentMatch2() (FlowMockAnswerConfigArgumentMatch2, error) {
+	var body FlowMockAnswerConfigArgumentMatch2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromFlowMockAnswerConfigArgumentMatch2 overwrites any union data inside the FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties as the provided FlowMockAnswerConfigArgumentMatch2
+func (t *FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties) FromFlowMockAnswerConfigArgumentMatch2(v FlowMockAnswerConfigArgumentMatch2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeFlowMockAnswerConfigArgumentMatch2 performs a merge with any union data inside the FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties, using the provided FlowMockAnswerConfigArgumentMatch2
+func (t *FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties) MergeFlowMockAnswerConfigArgumentMatch2(v FlowMockAnswerConfigArgumentMatch2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *FlowMockAnswerConfig_ArgumentMatch_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsFlowStep0 returns the union data inside the FlowStep as a FlowStep0
 func (t FlowStep) AsFlowStep0() (FlowStep0, error) {
 	var body FlowStep0
@@ -86487,6 +87285,94 @@ func (t MetricDefinitionResponse) MarshalJSON() ([]byte, error) {
 }
 
 func (t *MetricDefinitionResponse) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMockAnswerConfigArgumentMatch0 returns the union data inside the MockAnswerConfig_ArgumentMatch_AdditionalProperties as a MockAnswerConfigArgumentMatch0
+func (t MockAnswerConfig_ArgumentMatch_AdditionalProperties) AsMockAnswerConfigArgumentMatch0() (MockAnswerConfigArgumentMatch0, error) {
+	var body MockAnswerConfigArgumentMatch0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMockAnswerConfigArgumentMatch0 overwrites any union data inside the MockAnswerConfig_ArgumentMatch_AdditionalProperties as the provided MockAnswerConfigArgumentMatch0
+func (t *MockAnswerConfig_ArgumentMatch_AdditionalProperties) FromMockAnswerConfigArgumentMatch0(v MockAnswerConfigArgumentMatch0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMockAnswerConfigArgumentMatch0 performs a merge with any union data inside the MockAnswerConfig_ArgumentMatch_AdditionalProperties, using the provided MockAnswerConfigArgumentMatch0
+func (t *MockAnswerConfig_ArgumentMatch_AdditionalProperties) MergeMockAnswerConfigArgumentMatch0(v MockAnswerConfigArgumentMatch0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMockAnswerConfigArgumentMatch1 returns the union data inside the MockAnswerConfig_ArgumentMatch_AdditionalProperties as a MockAnswerConfigArgumentMatch1
+func (t MockAnswerConfig_ArgumentMatch_AdditionalProperties) AsMockAnswerConfigArgumentMatch1() (MockAnswerConfigArgumentMatch1, error) {
+	var body MockAnswerConfigArgumentMatch1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMockAnswerConfigArgumentMatch1 overwrites any union data inside the MockAnswerConfig_ArgumentMatch_AdditionalProperties as the provided MockAnswerConfigArgumentMatch1
+func (t *MockAnswerConfig_ArgumentMatch_AdditionalProperties) FromMockAnswerConfigArgumentMatch1(v MockAnswerConfigArgumentMatch1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMockAnswerConfigArgumentMatch1 performs a merge with any union data inside the MockAnswerConfig_ArgumentMatch_AdditionalProperties, using the provided MockAnswerConfigArgumentMatch1
+func (t *MockAnswerConfig_ArgumentMatch_AdditionalProperties) MergeMockAnswerConfigArgumentMatch1(v MockAnswerConfigArgumentMatch1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMockAnswerConfigArgumentMatch2 returns the union data inside the MockAnswerConfig_ArgumentMatch_AdditionalProperties as a MockAnswerConfigArgumentMatch2
+func (t MockAnswerConfig_ArgumentMatch_AdditionalProperties) AsMockAnswerConfigArgumentMatch2() (MockAnswerConfigArgumentMatch2, error) {
+	var body MockAnswerConfigArgumentMatch2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMockAnswerConfigArgumentMatch2 overwrites any union data inside the MockAnswerConfig_ArgumentMatch_AdditionalProperties as the provided MockAnswerConfigArgumentMatch2
+func (t *MockAnswerConfig_ArgumentMatch_AdditionalProperties) FromMockAnswerConfigArgumentMatch2(v MockAnswerConfigArgumentMatch2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMockAnswerConfigArgumentMatch2 performs a merge with any union data inside the MockAnswerConfig_ArgumentMatch_AdditionalProperties, using the provided MockAnswerConfigArgumentMatch2
+func (t *MockAnswerConfig_ArgumentMatch_AdditionalProperties) MergeMockAnswerConfigArgumentMatch2(v MockAnswerConfigArgumentMatch2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MockAnswerConfig_ArgumentMatch_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MockAnswerConfig_ArgumentMatch_AdditionalProperties) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -93686,6 +94572,38 @@ type ClientInterface interface {
 	// Corresponds with POST /v1/agent/{agentId}/conversations (the `PostV1AgentByAgentIdConversations` operationId).
 	PostV1AgentByAgentIdConversations(ctx context.Context, agentId openapi_types.UUID, body PostV1AgentByAgentIdConversationsJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DeleteV1AgentByAgentIdDeviceToolList Remove an agent's device tools
+	//
+	// Removes the list and returns it. Tests of the agent then run without the tools of a device. The answers written for them stay. Fails with 404 when the agent has none. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
+	//
+	// Corresponds with DELETE /v1/agent/{agentId}/device-tool-list (the `DeleteV1AgentByAgentIdDeviceToolList` operationId).
+	DeleteV1AgentByAgentIdDeviceToolList(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1AgentByAgentIdDeviceToolList Get an agent's device tools
+	//
+	// Returns what the device the agent runs on brings to a call, as its tests have it: the tools, and what the device says about where it is. Tests use it when the agent's `deviceToolSource` is `DEVICE`, and always mock these tools. What a tool answers is a tool fixture with this agent's `agentId`. Fails with 404 when the agent has no list.
+	//
+	// Corresponds with GET /v1/agent/{agentId}/device-tool-list (the `GetV1AgentByAgentIdDeviceToolList` operationId).
+	GetV1AgentByAgentIdDeviceToolList(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PutV1AgentByAgentIdDeviceToolListWithBody Set an agent's device tools
+	//
+	// Gives the agent a list, or replaces the one it has as a whole: a field you leave out is not kept. An agent has one list, whatever version is tested, so this publishes nothing. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with PUT /v1/agent/{agentId}/device-tool-list (the `PutV1AgentByAgentIdDeviceToolList` operationId).
+	PutV1AgentByAgentIdDeviceToolListWithBody(ctx context.Context, agentId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PutV1AgentByAgentIdDeviceToolList Set an agent's device tools
+	//
+	// Gives the agent a list, or replaces the one it has as a whole: a field you leave out is not kept. An agent has one list, whatever version is tested, so this publishes nothing. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with PUT /v1/agent/{agentId}/device-tool-list (the `PutV1AgentByAgentIdDeviceToolList` operationId).
+	PutV1AgentByAgentIdDeviceToolList(ctx context.Context, agentId openapi_types.UUID, body PutV1AgentByAgentIdDeviceToolListJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DeleteV1AgentByAgentIdDraft Discard the draft
 	//
 	// Throws the open draft away and returns it. The live version is unchanged. Works on an agent managed by config as code too.
@@ -93924,7 +94842,7 @@ type ClientInterface interface {
 
 	// GetV1AutoimproveJobByJobId Get an Autoimprove job
 	//
-	// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded. For an agent managed by config as code it also has the lines to put in the config, in `configChange`: Roark marks the job live when an apply of the config has them.
+	// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded. For an agent managed by config as code it also has the lines to put in the config, in `configChange`: Roark marks the job live when an apply of the config has them. `pullRequest` says where the GitHub pull request with those lines stands.
 	//
 	// Corresponds with GET /v1/autoimprove/job/{jobId} (the `GetV1AutoimproveJobByJobId` operationId).
 	GetV1AutoimproveJobByJobId(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -93958,6 +94876,8 @@ type ClientInterface interface {
 	//
 	// Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
 	//
+	// Roark closes the open pull request of the job, but a change that is already merged stays in your repository and goes live with your next config apply, unless you revert it on GitHub first.
+	//
 	// The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
 	//
 	// Takes any type of body and a specified content type.
@@ -93968,6 +94888,8 @@ type ClientInterface interface {
 	// PostV1AutoimproveJobByJobIdDismiss Dismiss an Autoimprove job
 	//
 	// Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
+	//
+	// Roark closes the open pull request of the job, but a change that is already merged stays in your repository and goes live with your next config apply, unless you revert it on GitHub first.
 	//
 	// The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
 	//
@@ -94006,6 +94928,17 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/promote (the `PostV1AutoimproveJobByJobIdPromote` operationId).
 	PostV1AutoimproveJobByJobIdPromote(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1AutoimproveJobByJobIdPullRequest Open a pull request for an Autoimprove job
+	//
+	// Ask Roark for a GitHub pull request on the repository the agent is applied from. The agent has to be managed by config as code, and GitHub connected to the organization.
+	//
+	// For a fix that is ready after GitHub was connected, Roark opens it by itself the first time. Ask for the fixes that waited before that, and to try one again after what stood in its way is gone.
+	//
+	// Roark opens it in the background. Read `pullRequest` of the job for its number and link, or for `reasonText` when there is none. One that Roark is already opening keeps its place, and asking again does not speed it up. Roark never merges a pull request.
+	//
+	// Corresponds with POST /v1/autoimprove/job/{jobId}/pull-request (the `PostV1AutoimproveJobByJobIdPullRequest` operationId).
+	PostV1AutoimproveJobByJobIdPullRequest(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PostV1AutoimproveJobByJobIdRollbackWithBody Roll back a promoted Autoimprove job
 	//
@@ -97119,7 +98052,7 @@ type ClientInterface interface {
 
 	// PostV1SimulationToolFixtureWithBody Set a tool fixture
 	//
-	// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
+	// Create-or-replace by scope: one fixture per (tool, argument match) for every test, plus one per (tool, argument match) for a flow variant, for a flow, and for an agent whose device brings the tool. Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool answers with the fixture verbatim instead of generating a response; real callers are never affected. The narrower scope is tried first: variant, flow, agent, then the tool itself, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order. With an `outcome` other than ANSWERS the tool fails, says nothing in time, or cannot be reached. An agent hosted on Roark uses the fixtures of a tool that is mocked in tests (`inTests` on the tool).
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -97128,7 +98061,7 @@ type ClientInterface interface {
 
 	// PostV1SimulationToolFixture Set a tool fixture
 	//
-	// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
+	// Create-or-replace by scope: one fixture per (tool, argument match) for every test, plus one per (tool, argument match) for a flow variant, for a flow, and for an agent whose device brings the tool. Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool answers with the fixture verbatim instead of generating a response; real callers are never affected. The narrower scope is tried first: variant, flow, agent, then the tool itself, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order. With an `outcome` other than ANSWERS the tool fails, says nothing in time, or cannot be reached. An agent hosted on Roark uses the fixtures of a tool that is mocked in tests (`inTests` on the tool).
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -97137,14 +98070,14 @@ type ClientInterface interface {
 
 	// DeleteV1SimulationToolFixtureByFixtureId Delete a tool fixture
 	//
-	// The tool goes back to scenario-aware generated responses in test calls.
+	// The tool goes back to its other fixtures in test calls. With none left, an agent you host gets scenario-aware generated responses, and a mocked tool of an agent hosted on Roark answers 'Done.'.
 	//
 	// Corresponds with DELETE /v1/simulation/tool-fixture/{fixtureId} (the `DeleteV1SimulationToolFixtureByFixtureId` operationId).
 	DeleteV1SimulationToolFixtureByFixtureId(ctx context.Context, fixtureId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PutV1SimulationToolFixtureByFixtureIdWithBody Update a tool fixture
 	//
-	// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
+	// Change the response, the answers in order, the outcome and its message, the description, or the enabled state of an existing fixture.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -97153,7 +98086,7 @@ type ClientInterface interface {
 
 	// PutV1SimulationToolFixtureByFixtureId Update a tool fixture
 	//
-	// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
+	// Change the response, the answers in order, the outcome and its message, the description, or the enabled state of an existing fixture.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -97225,7 +98158,7 @@ type ClientInterface interface {
 
 	// PutV1ToolByToolIdWithBody Update a tool
 	//
-	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. Only `inTests` stays as it is when left out: it is not part of a version. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -97234,7 +98167,7 @@ type ClientInterface interface {
 
 	// PutV1ToolByToolId Update a tool
 	//
-	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. Only `inTests` stays as it is when left out: it is not part of a version. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -97891,6 +98824,78 @@ func (c *Client) PostV1AgentByAgentIdConversations(ctx context.Context, agentId 
 	return c.Client.Do(req)
 }
 
+// DeleteV1AgentByAgentIdDeviceToolList Remove an agent's device tools
+//
+// Removes the list and returns it. Tests of the agent then run without the tools of a device. The answers written for them stay. Fails with 404 when the agent has none. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
+//
+// Corresponds with DELETE /v1/agent/{agentId}/device-tool-list (the `DeleteV1AgentByAgentIdDeviceToolList` operationId).
+func (c *Client) DeleteV1AgentByAgentIdDeviceToolList(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDeleteV1AgentByAgentIdDeviceToolListRequest(c.Server, agentId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1AgentByAgentIdDeviceToolList Get an agent's device tools
+//
+// Returns what the device the agent runs on brings to a call, as its tests have it: the tools, and what the device says about where it is. Tests use it when the agent's `deviceToolSource` is `DEVICE`, and always mock these tools. What a tool answers is a tool fixture with this agent's `agentId`. Fails with 404 when the agent has no list.
+//
+// Corresponds with GET /v1/agent/{agentId}/device-tool-list (the `GetV1AgentByAgentIdDeviceToolList` operationId).
+func (c *Client) GetV1AgentByAgentIdDeviceToolList(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1AgentByAgentIdDeviceToolListRequest(c.Server, agentId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PutV1AgentByAgentIdDeviceToolListWithBody Set an agent's device tools
+//
+// Gives the agent a list, or replaces the one it has as a whole: a field you leave out is not kept. An agent has one list, whatever version is tested, so this publishes nothing. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with PUT /v1/agent/{agentId}/device-tool-list (the `PutV1AgentByAgentIdDeviceToolList` operationId).
+func (c *Client) PutV1AgentByAgentIdDeviceToolListWithBody(ctx context.Context, agentId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPutV1AgentByAgentIdDeviceToolListRequestWithBody(c.Server, agentId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PutV1AgentByAgentIdDeviceToolList Set an agent's device tools
+//
+// Gives the agent a list, or replaces the one it has as a whole: a field you leave out is not kept. An agent has one list, whatever version is tested, so this publishes nothing. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with PUT /v1/agent/{agentId}/device-tool-list (the `PutV1AgentByAgentIdDeviceToolList` operationId).
+func (c *Client) PutV1AgentByAgentIdDeviceToolList(ctx context.Context, agentId openapi_types.UUID, body PutV1AgentByAgentIdDeviceToolListJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPutV1AgentByAgentIdDeviceToolListRequest(c.Server, agentId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // DeleteV1AgentByAgentIdDraft Discard the draft
 //
 // Throws the open draft away and returns it. The live version is unchanged. Works on an agent managed by config as code too.
@@ -98359,7 +99364,7 @@ func (c *Client) PostV1AutoimproveJob(ctx context.Context, body PostV1Autoimprov
 
 // GetV1AutoimproveJobByJobId Get an Autoimprove job
 //
-// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded. For an agent managed by config as code it also has the lines to put in the config, in `configChange`: Roark marks the job live when an apply of the config has them.
+// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded. For an agent managed by config as code it also has the lines to put in the config, in `configChange`: Roark marks the job live when an apply of the config has them. `pullRequest` says where the GitHub pull request with those lines stands.
 //
 // Corresponds with GET /v1/autoimprove/job/{jobId} (the `GetV1AutoimproveJobByJobId` operationId).
 func (c *Client) GetV1AutoimproveJobByJobId(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -98433,6 +99438,8 @@ func (c *Client) PostV1AutoimproveJobByJobIdCancel(ctx context.Context, jobId op
 //
 // Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
 //
+// Roark closes the open pull request of the job, but a change that is already merged stays in your repository and goes live with your next config apply, unless you revert it on GitHub first.
+//
 // The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
 //
 // Takes any type of body and a specified content type.
@@ -98453,6 +99460,8 @@ func (c *Client) PostV1AutoimproveJobByJobIdDismissWithBody(ctx context.Context,
 // PostV1AutoimproveJobByJobIdDismiss Dismiss an Autoimprove job
 //
 // Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
+//
+// Roark closes the open pull request of the job, but a change that is already merged stays in your repository and goes live with your next config apply, unless you revert it on GitHub first.
 //
 // The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
 //
@@ -98522,6 +99531,27 @@ func (c *Client) PostV1AutoimproveJobByJobIdGuidance(ctx context.Context, jobId 
 // Corresponds with POST /v1/autoimprove/job/{jobId}/promote (the `PostV1AutoimproveJobByJobIdPromote` operationId).
 func (c *Client) PostV1AutoimproveJobByJobIdPromote(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPostV1AutoimproveJobByJobIdPromoteRequest(c.Server, jobId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1AutoimproveJobByJobIdPullRequest Open a pull request for an Autoimprove job
+//
+// Ask Roark for a GitHub pull request on the repository the agent is applied from. The agent has to be managed by config as code, and GitHub connected to the organization.
+//
+// For a fix that is ready after GitHub was connected, Roark opens it by itself the first time. Ask for the fixes that waited before that, and to try one again after what stood in its way is gone.
+//
+// Roark opens it in the background. Read `pullRequest` of the job for its number and link, or for `reasonText` when there is none. One that Roark is already opening keeps its place, and asking again does not speed it up. Roark never merges a pull request.
+//
+// Corresponds with POST /v1/autoimprove/job/{jobId}/pull-request (the `PostV1AutoimproveJobByJobIdPullRequest` operationId).
+func (c *Client) PostV1AutoimproveJobByJobIdPullRequest(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1AutoimproveJobByJobIdPullRequestRequest(c.Server, jobId)
 	if err != nil {
 		return nil, err
 	}
@@ -105032,7 +106062,7 @@ func (c *Client) GetV1SimulationToolFixture(ctx context.Context, params *GetV1Si
 
 // PostV1SimulationToolFixtureWithBody Set a tool fixture
 //
-// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
+// Create-or-replace by scope: one fixture per (tool, argument match) for every test, plus one per (tool, argument match) for a flow variant, for a flow, and for an agent whose device brings the tool. Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool answers with the fixture verbatim instead of generating a response; real callers are never affected. The narrower scope is tried first: variant, flow, agent, then the tool itself, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order. With an `outcome` other than ANSWERS the tool fails, says nothing in time, or cannot be reached. An agent hosted on Roark uses the fixtures of a tool that is mocked in tests (`inTests` on the tool).
 //
 // Takes any type of body and a specified content type.
 //
@@ -105051,7 +106081,7 @@ func (c *Client) PostV1SimulationToolFixtureWithBody(ctx context.Context, conten
 
 // PostV1SimulationToolFixture Set a tool fixture
 //
-// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
+// Create-or-replace by scope: one fixture per (tool, argument match) for every test, plus one per (tool, argument match) for a flow variant, for a flow, and for an agent whose device brings the tool. Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool answers with the fixture verbatim instead of generating a response; real callers are never affected. The narrower scope is tried first: variant, flow, agent, then the tool itself, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order. With an `outcome` other than ANSWERS the tool fails, says nothing in time, or cannot be reached. An agent hosted on Roark uses the fixtures of a tool that is mocked in tests (`inTests` on the tool).
 //
 // Takes a body of the `application/json` content type.
 //
@@ -105070,7 +106100,7 @@ func (c *Client) PostV1SimulationToolFixture(ctx context.Context, body PostV1Sim
 
 // DeleteV1SimulationToolFixtureByFixtureId Delete a tool fixture
 //
-// The tool goes back to scenario-aware generated responses in test calls.
+// The tool goes back to its other fixtures in test calls. With none left, an agent you host gets scenario-aware generated responses, and a mocked tool of an agent hosted on Roark answers 'Done.'.
 //
 // Corresponds with DELETE /v1/simulation/tool-fixture/{fixtureId} (the `DeleteV1SimulationToolFixtureByFixtureId` operationId).
 func (c *Client) DeleteV1SimulationToolFixtureByFixtureId(ctx context.Context, fixtureId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -105087,7 +106117,7 @@ func (c *Client) DeleteV1SimulationToolFixtureByFixtureId(ctx context.Context, f
 
 // PutV1SimulationToolFixtureByFixtureIdWithBody Update a tool fixture
 //
-// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
+// Change the response, the answers in order, the outcome and its message, the description, or the enabled state of an existing fixture.
 //
 // Takes any type of body and a specified content type.
 //
@@ -105106,7 +106136,7 @@ func (c *Client) PutV1SimulationToolFixtureByFixtureIdWithBody(ctx context.Conte
 
 // PutV1SimulationToolFixtureByFixtureId Update a tool fixture
 //
-// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
+// Change the response, the answers in order, the outcome and its message, the description, or the enabled state of an existing fixture.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -105258,7 +106288,7 @@ func (c *Client) GetV1ToolByToolId(ctx context.Context, toolId openapi_types.UUI
 
 // PutV1ToolByToolIdWithBody Update a tool
 //
-// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. Only `inTests` stays as it is when left out: it is not part of a version. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 //
 // Takes any type of body and a specified content type.
 //
@@ -105277,7 +106307,7 @@ func (c *Client) PutV1ToolByToolIdWithBody(ctx context.Context, toolId openapi_t
 
 // PutV1ToolByToolId Update a tool
 //
-// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. Only `inTests` stays as it is when left out: it is not part of a version. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -106444,6 +107474,121 @@ func NewPostV1AgentByAgentIdConversationsRequestWithBody(server string, agentId 
 	return req, nil
 }
 
+// NewDeleteV1AgentByAgentIdDeviceToolListRequest constructs an http.Request for the DeleteV1AgentByAgentIdDeviceToolList method
+func NewDeleteV1AgentByAgentIdDeviceToolListRequest(server string, agentId openapi_types.UUID) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "agentId", agentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/agent/%s/device-tool-list", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewGetV1AgentByAgentIdDeviceToolListRequest constructs an http.Request for the GetV1AgentByAgentIdDeviceToolList method
+func NewGetV1AgentByAgentIdDeviceToolListRequest(server string, agentId openapi_types.UUID) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "agentId", agentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/agent/%s/device-tool-list", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPutV1AgentByAgentIdDeviceToolListRequest calls the generic PutV1AgentByAgentIdDeviceToolList builder with application/json body
+func NewPutV1AgentByAgentIdDeviceToolListRequest(server string, agentId openapi_types.UUID, body PutV1AgentByAgentIdDeviceToolListJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPutV1AgentByAgentIdDeviceToolListRequestWithBody(server, agentId, "application/json", bodyReader)
+}
+
+// NewPutV1AgentByAgentIdDeviceToolListRequestWithBody constructs an http.Request for the PutV1AgentByAgentIdDeviceToolList method, with any body, and a specified content type
+func NewPutV1AgentByAgentIdDeviceToolListRequestWithBody(server string, agentId openapi_types.UUID, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "agentId", agentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/agent/%s/device-tool-list", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPut, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewDeleteV1AgentByAgentIdDraftRequest constructs an http.Request for the DeleteV1AgentByAgentIdDraft method
 func NewDeleteV1AgentByAgentIdDraftRequest(server string, agentId openapi_types.UUID) (*http.Request, error) {
 	var err error
@@ -107376,6 +108521,40 @@ func NewPostV1AutoimproveJobByJobIdPromoteRequest(server string, jobId openapi_t
 	}
 
 	operationPath := fmt.Sprintf("/v1/autoimprove/job/%s/promote", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPostV1AutoimproveJobByJobIdPullRequestRequest constructs an http.Request for the PostV1AutoimproveJobByJobIdPullRequest method
+func NewPostV1AutoimproveJobByJobIdPullRequestRequest(server string, jobId openapi_types.UUID) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "jobId", jobId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/autoimprove/job/%s/pull-request", pathParam0)
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -120239,6 +121418,42 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with POST /v1/agent/{agentId}/conversations (the `PostV1AgentByAgentIdConversations` operationId).
 	PostV1AgentByAgentIdConversationsWithResponse(ctx context.Context, agentId openapi_types.UUID, body PostV1AgentByAgentIdConversationsJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1AgentByAgentIdConversationsResponse, error)
 
+	// DeleteV1AgentByAgentIdDeviceToolListWithResponse Remove an agent's device tools
+	//
+	// Removes the list and returns it. Tests of the agent then run without the tools of a device. The answers written for them stay. Fails with 404 when the agent has none. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with DELETE /v1/agent/{agentId}/device-tool-list (the `DeleteV1AgentByAgentIdDeviceToolList` operationId).
+	DeleteV1AgentByAgentIdDeviceToolListWithResponse(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*DeleteV1AgentByAgentIdDeviceToolListResponse, error)
+
+	// GetV1AgentByAgentIdDeviceToolListWithResponse Get an agent's device tools
+	//
+	// Returns what the device the agent runs on brings to a call, as its tests have it: the tools, and what the device says about where it is. Tests use it when the agent's `deviceToolSource` is `DEVICE`, and always mock these tools. What a tool answers is a tool fixture with this agent's `agentId`. Fails with 404 when the agent has no list.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/agent/{agentId}/device-tool-list (the `GetV1AgentByAgentIdDeviceToolList` operationId).
+	GetV1AgentByAgentIdDeviceToolListWithResponse(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*GetV1AgentByAgentIdDeviceToolListResponse, error)
+
+	// PutV1AgentByAgentIdDeviceToolListWithBodyWithResponse Set an agent's device tools
+	//
+	// Gives the agent a list, or replaces the one it has as a whole: a field you leave out is not kept. An agent has one list, whatever version is tested, so this publishes nothing. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /v1/agent/{agentId}/device-tool-list (the `PutV1AgentByAgentIdDeviceToolList` operationId).
+	PutV1AgentByAgentIdDeviceToolListWithBodyWithResponse(ctx context.Context, agentId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdDeviceToolListResponse, error)
+
+	// PutV1AgentByAgentIdDeviceToolListWithResponse Set an agent's device tools
+	//
+	// Gives the agent a list, or replaces the one it has as a whole: a field you leave out is not kept. An agent has one list, whatever version is tested, so this publishes nothing. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /v1/agent/{agentId}/device-tool-list (the `PutV1AgentByAgentIdDeviceToolList` operationId).
+	PutV1AgentByAgentIdDeviceToolListWithResponse(ctx context.Context, agentId openapi_types.UUID, body PutV1AgentByAgentIdDeviceToolListJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdDeviceToolListResponse, error)
+
 	// DeleteV1AgentByAgentIdDraftWithResponse Discard the draft
 	//
 	// Throws the open draft away and returns it. The live version is unchanged. Works on an agent managed by config as code too.
@@ -120495,7 +121710,7 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1AutoimproveJobByJobIdWithResponse Get an Autoimprove job
 	//
-	// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded. For an agent managed by config as code it also has the lines to put in the config, in `configChange`: Roark marks the job live when an apply of the config has them.
+	// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded. For an agent managed by config as code it also has the lines to put in the config, in `configChange`: Roark marks the job live when an apply of the config has them. `pullRequest` says where the GitHub pull request with those lines stands.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -120533,6 +121748,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
 	//
+	// Roark closes the open pull request of the job, but a change that is already merged stays in your repository and goes live with your next config apply, unless you revert it on GitHub first.
+	//
 	// The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
@@ -120543,6 +121760,8 @@ type ClientWithResponsesInterface interface {
 	// PostV1AutoimproveJobByJobIdDismissWithResponse Dismiss an Autoimprove job
 	//
 	// Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
+	//
+	// Roark closes the open pull request of the job, but a change that is already merged stays in your repository and goes live with your next config apply, unless you revert it on GitHub first.
 	//
 	// The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
 	//
@@ -120583,6 +121802,19 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with POST /v1/autoimprove/job/{jobId}/promote (the `PostV1AutoimproveJobByJobIdPromote` operationId).
 	PostV1AutoimproveJobByJobIdPromoteWithResponse(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdPromoteResponse, error)
+
+	// PostV1AutoimproveJobByJobIdPullRequestWithResponse Open a pull request for an Autoimprove job
+	//
+	// Ask Roark for a GitHub pull request on the repository the agent is applied from. The agent has to be managed by config as code, and GitHub connected to the organization.
+	//
+	// For a fix that is ready after GitHub was connected, Roark opens it by itself the first time. Ask for the fixes that waited before that, and to try one again after what stood in its way is gone.
+	//
+	// Roark opens it in the background. Read `pullRequest` of the job for its number and link, or for `reasonText` when there is none. One that Roark is already opening keeps its place, and asking again does not speed it up. Roark never merges a pull request.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/autoimprove/job/{jobId}/pull-request (the `PostV1AutoimproveJobByJobIdPullRequest` operationId).
+	PostV1AutoimproveJobByJobIdPullRequestWithResponse(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdPullRequestResponse, error)
 
 	// PostV1AutoimproveJobByJobIdRollbackWithBodyWithResponse Roll back a promoted Autoimprove job
 	//
@@ -124002,7 +125234,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1SimulationToolFixtureWithBodyWithResponse Set a tool fixture
 	//
-	// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
+	// Create-or-replace by scope: one fixture per (tool, argument match) for every test, plus one per (tool, argument match) for a flow variant, for a flow, and for an agent whose device brings the tool. Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool answers with the fixture verbatim instead of generating a response; real callers are never affected. The narrower scope is tried first: variant, flow, agent, then the tool itself, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order. With an `outcome` other than ANSWERS the tool fails, says nothing in time, or cannot be reached. An agent hosted on Roark uses the fixtures of a tool that is mocked in tests (`inTests` on the tool).
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -124011,7 +125243,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1SimulationToolFixtureWithResponse Set a tool fixture
 	//
-	// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
+	// Create-or-replace by scope: one fixture per (tool, argument match) for every test, plus one per (tool, argument match) for a flow variant, for a flow, and for an agent whose device brings the tool. Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool answers with the fixture verbatim instead of generating a response; real callers are never affected. The narrower scope is tried first: variant, flow, agent, then the tool itself, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order. With an `outcome` other than ANSWERS the tool fails, says nothing in time, or cannot be reached. An agent hosted on Roark uses the fixtures of a tool that is mocked in tests (`inTests` on the tool).
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -124020,7 +125252,7 @@ type ClientWithResponsesInterface interface {
 
 	// DeleteV1SimulationToolFixtureByFixtureIdWithResponse Delete a tool fixture
 	//
-	// The tool goes back to scenario-aware generated responses in test calls.
+	// The tool goes back to its other fixtures in test calls. With none left, an agent you host gets scenario-aware generated responses, and a mocked tool of an agent hosted on Roark answers 'Done.'.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -124029,7 +125261,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1SimulationToolFixtureByFixtureIdWithBodyWithResponse Update a tool fixture
 	//
-	// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
+	// Change the response, the answers in order, the outcome and its message, the description, or the enabled state of an existing fixture.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -124038,7 +125270,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1SimulationToolFixtureByFixtureIdWithResponse Update a tool fixture
 	//
-	// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
+	// Change the response, the answers in order, the outcome and its message, the description, or the enabled state of an existing fixture.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -124116,7 +125348,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1ToolByToolIdWithBodyWithResponse Update a tool
 	//
-	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. Only `inTests` stays as it is when left out: it is not part of a version. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -124125,7 +125357,7 @@ type ClientWithResponsesInterface interface {
 
 	// PutV1ToolByToolIdWithResponse Update a tool
 	//
-	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+	// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. Only `inTests` stays as it is when left out: it is not part of a version. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -124449,7 +125681,7 @@ type GetV1AgentResponse struct {
 			// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
 			Provider GetV1Agent200JSONResponseBodyDataProvider `json:"provider"`
 
-			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+			// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 			// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
@@ -124596,7 +125828,7 @@ func (r GetV1AgentResponse) GetJSON200() *struct {
 		// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
 		Provider GetV1Agent200JSONResponseBodyDataProvider `json:"provider"`
 
-		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
@@ -124785,7 +126017,7 @@ type PostV1AgentResponse struct {
 			// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
 			Provider PostV1Agent201JSONResponseBodyDataProvider `json:"provider"`
 
-			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+			// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 			// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
@@ -124944,7 +126176,7 @@ func (r PostV1AgentResponse) GetJSON201() *struct {
 		// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
 		Provider PostV1Agent201JSONResponseBodyDataProvider `json:"provider"`
 
-		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
@@ -126232,7 +127464,7 @@ type GetV1AgentByAgentIdResponse struct {
 			// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
 			Provider GetV1AgentByAgentId200JSONResponseBodyDataProvider `json:"provider"`
 
-			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+			// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 			// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
@@ -126371,7 +127603,7 @@ func (r GetV1AgentByAgentIdResponse) GetJSON200() *struct {
 		// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
 		Provider GetV1AgentByAgentId200JSONResponseBodyDataProvider `json:"provider"`
 
-		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
@@ -126555,7 +127787,7 @@ type PutV1AgentByAgentIdResponse struct {
 			// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
 			Provider PutV1AgentByAgentId200JSONResponseBodyDataProvider `json:"provider"`
 
-			// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+			// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 			SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 			// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
@@ -126701,7 +127933,7 @@ func (r PutV1AgentByAgentIdResponse) GetJSON200() *struct {
 		// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
 		Provider PutV1AgentByAgentId200JSONResponseBodyDataProvider `json:"provider"`
 
-		// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+		// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 		SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 		// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
@@ -126980,6 +128212,246 @@ func (r PostV1AgentByAgentIdConversationsResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r PostV1AgentByAgentIdConversationsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type DeleteV1AgentByAgentIdDeviceToolListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data AgentDeviceToolList `json:"data"`
+	}
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r DeleteV1AgentByAgentIdDeviceToolListResponse) GetJSON200() *struct {
+	Data AgentDeviceToolList `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r DeleteV1AgentByAgentIdDeviceToolListResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r DeleteV1AgentByAgentIdDeviceToolListResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r DeleteV1AgentByAgentIdDeviceToolListResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r DeleteV1AgentByAgentIdDeviceToolListResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r DeleteV1AgentByAgentIdDeviceToolListResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r DeleteV1AgentByAgentIdDeviceToolListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r DeleteV1AgentByAgentIdDeviceToolListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DeleteV1AgentByAgentIdDeviceToolListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r DeleteV1AgentByAgentIdDeviceToolListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV1AgentByAgentIdDeviceToolListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data AgentDeviceToolList `json:"data"`
+	}
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1AgentByAgentIdDeviceToolListResponse) GetJSON200() *struct {
+	Data AgentDeviceToolList `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV1AgentByAgentIdDeviceToolListResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV1AgentByAgentIdDeviceToolListResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r GetV1AgentByAgentIdDeviceToolListResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV1AgentByAgentIdDeviceToolListResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1AgentByAgentIdDeviceToolListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1AgentByAgentIdDeviceToolListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1AgentByAgentIdDeviceToolListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1AgentByAgentIdDeviceToolListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PutV1AgentByAgentIdDeviceToolListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		Data AgentDeviceToolList `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PutV1AgentByAgentIdDeviceToolListResponse) GetJSON200() *struct {
+	Data AgentDeviceToolList `json:"data"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PutV1AgentByAgentIdDeviceToolListResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PutV1AgentByAgentIdDeviceToolListResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PutV1AgentByAgentIdDeviceToolListResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PutV1AgentByAgentIdDeviceToolListResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PutV1AgentByAgentIdDeviceToolListResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PutV1AgentByAgentIdDeviceToolListResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PutV1AgentByAgentIdDeviceToolListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PutV1AgentByAgentIdDeviceToolListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PutV1AgentByAgentIdDeviceToolListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PutV1AgentByAgentIdDeviceToolListResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -128820,6 +130292,100 @@ func (r PostV1AutoimproveJobByJobIdPromoteResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r PostV1AutoimproveJobByJobIdPromoteResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PostV1AutoimproveJobByJobIdPullRequestResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON202 the response for an HTTP 202 `application/json` response
+	JSON202 *struct {
+		Data AutoimproveJobPullRequest `json:"data"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON202 returns the response for an HTTP 202 `application/json` response
+func (r PostV1AutoimproveJobByJobIdPullRequestResponse) GetJSON202() *struct {
+	Data AutoimproveJobPullRequest `json:"data"`
+} {
+	return r.JSON202
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1AutoimproveJobByJobIdPullRequestResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r PostV1AutoimproveJobByJobIdPullRequestResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r PostV1AutoimproveJobByJobIdPullRequestResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1AutoimproveJobByJobIdPullRequestResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1AutoimproveJobByJobIdPullRequestResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1AutoimproveJobByJobIdPullRequestResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PostV1AutoimproveJobByJobIdPullRequestResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1AutoimproveJobByJobIdPullRequestResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1AutoimproveJobByJobIdPullRequestResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1AutoimproveJobByJobIdPullRequestResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1AutoimproveJobByJobIdPullRequestResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -151445,7 +153011,7 @@ type GetV1SimulationJobLookupResponse struct {
 	JSON200 *struct {
 		// Data Simulation job with related entities
 		//
-		// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+		// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureMessage":null,"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 		Data SimulationJobResponse `json:"data"`
 	}
 	// JSON401 the response for an HTTP 401 `application/json` response
@@ -151464,7 +153030,7 @@ type GetV1SimulationJobLookupResponse struct {
 func (r GetV1SimulationJobLookupResponse) GetJSON200() *struct {
 	// Data Simulation job with related entities
 	//
-	// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+	// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureMessage":null,"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 	Data SimulationJobResponse `json:"data"`
 } {
 	return r.JSON200
@@ -151531,7 +153097,7 @@ type GetV1SimulationJobByJobIdResponse struct {
 	JSON200 *struct {
 		// Data Simulation job with related entities
 		//
-		// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+		// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureMessage":null,"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 		Data SimulationJobResponse `json:"data"`
 	}
 	// JSON401 the response for an HTTP 401 `application/json` response
@@ -151550,7 +153116,7 @@ type GetV1SimulationJobByJobIdResponse struct {
 func (r GetV1SimulationJobByJobIdResponse) GetJSON200() *struct {
 	// Data Simulation job with related entities
 	//
-	// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+	// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureMessage":null,"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 	Data SimulationJobResponse `json:"data"`
 } {
 	return r.JSON200
@@ -153794,6 +155360,8 @@ type PostV1SimulationToolFixtureResponse struct {
 	JSON403 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
 	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -153826,6 +155394,11 @@ func (r PostV1SimulationToolFixtureResponse) GetJSON403() *ErrorResponse {
 // GetJSON404 returns the response for an HTTP 404 `application/json` response
 func (r PostV1SimulationToolFixtureResponse) GetJSON404() *ErrorResponse {
 	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PostV1SimulationToolFixtureResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -153882,6 +155455,8 @@ type DeleteV1SimulationToolFixtureByFixtureIdResponse struct {
 	JSON403 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
 	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -153910,6 +155485,11 @@ func (r DeleteV1SimulationToolFixtureByFixtureIdResponse) GetJSON403() *ErrorRes
 // GetJSON404 returns the response for an HTTP 404 `application/json` response
 func (r DeleteV1SimulationToolFixtureByFixtureIdResponse) GetJSON404() *ErrorResponse {
 	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r DeleteV1SimulationToolFixtureByFixtureIdResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -153967,6 +155547,8 @@ type PutV1SimulationToolFixtureByFixtureIdResponse struct {
 	JSON403 *ErrorResponse
 	// JSON404 the response for an HTTP 404 `application/json` response
 	JSON404 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -153999,6 +155581,11 @@ func (r PutV1SimulationToolFixtureByFixtureIdResponse) GetJSON403() *ErrorRespon
 // GetJSON404 returns the response for an HTTP 404 `application/json` response
 func (r PutV1SimulationToolFixtureByFixtureIdResponse) GetJSON404() *ErrorResponse {
 	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r PutV1SimulationToolFixtureByFixtureIdResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -155844,6 +157431,66 @@ func (c *ClientWithResponses) PostV1AgentByAgentIdConversationsWithResponse(ctx 
 	return ParsePostV1AgentByAgentIdConversationsResponse(rsp)
 }
 
+// DeleteV1AgentByAgentIdDeviceToolListWithResponse Remove an agent's device tools
+//
+// Removes the list and returns it. Tests of the agent then run without the tools of a device. The answers written for them stay. Fails with 404 when the agent has none. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/agent/{agentId}/device-tool-list (the `DeleteV1AgentByAgentIdDeviceToolList` operationId).
+func (c *ClientWithResponses) DeleteV1AgentByAgentIdDeviceToolListWithResponse(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*DeleteV1AgentByAgentIdDeviceToolListResponse, error) {
+	rsp, err := c.DeleteV1AgentByAgentIdDeviceToolList(ctx, agentId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDeleteV1AgentByAgentIdDeviceToolListResponse(rsp)
+}
+
+// GetV1AgentByAgentIdDeviceToolListWithResponse Get an agent's device tools
+//
+// Returns what the device the agent runs on brings to a call, as its tests have it: the tools, and what the device says about where it is. Tests use it when the agent's `deviceToolSource` is `DEVICE`, and always mock these tools. What a tool answers is a tool fixture with this agent's `agentId`. Fails with 404 when the agent has no list.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/agent/{agentId}/device-tool-list (the `GetV1AgentByAgentIdDeviceToolList` operationId).
+func (c *ClientWithResponses) GetV1AgentByAgentIdDeviceToolListWithResponse(ctx context.Context, agentId openapi_types.UUID, reqEditors ...RequestEditorFn) (*GetV1AgentByAgentIdDeviceToolListResponse, error) {
+	rsp, err := c.GetV1AgentByAgentIdDeviceToolList(ctx, agentId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1AgentByAgentIdDeviceToolListResponse(rsp)
+}
+
+// PutV1AgentByAgentIdDeviceToolListWithBodyWithResponse Set an agent's device tools
+//
+// Gives the agent a list, or replaces the one it has as a whole: a field you leave out is not kept. An agent has one list, whatever version is tested, so this publishes nothing. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/agent/{agentId}/device-tool-list (the `PutV1AgentByAgentIdDeviceToolList` operationId).
+func (c *ClientWithResponses) PutV1AgentByAgentIdDeviceToolListWithBodyWithResponse(ctx context.Context, agentId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdDeviceToolListResponse, error) {
+	rsp, err := c.PutV1AgentByAgentIdDeviceToolListWithBody(ctx, agentId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePutV1AgentByAgentIdDeviceToolListResponse(rsp)
+}
+
+// PutV1AgentByAgentIdDeviceToolListWithResponse Set an agent's device tools
+//
+// Gives the agent a list, or replaces the one it has as a whole: a field you leave out is not kept. An agent has one list, whatever version is tested, so this publishes nothing. An agent managed by config as code is refused with 409 (`agent_config_managed`): change it in your config and apply.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/agent/{agentId}/device-tool-list (the `PutV1AgentByAgentIdDeviceToolList` operationId).
+func (c *ClientWithResponses) PutV1AgentByAgentIdDeviceToolListWithResponse(ctx context.Context, agentId openapi_types.UUID, body PutV1AgentByAgentIdDeviceToolListJSONRequestBody, reqEditors ...RequestEditorFn) (*PutV1AgentByAgentIdDeviceToolListResponse, error) {
+	rsp, err := c.PutV1AgentByAgentIdDeviceToolList(ctx, agentId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePutV1AgentByAgentIdDeviceToolListResponse(rsp)
+}
+
 // DeleteV1AgentByAgentIdDraftWithResponse Discard the draft
 //
 // Throws the open draft away and returns it. The live version is unchanged. Works on an agent managed by config as code too.
@@ -156238,7 +157885,7 @@ func (c *ClientWithResponses) PostV1AutoimproveJobWithResponse(ctx context.Conte
 
 // GetV1AutoimproveJobByJobIdWithResponse Get an Autoimprove job
 //
-// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded. For an agent managed by config as code it also has the lines to put in the config, in `configChange`: Roark marks the job live when an apply of the config has them.
+// Fetch one job with its full worklog: every step Roark took, the validation batches with their pass-rate movement, any question it is waiting on, and its final report once concluded. For an agent managed by config as code it also has the lines to put in the config, in `configChange`: Roark marks the job live when an apply of the config has them. `pullRequest` says where the GitHub pull request with those lines stands.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -156300,6 +157947,8 @@ func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdCancelWithResponse(ctx 
 //
 // Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
 //
+// Roark closes the open pull request of the job, but a change that is already merged stays in your repository and goes live with your next config apply, unless you revert it on GitHub first.
+//
 // The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
@@ -156316,6 +157965,8 @@ func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdDismissWithBodyWithResp
 // PostV1AutoimproveJobByJobIdDismissWithResponse Dismiss an Autoimprove job
 //
 // Discard a verified job without promoting: production stays untouched and the staging resources are cleaned up. Only a job in AWAITING_PROMOTE can be dismissed.
+//
+// Roark closes the open pull request of the job, but a change that is already merged stays in your repository and goes live with your next config apply, unless you revert it on GitHub first.
 //
 // The job ends as DISMISSED, with who dismissed it and when. The body is optional: send a reason, a note, both or neither.
 //
@@ -156379,6 +158030,25 @@ func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdPromoteWithResponse(ctx
 		return nil, err
 	}
 	return ParsePostV1AutoimproveJobByJobIdPromoteResponse(rsp)
+}
+
+// PostV1AutoimproveJobByJobIdPullRequestWithResponse Open a pull request for an Autoimprove job
+//
+// Ask Roark for a GitHub pull request on the repository the agent is applied from. The agent has to be managed by config as code, and GitHub connected to the organization.
+//
+// For a fix that is ready after GitHub was connected, Roark opens it by itself the first time. Ask for the fixes that waited before that, and to try one again after what stood in its way is gone.
+//
+// Roark opens it in the background. Read `pullRequest` of the job for its number and link, or for `reasonText` when there is none. One that Roark is already opening keeps its place, and asking again does not speed it up. Roark never merges a pull request.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/autoimprove/job/{jobId}/pull-request (the `PostV1AutoimproveJobByJobIdPullRequest` operationId).
+func (c *ClientWithResponses) PostV1AutoimproveJobByJobIdPullRequestWithResponse(ctx context.Context, jobId openapi_types.UUID, reqEditors ...RequestEditorFn) (*PostV1AutoimproveJobByJobIdPullRequestResponse, error) {
+	rsp, err := c.PostV1AutoimproveJobByJobIdPullRequest(ctx, jobId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1AutoimproveJobByJobIdPullRequestResponse(rsp)
 }
 
 // PostV1AutoimproveJobByJobIdRollbackWithBodyWithResponse Roll back a promoted Autoimprove job
@@ -161832,7 +163502,7 @@ func (c *ClientWithResponses) GetV1SimulationToolFixtureWithResponse(ctx context
 
 // PostV1SimulationToolFixtureWithBodyWithResponse Set a tool fixture
 //
-// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
+// Create-or-replace by scope: one fixture per (tool, argument match) for every test, plus one per (tool, argument match) for a flow variant, for a flow, and for an agent whose device brings the tool. Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool answers with the fixture verbatim instead of generating a response; real callers are never affected. The narrower scope is tried first: variant, flow, agent, then the tool itself, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order. With an `outcome` other than ANSWERS the tool fails, says nothing in time, or cannot be reached. An agent hosted on Roark uses the fixtures of a tool that is mocked in tests (`inTests` on the tool).
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -161847,7 +163517,7 @@ func (c *ClientWithResponses) PostV1SimulationToolFixtureWithBodyWithResponse(ct
 
 // PostV1SimulationToolFixtureWithResponse Set a tool fixture
 //
-// Create-or-replace by scope: one fixture per (tool, argument match) project-wide, plus one per (tool, flow variant, argument match). Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool guard answers with the fixture verbatim instead of generating a response; real callers are never affected. A variant fixture beats a project-wide one, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order.
+// Create-or-replace by scope: one fixture per (tool, argument match) for every test, plus one per (tool, argument match) for a flow variant, for a flow, and for an agent whose device brings the tool. Setting the same scope twice replaces the response, so CI can apply fixtures idempotently. During Roark test calls the tool answers with the fixture verbatim instead of generating a response; real callers are never affected. The narrower scope is tried first: variant, flow, agent, then the tool itself, and within a scope the fixture whose `argumentMatch` names the most arguments wins. With `responses`, the fixture answers its calls within one simulation in order. With an `outcome` other than ANSWERS the tool fails, says nothing in time, or cannot be reached. An agent hosted on Roark uses the fixtures of a tool that is mocked in tests (`inTests` on the tool).
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -161862,7 +163532,7 @@ func (c *ClientWithResponses) PostV1SimulationToolFixtureWithResponse(ctx contex
 
 // DeleteV1SimulationToolFixtureByFixtureIdWithResponse Delete a tool fixture
 //
-// The tool goes back to scenario-aware generated responses in test calls.
+// The tool goes back to its other fixtures in test calls. With none left, an agent you host gets scenario-aware generated responses, and a mocked tool of an agent hosted on Roark answers 'Done.'.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -161877,7 +163547,7 @@ func (c *ClientWithResponses) DeleteV1SimulationToolFixtureByFixtureIdWithRespon
 
 // PutV1SimulationToolFixtureByFixtureIdWithBodyWithResponse Update a tool fixture
 //
-// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
+// Change the response, the answers in order, the outcome and its message, the description, or the enabled state of an existing fixture.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -161892,7 +163562,7 @@ func (c *ClientWithResponses) PutV1SimulationToolFixtureByFixtureIdWithBodyWithR
 
 // PutV1SimulationToolFixtureByFixtureIdWithResponse Update a tool fixture
 //
-// Change the response, the answers in order, the description, or the enabled state of an existing fixture.
+// Change the response, the answers in order, the outcome and its message, the description, or the enabled state of an existing fixture.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -162018,7 +163688,7 @@ func (c *ClientWithResponses) GetV1ToolByToolIdWithResponse(ctx context.Context,
 
 // PutV1ToolByToolIdWithBodyWithResponse Update a tool
 //
-// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. Only `inTests` stays as it is when left out: it is not part of a version. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -162033,7 +163703,7 @@ func (c *ClientWithResponses) PutV1ToolByToolIdWithBodyWithResponse(ctx context.
 
 // PutV1ToolByToolIdWithResponse Update a tool
 //
-// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
+// Replaces the tool: its name, scope, inputs, description, grading hints, runtime, calendar, MCP tool, transfer and device. A field left out is cleared, so omitting agentId makes the tool project-wide and omitting calendar, mcp, transfer or device makes it an ordinary tool. Only `inTests` stays as it is when left out: it is not part of a version. A change declares a new version; agent versions pinned to an older one keep it. A tool managed by config-as-code returns 409.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -162452,7 +164122,7 @@ func ParseGetV1AgentResponse(rsp *http.Response) (*GetV1AgentResponse, error) {
 				// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
 				Provider GetV1Agent200JSONResponseBodyDataProvider `json:"provider"`
 
-				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+				// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 				// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
@@ -162636,7 +164306,7 @@ func ParsePostV1AgentResponse(rsp *http.Response) (*PostV1AgentResponse, error) 
 				// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
 				Provider PostV1Agent201JSONResponseBodyDataProvider `json:"provider"`
 
-				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+				// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 				// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
@@ -163678,7 +165348,7 @@ func ParseGetV1AgentByAgentIdResponse(rsp *http.Response) (*GetV1AgentByAgentIdR
 				// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
 				Provider GetV1AgentByAgentId200JSONResponseBodyDataProvider `json:"provider"`
 
-				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+				// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 				// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
@@ -163859,7 +165529,7 @@ func ParsePutV1AgentByAgentIdResponse(rsp *http.Response) (*PutV1AgentByAgentIdR
 				// Provider Who runs the agent: `roark` for one Roark hosts, the platform it was synced from, or `custom` for one added by hand or through the API.
 				Provider PutV1AgentByAgentId200JSONResponseBodyDataProvider `json:"provider"`
 
-				// SavedTestsPlanId The agent's Autoimprove suite: the run plan holding the test of each approved fix, at most 10 cases. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until a fix on the agent is approved.
+				// SavedTestsPlanId The agent's Autoimprove suite: the run plan with the tests Roark keeps from approved fixes, at most 10 cases. Not every fix's test is kept: one the suite could not reach the agent for, judge at no extra cost or decide on with one call is left out. Roark keeps it, so updating or deleting it returns 409 `autoimprove_suite_locked`. Run it with POST /v1/simulation/run and this id as `planId`, or copy it into a plan you can change. Null until the test of a fix is kept.
 				SavedTestsPlanId *openapi_types.UUID `json:"savedTestsPlanId"`
 
 				// Settings Every setting of the live version, the ones above included. Send it back as `settings` on an update to change any of it. Returned when reading, creating or updating one agent. Null for an agent Roark does not run.
@@ -164087,6 +165757,195 @@ func ParsePostV1AgentByAgentIdConversationsResponse(rsp *http.Response) (*PostV1
 			return nil, err
 		}
 		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDeleteV1AgentByAgentIdDeviceToolListResponse parses an HTTP response from a DeleteV1AgentByAgentIdDeviceToolListWithResponse call
+func ParseDeleteV1AgentByAgentIdDeviceToolListResponse(rsp *http.Response) (*DeleteV1AgentByAgentIdDeviceToolListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DeleteV1AgentByAgentIdDeviceToolListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data AgentDeviceToolList `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1AgentByAgentIdDeviceToolListResponse parses an HTTP response from a GetV1AgentByAgentIdDeviceToolListWithResponse call
+func ParseGetV1AgentByAgentIdDeviceToolListResponse(rsp *http.Response) (*GetV1AgentByAgentIdDeviceToolListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1AgentByAgentIdDeviceToolListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data AgentDeviceToolList `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePutV1AgentByAgentIdDeviceToolListResponse parses an HTTP response from a PutV1AgentByAgentIdDeviceToolListWithResponse call
+func ParsePutV1AgentByAgentIdDeviceToolListResponse(rsp *http.Response) (*PutV1AgentByAgentIdDeviceToolListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PutV1AgentByAgentIdDeviceToolListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Data AgentDeviceToolList `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
 		var dest ErrorResponse
@@ -165499,6 +167358,83 @@ func ParsePostV1AutoimproveJobByJobIdPromoteResponse(rsp *http.Response) (*PostV
 			return nil, err
 		}
 		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1AutoimproveJobByJobIdPullRequestResponse parses an HTTP response from a PostV1AutoimproveJobByJobIdPullRequestWithResponse call
+func ParsePostV1AutoimproveJobByJobIdPullRequestResponse(rsp *http.Response) (*PostV1AutoimproveJobByJobIdPullRequestResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1AutoimproveJobByJobIdPullRequestResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 202:
+		var dest struct {
+			Data AutoimproveJobPullRequest `json:"data"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON202 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
 		var dest ErrorResponse
@@ -181852,7 +183788,7 @@ func ParseGetV1SimulationJobLookupResponse(rsp *http.Response) (*GetV1Simulation
 		var dest struct {
 			// Data Simulation job with related entities
 			//
-			// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+			// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureMessage":null,"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 			Data SimulationJobResponse `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -181918,7 +183854,7 @@ func ParseGetV1SimulationJobByJobIdResponse(rsp *http.Response) (*GetV1Simulatio
 		var dest struct {
 			// Data Simulation job with related entities
 			//
-			// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
+			// Example: {"agentEndpoint":{"id":"3c2b1a09-8f7e-6d5c-4b3a-291807060504","name":"PHONE","phoneNumber":"+15555551234","type":"PHONE"},"attemptNumber":1,"backgroundNoise":{"backgroundNoise":"CITY","backgroundNoiseVolume":0.1,"source":"ENVIRONMENT"},"callId":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","completedAt":"2025-01-15T14:28:32.789Z","createdAt":"2025-01-15T14:23:45.123Z","enrichment":{"metricsNotCollected":1,"metricsScoredOnSimulationInstead":4,"outcome":"TIMED_OUT","requested":true,"waitEndedAt":"2025-01-15T14:43:32.789Z","waitStartedAt":"2025-01-15T14:28:32.789Z"},"failureMessage":null,"failureOwner":null,"flowSequence":null,"invalidation":null,"persona":{"accent":"US","age":"ADULT","backgroundNoise":"OFFICE","backstoryPrompt":"A busy professional calling during lunch break","baseEmotion":"FRUSTRATED","confirmationStyle":"EXPLICIT","createdAt":"2025-01-10T12:00:00.000Z","displayName":"Anxious Patient","gender":"FEMALE","hasDisfluencies":false,"id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","idleMessageMaxSpokenCount":3,"idleMessageResetCountOnUserSpeechEnabled":true,"idleMessages":null,"idleTimeoutSeconds":10,"intentClarity":"CLEAR","interruption":"OCCASIONAL","language":"EN","memoryReliability":"HIGH","name":"Sarah Johnson - Anxious Patient","properties":{"age":"35","zipCode":"94105"},"responseTiming":"NORMAL","secondaryLanguage":null,"speechClarity":"CLEAR","speechPace":"NORMAL","understoodLanguages":["EN"],"updatedAt":"2025-01-10T12:00:00.000Z"},"processingStatus":"PROCESSED","queuePosition":null,"retryOfSimulationJobId":null,"roarkPhoneNumber":"+15551234567","runPlan":{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","name":"Billing Flow Test","variables":{"accountTier":"premium","promptToUse":"v1"}},"scenario":{"description":"Patient calling to schedule an urgent dental appointment due to severe tooth pain","id":"f8e7d6c5-b4a3-9281-7069-5f4e3d2c1b0a"},"scheduledAt":null,"simulationJobId":"7f3e4d2c-8a91-4b5c-9e6f-1a2b3c4d5e6f","startedAt":"2025-01-15T14:24:15.456Z","status":"COMPLETED"}
 			Data SimulationJobResponse `json:"data"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -183740,6 +185676,13 @@ func ParsePostV1SimulationToolFixtureResponse(rsp *http.Response) (*PostV1Simula
 		}
 		response.JSON404 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -183804,6 +185747,13 @@ func ParseDeleteV1SimulationToolFixtureByFixtureIdResponse(rsp *http.Response) (
 			return nil, err
 		}
 		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
@@ -183875,6 +185825,13 @@ func ParsePutV1SimulationToolFixtureByFixtureIdResponse(rsp *http.Response) (*Pu
 			return nil, err
 		}
 		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse

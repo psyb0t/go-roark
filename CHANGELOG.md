@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.47.0, 2026-12-31
+
+- Changed the inline `Settings` type of `AgentConfig`, `PostV1AgentJSONBody`, `PutV1AgentByAgentIdJSONBody`, their request body aliases and `UpdateAgentDraftInput`, and the inline types of `ImprovFlowConfig.EdgeCases`, `RunPlanResponse.Metrics`, `SimulationJobFailedWebhook.Data` and `SimulationResourceGeneration.Explore`. Code that builds or assigns these structs by type must be updated.
+- Added agent device tool list methods `GetV1AgentByAgentIdDeviceToolList`, `PutV1AgentByAgentIdDeviceToolList`, `PutV1AgentByAgentIdDeviceToolListWithBody` and `DeleteV1AgentByAgentIdDeviceToolList` on `Client` and `ClientInterface`, with the matching `...WithResponse` methods, `New...Request` builders and `Parse...Response` functions. Added `AgentDeviceToolList`, `AgentDeviceListTool`, `AgentDeviceToolConfig`, `AgentDeviceToolsConfig`, `SetAgentDeviceToolListInput` and `AgentConfig.DeviceTools`.
+- Added `PostV1AutoimproveJobByJobIdPullRequest` and its `WithResponse` method, `AutoimproveJobPullRequest` with `AutoimproveJobPullRequestStatus` values (`QUEUED`, `WAITING`, `OPEN`, `MERGED`, `CLOSED`, `REFUSED`, `LOST`, `WITHDRAWN`), `AutoimproveJobDetail.PullRequest`, the `PULL_REQUEST_CLOSED` dismiss reason and the `TOOL_TEST_MODE` log question kind. Added `PullRequests` and `Root` to `AgentConfigSource`, and `Root` to `ConfigSource`.
+- Added `EndCallGoodbyeMode` (`MODEL_DECIDES`, `SAY_NOTHING`, `SPEAK_TEXT`) to `AgentSettings`, `AgentVersionResponse` and the agent request bodies.
+- Added `MockAnswerConfig` and `FlowMockAnswerConfig` (outcomes `ANSWERS`, `FAILS`, `NO_ANSWER`, `NOT_CONNECTED`) and `MockAnswers` on `ImprovFlowConfig` and `ScriptedFlowConfig`. Added `InTests` (`MOCK`) to `ToolBody`.
+- Added `AgentId`, `CustomerFlowId`, `Message` and `Outcome` to `SimulationToolFixture`, and `JSON409` and `GetJSON409` to the tool fixture delete, post and put responses.
+- Added `RunsOnFlows` (`CUSTOM`, `SYSTEM`) to `RunPlanMetricRef` and the run plan response metrics, and `FailureMessage` to `SimulationJobResponse`.
+
 ## v0.46.0, 2026-12-30
 
 - Changed `OpenaiRealtime` turn taking from one detector shape to a union. The `AgentSettingsTurnTakingOpenaiRealtimeDetector` types are removed, and `AgentSettingsTurnTakingOpenaiRealtime0` (type `pauses`) and `AgentSettingsTurnTakingOpenaiRealtime1` (type `meaning`, with `SpeechEagerness`) replace them. The same change applies to `AgentConfig`, `AgentVersionResponse`, `PostV1AgentJSONBody`, `PutV1AgentByAgentIdJSONBody` and `UpdateAgentDraftInput`. Callers must update.

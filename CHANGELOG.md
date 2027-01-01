@@ -2,6 +2,14 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.48.0, 2027-01-01
+
+- Changed the inline `Settings` type of `AgentConfig`, `PostV1AgentJSONBody`, `PutV1AgentByAgentIdJSONBody`, their request body aliases and `UpdateAgentDraftInput`, and the inline `Agents` type of `Conversation`. The inline `JSON200` and `GetJSON200` types of `GetV1CallResponse`, `GetV1CallByCallIdResponse`, `PostV1CallResponse`, `GetV1ChatResponse`, `GetV1ChatByIdResponse` and `PostV1ChatResponse` changed too. Code that builds or assigns these structs by type must be updated.
+- Added voice isolation settings: `VoiceIsolationMode` (`OFF`, `ON`) and `VoiceIsolationProvider` (`NEARFIELD`) on `AgentSettings` and `AgentVersionResponse`, `VoiceIsolation` on `AgentOptions`, and matching enums for `AgentConfig` settings, `UpdateAgentDraftInput` and the agent request bodies.
+- Added `ConversationAgentVoiceIsolation` with `ConversationAgentVoiceIsolationStatus` (`OFF`, `ON`, `STEPPED_ASIDE`) for conversation agents.
+- Added `AgentModelSwitch` with `AgentModelSwitchSettingsGroup` and `AgentModelSwitchSettingsOutcome` enums, the `AgentModelSwitch_Settings_Keep_Value` union with its `As`, `From` and `Merge` methods, and `AgentUpdate.ModelSwitch`.
+- Added `WhenUnchanged` (`KEEP`, `SAVE`, `SAVE_BRANCH`) to `ConfigSource`, and `KeptConfigSource` with `ConfigApplyResponse.KeptSources`.
+
 ## v0.47.0, 2026-12-31
 
 - Changed the inline `Settings` type of `AgentConfig`, `PostV1AgentJSONBody`, `PutV1AgentByAgentIdJSONBody`, their request body aliases and `UpdateAgentDraftInput`, and the inline types of `ImprovFlowConfig.EdgeCases`, `RunPlanResponse.Metrics`, `SimulationJobFailedWebhook.Data` and `SimulationResourceGeneration.Explore`. Code that builds or assigns these structs by type must be updated.
